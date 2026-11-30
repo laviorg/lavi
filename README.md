@@ -22,6 +22,38 @@ npm run preview
 
 Variável opcional: `AMAZON_ASSOCIATE_TAG` (predefinição `laviorg-20`). Ver `.env.example`.
 
+## Layout e SEO (redesign 2026-11-30)
+
+Redesign completo do layout sem mudar URLs nem o conteúdo dos ensaios: tipografia e
+espaçamento refinados, header com blur e sombra ao rolar, zoom quieto nas fotos dos
+cards, breadcrumb e navegação anterior/próximo nos artigos, relacionados com foto,
+navegação entre volumes (`VolumeNav`), rodapé em colunas e newsletter em faixa.
+
+SEO auditado em todas as 113 páginas geradas: sem links internos quebrados, sem
+imagens quebradas ou sem `alt`, sem títulos duplicados, todas com description,
+canonical e OG. JSON-LD por tipo de página: `Article` nos ensaios, `CollectionPage`
++ `BreadcrumbList` nos hubs/cômodos/eixos/volumes/seleção, `HowTo` no guia e
+`WebPage` nas institucionais.
+
+**noindex:** só três páginas usam `noindex,follow`, todas intencionais — `/buscar`,
+`/obrigado` e 404. Nenhuma está no sitemap. O aviso do Search Console
+("Excluded by 'noindex' tag", 19/11/2026) refere-se a essas páginas: é o
+comportamento esperado, não um erro. Nenhum artigo, volume, hub ou página de
+conteúdo tem noindex.
+
+## Monetização (pronto, sem cadastro)
+
+- **Seleção (Amazon, tag `laviorg-20`):** blocos dentro dos ensaios, faixa na home,
+  peças por cômodo/caminho e página `/selecao` com filtro por seção. Links com
+  `rel="sponsored"` e divulgação em `/etica`.
+- **Guia (Hotmart, R$ 49):** `/guia` com HowTo JSON-LD e cartão de compra.
+- **Newsletter:** formulário com suporte a Buttondown via `PUBLIC_BUTTONDOWN_USER`
+  (sem provedor ligado hoje; o pedido vai para `/obrigado` com confirmação por
+  e-mail). **Decisão pendente:** ligar o Buttondown (plano gratuito) ou outro
+  provedor — nada cadastrado neste PR.
+- **AdSense:** site pronto (SEO, sitemap, conteúdo original), mas **não cadastrado**
+  neste PR — decisão do Nicholas quando quiser solicitar a revisão.
+
 ## Cloud Agent — publicar
 
 Não alterar DNS. O apex `lavi.org` já aponta para o projeto Cloudflare Pages `lavi`.

@@ -403,6 +403,102 @@ export function nextInSecao(entry: Essay, all: Essay[]): Essay | undefined {
   return peers[0];
 }
 
+/** Anterior (mais antigo) e próximo (mais recente) ensaio na mesma seção. */
+export function siblingsInSecao(entry: Essay, all: Essay[]): { prev?: Essay; next?: Essay } {
+  const peers = sortByDateDesc(all.filter((e) => e.data.secao === entry.data.secao));
+  const i = peers.findIndex((e) => e.id === entry.id);
+  if (i < 0) return {};
+  return {
+    prev: peers[i + 1],
+    next: i > 0 ? peers[i - 1] : undefined,
+  };
+}
+
+/** Volumes publicados, do mais antigo ao mais recente, para navegação. */
+export const VOLUMES = [
+  { n: "02", href: "/volume/02", label: "Vol. 02 — Outubro–Dezembro" },
+  { n: "03", href: "/volume/03", label: "Vol. 03 — Janeiro–Fevereiro" },
+  { n: "04", href: "/volume/04", label: "Vol. 04 — Março–Abril" },
+  { n: "05", href: "/volume/05", label: "Vol. 05 — Maio–Junho" },
+] as const;
+
+export function volumeNeighbors(n: string): { prev?: (typeof VOLUMES)[number]; next?: (typeof VOLUMES)[number] } {
+  const i = VOLUMES.findIndex((v) => v.n === n);
+  if (i < 0) return {};
+  return {
+    prev: i > 0 ? VOLUMES[i - 1] : undefined,
+    next: i < VOLUMES.length - 1 ? VOLUMES[i + 1] : undefined,
+  };
+}
+
+/** CollectionPage + BreadcrumbList para hubs, cômodos, eixos, volumes e listas. */
+export function collectionJsonLd(input: {
+  id: string;
+  name: string;
+  description: string;
+  url: string;
+  trail: { name: string; url: string }[];
+  numberOfItems?: number;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": input.id,
+        name: input.name,
+        description: input.description,
+        url: input.url,
+        inLanguage: SITE.locale,
+        isPartOf: { "@id": `${SITE.url}/#website` },
+        ...(input.numberOfItems !== undefined ? { numberOfItems: input.numberOfItems } : {}),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: input.trail.map((t, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: t.name,
+          item: t.url,
+        })),
+      },
+    ],
+  };
+}
+
+/** WebPage + BreadcrumbList para páginas institucionais e guias. */
+export function webPageJsonLd(input: {
+  id: string;
+  name: string;
+  description: string;
+  url: string;
+  trail: { name: string; url: string }[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": input.id,
+        name: input.name,
+        description: input.description,
+        url: input.url,
+        inLanguage: SITE.locale,
+        isPartOf: { "@id": `${SITE.url}/#website` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: input.trail.map((t, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: t.name,
+          item: t.url,
+        })),
+      },
+    ],
+  };
+}
+
 export function relatedEssays(entry: Essay, all: Essay[], next?: Essay): Essay[] {
   const exclude = new Set([entry.id, next?.id]);
   const same = sortByDateDesc(all.filter((e) => e.data.secao === entry.data.secao && !exclude.has(e.id)));

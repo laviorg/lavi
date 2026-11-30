@@ -65,7 +65,10 @@ const index = essays.map((entry) => ({
           if (show) n += 1;
         });
         var count = document.querySelector("[data-count]");
-        if (count) count.textContent = n === 1 ? "1 ensaio" : n + " ensaios";
+        if (count) {
+          var label = n === 1 ? "1 ensaio" : n + " ensaios";
+          count.textContent = n === 0 ? "Nada no arquivo com essas palavras." : label + ' para "' + q + '"';
+        }
         var empty = document.querySelector("[data-empty]");
         if (empty) empty.hidden = n > 0;
       })();

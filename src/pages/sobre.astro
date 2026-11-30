@@ -1,11 +1,24 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { SITE } from "../lib/site";
+import { SITE, webPageJsonLd } from "../lib/site";
+
+const description = "A Lavi escolhe pouco: casa, corpo e ritual. Uma editorial independente, sem vitrine permanente.";
+const jsonLd = webPageJsonLd({
+  id: `${SITE.url}/sobre`,
+  name: "Sobre a Lavi",
+  description,
+  url: `${SITE.url}/sobre`,
+  trail: [
+    { name: "Lavi", url: SITE.url },
+    { name: "Sobre", url: `${SITE.url}/sobre` },
+  ],
+});
 ---
 
 <BaseLayout
   title="Sobre"
-  description="A Lavi escolhe pouco: casa, corpo e ritual. Uma editorial independente, sem vitrine permanente."
+  description={description}
+  jsonLd={jsonLd}
 >
   <div class="wrap">
     <article class="prose fade-in">

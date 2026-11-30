@@ -22,8 +22,12 @@ const { items } = Astro.props;
       <ol>
         {items.map((item) => (
           <li>
-            <a href={amazonSearch(item.query)} rel="sponsored noopener noreferrer">
-              {item.title}
+            <a
+              class="selecao__link"
+              href={amazonSearch(item.query)}
+              rel="sponsored noopener noreferrer"
+            >
+              {item.title} <span class="ext">Ver na Amazon ↗</span>
             </a>
             <p class="reason">{item.reason}</p>
           </li>

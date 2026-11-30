@@ -102,6 +102,19 @@ const links = [
     mq.addEventListener?.("change", onMq);
   }
 
+  // Sombra quieta quando a página rola — o header ganha peso sem pesar.
+  function initScrolled() {
+    const header = document.querySelector(".site-header");
+    if (!header) return;
+    const onScroll = () => {
+      header.classList.toggle("is-scrolled", window.scrollY > 8);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+  }
+
   initNav();
+  initScrolled();
   document.addEventListener("astro:page-load", initNav);
+  document.addEventListener("astro:page-load", initScrolled);
 </script>

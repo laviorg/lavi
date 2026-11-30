@@ -10,7 +10,9 @@ import {
   formatDate,
   sortByDateDesc,
   countLabel,
+  collectionJsonLd,
 } from "../../lib/site";
+import VolumeNav from "../../components/VolumeNav.astro";
 
 const all = sortByDateDesc(await getCollection("diario"));
 const vol04Start = new Date("2027-03-01T00:00:00.000Z");
@@ -31,20 +33,17 @@ const description =
   "Vol. 04 — Março–Abril: a casa quando o ar esfria, sem outono de catálogo. Índice quiet living da Lavi.";
 const ogImage = vol04[0]?.data.ogImage ?? "/images/vol-04-casa-quando-o-ar-esfria-og.jpg";
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "CollectionPage",
-      "@id": `${SITE.url}/volume/04`,
-      name: SITE.volume04,
-      description,
-      url: `${SITE.url}/volume/04`,
-      inLanguage: SITE.locale,
-      isPartOf: { "@id": `${SITE.url}/#website` },
-    },
+const jsonLd = collectionJsonLd({
+  id: `${SITE.url}/volume/04`,
+  name: SITE.volume04,
+  description,
+  url: `${SITE.url}/volume/04`,
+  trail: [
+    { name: "Lavi", url: SITE.url },
+    { name: "Diário", url: `${SITE.url}/diario` },
+    { name: SITE.volume04, url: `${SITE.url}/volume/04` },
   ],
-};
+});
 ---
 
 <BaseLayout
@@ -114,13 +113,8 @@ const jsonLd = {
       </nav>
     </section>
 
+    <VolumeNav current="04" />
     <p class="volume-more">
-      <a class="text-link" href="/volume/05">{SITE.volume05} — próximo</a>
-      <span aria-hidden="true"> · </span>
-      <a class="text-link" href="/volume/03">{SITE.volume03} — arquivo</a>
-      <span aria-hidden="true"> · </span>
-      <a class="text-link" href="/volume/02">{SITE.volume02}</a>
-      <span aria-hidden="true"> · </span>
       <a class="text-link" href="/diario">O diário completo</a>
       <span aria-hidden="true"> · </span>
       <a class="text-link" href="/guia">Guia</a>

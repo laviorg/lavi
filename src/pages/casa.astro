@@ -1,7 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { HUBS, COMODOS, COMODO_IDS, EIXO_LABEL, essayPath, formatDate, countLabel, sortByDateDesc, essaysForComodo } from "../lib/site";
+import { HUBS, COMODOS, COMODO_IDS, EIXO_LABEL, essayPath, formatDate, countLabel, sortByDateDesc, essaysForComodo, collectionJsonLd, SITE } from "../lib/site";
 
 const hub = HUBS.casa;
 const allEssays = await getCollection("diario");
@@ -12,6 +12,17 @@ const comodoCounts = Object.fromEntries(
 const axisCounts = Object.fromEntries(
   hub.axes.map((a) => [a.eixo, essays.filter((e) => e.data.eixo === a.eixo).length]),
 );
+const jsonLd = collectionJsonLd({
+  id: `${SITE.url}/casa`,
+  name: "Casa",
+  description: hub.description,
+  url: `${SITE.url}/casa`,
+  trail: [
+    { name: "Lavi", url: SITE.url },
+    { name: "Casa", url: `${SITE.url}/casa` },
+  ],
+  numberOfItems: essays.length,
+});
 ---
 
 <BaseLayout
@@ -19,6 +30,7 @@ const axisCounts = Object.fromEntries(
   description={hub.description}
   current="/casa"
   ogImage={hub.ogImage}
+  jsonLd={jsonLd}
 >
   <div class="wrap">
     <div class="fade-in hub">

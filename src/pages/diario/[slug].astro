@@ -13,6 +13,7 @@ import {
   formatDate,
   readingMinutes,
   nextInSecao,
+  siblingsInSecao,
   relatedEssays,
   relatedPecas,
   absoluteUrl,
@@ -31,6 +32,7 @@ const { Content } = await render(entry);
 const words = (entry.body ?? "").trim().split(/\s+/).filter(Boolean).length;
 const minutes = readingMinutes(words);
 const next = nextInSecao(entry, essays);
+const { prev, next: nextSibling } = siblingsInSecao(entry, essays);
 const related = relatedEssays(entry, essays, next);
 const pecas = relatedPecas(entry, essays, 3);
 const url = absoluteUrl(essayPath(entry));
@@ -89,6 +91,9 @@ const jsonLd = {
   <link slot="head" rel="preload" as="image" href={`${heroBase}-1200.jpg`} imagesrcset={srcset} imagesizes="(max-width: 720px) 100vw, (max-width: 1100px) 90vw, 1100px" />
   <div class="wrap">
     <div class="read-progress" id="read-progress" hidden></div>
+    <nav class="breadcrumb" aria-label="Trilha">
+      <a href="/">Lavi</a><span class="sep" aria-hidden="true">/</span><a href={secaoHref}>{SECAO_LABEL[entry.data.secao]}</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">{entry.data.title}</span>
+    </nav>
     <article>
       <header class="essay-head prose fade-in">
         <p class="kicker">
@@ -122,26 +127,41 @@ const jsonLd = {
         <ShareStrip url={url} title={entry.data.title} />
       </div>
     </article>
-    {next && (
-      <aside class="next-read fade-in" aria-label="Seguir lendo">
-        <p class="kicker">Seguir lendo</p>
-        <a class="next-read__card" href={essayPath(next)}>
-          <span class="next-read__sec">{SECAO_LABEL[next.data.secao]}</span>
-          <strong class="next-read__title">{next.data.title}</strong>
-          <span class="next-read__desc muted">{next.data.description}</span>
+    <nav class="article-nav" aria-label="Navegar no diário">
+      {prev ? (
+        <a class="article-nav__link" href={essayPath(prev)}>
+          <span class="article-nav__dir">← Anterior em {SECAO_LABEL[entry.data.secao]}</span>
+          <span class="article-nav__title">{prev.data.title}</span>
         </a>
-      </aside>
-    )}
+      ) : (
+        <a class="article-nav__link" href={secaoHref}>
+          <span class="article-nav__dir">Hub</span>
+          <span class="article-nav__title">Todos em {SECAO_LABEL[entry.data.secao]}</span>
+        </a>
+      )}
+      {nextSibling ? (
+        <a class="article-nav__link article-nav__link--next" href={essayPath(nextSibling)}>
+          <span class="article-nav__dir">Próximo em {SECAO_LABEL[entry.data.secao]} →</span>
+          <span class="article-nav__title">{nextSibling.data.title}</span>
+        </a>
+      ) : (
+        <a class="article-nav__link article-nav__link--next" href="/diario">
+          <span class="article-nav__dir">Arquivo</span>
+          <span class="article-nav__title">O diário completo</span>
+        </a>
+      )}
+    </nav>
     <nav class="related" aria-label="Outros ensaios">
       <p class="kicker">No mesmo volume</p>
-      <ul>
+      <div class="related-grid">
         {related.map((rel) => (
-          <li>
-            <p class="kicker">{SECAO_LABEL[rel.data.secao]}</p>
-            <a href={essayPath(rel)}>{rel.data.title}</a>
-          </li>
+          <a class="related-card" href={essayPath(rel)}>
+            <img src={rel.data.hero} alt={rel.data.heroAlt} width="720" height="480" loading="lazy" />
+            <p class="kicker">{SECAO_LABEL[rel.data.secao]} · {EIXO_LABEL[rel.data.eixo]}</p>
+            <h3>{rel.data.title}</h3>
+          </a>
         ))}
-      </ul>
+      </div>
     </nav>
     <EssayContinue secao={entry.data.secao} eixo={entry.data.eixo} pecas={pecas} />
     <hr class="rule" />
