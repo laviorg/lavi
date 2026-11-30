@@ -3,9 +3,12 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Newsletter from "../components/Newsletter.astro";
 import SelecaoStrip from "../components/SelecaoStrip.astro";
-import { SITE, PILARES, COMODOS, COMODO_IDS, SECAO_LABEL, essayPath, countLabel, sortByDateDesc, orgJsonLd, selecaoStripItems, essaysForComodo } from "../lib/site";
+import { SITE, PILARES, COMODOS, COMODO_IDS, SECAO_LABEL, essayPath, countLabel, formatDate, readingMinutes, sortByDateDesc, orgJsonLd, selecaoStripItems, essaysForComodo } from "../lib/site";
 
 const essays = sortByDateDesc(await getCollection("diario"));
+const latest = essays[0];
+const wordsOf = (entry: (typeof essays)[number]) =>
+  (entry.body ?? "").trim().split(/\s+/).filter(Boolean).length;
 const bySecao = {
   casa: essays.filter((e) => e.data.secao === "casa").length,
   corpo: essays.filter((e) => e.data.secao === "corpo").length,
@@ -37,10 +40,14 @@ const comodoCounts = Object.fromEntries(
       <h1 class="cover-split__manifesto">
         Lavi é uma curadoria silenciosa de casa, corpo e ritual. Preferimos o que dura, o que acalma a luz da casa, o que não precisa anunciar a si mesmo.
       </h1>
+      <p class="cover-split__latest">
+        Ensaio mais recente — <a href={essayPath(latest)}>{latest.data.title}</a> ·{" "}
+        {formatDate(latest.data.date)}
+      </p>
       <p class="cover-split__secs">Casa · Corpo · Ritual</p>
     </div>
     <a class="cover-split__photo" href={essayPath(cover)}>
-      <img src={cover.data.hero} alt={cover.data.heroAlt} width="1800" height="1200" />
+      <img src={cover.data.hero} alt={cover.data.heroAlt} width="1600" height="1066" fetchpriority="high" />
     </a>
   </section>
   <div class="wrap">
@@ -82,6 +89,9 @@ const comodoCounts = Object.fromEntries(
             <p class="kicker">{SECAO_LABEL[entry.data.secao]}</p>
             <h2>{entry.data.title}</h2>
             <p class="muted">{entry.data.description}</p>
+            <p class="meta-line">
+              {formatDate(entry.data.date)} · {readingMinutes(wordsOf(entry))} min de leitura
+            </p>
           </a>
         ))}
       </div>
@@ -109,6 +119,22 @@ const comodoCounts = Object.fromEntries(
           ))}
         </div>
       </div>
+    </section>
+    <hr class="rule" />
+    <section aria-labelledby="volumes">
+      <div class="selecao-strip__head">
+        <p class="kicker" id="volumes">Volumes</p>
+        <a class="text-link" href="/diario">O diário completo</a>
+      </div>
+      <nav class="filter" aria-label="Volumes da revista" style="margin-top: 1rem;">
+        <a href="/volume/05">{SITE.volume05}</a>
+        <a href="/volume/04">{SITE.volume04}</a>
+        <a href="/volume/03">{SITE.volume03}</a>
+        <a href="/volume/02">{SITE.volume02}</a>
+      </nav>
+      <p class="muted" style="margin-top: 0.6rem;">
+        Cada volume reúne os ensaios de um período — do Vol. 01, em setembro, ao {SITE.volume05}.
+      </p>
     </section>
     <hr class="rule" />
     <SelecaoStrip items={strip} />

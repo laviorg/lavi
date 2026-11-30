@@ -5,20 +5,45 @@ import { SITE } from "../lib/site";
 
 <footer class="site-footer">
   <div class="footer-inner">
-    <Wordmark />
-    <div>
-      <nav class="footer-nav" aria-label="Rodapé">
-        <a href="/sobre">Sobre</a>
-        <a href="/casa">Casa</a>
-        <a href="/corpo">Corpo</a>
-        <a href="/ritual">Ritual</a>
-        <a href="/selecao">Seleção</a>
-        <a href="/guia">Guia</a>
-        <a href="/etica">Ética</a>
-        <a href="/para-marcas">Para marcas</a>
-        <a href="/rss.xml">RSS</a>
-      </nav>
-      <p class="footer-copy">&copy; {SITE.year} Lavi · <a href="/#cartas">Correspondência</a></p>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <Wordmark />
+        <p class="footer-manifesto">
+          Preferimos o que dura, o que acalma a luz da casa, o que não precisa
+          anunciar a si mesmo.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h2>Revista</h2>
+        <nav aria-label="Seções">
+          <a href="/casa">Casa</a>
+          <a href="/corpo">Corpo</a>
+          <a href="/ritual">Ritual</a>
+          <a href="/diario">Diário</a>
+          <a href="/selecao">Seleção</a>
+          <a href="/guia">Guia</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h2>Correspondência</h2>
+        <nav aria-label="Institucional">
+          <a href="/sobre">Sobre</a>
+          <a href="/etica">Ética editorial</a>
+          <a href="/para-marcas">Para marcas</a>
+          <a href="/rss.xml">RSS</a>
+          <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+        </nav>
+      </div>
     </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">
+        &copy; {SITE.year} Lavi · <a href="/#cartas">Correspondência</a>
+      </p>
+      <p class="footer-copy">Casa, corpo e ritual — em português.</p>
+    </div>
+    <p class="footer-disclosure muted">
+      Alguns links são afiliados; a Lavi pode receber comissão, sem custo extra
+      para você. <a href="/etica">Ética editorial</a>.
+    </p>
   </div>
 </footer>

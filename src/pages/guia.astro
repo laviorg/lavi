@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { SITE } from "../lib/site";
+import { SITE, webPageJsonLd } from "../lib/site";
 
 const howtos = [
   {
@@ -59,12 +59,43 @@ const howtos = [
     ],
   },
 ];
+
+const guiaDescription =
+  "How-tos quiet living da Lavi: caminhos curtos pelos ensaios de casa, ritual e corpo soft — e o PDF Casa com menos estímulo.";
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    ...webPageJsonLd({
+      id: `${SITE.url}/guia`,
+      name: "Guia — Casa com menos estímulo",
+      description: guiaDescription,
+      url: `${SITE.url}/guia`,
+      trail: [
+        { name: "Lavi", url: SITE.url },
+        { name: "Guia", url: `${SITE.url}/guia` },
+      ],
+    })["@graph"],
+    ...howtos.map((block) => ({
+      "@type": "HowTo",
+      name: block.title,
+      description: block.blurb,
+      inLanguage: SITE.locale,
+      step: block.links.map((l, i) => ({
+        "@type": "HowToStep",
+        position: i + 1,
+        name: l.label,
+        url: `${SITE.url}${l.href}`,
+      })),
+    })),
+  ],
+};
 ---
 
 <BaseLayout
   title="Guia — Casa com menos estímulo"
-  description="How-tos quiet living da Lavi: caminhos curtos pelos ensaios de casa, ritual e corpo soft — e o PDF Casa com menos estímulo."
+  description={guiaDescription}
   current="/guia"
+  jsonLd={jsonLd}
 >
   <div class="wrap">
     <article class="prose fade-in">
@@ -113,12 +144,18 @@ const howtos = [
         <li>Critérios de compra sem lista de ASIN — matéria, peso, luz, uso.</li>
         <li>Uma página de “o que não comprar”.</li>
       </ul>
-      <p class="price-note">
-        <span class="price">R$&nbsp;49</span> · pagamento único · sem assinatura
-      </p>
-      <p>
-        <a class="btn" href={SITE.hotmart} target="_blank" rel="noopener noreferrer">Comprar o guia — R$&nbsp;49</a>
-      </p>
+      <div class="guia-cta">
+        <p class="kicker">O PDF</p>
+        <p class="price-note">
+          <span class="price">R$&nbsp;49</span> · pagamento único · sem assinatura
+        </p>
+        <p>
+          <a class="btn" href={SITE.hotmart} target="_blank" rel="noopener noreferrer">Comprar o guia — R$&nbsp;49</a>
+        </p>
+        <p class="fine" style="margin-bottom: 0;">
+          Formato digital; chega pela Hotmart após a compra.
+        </p>
+      </div>
       <p class="fine" style="margin-top: 1.75rem;">
         Afiliados Amazon nos ensaios — tag laviorg-20 — com a regra em <a href="/etica">ética</a>. Dúvidas:{" "}
         <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.

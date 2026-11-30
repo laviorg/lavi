@@ -34,7 +34,7 @@ const { items } = Astro.props;
               href={amazonSearch(item.query)}
               rel="sponsored noopener noreferrer"
             >
-              {item.title}
+              {item.title} <span class="ext">↗</span>
             </a>
             <p class="selecao-strip__reason muted">{item.reason}</p>
             <p class="selecao-strip__from">

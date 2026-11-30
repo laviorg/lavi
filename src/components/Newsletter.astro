@@ -8,6 +8,7 @@ const action = useButtondown
 const method = useButtondown ? "post" : "get";
 ---
 
+<div class="nl-band">
 <form
   class="newsletter"
   action={action}
@@ -53,6 +54,7 @@ const method = useButtondown ? "post" : "get";
     }
   </p>
 </form>
+</div>
 
 <script>
   const form = document.querySelector("[data-newsletter]");

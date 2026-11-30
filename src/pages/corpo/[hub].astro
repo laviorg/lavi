@@ -9,6 +9,7 @@ import {
   formatDate,
   countLabel,
   essaysForCorpoSoft,
+  collectionJsonLd,
   SITE,
   type CorpoSoft,
 } from "../../lib/site";
@@ -46,20 +47,18 @@ for (const entry of essays) {
   if (pecas.length >= 6) break;
 }
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "CollectionPage",
-      "@id": `${SITE.url}${soft.href}`,
-      name: soft.label,
-      description,
-      url: `${SITE.url}${soft.href}`,
-      inLanguage: SITE.locale,
-      isPartOf: { "@id": `${SITE.url}/#website` },
-    },
+const jsonLd = collectionJsonLd({
+  id: `${SITE.url}${soft.href}`,
+  name: soft.label,
+  description,
+  url: `${SITE.url}${soft.href}`,
+  trail: [
+    { name: "Lavi", url: SITE.url },
+    { name: "Corpo", url: `${SITE.url}/corpo` },
+    { name: soft.label, url: `${SITE.url}${soft.href}` },
   ],
-};
+  numberOfItems: essays.length,
+});
 ---
 
 <BaseLayout

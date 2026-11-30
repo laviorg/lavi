@@ -1,0 +1,37 @@
+---
+import { volumeNeighbors } from "../lib/site";
+
+interface Props {
+  /** Número do volume atual ("02".."05"). */
+  current: string;
+}
+
+const { current } = Astro.props;
+const { prev, next } = volumeNeighbors(current);
+---
+
+{
+  (prev || next) && (
+    <nav class="volume-nav" aria-label="Outros volumes">
+      {prev ? (
+        <a class="volume-nav__link" href={prev.href}>
+          <span class="volume-nav__dir">← Volume anterior</span>
+          <span class="volume-nav__label">{prev.label}</span>
+        </a>
+      ) : (
+        <span />
+      )}
+      {next ? (
+        <a class="volume-nav__link volume-nav__link--next" href={next.href}>
+          <span class="volume-nav__dir">Próximo volume →</span>
+          <span class="volume-nav__label">{next.label}</span>
+        </a>
+      ) : (
+        <a class="volume-nav__link volume-nav__link--next" href="/diario">
+          <span class="volume-nav__dir">Arquivo</span>
+          <span class="volume-nav__label">O diário completo</span>
+        </a>
+      )}
+    </nav>
+  )
+}

@@ -1,11 +1,24 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { SITE } from "../lib/site";
+import { SITE, webPageJsonLd } from "../lib/site";
+
+const description = "Divulgação de afiliados, independência editorial e privacidade da Lavi.";
+const jsonLd = webPageJsonLd({
+  id: `${SITE.url}/etica`,
+  name: "Ética editorial",
+  description,
+  url: `${SITE.url}/etica`,
+  trail: [
+    { name: "Lavi", url: SITE.url },
+    { name: "Ética", url: `${SITE.url}/etica` },
+  ],
+});
 ---
 
 <BaseLayout
   title="Ética"
-  description="Divulgação de afiliados, independência editorial e privacidade da Lavi."
+  description={description}
+  jsonLd={jsonLd}
 >
   <div class="wrap">
     <article class="prose">

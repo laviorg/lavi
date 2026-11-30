@@ -1,16 +1,34 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { SECAO_LABEL, allSelecaoItems, countLabel } from "../lib/site";
+import { SECAO_LABEL, allSelecaoItems, countLabel, collectionJsonLd, SITE } from "../lib/site";
 import { amazonSearch } from "../lib/amazon";
 
 const essays = await getCollection("diario");
 const items = allSelecaoItems(essays);
+const bySecao = {
+  casa: items.filter((i) => i.secao === "casa").length,
+  corpo: items.filter((i) => i.secao === "corpo").length,
+  ritual: items.filter((i) => i.secao === "ritual").length,
+};
+const description = "Objetos indicados nos ensaios da Lavi. Lista quieta, com divulgação de afiliados.";
+const jsonLd = collectionJsonLd({
+  id: `${SITE.url}/selecao`,
+  name: "A seleção Lavi",
+  description,
+  url: `${SITE.url}/selecao`,
+  trail: [
+    { name: "Lavi", url: SITE.url },
+    { name: "Seleção", url: `${SITE.url}/selecao` },
+  ],
+  numberOfItems: items.length,
+});
 ---
 
 <BaseLayout
   title="A seleção Lavi"
-  description="Objetos indicados nos ensaios da Lavi. Lista quieta, com divulgação de afiliados."
+  description={description}
+  jsonLd={jsonLd}
 >
   <div class="wrap">
     <article class="prose fade-in" style="max-width: 40rem;">
@@ -25,20 +43,48 @@ const items = allSelecaoItems(essays);
         <a href="/etica">ética editorial</a>.
       </p>
     </article>
-    <div class="selecao-index fade-in d1">
+    <nav class="filter filter--selecao" aria-label="Filtrar por seção" data-filter-nav>
+      <a href="/selecao" data-secao-filter aria-current="page">Todas ({items.length})</a>
+      <a href="/selecao?secao=casa" data-secao-filter="casa">Casa ({bySecao.casa})</a>
+      <a href="/selecao?secao=corpo" data-secao-filter="corpo">Corpo ({bySecao.corpo})</a>
+      <a href="/selecao?secao=ritual" data-secao-filter="ritual">Ritual ({bySecao.ritual})</a>
+    </nav>
+    <div class="selecao-index fade-in d1" data-selecao-list>
       {items.map((item) => (
-        <article>
+        <article data-secao={item.secao}>
           <p class="kicker">
             {SECAO_LABEL[item.secao]} · <a href={item.essayHref}>{item.essayTitle}</a>
           </p>
           <h2>
             <a href={amazonSearch(item.query)} rel="sponsored noopener noreferrer">
-              {item.title}
+              {item.title} <span class="ext">↗</span>
             </a>
           </h2>
           <p class="muted">{item.reason}</p>
         </article>
       ))}
     </div>
+    <p class="muted" data-empty hidden>Nenhuma peça nesta seção.</p>
   </div>
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var secao = params.get("secao") || "";
+      if (secao !== "casa" && secao !== "corpo" && secao !== "ritual") secao = "";
+      var cards = document.querySelectorAll("[data-secao]");
+      var n = 0;
+      cards.forEach(function (el) {
+        var show = !secao || el.getAttribute("data-secao") === secao;
+        el.hidden = !show;
+        if (show) n += 1;
+      });
+      var empty = document.querySelector("[data-empty]");
+      if (empty) empty.hidden = n > 0;
+      document.querySelectorAll("[data-secao-filter]").forEach(function (a) {
+        var key = a.getAttribute("data-secao-filter") || "";
+        if ((key && key === secao) || (!key && !secao)) a.setAttribute("aria-current", "page");
+        else a.removeAttribute("aria-current");
+      });
+    })();
+  </script>
 </BaseLayout>

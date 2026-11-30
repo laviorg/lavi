@@ -1,11 +1,24 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { SITE } from "../lib/site";
+import { SITE, webPageJsonLd } from "../lib/site";
+
+const description = "Media kit seletivo da Lavi. Sem tarifa pública, sem vitrine permanente. Contato: contato@lavi.org.";
+const jsonLd = webPageJsonLd({
+  id: `${SITE.url}/para-marcas`,
+  name: "Para marcas",
+  description,
+  url: `${SITE.url}/para-marcas`,
+  trail: [
+    { name: "Lavi", url: SITE.url },
+    { name: "Para marcas", url: `${SITE.url}/para-marcas` },
+  ],
+});
 ---
 
 <BaseLayout
   title="Para marcas"
-  description="Media kit seletivo da Lavi. Sem tarifa pública, sem vitrine permanente. Contato: contato@lavi.org."
+  description={description}
+  jsonLd={jsonLd}
 >
   <div class="wrap">
     <article class="prose fade-in">
