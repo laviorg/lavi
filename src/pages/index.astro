@@ -3,7 +3,7 @@ import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Newsletter from "../components/Newsletter.astro";
 import SelecaoStrip from "../components/SelecaoStrip.astro";
-import { SITE, PILARES, COMODOS, COMODO_IDS, SECAO_LABEL, essayPath, countLabel, formatDate, readingMinutes, sortByDateDesc, orgJsonLd, selecaoStripItems, essaysForComodo } from "../lib/site";
+import { SITE, PILARES, COMODOS, COMODO_IDS, SECAO_LABEL, essayPath, countLabel, readingMinutes, sortByDateDesc, orgJsonLd, selecaoStripItems, essaysForComodo } from "../lib/site";
 
 const essays = sortByDateDesc(await getCollection("diario"));
 const latest = essays[0];
@@ -40,8 +40,7 @@ const comodoCounts = Object.fromEntries(
         Lavi é uma curadoria silenciosa de casa, corpo e ritual. Preferimos o que dura, o que acalma a luz da casa, o que não precisa anunciar a si mesmo.
       </h1>
       <p class="cover-split__latest">
-        Ensaio mais recente — <a href={essayPath(latest)}>{latest.data.title}</a> ·{" "}
-        {formatDate(latest.data.date)}
+        Ensaio mais recente — <a href={essayPath(latest)}>{latest.data.title}</a>
       </p>
       <p class="cover-split__secs">Casa · Corpo · Ritual</p>
     </div>
@@ -89,7 +88,7 @@ const comodoCounts = Object.fromEntries(
             <h2>{entry.data.title}</h2>
             <p class="muted">{entry.data.description}</p>
             <p class="meta-line">
-              {formatDate(entry.data.date)} · {readingMinutes(wordsOf(entry))} min de leitura
+              {readingMinutes(wordsOf(entry))} min de leitura
             </p>
           </a>
         ))}
