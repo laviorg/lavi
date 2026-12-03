@@ -2,6 +2,35 @@
 # Enquanto não houver link real, o destino é a própria Curadoria; os UTMs vão na query (antes do #) para a análise enxergá-los.
 # Substitua os destinos pelos links reais de afiliado/parceiro com UTMs antes de divulgar.
 
+# Endereços antigos do site anterior: 301 para a seção equivalente do site atual (hash routes).
+/diario  /#revista  301
+/diario/*  /#revista  301
+/pilares  /#revista  301
+/casa  /#revista  301
+/casa/*  /#revista  301
+/corpo  /#revista  301
+/corpo/*  /#revista  301
+/estilo  /#revista  301
+/estilo/*  /#revista  301
+/ritual  /#revista  301
+/ritual/*  /#revista  301
+/eixo/*  /#revista  301
+/volume/*  /#revista  301
+/guia  /#revista  301
+/buscar  /#revista  301
+/selecao  /#curadoria  301
+/curadoria  /#curadoria  301
+/protocolos  /#protocolos  301
+/protocolos/*  /#protocolos  301
+/carta  /#carta  301
+/carta/*  /#carta  301
+/edicoes  /#carta  301
+/obrigado  /#carta  301
+/estudio  /#estudio  301
+/para-marcas  /#estudio  301
+/sobre  /#sobre  301
+/etica  /#sobre  301
+
 /ir/luminaria-papel-washi-mesa  https://lavi.org/?ref=luminaria-papel-washi-mesa&utm_source=lavi&utm_medium=curadoria&utm_campaign=casa#curadoria  302
 /ir/jogo-lencol-linho-belga-cru  https://lavi.org/?ref=jogo-lencol-linho-belga-cru&utm_source=lavi&utm_medium=curadoria&utm_campaign=casa#curadoria  302
 /ir/difusor-ceramica-pedra-sabao  https://lavi.org/?ref=difusor-ceramica-pedra-sabao&utm_source=lavi&utm_medium=curadoria&utm_campaign=casa#curadoria  302
