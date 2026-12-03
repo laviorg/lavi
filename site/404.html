@@ -34,5 +34,12 @@
     <p>O endereço procurado não existe ou foi arquivado. Retorne à edição atual para continuar a leitura.</p>
     <a class="btn" href="/">Voltar para a Revista</a>
   </div>
+  <script>
+    // Endereço antigo dentro de um pilar (ex.: /casa/algum-texto-antigo/) leva ao pilar.
+    (function () {
+      var m = location.pathname.match(/^\/(casa|corpo|estilo|ritual)\/./);
+      if (m) location.replace('/' + m[1] + '/');
+    })();
+  </script>
 </body>
 </html>
