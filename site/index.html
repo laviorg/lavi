@@ -142,12 +142,18 @@
       height: 70px; gap: 16px;
     }
     .brand-mark {
-      font-family: var(--font-display);
-      font-size: 32px; font-weight: 500;
-      letter-spacing: 0.34em; padding-left: 0.34em;
-      text-transform: uppercase; line-height: 1;
-      text-align: center;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--ink); line-height: 0;
     }
+    .brand-mark .logo {
+      display: block; width: 118px; height: auto;
+      aspect-ratio: 3520 / 984;
+    }
+    .brand-mark--footer {
+      display: inline-flex; justify-content: flex-start;
+      margin-bottom: 16px; color: var(--ink);
+    }
+    .brand-mark--footer .logo { width: 100px; }
     .masthead-left { display: flex; align-items: center; gap: 16px; }
     .masthead-right { display: flex; align-items: center; justify-content: flex-end; gap: 14px; }
     .icon-btn {
@@ -196,7 +202,7 @@
       .top-meta-hide { display: none; }
       .top-meta { letter-spacing: 0.14em; }
       .masthead-top { grid-template-columns: 1fr auto 1fr; height: 58px; }
-      .brand-mark { font-size: 24px; letter-spacing: 0.26em; padding-left: 0.26em; }
+      .brand-mark .logo { width: 96px; }
       .icon-btn { min-width: 44px; min-height: 44px; justify-content: center; }
       .icon-btn span.lbl, .kbd { display: none; }
       .menu-btn { display: inline-flex; padding-right: 14px; }
@@ -237,9 +243,20 @@
     .form-note { font-size: 12.5px; color: var(--ink-soft); margin-top: 10px; line-height: 1.55; }
     .noscript-note { max-width: 640px; margin: 80px auto; padding: 0 24px; font-family: var(--font-serif); font-size: 18px; line-height: 1.7; color: var(--ink-soft); }
     .noscript-note h1 { font-family: var(--font-display); font-weight: 400; font-size: 40px; color: var(--ink); margin-bottom: 14px; }
+
+    .fade-in { animation: lavi-fade 0.7s ease both; }
+    .fade-in.d1 { animation-delay: 0.08s; }
+    .fade-in.d2 { animation-delay: 0.16s; }
+    @keyframes lavi-fade {
+      0% { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: none; }
+    }
+    ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.22s; }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
+      .fade-in { animation: none; }
       *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+      ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.01ms; }
     }
 
     .kicker {
@@ -662,7 +679,16 @@
           </button>
         </div>
 
-        <a href="#revista" class="brand-mark" aria-label="LAVI — início">LAVI</a>
+        <a href="#revista" class="brand-mark" aria-label="LAVI — início">
+          <svg class="logo" viewBox="16 16 3520 984" fill="currentColor" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(0 1016) scale(0.1 -0.1)">
+    <path d="M190 9980 l-20 -20 0 -4880 0 -4880 20 -20 20 -20 3483 0 3483 0 17 13 18 12 0 1371 -1 1371 -6 16 -6 15 -16 7 -15 6 -1331 -1 -1331 0 -37 10 -37 11 -11 37 -10 37 0 3455 0 3455 -17 12 -17 13 -2083 0 -2083 0 -20 -20z"/>
+    <path d="M8647 9988 l-17 -13 0 -4895 0 -4895 17 -13 17 -12 2073 2 2072 3 16 16 16 16 -1 651 -1 650 25 29 24 28 649 5 648 5 18 -8 18 -8 9 -25 10 -25 0 -650 0 -650 10 -20 11 -19 2084 0 2085 0 20 20 20 20 0 2603 0 2602 -15 70 -15 70 0 51 0 52 -14 33 -13 34 -7 105 -7 105 -11 70 -10 70 -24 70 -24 70 -10 77 -11 78 -24 53 -25 53 -19 97 -20 98 -21 35 -22 35 -18 70 -18 71 -15 16 -14 17 -12 22 -11 22 -10 52 -10 51 -35 57 -35 56 0 15 0 15 -40 65 -40 65 0 14 0 15 -38 65 -38 66 -16 30 -17 30 -28 48 -28 49 -22 31 -22 32 -27 50 -27 50 -28 33 -29 33 0 9 0 9 -40 46 -40 46 0 9 0 8 -35 44 -35 43 -48 58 -47 59 -101 116 -102 117 -185 180 -186 180 -48 42 -48 42 -55 45 -55 45 -35 29 -35 29 -30 16 -30 15 -20 22 -20 22 -36 18 -35 19 -14 16 -14 16 -40 21 -41 21 -30 25 -30 25 -45 19 -45 19 -22 21 -23 21 -57 30 -58 29 -60 31 -60 30 -27 23 -28 23 -53 15 -54 16 -24 19 -24 19 -66 20 -66 20 -37 25 -37 25 -50 11 -51 11 -69 30 -68 30 -51 10 -51 10 -67 29 -67 29 -67 11 -66 11 -63 20 -64 21 -60 13 -60 14 -80 7 -80 6 -40 14 -40 14 -70 12 -70 11 -85 8 -85 8 -2656 1 -2655 1 -17 -12z m4363 -2814 l75 -15 40 -14 41 -13 64 -12 65 -11 40 -23 40 -23 52 -17 52 -17 27 -22 28 -22 42 -25 42 -25 58 -40 57 -40 91 -91 91 -91 30 -43 30 -43 37 -61 38 -61 50 -105 51 -105 5 -25 6 -25 36 -125 37 -125 0 -1478 0 -1479 -19 -14 -19 -13 -654 2 -655 2 -24 28 -24 28 0 2044 0 2044 11 25 12 25 26 10 26 9 10 1 10 1 75 -16z"/>
+    <path d="M19850 9981 l-10 -20 0 -4881 0 -4881 10 -20 11 -19 2632 1 2632 1 110 8 110 7 70 12 70 12 35 13 35 14 100 7 100 8 50 14 50 14 70 19 70 20 60 11 60 11 58 24 58 25 82 15 82 15 45 29 45 28 57 12 57 11 63 33 63 34 35 7 35 7 47 30 47 29 35 10 35 10 51 34 52 35 18 0 18 0 45 34 44 33 35 12 36 12 18 21 19 21 60 27 60 27 14 17 15 17 36 19 36 19 14 16 14 17 50 25 51 26 32 26 31 26 56 45 56 45 48 37 47 37 98 83 98 83 147 147 147 147 71 78 71 78 13 25 13 25 36 42 36 42 38 48 38 48 27 34 27 34 32 46 32 46 27 45 27 45 23 25 22 25 22 45 22 45 19 20 18 20 25 55 24 55 26 34 26 35 0 10 0 11 40 65 40 65 0 16 0 15 32 50 31 49 17 57 18 57 20 28 20 28 17 60 18 60 23 54 24 54 20 78 19 78 26 50 25 50 11 78 12 78 28 76 28 77 15 119 16 120 15 44 16 44 10 75 10 75 9 150 9 150 1 2610 0 2610 -17 13 -17 12 -2073 -2 -2072 -3 -16 -16 -15 -15 0 -2766 0 -2766 -15 -72 -15 -71 0 -57 0 -57 -14 -93 -14 -92 -25 -48 -24 -47 -8 -35 -7 -35 -33 -55 -33 -55 -16 -39 -16 -38 -30 -37 -30 -36 -37 -49 -38 -48 -55 -57 -55 -56 -45 -37 -45 -38 -35 -28 -35 -29 -45 -23 -45 -23 -30 -23 -30 -22 -30 -8 -30 -7 -65 -34 -65 -33 -65 -10 -65 -11 -44 -14 -45 -15 -38 0 -39 0 -36 -15 -35 -15 -14 0 -14 0 -20 20 -20 20 0 3476 0 3475 -10 20 -11 19 -2099 0 -2099 0 -11 -19z"/>
+    <path d="M31114 9990 l-22 -9 -6 -9 -6 -10 0 -4883 0 -4883 15 -16 16 -15 2089 0 2089 0 16 15 15 16 0 4884 0 4884 -15 16 -16 15 -2077 2 -2077 2 -21 -9z"/>
+  </g>
+          </svg>
+        </a>
 
         <div class="masthead-right">
           <button class="icon-btn" id="btn-open-list" aria-label="Minha Lista 0, abrir">
@@ -696,7 +722,16 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <div class="brand-mark" style="text-align:left; padding-left:0; font-size:26px; margin-bottom:14px;">LAVI</div>
+          <div class="brand-mark brand-mark--footer" aria-hidden="true">
+            <svg class="logo" viewBox="16 16 3520 984" fill="currentColor" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+              <g transform="translate(0 1016) scale(0.1 -0.1)">
+    <path d="M190 9980 l-20 -20 0 -4880 0 -4880 20 -20 20 -20 3483 0 3483 0 17 13 18 12 0 1371 -1 1371 -6 16 -6 15 -16 7 -15 6 -1331 -1 -1331 0 -37 10 -37 11 -11 37 -10 37 0 3455 0 3455 -17 12 -17 13 -2083 0 -2083 0 -20 -20z"/>
+    <path d="M8647 9988 l-17 -13 0 -4895 0 -4895 17 -13 17 -12 2073 2 2072 3 16 16 16 16 -1 651 -1 650 25 29 24 28 649 5 648 5 18 -8 18 -8 9 -25 10 -25 0 -650 0 -650 10 -20 11 -19 2084 0 2085 0 20 20 20 20 0 2603 0 2602 -15 70 -15 70 0 51 0 52 -14 33 -13 34 -7 105 -7 105 -11 70 -10 70 -24 70 -24 70 -10 77 -11 78 -24 53 -25 53 -19 97 -20 98 -21 35 -22 35 -18 70 -18 71 -15 16 -14 17 -12 22 -11 22 -10 52 -10 51 -35 57 -35 56 0 15 0 15 -40 65 -40 65 0 14 0 15 -38 65 -38 66 -16 30 -17 30 -28 48 -28 49 -22 31 -22 32 -27 50 -27 50 -28 33 -29 33 0 9 0 9 -40 46 -40 46 0 9 0 8 -35 44 -35 43 -48 58 -47 59 -101 116 -102 117 -185 180 -186 180 -48 42 -48 42 -55 45 -55 45 -35 29 -35 29 -30 16 -30 15 -20 22 -20 22 -36 18 -35 19 -14 16 -14 16 -40 21 -41 21 -30 25 -30 25 -45 19 -45 19 -22 21 -23 21 -57 30 -58 29 -60 31 -60 30 -27 23 -28 23 -53 15 -54 16 -24 19 -24 19 -66 20 -66 20 -37 25 -37 25 -50 11 -51 11 -69 30 -68 30 -51 10 -51 10 -67 29 -67 29 -67 11 -66 11 -63 20 -64 21 -60 13 -60 14 -80 7 -80 6 -40 14 -40 14 -70 12 -70 11 -85 8 -85 8 -2656 1 -2655 1 -17 -12z m4363 -2814 l75 -15 40 -14 41 -13 64 -12 65 -11 40 -23 40 -23 52 -17 52 -17 27 -22 28 -22 42 -25 42 -25 58 -40 57 -40 91 -91 91 -91 30 -43 30 -43 37 -61 38 -61 50 -105 51 -105 5 -25 6 -25 36 -125 37 -125 0 -1478 0 -1479 -19 -14 -19 -13 -654 2 -655 2 -24 28 -24 28 0 2044 0 2044 11 25 12 25 26 10 26 9 10 1 10 1 75 -16z"/>
+    <path d="M19850 9981 l-10 -20 0 -4881 0 -4881 10 -20 11 -19 2632 1 2632 1 110 8 110 7 70 12 70 12 35 13 35 14 100 7 100 8 50 14 50 14 70 19 70 20 60 11 60 11 58 24 58 25 82 15 82 15 45 29 45 28 57 12 57 11 63 33 63 34 35 7 35 7 47 30 47 29 35 10 35 10 51 34 52 35 18 0 18 0 45 34 44 33 35 12 36 12 18 21 19 21 60 27 60 27 14 17 15 17 36 19 36 19 14 16 14 17 50 25 51 26 32 26 31 26 56 45 56 45 48 37 47 37 98 83 98 83 147 147 147 147 71 78 71 78 13 25 13 25 36 42 36 42 38 48 38 48 27 34 27 34 32 46 32 46 27 45 27 45 23 25 22 25 22 45 22 45 19 20 18 20 25 55 24 55 26 34 26 35 0 10 0 11 40 65 40 65 0 16 0 15 32 50 31 49 17 57 18 57 20 28 20 28 17 60 18 60 23 54 24 54 20 78 19 78 26 50 25 50 11 78 12 78 28 76 28 77 15 119 16 120 15 44 16 44 10 75 10 75 9 150 9 150 1 2610 0 2610 -17 13 -17 12 -2073 -2 -2072 -3 -16 -16 -15 -15 0 -2766 0 -2766 -15 -72 -15 -71 0 -57 0 -57 -14 -93 -14 -92 -25 -48 -24 -47 -8 -35 -7 -35 -33 -55 -33 -55 -16 -39 -16 -38 -30 -37 -30 -36 -37 -49 -38 -48 -55 -57 -55 -56 -45 -37 -45 -38 -35 -28 -35 -29 -45 -23 -45 -23 -30 -23 -30 -22 -30 -8 -30 -7 -65 -34 -65 -33 -65 -10 -65 -11 -44 -14 -45 -15 -38 0 -39 0 -36 -15 -35 -15 -14 0 -14 0 -20 20 -20 20 0 3476 0 3475 -10 20 -11 19 -2099 0 -2099 0 -11 -19z"/>
+    <path d="M31114 9990 l-22 -9 -6 -9 -6 -10 0 -4883 0 -4883 15 -16 16 -15 2089 0 2089 0 16 15 15 16 0 4884 0 4884 -15 16 -16 15 -2077 2 -2077 2 -21 -9z"/>
+  </g>
+          </svg>
+          </div>
           <p style="font-size:13px; color:var(--ink-soft); max-width:300px; line-height:1.65;">
             Revista digital independente e curadoria de permanência editada em São Paulo. Menos ruído, mais critério em Casa, Corpo, Estilo e Ritual.
           </p>
@@ -1131,7 +1166,7 @@
     function filterHomePillar(p) {
       STATE.homePillar = p;
       persist();
-      renderRoute(false);
+      renderRoute(false, true);
     }
 
     // VIEW 2: LEITOR DE ARTIGO
@@ -1339,8 +1374,8 @@
       `;
     }
 
-    function setCurFilter(k, v) { STATE[k] = v; persist(); renderRoute(false); }
-    function resetCurFilters() { STATE.curPillar = 'Todos'; STATE.curPrice = 'Todas'; STATE.curSort = 'curatorial'; persist(); renderRoute(false); }
+    function setCurFilter(k, v) { STATE[k] = v; persist(); renderRoute(false, true); }
+    function resetCurFilters() { STATE.curPillar = 'Todos'; STATE.curPrice = 'Todas'; STATE.curSort = 'curatorial'; persist(); renderRoute(false, true); }
 
     function openDossier(prodId) {
       const p = DATA.products.find(x => x.id === prodId);
@@ -1566,7 +1601,7 @@
       `;
     }
 
-    function setProto(k, v) { STATE[k] = v; persist(); renderRoute(false); }
+    function setProto(k, v) { STATE[k] = v; persist(); renderRoute(false, true); }
     function saveProtocolAll() {
       const cfg = PROTOCOL_MAP[STATE.protoGoal];
       const pIds = cfg.productsByBudget[STATE.protoBudget];
@@ -1994,7 +2029,33 @@
       document.getElementById('btn-menu').setAttribute('aria-expanded', open ? 'true' : 'false');
     }
 
-    function renderRoute(scrollTop = true) {
+    function prefersReducedMotion() {
+      return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    }
+
+    function playEnter(root, mode) {
+      if (!root || prefersReducedMotion()) return;
+      let targets = [];
+      if (mode === 'grid') {
+        const grid = root.querySelector('.articles-grid, .products-grid, .proto-result, .pkg-grid, .carta-layout');
+        targets = grid ? [grid] : [];
+      }
+      if (!targets.length) {
+        const wrap = root.querySelector(':scope > .wrap') || root;
+        targets = Array.from(wrap.children).filter(el => el.nodeType === 1).slice(0, 3);
+        if (!targets.length) targets = [wrap];
+      }
+      targets.forEach((el, i) => {
+        el.classList.remove('fade-in', 'd1', 'd2');
+        void el.offsetWidth;
+        el.classList.add('fade-in');
+        if (i === 1) el.classList.add('d1');
+        if (i >= 2) el.classList.add('d2');
+      });
+    }
+
+    function renderRoute(scrollTop = true, animate) {
+      if (animate === undefined) animate = !!scrollTop;
       const raw = (location.hash || '#revista').replace(/^#/, '');
       const cleanRaw = raw.split('?')[0];
       const parts = cleanRaw.split('/');
@@ -2032,6 +2093,7 @@
         window.scrollTo({ top: 0, behavior: 'instant' });
         app.focus({ preventScroll: true });
       }
+      if (animate) playEnter(app, scrollTop ? 'page' : 'grid');
       updateProgress();
     }
 
@@ -2076,7 +2138,7 @@
     });
 
     updateSavedBadge();
-    renderRoute(false);
+    renderRoute(false, true);
   </script>
 </body>
 </html>
