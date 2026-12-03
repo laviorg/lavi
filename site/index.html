@@ -327,6 +327,7 @@
     .plate-cover { aspect-ratio: 5 / 4; min-height: 360px; }
     .plate svg { width: 100%; height: 100%; display: block; }
     .plate-img { width: 100%; height: 100%; display: block; object-fit: contain; mix-blend-mode: multiply; }
+    .plate .editorial-photo { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover; }
     .plate-caption {
       position: absolute; bottom: 10px; left: 12px;
       font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase;
@@ -1016,6 +1017,28 @@
     }
 
     // VIEW 1: REVISTA (HOME)
+    const ARTICLE_PHOTO_ALT = Object.freeze({
+      "a-luz-que-a-sala-precisa-depois-das-seis": "Sala de apartamento ao anoitecer, iluminada por abajures baixos.",
+      "a-madeira-que-envelhece-melhor-que-o-verniz": "Mesa de madeira com veios à vista, xícara de cerâmica e marcas de uso.",
+      "caminhar-sem-relogio-no-domingo-de-manha": "Pessoa caminhando sem pressa por uma rua arborizada de São Paulo.",
+      "o-descanso-que-nao-cabe-num-aplicativo": "Quarto com cortinas fechadas e roupa de cama de linho na penumbra.",
+      "o-algodao-que-dispensa-logotipo": "Camiseta clara de algodão sem estampa pendurada num cabide de madeira.",
+      "o-sapato-que-sobrevive-a-calcada-paulistana": "Sapato de couro escuro sobre uma calçada paulistana de mosaico preto e branco.",
+      "o-cafe-passado-antes-de-abrir-o-telefone": "Água quente sendo vertida num coador de café de cerâmica.",
+      "a-mesa-posta-para-dois-numa-terca-feira-comum": "Mesa de jantar posta para duas pessoas, com louça simples e guardanapos de linho."
+});
+
+    function renderArticlePhoto(article, context) {
+      const alt = ARTICLE_PHOTO_ALT[article.slug];
+      if (!alt) return renderPlateSVG(article.art, article.title);
+      const stem = `/images/editorial/${article.slug}`;
+      const small = context === 'card';
+      const sizes = small ? '(max-width: 640px) 94vw, (max-width: 960px) 46vw, 31vw'
+        : context === 'cover' ? '(max-width: 920px) 94vw, 48vw' : '(max-width: 920px) 94vw, 850px';
+      const priority = small ? 'loading="lazy"' : 'fetchpriority="high"';
+      return `<img class="editorial-photo" src="${stem}-1280.webp" srcset="${stem}-640.webp 640w, ${stem}-1280.webp 1280w" sizes="${sizes}" alt="${alt}" width="1280" height="854" decoding="async" ${priority}>`;
+    }
+
     function renderHome() {
       const cover = DATA.articles.find(a => a.isCover) || DATA.articles[0];
       const rest = DATA.articles.filter(a => !a.isCover);
@@ -1028,7 +1051,7 @@
         <div class="wrap">
           <section class="cover-grid">
             <div class="plate plate-cover" style="cursor:pointer;" aria-hidden="true" onclick="location.hash='#artigo/${cover.slug}'">
-              ${renderPlateSVG(cover.art, cover.title)}
+              ${renderArticlePhoto(cover, 'cover')}
               <span class="plate-caption">${[cover.issue, cover.pillar].filter(Boolean).join(' · ')}</span>
             </div>
             <div>
@@ -1069,7 +1092,7 @@
                 return `
                   <article class="art-card">
                     <div class="plate plate-3-2" aria-hidden="true" onclick="location.hash='#artigo/${a.slug}'">
-                      ${renderPlateSVG(a.art, a.title)}
+                      ${renderArticlePhoto(a, 'card')}
                       <span class="plate-caption">${a.pillar}</span>
                     </div>
                     <div class="art-card-top">
@@ -1214,8 +1237,8 @@
               </header>
 
               <div class="plate plate-3-2">
-                ${renderPlateSVG(art.art, art.title)}
-                <span class="plate-caption">Arquivo LAVI · ${art.pillar}</span>
+                ${renderArticlePhoto(art, 'reader')}
+                <span class="plate-caption">Imagem ilustrativa · ${art.pillar}</span>
               </div>
 
               <div class="reader-prose" style="--reader-size:${STATE.readerSize}px;">
