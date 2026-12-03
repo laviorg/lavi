@@ -666,6 +666,10 @@
     .art-card h3 { text-wrap: pretty; }
     .filter-tab[aria-pressed="true"] { background: var(--moss); border-color: var(--moss); color: #fff; }
     .reader-options-toggle { display: none; }
+    .reader-text-size { display: inline-flex; align-items: center; gap: 3px; }
+    .reader-text-size output { min-width: 26px; text-align: center; font-size: 12px; font-variant-numeric: tabular-nums; }
+    .reader-text-size .btn[aria-disabled="true"] { opacity: .5; cursor: default; }
+    .reader-article .reader-prose { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     .site-footer a, .art-card-foot a, .art-card-foot button { text-underline-offset: .24em; }
     .site-footer a:hover, .art-card-foot a:hover, .art-card-foot button:hover { text-decoration: underline; }
     @media (max-width: 820px) {
@@ -926,6 +930,15 @@
       delete STATE.waitlistEmail;
       delete STATE.activeCarta;
     } catch (e) {}
+
+    const READER_SIZE_LIMITS = { min: 15, max: 31 };
+    function normalizeReaderSize(value) {
+      const parsed = value !== null && value !== '' ? Number(value) : NaN;
+      return Number.isFinite(parsed)
+        ? Math.min(READER_SIZE_LIMITS.max, Math.max(READER_SIZE_LIMITS.min, Math.round(parsed)))
+        : defaultState.readerSize;
+    }
+    STATE.readerSize = normalizeReaderSize(STATE.readerSize);
 
     function persist() {
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(STATE)); } catch (e) {}
@@ -1309,8 +1322,11 @@
                 <button class="btn btn-ghost btn-sm" style="${STATE.readerTheme === 'paper' ? 'border-color:var(--ink);font-weight:600;' : ''}" onclick="setReaderTheme('paper')">Papel</button>
                 <button class="btn btn-ghost btn-sm" style="${STATE.readerTheme === 'sepia' ? 'border-color:var(--ink);font-weight:600;' : ''}" onclick="setReaderTheme('sepia')">Sépia</button>
                 <button class="btn btn-ghost btn-sm" style="${STATE.readerTheme === 'dark' ? 'border-color:var(--ink);font-weight:600;' : ''}" onclick="setReaderTheme('dark')">Noturno</button>
-                <button class="btn btn-ghost btn-sm" onclick="adjustReaderSize(-1)" aria-label="A-, diminuir fonte">A-</button>
-                <button class="btn btn-ghost btn-sm" onclick="adjustReaderSize(1)" aria-label="A+, aumentar fonte">A+</button>
+                <div class="reader-text-size" role="group" aria-label="Tamanho do texto">
+                  <button type="button" class="btn btn-ghost btn-sm" id="reader-size-down" onclick="adjustReaderSize(-2)" aria-label="Diminuir fonte" aria-disabled="${STATE.readerSize <= READER_SIZE_LIMITS.min}">A−</button>
+                  <output id="reader-size-value" aria-live="polite" aria-label="Tamanho do texto em pixels">${STATE.readerSize}</output>
+                  <button type="button" class="btn btn-ghost btn-sm" id="reader-size-up" onclick="adjustReaderSize(2)" aria-label="Aumentar fonte" aria-disabled="${STATE.readerSize >= READER_SIZE_LIMITS.max}">A+</button>
+                </div>
                 <button class="btn btn-ghost btn-sm" onclick="copyCurrentUrl()">Copiar link</button>
                 <button class="btn ${saved ? 'btn-saved' : 'btn-ghost'} btn-sm" onclick="toggleSaveArticle('${art.id}')">${saved ? '✓ Salvo' : '+ Salvar'}</button>
               </div>
@@ -1333,7 +1349,7 @@
                 <span class="plate-caption">Imagem ilustrativa · ${art.pillar}</span>
               </div>
 
-              <div class="reader-prose" style="--reader-size:${STATE.readerSize}px;">
+              <div class="reader-prose" style="font-size:${STATE.readerSize}px;">
                 ${art.body.slice(0, 2).map(renderBodyBlock).join('')}
                 <blockquote class="pull-quote">“${art.pullQuote}”</blockquote>
                 ${art.body.slice(2).map(renderBodyBlock).join('')}
@@ -1404,8 +1420,15 @@
 
     function setReaderTheme(t) { STATE.readerTheme = t; persist(); renderRoute(false); }
     function adjustReaderSize(delta) {
-      STATE.readerSize = Math.min(24, Math.max(15, STATE.readerSize + delta));
-      persist(); renderRoute(false);
+      const body = document.querySelector('.reader-article > .reader-prose');
+      if (!body) return;
+      const size = normalizeReaderSize(normalizeReaderSize(STATE.readerSize) + delta);
+      STATE.readerSize = size;
+      body.style.fontSize = size + 'px';
+      document.getElementById('reader-size-value').value = String(size);
+      document.getElementById('reader-size-down').setAttribute('aria-disabled', String(size <= READER_SIZE_LIMITS.min));
+      document.getElementById('reader-size-up').setAttribute('aria-disabled', String(size >= READER_SIZE_LIMITS.max));
+      persist();
     }
     function copyCurrentUrl() {
       if (navigator.clipboard) navigator.clipboard.writeText(location.href);
