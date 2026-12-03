@@ -44,3 +44,11 @@
 /edicoes/catalogo.js
   ! Cache-Control
   Cache-Control: public, max-age=60, must-revalidate
+
+/edicoes/2026-11-arquivo/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/edicoes/arquivo-novembro-2026.js
+  ! Cache-Control
+  Cache-Control: public, max-age=60, must-revalidate
