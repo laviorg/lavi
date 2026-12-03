@@ -77,3 +77,7 @@ O token Wrangler pode falhar nesta máquina; o código no repositório é a font
 - Páginas: `/` `/casa` `/corpo` `/ritual` `/diario` `/selecao` `/guia` `/para-marcas` `/etica` `/sobre` `/buscar` `/obrigado` `/rss.xml` sitemap
 - Guia: Hotmart `https://pay.hotmart.com/A107491664G`
 - Headers/redirects: `public/_headers`, `public/_redirects`
+
+## Versão Gemini v3 (`site/`)
+
+A pasta `site/` contém a versão estática (HTML/CSS/JS único, 7 vistas por hash) gerada no Gemini, pronta para Cloudflare Pages (com `_headers`, `_redirects`, `robots.txt`, `sitemap.xml`, `manifest.json`, `favicon.svg`, `404.html`). Publicação por direct upload: `npx wrangler pages deploy site --project-name lavi --branch <branch>`. O projeto Astro na raiz permanece intacto; briefing em `docs/CONTEXTO_LAVI.md`.
