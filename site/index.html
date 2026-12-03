@@ -7,6 +7,7 @@
   <meta name="description" content="Revista digital independente e curadoria de permanência em Casa, Corpo, Estilo e Ritual. Menos ruído, mais critério. São Paulo, Brasil." />
   <link rel="canonical" href="https://lavi.org/" />
   <meta name="theme-color" content="#F7F5F0" />
+  <meta name="color-scheme" content="light" />
 
   <!-- Open Graph & Social -->
   <meta property="og:type" content="website" />
@@ -15,11 +16,17 @@
   <meta property="og:title" content="LAVI — Casa, Corpo, Estilo e Ritual" />
   <meta property="og:description" content="Revista digital independente e curadoria de permanência. Ensaios, guias de matéria-prima, protocolos e objetos essenciais sem ruído." />
   <meta property="og:url" content="https://lavi.org/" />
+  <meta property="og:image" content="https://lavi.org/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="LAVI — revista de Casa, Corpo, Estilo e Ritual" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="LAVI — Casa, Corpo, Estilo e Ritual" />
   <meta name="twitter:description" content="Curadoria editorial independente em Casa, Corpo, Estilo e Ritual." />
+  <meta name="twitter:image" content="https://lavi.org/og-image.png" />
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.json" />
 
   <!-- Structured Data (JSON-LD) -->
@@ -31,7 +38,8 @@
         "@type": "Organization",
         "name": "LAVI",
         "url": "https://lavi.org/",
-        "logo": "https://lavi.org/favicon.svg",
+        "logo": "https://lavi.org/icon-512.png",
+        "email": "redacao@lavi.org",
         "description": "Revista digital independente brasileira e plataforma de curadoria em Casa, Corpo, Estilo e Ritual.",
         "address": {
           "@type": "PostalAddress",
@@ -50,12 +58,18 @@
   }
   </script>
 
-  <!-- Typography: Cormorant Garamond (Display), Newsreader (Long-form), Inter (UI) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <!-- Tipografia auto-hospedada: Cormorant Garamond (display), Newsreader (leitura), Inter (interface) -->
+  <link rel="preload" href="/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/inter-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin />
 
   <style>
+    @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 300 700; font-display: swap; src: url(/fonts/cormorant-garamond-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 300 700; font-display: swap; src: url(/fonts/cormorant-garamond-italic.woff2) format('woff2'); }
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 100 900; font-display: swap; src: url(/fonts/inter-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 200 800; font-display: swap; src: url(/fonts/newsreader-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Newsreader'; font-style: italic; font-weight: 200 800; font-display: swap; src: url(/fonts/newsreader-italic.woff2) format('woff2'); }
+
     :root {
       --bg: #F7F5F0;
       --surface: #FCFBF8;
@@ -64,9 +78,10 @@
       --line-strong: #C9C2B4;
       --ink: #1C1B18;
       --ink-soft: #4F4C44;
-      --ink-muted: #847E73;
+      --ink-muted: #6B655A;
       --moss: #4E5A49;
       --clay: #9B6B53;
+      --clay-text: #86563F;
       --font-display: 'Cormorant Garamond', Georgia, serif;
       --font-serif: 'Newsreader', Georgia, serif;
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -142,6 +157,7 @@
       transition: border-color 0.2s, color 0.2s;
     }
     .icon-btn:hover { border-color: var(--line); color: var(--ink); }
+    .kbd::after { content: "⌘K"; }
     .kbd {
       font-size: 10px; letter-spacing: 0; color: var(--ink-muted);
       border: 1px solid var(--line); padding: 1px 5px;
@@ -168,19 +184,69 @@
     .nav-link:hover { color: var(--ink); }
     .nav-link.active { color: var(--ink); border-bottom-color: var(--ink); font-weight: 500; }
 
+    .menu-btn { display: none; }
+    .lbl-m { display: none; }
+    .top-meta-left { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+    .top-meta-right a, .top-meta-right span { white-space: nowrap; }
+    .icon-btn svg { width: 18px; height: 18px; flex: none; }
+    .masthead-left .icon-btn { margin-left: -10px; }
+    .masthead-left .icon-btn + .icon-btn { margin-left: 0; }
+
     @media (max-width: 820px) {
       .top-meta-hide { display: none; }
-      .masthead-top { grid-template-columns: auto 1fr auto; height: 58px; }
+      .top-meta { letter-spacing: 0.14em; }
+      .masthead-top { grid-template-columns: 1fr auto 1fr; height: 58px; }
       .brand-mark { font-size: 24px; letter-spacing: 0.26em; padding-left: 0.26em; }
+      .icon-btn { min-width: 44px; min-height: 44px; justify-content: center; }
       .icon-btn span.lbl, .kbd { display: none; }
-      nav.primary-nav { justify-content: flex-start; gap: 22px; padding: 0 4px; }
+      .menu-btn { display: inline-flex; padding-right: 14px; }
+      .menu-btn .lbl-m { display: inline; }
+      .masthead-left { gap: 0; }
+      .masthead-right { gap: 0; }
+      .masthead-right .icon-btn { margin-right: -10px; }
+      .masthead-right .icon-btn .badge-count { margin-left: -2px; }
+
+      nav.primary-nav {
+        display: none; position: absolute; left: 0; right: 0; top: 100%;
+        height: auto; flex-direction: column; align-items: stretch; justify-content: flex-start;
+        gap: 0; padding: 4px 18px 10px; overflow: visible;
+        background: var(--bg); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line-strong);
+      }
+      nav.primary-nav.open { display: flex; }
+      .nav-link { height: 50px; font-size: 12px; border-bottom: 1px solid var(--line); border-left: 2px solid transparent; padding-left: 12px; }
+      .nav-link:last-child { border-bottom: 0; }
+      .nav-link.active { border-bottom-color: var(--line); border-left-color: var(--clay); }
+      .nav-link:last-child.active { border-bottom: 0; }
+    }
+    @media (max-width: 640px) {
+      .tm-narrow { display: none; }
+    }
+
+    .skip-link {
+      position: absolute; left: 12px; top: -60px; z-index: 200;
+      background: var(--ink); color: var(--bg); padding: 10px 16px;
+      font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;
+    }
+    .skip-link:focus { top: 12px; }
+    :focus-visible { outline: 2px solid var(--clay-text); outline-offset: 3px; }
+    .input-flat:focus-visible { outline-offset: 0; }
+    #app { min-height: 80vh; }
+    #app:focus { outline: none; }
+    .art-card h3 a, .cover-title a { color: inherit; }
+    .prod-title[role="button"] { cursor: pointer; }
+    .form-note { font-size: 12.5px; color: var(--ink-soft); margin-top: 10px; line-height: 1.55; }
+    .noscript-note { max-width: 640px; margin: 80px auto; padding: 0 24px; font-family: var(--font-serif); font-size: 18px; line-height: 1.7; color: var(--ink-soft); }
+    .noscript-note h1 { font-family: var(--font-display); font-weight: 400; font-size: 40px; color: var(--ink); margin-bottom: 14px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
     }
 
     .kicker {
       font-size: 10.5px; letter-spacing: 0.2em; text-transform: uppercase;
       color: var(--ink-muted); font-weight: 500;
     }
-    .kicker-clay { color: var(--clay); }
+    .kicker-clay { color: var(--clay-text); }
     .kicker-moss { color: var(--moss); }
     .display-xl {
       font-family: var(--font-display); font-weight: 400;
@@ -256,8 +322,8 @@
       border-bottom: 1px solid var(--line);
     }
     .cover-meta { display: flex; gap: 14px; align-items: center; margin-bottom: 18px; flex-wrap: wrap; }
-    .cover-title { margin-bottom: 18px; cursor: pointer; }
-    .cover-title:hover { opacity: 0.8; }
+    .cover-title { margin-bottom: 18px; }
+    .cover-title a:hover { opacity: 0.8; }
     .cover-sub { margin-bottom: 28px; }
     .cover-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
     @media (max-width: 920px) {
@@ -284,7 +350,7 @@
       font-family: var(--font-display); font-weight: 500;
       font-size: 24px; line-height: 1.18; margin-bottom: 10px; cursor: pointer;
     }
-    .art-card h3:hover { color: var(--clay); }
+    .art-card h3 a:hover { color: var(--clay-text); }
     .art-card p {
       font-family: var(--font-serif); font-size: 15px; line-height: 1.55;
       color: var(--ink-soft); margin-bottom: 16px; flex: 1;
@@ -360,7 +426,7 @@
     .reader-shell { padding: 32px 0 72px; transition: background 0.25s, color 0.25s; }
     .reader-shell.theme-sepia { background: #EFE8DA; color: #2A241B; }
     .reader-shell.theme-sepia .reader-card, .reader-shell.theme-sepia .reader-toolbar { background: #F5EFE3; border-color: #D8CEBC; }
-    .reader-shell.theme-dark { background: #161513; color: #EAE5DA; }
+    .reader-shell.theme-dark { background: #161513; color: #EAE5DA; --ink-muted: #A9A396; --ink-soft: #C5BFB3; --clay-text: #D2A38A; --moss: #A9B8A2; }
     .reader-shell.theme-dark .lead, .reader-shell.theme-dark .reader-prose p, .reader-shell.theme-dark .kicker { color: #C5BFB3; }
     .reader-shell.theme-dark .reader-card, .reader-shell.theme-dark .reader-toolbar { background: #1F1E1B; border-color: #34322D; color: #EAE5DA; }
     .reader-shell.theme-dark .btn-ghost { background: #1F1E1B; border-color: #34322D; color: #EAE5DA; }
@@ -392,6 +458,7 @@
       font-size: 62px; line-height: 0.82; padding: 6px 12px 0 0;
       font-weight: 500; color: var(--clay);
     }
+    .reader-prose.no-dropcap p:first-of-type::first-letter { float: none; font: inherit; padding: 0; color: inherit; }
     .pull-quote {
       margin: 38px 0; padding: 28px 24px;
       border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong);
@@ -409,7 +476,7 @@
     }
     @media (max-width: 700px) { .verdict-grid { grid-template-columns: 1fr; } }
     .verdict-cell { border-top: 1px solid var(--line); padding-top: 12px; }
-    .verdict-cell h4 { font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--clay); margin-bottom: 6px; }
+    .verdict-cell h3 { font-size: 10.5px; font-weight: 400; letter-spacing: 0.16em; text-transform: uppercase; color: var(--clay-text); margin-bottom: 6px; }
     .verdict-cell p { font-size: 13.5px; line-height: 1.6; margin: 0; font-family: var(--font-sans); }
 
     .related-strip {
@@ -530,7 +597,7 @@
       display: flex; justify-content: space-between; align-items: center; gap: 14px;
       padding: 12px 0; border-bottom: 1px solid var(--line); cursor: pointer;
     }
-    .search-row:hover { color: var(--clay); }
+    .search-row:hover { color: var(--clay-text); }
 
     #toast {
       position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px);
@@ -550,12 +617,12 @@
     }
     @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 540px) { .footer-grid { grid-template-columns: 1fr; } }
-    .footer-col h4 {
-      font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase;
+    .footer-col h2 {
+      font-family: var(--font-sans); font-weight: 400; font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase;
       color: var(--ink-muted); margin-bottom: 14px;
     }
     .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 13px; }
-    .footer-col a:hover { color: var(--clay); }
+    .footer-col a:hover { color: var(--clay-text); }
     .footer-bottom {
       padding-top: 24px; display: flex; justify-content: space-between;
       align-items: center; flex-wrap: wrap; gap: 14px;
@@ -569,39 +636,43 @@
   </style>
 </head>
 <body>
-  <div id="progress-bar"></div>
+  <a class="skip-link" href="#app">Pular para o conteúdo</a>
+  <div id="progress-bar" aria-hidden="true"></div>
 
-  <div class="top-meta">
+  <aside class="top-meta" aria-label="Edição e atalhos">
     <div class="wrap top-meta-inner">
-      <div>São Paulo · Edição Nº 14 · Casa, Corpo, Estilo &amp; Ritual</div>
+      <div class="top-meta-left">São Paulo · Edição Nº 14<span class="tm-narrow"> · Casa, Corpo, Estilo &amp; Ritual</span></div>
       <div class="top-meta-right">
         <span class="top-meta-hide">Zero banners · Curadoria independente</span>
         <a href="#carta">Assinar A Carta</a>
-        <a href="#estudio">Anunciar / Estúdio</a>
+        <a href="#estudio" class="tm-narrow">Anunciar / Estúdio</a>
       </div>
     </div>
-  </div>
+  </aside>
 
   <header class="masthead">
     <div class="wrap">
       <div class="masthead-top">
         <div class="masthead-left">
+          <button class="icon-btn menu-btn" id="btn-menu" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg><span class="lbl-m">Menu</span>
+          </button>
           <button class="icon-btn" id="btn-open-search" aria-label="Buscar na LAVI">
-            <span>⌕</span><span class="lbl">Buscar</span><span class="kbd">⌘K</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><span class="lbl">Buscar</span><span class="kbd" aria-hidden="true"></span>
           </button>
         </div>
 
-        <a href="#revista" class="brand-mark" aria-label="LAVI Início">LAVI</a>
+        <a href="#revista" class="brand-mark" aria-label="LAVI — início">LAVI</a>
 
         <div class="masthead-right">
-          <button class="icon-btn" id="btn-open-list" aria-label="Abrir Minha Lista">
-            <span class="lbl">Minha Lista</span>
+          <button class="icon-btn" id="btn-open-list" aria-label="Minha Lista 0, abrir">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v16l-5-3.6L7 20z"/></svg><span class="lbl">Minha Lista</span>
             <span class="badge-count" id="saved-count">0</span>
           </button>
         </div>
       </div>
 
-      <nav class="primary-nav" aria-label="Navegação principal">
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
         <a href="#revista" class="nav-link" data-nav="revista">Revista</a>
         <a href="#curadoria" class="nav-link" data-nav="curadoria">A Curadoria</a>
         <a href="#protocolos" class="nav-link" data-nav="protocolos">Protocolos</a>
@@ -612,7 +683,14 @@
     </div>
   </header>
 
-  <main id="app" style="flex: 1;"></main>
+  <main id="app" tabindex="-1" style="flex: 1;">
+    <noscript>
+      <div class="noscript-note">
+        <h1>LAVI</h1>
+        <p>Revista digital independente e curadoria de permanência em Casa, Corpo, Estilo e Ritual, editada em São Paulo. Esta edição precisa de JavaScript para abrir os ensaios, a curadoria e os protocolos. Ative-o no navegador ou escreva para <a href="mailto:redacao@lavi.org" style="border-bottom:1px solid currentColor;">redacao@lavi.org</a>.</p>
+      </div>
+    </noscript>
+  </main>
 
   <footer class="site-footer">
     <div class="wrap">
@@ -624,7 +702,7 @@
           </p>
         </div>
         <div class="footer-col">
-          <h4>Pilares</h4>
+          <h2>Pilares</h2>
           <ul>
             <li><a href="#revista" onclick="setPillarAndGo('Casa')">Casa</a></li>
             <li><a href="#revista" onclick="setPillarAndGo('Corpo')">Corpo</a></li>
@@ -633,7 +711,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Plataforma</h4>
+          <h2>Plataforma</h2>
           <ul>
             <li><a href="#curadoria">A Curadoria (16 objetos)</a></li>
             <li><a href="#protocolos">Protocolos Lavi</a></li>
@@ -642,7 +720,7 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Comercial &amp; Contato</h4>
+          <h2>Comercial &amp; Contato</h2>
           <ul>
             <li><a href="#estudio">Estúdio &amp; Mídia Kit</a></li>
             <li><a href="#estudio">Apoio Editorial na Carta</a></li>
@@ -661,9 +739,9 @@
   <!-- Search Overlay -->
   <div class="overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Busca na LAVI">
     <div class="modal-box" style="max-width:660px;">
-      <button class="modal-close" id="btn-close-search">Esc · Fechar</button>
+      <button class="modal-close" id="btn-close-search" aria-label="Esc, fechar busca">Esc · Fechar</button>
       <div class="kicker" style="margin-bottom:12px;">Busca Editorial · Artigos, Curadoria &amp; Carta</div>
-      <input type="text" id="search-input" class="input-flat" style="width:100%; font-size:16px;" placeholder="Busque por linho, sono, chá, alfaiataria, luz..." autocomplete="off" />
+      <input type="search" id="search-input" aria-label="Buscar na LAVI" class="input-flat" style="width:100%; font-size:16px;" placeholder="Busque por linho, sono, chá, alfaiataria, luz..." autocomplete="off" />
       <div class="filter-bar" style="margin-top:12px;">
         <button class="filter-tab" onclick="runQuickSearch('linho')">Linho</button>
         <button class="filter-tab" onclick="runQuickSearch('sono')">Sono</button>
@@ -696,7 +774,7 @@
     </div>
   </div>
 
-  <div id="toast"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
 
   <script id="lavi-data" type="application/json">{"products": [{"id": "p-luminaria-washi", "slug": "luminaria-papel-washi-mesa", "pillar": "Casa", "name": "Luminária de Mesa em Papel Washi & Freijó", "brand": "Ateliê Kōbō SP", "origin": "São Paulo, BR", "price": 1280, "priceLabel": "R$ 1.280", "material": "Papel washi artesanal 65g, base torneada em freijó certificado e bulbo LED 2200K.", "why": "Substitui a luz branca de teto após as 19h por um halo âmbar difuso que acompanha a curva circadiana sem ofuscamento.", "care": "Limpar o papel apenas com espanador de cerdas macias seco; hidratar a madeira com cera de abelha uma vez por ano.", "entryAlt": "Abajur de linho cru com lâmpada filamento âmbar 2200K (faixa de R$ 340).", "tag": "Luz & Sono", "art": "lamp"}, {"id": "p-jogo-lencol-linho", "slug": "jogo-lencol-linho-belga-cru", "pillar": "Casa", "name": "Jogo de Cama em Linho Belga Lavado (180g/m²)", "brand": "Trama Silenciosa", "origin": "Santa Catarina / Fibra Belga", "price": 1690, "priceLabel": "R$ 1.690", "material": "100% linho de fibra longa pré-lavado em pedra, sem alvejamento óptico.", "why": "Termorregulador natural: mantém o frescor nas noites úmidas de verão e retém calor seco no inverno, ficando mais macio a cada lavagem.", "care": "Lavar em ciclo suave a frio com sabão neutro de coco; secar à sombra sem passar a ferro para preservar a textura orgânica.", "entryAlt": "Percal 100% algodão egípcio 300 fios sem acabamento acetinado (faixa de R$ 680).", "tag": "Permanência", "art": "linen"}, {"id": "p-difusor-pedra", "slug": "difusor-ceramica-pedra-sabao", "pillar": "Casa", "name": "Difusor Passivo em Pedra-Sabão & Cerâmica Bruta", "brand": "Olaria Serra Negra", "origin": "Minas Gerais, BR", "price": 340, "priceLabel": "R$ 340", "material": "Pedra-sabão torneada à mão com disco poroso de argila refratária sem esmalte.", "why": "Perfuma pequenos ambientes por evaporação lenta sem eletricidade, ruído ou vapor excessivo — ideal para escrivaninha e criado-mudo.", "care": "Gotejar de 4 a 6 gotas de óleo essencial puro; lavar o disco em água morna quando trocar a família olfativa.", "entryAlt": "Pedra vulcânica bruta em pires de cerâmica fosca (faixa de R$ 140).", "tag": "Atmosfera", "art": "stone"}, {"id": "p-jarra-vidro-borossilicato", "slug": "jarra-agua-borossilicato-carvao", "pillar": "Casa", "name": "Jarra de Mesa em Borossilicato com Binchotan", "brand": "Casa Clara Vidros", "origin": "São Paulo / Wakayama", "price": 290, "priceLabel": "R$ 290", "material": "Vidro borossilicato soprado (1,2 L), tampa de cortiça natural e bastão de carvão ativo binchotan.", "why": "Transforma o hábito de beber água ao longo do trabalho em um gesto visível sobre a mesa, suavizando o sabor mineral da água filtrada.", "care": "Ferver o bastão de carvão por 10 minutos a cada 30 dias para reativar a porosidade; vida útil de 4 a 6 meses.", "entryAlt": "Garrafa térmica de aço inox escovado sem pintura externa (faixa de R$ 180).", "tag": "Mesa Diária", "art": "carafe"}, {"id": "p-oleo-esqualano", "slug": "oleo-facial-esqualano-camelia", "pillar": "Corpo", "name": "Óleo Facial de Esqualano Vegetal & Camélia", "brand": "Botânica Minimal", "origin": "São Paulo, BR", "price": 245, "priceLabel": "R$ 245", "material": "Esqualano derivado de cana-de-açúcar (72%), óleo prensado a frio de Camellia japonica e tocoferol.", "why": "Substitui três etapas de rotina noturna em pele normal a seca, selando a hidratação com toque seco e zero fragrância sintética.", "care": "Aplicar 3 gotas sobre a pele ainda levemente úmida após a limpeza noturna; conservar longe da luz direta.", "entryAlt": "Esqualano vegetal puro 100% em frasco âmbar (faixa de R$ 110).", "tag": "Rotina Limpa", "art": "dropper"}, {"id": "p-magnesio-glicina", "slug": "magnesio-bisglicinato-puro", "pillar": "Corpo", "name": "Magnésio Bisglicinato Quelado Sem Aditivos", "brand": "Núcleo Clínico", "origin": "Curitiba, BR", "price": 198, "priceLabel": "R$ 198", "material": "Bisglicinato de magnésio de alta biodisponibilidade em cápsulas vegetais, livre de corantes e dióxido de titânio.", "why": "Suporte consistente ao relaxamento neuromuscular no fim do dia com excelente tolerância gastrointestinal.", "care": "Uso orientado por profissional de saúde; tradicionalmente administrado 45 a 60 minutos antes de dormir.", "entryAlt": "Manipulação sob prescrição em farmácia de confiança com laudo de pureza (faixa de R$ 95).", "tag": "Longevidade", "art": "vessel"}, {"id": "p-escova-seca", "slug": "escova-corporal-cerdas-tampico", "pillar": "Corpo", "name": "Escova Corporal em Faia & Cerdas de Tampico", "brand": "Oficina Raiz", "origin": "Alemanha / Curadoria SP", "price": 215, "priceLabel": "R$ 215", "material": "Madeira de faia tratada a óleo de linhaça e fibras vegetais firmes de agave tampico.", "why": "Esfoliação mecânica a seco antes do banho que dispensa esfoliantes embalados em plástico e desperta a circulação periférica.", "care": "Bater suavemente após o uso e lavar as cerdas a cada 15 dias sem submergir a base de madeira.", "entryAlt": "Buchinha vegetal orgânica de cultivo local trocada mensalmente (faixa de R$ 28).", "tag": "Banho", "art": "brush"}, {"id": "p-mascara-seda", "slug": "mascara-dormir-seda-22-momme", "pillar": "Corpo", "name": "Máscara de Sono em Seda Amoreira 22 Momme", "brand": "Seda Sul", "origin": "Paraná, BR", "price": 320, "priceLabel": "R$ 320", "material": "100% seda brasileira de fio longo 22 momme com enchimento interno igualmente em seda natural.", "why": "Bloqueio real de luminosidade residual em quartos urbanos e voos longos sem aquecer a região ocular nem marcar a pele.", "care": "Lavar à mão em água fria com detergente enzimático neutro; secar na horizontal sobre toalha limpa.", "entryAlt": "Máscara ergonômica de algodão pima duplo escurecido (faixa de R$ 135).", "tag": "Sono Profundo", "art": "silk"}, {"id": "p-camisa-linho-puro", "slug": "camisa-linho-puro-alfaiataria", "pillar": "Estilo", "name": "Camisa em Linho Puro 165g — Corte Reto", "brand": "Ateliê Nexo", "origin": "São Paulo, BR", "price": 680, "priceLabel": "R$ 680", "material": "100% linho europeu de fio penteado, botões em madrepérola natural e costura francesa interna.", "why": "Peça-chave de guarda-roupa cápsula brasileiro: atravessa reunião, almoço e viagem com caimento arquitetônico e respirabilidade superior.", "care": "Lavar a frio, retirar da máquina ainda úmida e pendurar em cabide anatômico de madeira para dispensar ferro pesado.", "entryAlt": "Camisa mista 55% linho / 45% algodão de gramatura média sem logo aparente (faixa de R$ 290).", "tag": "Cápsula", "art": "shirt"}, {"id": "p-calca-alfaiataria-la-fria", "slug": "calca-alfaiataria-la-fria-areia", "pillar": "Estilo", "name": "Calça de Alfaiataria em Lã Fria — Tom Areia", "brand": "Casa Forma", "origin": "São Paulo, BR", "price": 1150, "priceLabel": "R$ 1.150", "material": "100% lã fria super 120s de trama aberta (210g), prega única discreta e forro parcial em cupro.", "why": "Ao contrário do poliéster, a lã fria respira em clima tropical, desamassa sozinha no cabide após um voo e mantém o vinco por anos.", "care": "Arejar por 24 horas após o uso e escovar com cerdas macias; lavagem a seco apenas 2 a 3 vezes por temporada.", "entryAlt": "Calça reta em sarja leve de algodão pima penteado (faixa de R$ 460).", "tag": "Matéria-Prima", "art": "trouser"}, {"id": "p-oculos-acetato", "slug": "oculos-acetato-mazzucchelli-tartaruga", "pillar": "Estilo", "name": "Óculos em Acetato Mazzucchelli — Tartaruga Fosco", "brand": "Óptica Silêncio", "origin": "Itália / Montagem SP", "price": 940, "priceLabel": "R$ 940", "material": "Acetato de celulose italiano curado, dobradiças rebitadas de 5 pinos e lentes minerais CR-39 com proteção UV400.", "why": "Desenho geométrico atemporal sem logotipos nas hastes; estrutura reparável que acompanha mudanças de grau por mais de uma década.", "care": "Enxaguar sempre em água corrente antes de limpar com microfibra; ajustar periodicamente em óptica especializada.", "entryAlt": "Armação em acetato nacional de chapa cortada com dobradiça metálica reforçada (faixa de R$ 420).", "tag": "Design Silencioso", "art": "eyewear"}, {"id": "p-pijama-algodao-pima", "slug": "conjunto-lounge-algodao-pima", "pillar": "Estilo", "name": "Conjunto Loungewear em Algodão Pima Peruano", "brand": "Manso Ateliê", "origin": "Lima / São Paulo", "price": 590, "priceLabel": "R$ 590", "material": "Malha interlock 100% algodão pima de fibra extra-longa (220g/m²), modelagem solta com acabamento limpo.", "why": "Resolve a transição entre descanso doméstico, trabalho silencioso em casa e voos longos sem parecer roupa de dormir improvisada.", "care": "Lavar do avesso em saco protetor, temperatura máxima de 30°C; não usar amaciante para preservar a maciez natural do fio.", "entryAlt": "Camiseta pesada e calça reta em algodão orgânico certificado (faixa de R$ 310).", "tag": "Conforto", "art": "lounge"}, {"id": "p-kyusu-ceramica", "slug": "bule-kyusu-ceramica-tokoname", "pillar": "Ritual", "name": "Bule Kyusu em Cerâmica Sem Esmalte (320 ml)", "brand": "Cerâmica Kiri", "origin": "Cunha, SP (Forno Noborigama)", "price": 460, "priceLabel": "R$ 460", "material": "Argila rica em ferro queimada a alta temperatura com filtro interno perfurado na própria cerâmica.", "why": "A argila porosa suaviza a adstringência de chás verdes e oolongs; a capacidade de 320 ml impõe uma pausa curta e intencional no meio da tarde.", "care": "Enxaguar apenas com água quente sem detergente e deixar secar aberto; dedicar preferencialmente a uma única família de chás.", "entryAlt": "Gaiwan simples de porcelana branca lisa de 150 ml (faixa de R$ 150).", "tag": "Chá & Pausa", "art": "teapot"}, {"id": "p-incenso-hinoki", "slug": "incenso-japones-hinoki-cedro", "pillar": "Ritual", "name": "Incenso Japonês de Cipreste Hinoki & Cedro (Baixa Fumaça)", "brand": "Kōdō Kyoto · Curadoria", "origin": "Awaji, Japão", "price": 185, "priceLabel": "R$ 185", "material": "Pó de madeira hinoki, resina natural de cedro e aglutinante de casca de tabu, sem núcleo de bambu.", "why": "Marca o encerramento do expediente em 20 minutos exatos de queima limpa, sem a fumaça densa ou o perfume adocicado de incensos comerciais.", "care": "Queimar em ambiente ventilado sobre suporte mineral ou cinza branca; armazenar a caixa fechada longe de umidade.", "entryAlt": "Varetas artesanais de cedro brasileiro e breu branco sem carvão sintético (faixa de R$ 75).", "tag": "Fim de Dia", "art": "incense"}, {"id": "p-caderno-papel-algodao", "slug": "caderno-costura-exposta-algodao", "pillar": "Ritual", "name": "Caderno de Notas em Papel Pólen 90g — Costura Aberta", "brand": "Oficina Caderno", "origin": "São Paulo, BR", "price": 145, "priceLabel": "R$ 145", "material": "192 páginas sem pauta em papel marfim 90g, capa de papelão cinza encadernado em linho e abertura 180° plana.", "why": "Abre totalmente plano sobre a mesa para descarregar pensamentos antes de dormir ou planejar a semana longe de notificações.", "care": "Compatível com caneta-tinteiro de ponta fina e grafite macio; guardar em local seco.", "entryAlt": "Bloco japonês pautado pontilhado de 80g com capa kraft (faixa de R$ 58).", "tag": "Clareza", "art": "notebook"}, {"id": "p-despertador-analogico", "slug": "despertador-analogico-silencioso", "pillar": "Ritual", "name": "Despertador Analógico de Movimento Contínuo", "brand": "Studio Tempo", "origin": "Tóquio / Importação Direta", "price": 390, "priceLabel": "R$ 390", "material": "Corpo em alumínio anodizado fosco, mostrador de alto contraste, ponteiro silencioso (sweep) e luz âmbar sob toque.", "why": "É o objeto de maior retorno imediato sobre a qualidade do sono: elimina a última justificativa para levar o celular para o quarto.", "care": "Utilizar pilha alcalina AA de boa procedência; revisar a carga semestralmente.", "entryAlt": "Despertador analógico compacto de resina fosca com movimento silencioso (faixa de R$ 145).", "tag": "Higiene Digital", "art": "clock"}], "articles": [{"id": "a-arquitetura-do-descanso", "slug": "arquitetura-silenciosa-do-descanso", "isCover": true, "pillar": "Casa", "format": "Ensaio de Capa", "issue": "Edição Nº 14", "date": "São Paulo · Dezembro", "readTime": "7 min de leitura", "author": "Redação LAVI", "title": "A arquitetura silenciosa do descanso: por que a casa cansa antes mesmo do trabalho", "subtitle": "Luz branca no teto, superfícies sintéticas e excesso de microdecisões visuais drenam a atenção no fim do dia. Quatro ajustes materiais que mudam a atmosfera de um apartamento urbano sem reforma.", "art": "cover_house", "pullQuote": "Uma casa calma não é uma casa vazia — é uma casa onde cada superfície tem temperatura, textura e função claras.", "body": ["Passamos anos discutindo produtividade no escritório e quase nunca examinamos o atrito silencioso da nossa própria sala às oito da noite. Em apartamentos urbanos de São Paulo, onde o ruído externo raramente cessa por completo, o cansaço doméstico costuma nascer menos do tamanho da planta e mais da soma de pequenos estímulos que passam despercebidos: um teto rebaixado com seis pontos de LED frio, tecidos sintéticos que retêm calor úmido e bancadas ocupadas por objetos que não usamos há meses.", "Quando o olhar percorre um cômodo e precisa processar dezenas de embalagens, cabos e contrastes duros, o sistema nervoso continua em estado de vigilância leve. Reduzir esse ruído visual não exige uma reforma cara nem a estética estéril de catálogo de showroom. Exige, antes de tudo, editar o que entra em contato direto com os três sentidos que regulam a transição para o descanso: a luz, o tato e o som.", "O primeiro ajuste — e o de efeito mais imediato — está na altura e na temperatura da iluminação. A luz vinda de cima em 4000K ou 5000K imita o meio-dia; ela sinaliza ao cérebro que ainda há tarefas a cumprir. Desligar os circuitos de teto após o pôr do sol e operar a casa apenas com duas ou três fontes baixas em 2200K a 2700K, filtradas por papel washi, linho ou cerâmica, altera a percepção do espaço em menos de cinco minutos.", "O segundo ponto é a honestidade das matérias-primas onde o corpo efetivamente encosta. Muitas vezes investe-se em um sofá de assinatura enquanto o lençol, a toalha e a roupa de ficar em casa são de mistura sintética. Trocar primeiro o que toca a pele — um jogo de cama em linho lavado ou algodão de fibra longa, uma jarra de vidro sobre a mesa em vez de garrafas plásticas — produz uma sensação imediata de permanência.", "Por fim, vale tratar os rituais de transição como parte do desenho de interiores. Um difusor passivo de pedra-sabão junto à entrada ou um despertador analógico no criado-mudo não são meros adornos: são marcadores físicos que avisam ao corpo quando o dia produtivo terminou e o tempo doméstico começou. Quando o ambiente carrega esses sinais, descansar deixa de ser esforço e volta a ser consequência."], "fieldNote": {"title": "Caderno de Campo · Teste das 20h", "items": ["Apague todos os pontos de luz do teto por sete noites seguidas após as 20h e use apenas abajures abaixo da linha dos olhos.", "Retire rótulos comerciais de sabonetes líquidos e óleos na pia, transferindo para frascos âmbar ou cerâmica neutra.", "Deixe o carregador do celular na sala ou no corredor; coloque um despertador analógico e uma jarra de água ao lado da cama."]}, "verdict": null, "relatedProducts": ["p-luminaria-washi", "p-jogo-lencol-linho", "p-difusor-pedra"], "sponsor": {"brand": "Mantiqueira Thermal House", "label": "Apoio Editorial", "copy": "Arquitetura de pedra, águas termais e hospedagem de baixa densidade a duas horas e meia de São Paulo.", "cta": "Conhecer o projeto"}}, {"id": "a-guia-linho-casa", "slug": "como-escolher-linho-de-verdade-para-cama-e-mesa", "isCover": false, "pillar": "Casa", "format": "Guia de Compra", "issue": "Edição Nº 14", "date": "São Paulo · Dezembro", "readTime": "6 min de leitura", "author": "Clara Mendes", "title": "Como reconhecer um linho de verdade: gramatura, fibra e o que o rótulo esconde", "subtitle": "Nem todo tecido vendido como linho envelhece bem. Um guia prático para decifrar etiquetas, fugir de misturas que formam bolinhas e comprar uma única vez para os próximos dez anos.", "art": "linen_guide", "pullQuote": "O bom linho não pede ferro de passar nem promete aparência intocada — sua elegância nasce justamente da dobra macia do uso real.", "body": ["Nos últimos anos, a palavra 'linho' passou a estampar de guardanapos a jogos de cama inteiros que, na etiqueta interna, carregam até 70% de poliéster ou viscose de baixa torção. O visual na vitrine engana nas primeiras semanas, mas o comportamento no uso denuncia rápido: o tecido abafa no calor, perde estrutura após cinco lavagens e acumula bolinhas nas áreas de atrito.", "Para comprar bem, comece sempre por três números e duas perguntas simples. Primeiro, a composição: para roupa de cama, procure 100% linho puro de fibra longa (geralmente cultivado na Bélgica, França ou Lituânia). Misturas com algodão podem funcionar bem em climas muito quentes se mantiverem ao menos 55% de linho e zero fibra sintética.", "Segundo, a gramatura medida em gramas por metro quadrado (g/m²). Abaixo de 145 g/m², o lençol tende a ficar translúcido e ceder rápido no elástico; acima de 220 g/m², fica pesado demais para o verão brasileiro — melhor reservado para mantas, colchas e cortinas. O ponto de equilíbrio ideal para cama o ano inteiro fica entre 165 g/m² e 190 g/m².", "Terceiro, o acabamento. O linho cru recém-tecido é rígido; por isso, marcas sérias aplicam pré-lavagem enzimática ou em pedra (stonewashed), entregando maciez desde a primeira noite sem usar silicones artificiais que saem na terceira lavagem. Desconfie de peças excessivamente brancas e brilhantes: o alvejamento agressivo enfraquece a celulose e encurta drasticamente a vida útil do fio."], "fieldNote": {"title": "Checklist de Etiqueta em 30 Segundos", "items": ["Composição: 100% linho (ou linho + algodão, nunca poliéster para cama).", "Gramatura alvo: 165 a 190 g/m² para lençol; 220+ g/m² para mesa e cortina.", "Costura: observe o avesso — costuras francesas ou duplas evitam desfiamento após ciclos de máquina."]}, "verdict": {"forWho": "Para quem transpira fácil à noite, mora em cidades de amplitude térmica variável e prefere manter apenas dois jogos excelentes em rotação.", "whyIn": "Custo por noite de uso imbatível em horizontes de 6 a 10 anos e zero necessidade de passar.", "watchOut": "O investimento inicial é alto e o caimento naturalmente amassado desagrada quem exige visual engomado de hotel tradicional."}, "relatedProducts": ["p-jogo-lencol-linho", "p-jarra-vidro-borossilicato"], "sponsor": null}, {"id": "a-rotina-noturna-pele", "slug": "menos-frascos-mais-barreira-rotina-noturna", "isCover": false, "pillar": "Corpo", "format": "Dossiê Técnico", "issue": "Edição Nº 14", "date": "São Paulo · Dezembro", "readTime": "5 min de leitura", "author": "Dra. Helena Sato (Colaboradora)", "title": "Menos frascos, mais barreira: a volta da rotina noturna de três passos", "subtitle": "Depois de uma década de prateleiras com dez etapas e ácidos sobrepostos, dermatologistas e consumidores exigentes convergem para o básico bem formulado: limpar sem agredir, repor lipídios e dormir.", "art": "skin_minimal", "pullQuote": "Pele descansada raramente é resultado de mais ativos; quase sempre é consequência de parar de inflamar a barreira cutânea toda noite.", "body": ["Durante anos, o mercado de beleza vendeu sofisticação como sinônimo de complexidade. Quanto mais conta-gotas alinhados na bancada do banheiro, mais sério parecia o cuidado. O efeito colateral apareceu nos consultórios: peles sensibilizadas, vermelhidão crônica e descamação causadas não por falta de produto, mas por excesso de esfoliantes químicos, fragrâncias e tensoativos agressivos combinados sem critério.", "Uma rotina noturna madura funciona como um bom guarda-roupa: poucas peças de alta qualidade que conversam entre si. O primeiro passo é uma limpeza suave com pH fisiológico que remova protetor solar e poluição urbana sem deixar a pele repuxando. Se o rosto parece 'estalar de limpo' após a toalha, o limpador retirou mais lipídios protetores do que deveria.", "O segundo passo é a hidratação real enquanto a pele ainda retém umidade residual do enxágue. Em vez de empilhar três séruns redundantes, um único óleo biomimético — como o esqualano vegetal combinado à camélia — ou um creme de ceramidas sem perfume reduz a perda transepidérmica de água durante as oito horas de sono.", "O terceiro passo não vem em frasco: é o ambiente mecânico e térmico do travesseiro. Fronhas limpas de fibras lisas (como seda natural ou algodão fino), ar menos ressecado e regularidade de horário fazem mais pela luminosidade matinal do que qualquer lançamento sazonal."], "fieldNote": {"title": "Regra de Edição do Banheiro", "items": ["Mantenha no máximo 1 limpador suave, 1 ativo de tratamento (se prescrito) e 1 hidratante ou óleo selador.", "Dê 4 semanas antes de introduzir qualquer fórmula nova; trocar produtos toda semana impede avaliar eficácia.", "Prefira fórmulas sem fragrância sintética e com lista curta de ingredientes."]}, "verdict": {"forWho": "Para quem quer simplificar a bancada, reduzir irritações recorrentes e gastar melhor em fórmulas limpas.", "whyIn": "Maior constância de uso e recuperação visível do conforto da pele em duas a três semanas.", "watchOut": "Condições clínicas específicas (acne inflamatória, melasma, rosácea) continuam exigindo acompanhamento dermatológico individual."}, "relatedProducts": ["p-oleo-esqualano", "p-mascara-seda", "p-escova-seca"], "sponsor": null}, {"id": "a-magnesio-e-sono", "slug": "suplementacao-silenciosa-o-que-realmente-importa-para-dormir", "isCover": false, "pillar": "Corpo", "format": "Review & Ciência", "issue": "Edição Nº 13", "date": "São Paulo · Novembro", "readTime": "6 min de leitura", "author": "Redação LAVI", "title": "Suplementação silenciosa: por que o magnésio virou o básico da longevidade prática", "subtitle": "Entre promessas exageradas da indústria de longevidade e o excesso de cápsulas matinais, separamos o que tem respaldo consistente — e como diferenciar formas queladas de versões baratas.", "art": "longevity_bottle", "pullQuote": "Nenhuma cápsula compensa cafeína às 17h e tela brilhante à meia-noite; suplemento sério entra como ajuste fino, nunca como muleta.", "body": ["O mercado de suplementos vive sua fase mais barulhenta: potes foscos com nomes futuristas prometem foco instantâneo, equilíbrio hormonal e juventude celular na mesma dose. Para quem busca longevidade prática sem transformar o café da manhã em uma farmácia, o filtro mais honesto é perguntar: qual micronutriente tem déficit real na dieta urbana moderna e impacto perceptível na recuperação diária?", "O magnésio ocupa consistentemente o topo dessa lista. Cofator em centenas de reações enzimáticas ligadas à condução nervosa e ao relaxamento muscular, ele costuma ser subconsumido mesmo em alimentações relativamente cuidadosas — especialmente em rotinas com treino intenso, estresse sustentado e alto consumo de café.", "O erro mais comum está na escolha da forma química. O óxido de magnésio, presente na maioria das fórmulas baratas de prateleira, tem absorção muito baixa e efeito predominantemente laxativo. Para a rotina noturna, o bisglicinato de magnésio (quelado ao aminoácido glicina) entrega biodisponibilidade bem superior e excelente conforto digestivo.", "Ainda assim, a ordem dos fatores importa: antes de abrir qualquer frasco, vale alinhar exames básicos com seu médico e resolver os três pilares gratuitos do sono — horário regular de despertar, corte de cafeína ao menos 8 horas antes de deitar e escuridão real no quarto."], "fieldNote": {"title": "O Que Observar no Rótulo", "items": ["Confirme a forma química exata: bisglicinato/glicinato (foco em relaxamento) versus óxido (evitar para esse fim).", "Verifique a quantidade de magnésio elementar por porção, não apenas o peso bruto do composto.", "Prefira cápsulas vegetais sem dióxido de titânio, corantes ou adoçantes artificiais."]}, "verdict": {"forWho": "Adultos com rotina de alta carga mental ou treinos regulares que buscam melhorar a transição para o descanso noturno.", "whyIn": "Baixo risco, boa base de evidência nutricional e ótimo custo-benefício quando em forma quelada limpa.", "watchOut": "Não substitui diagnóstico de distúrbios do sono nem dispensa avaliação médica em casos de alteração renal."}, "relatedProducts": ["p-magnesio-glicina", "p-mascara-seda", "p-despertador-analogico"], "sponsor": null}, {"id": "a-guarda-roupa-fibras-naturais", "slug": "o-fim-do-poliester-guarda-roupa-capsula-clima-brasileiro", "isCover": false, "pillar": "Estilo", "format": "Guia Definitivo", "issue": "Edição Nº 14", "date": "São Paulo · Dezembro", "readTime": "7 min de leitura", "author": "Matheus Araki", "title": "O guarda-roupa silencioso para o clima brasileiro: por que a matéria-prima importa mais que a marca", "subtitle": "Do verão úmido de São Paulo ao ar-condicionado dos escritórios, vestir-se bem sem esforço depende de quatro fibras naturais — linho, algodão pima, lã fria e seda — e de uma paleta que conversa entre si.", "art": "wardrobe_arch", "pullQuote": "Estilo não é multiplicar opções diante do espelho; é reduzir o armário a peças que você vestiria sem hesitar em qualquer terça-feira.", "body": ["Boa parte do desconforto de se vestir para o dia a dia no Brasil nasce de um descompasso simples: importamos silhuetas e composições pensadas para climas secos e frios, muitas vezes executadas em tecidos sintéticos que aprisionam calor e odor após duas horas na rua. O resultado é um armário cheio de peças que parecem boas no cabide, mas que quase nunca saem de casa.", "Quando o critério passa da tendência para a matéria-prima, o número de peças necessárias cai pela metade. Quatro fibras naturais resolvem praticamente todas as estações urbanas brasileiras: o linho de gramatura média para dias quentes, o algodão pima de fibra longa para camisetas e loungewear de toque estruturado, a lã fria de trama aberta para alfaiataria que respira e a seda pura para conforto térmico sem peso.", "O segundo pilar de um armário silencioso é a coerência cromática. Trabalhar sobre uma base neutra orgânica — areia, cru, carvão, azul-marinho profundo e verde-musgo fechado — garante que qualquer parte de cima converse com qualquer parte de baixo. Em vez de gastar energia montando combinações complexas, a atenção se volta para proporção, caimento e estado de conservação das peças.", "Por fim, o cuidado determina a longevidade. Lã fria quase não deve ver lavanderia: basta arejar após o uso e passar uma escova macia. Camisas de linho duram o dobro quando secam à sombra em cabides largos de madeira. Comprar metade das peças pelo dobro da qualidade não é luxo ostensivo — é a forma mais racional de manter presença limpa o ano inteiro."], "fieldNote": {"title": "Núcleo de 7 Peças para Testar o Método", "items": ["2 camisas de linho puro (cru e azul-acinzentado ou branco quebrado).", "1 calça de alfaiataria em lã fria tom areia e 1 em sarja de algodão carvão.", "2 camisetas estruturadas em algodão pima + 1 conjunto de loungewear limpo para casa e viagem."]}, "verdict": {"forWho": "Quem busca elegância discreta no trabalho, em viagens e no fim de semana sem acompanhar calendário de coleções.", "whyIn": "Elimina fadiga de escolha matinal, melhora drasticamente o conforto térmico e reduz o gasto anual com substituições.", "watchOut": "Exige disciplina para ler etiquetas internas e paciência para ajustar barras e mangas em bom alfaiate local."}, "relatedProducts": ["p-camisa-linho-puro", "p-calca-alfaiataria-la-fria", "p-oculos-acetato", "p-pijama-algodao-pima"], "sponsor": null}, {"id": "a-mala-capsula-fim-de-semana", "slug": "a-mala-de-48-horas-o-que-levar-sem-excesso", "isCover": false, "pillar": "Estilo", "format": "The Edit", "issue": "Edição Nº 13", "date": "São Paulo · Novembro", "readTime": "5 min de leitura", "author": "Matheus Araki", "title": "A mala de 48 horas: como viajar leve entre a cidade, a serra e o litoral", "subtitle": "Sair de São Paulo na sexta à noite com uma única bolsa macia muda o ritmo do fim de semana inteiro. Nossa seleção enxuta de cinco peças e dois acessórios que cobrem qualquer mudança de temperatura.", "art": "weekend_bag", "pullQuote": "Levar menos roupa não reduz sua liberdade na viagem — devolve leveza ao trajeto e clareza ao descanso.", "body": ["Existe uma diferença imediata entre chegar a um hotel ou casa de fim de semana carregando duas malas rígidas e descer do carro com uma única bolsa macia de lona ou couro natural. O excesso de bagagem costuma ser uma forma disfarçada de ansiedade: empacotamos para cenários improváveis e voltamos para casa com metade das peças intocadas.", "Para uma escapada de sexta a domingo, a regra das camadas resolve tanto a brisa noturna da serra quanto o calor da estrada. A base começa já no trajeto: conjunto de algodão pima ou calça de lã fria com camiseta limpa — roupas que não amassam no banco e permitem seguir direto para um jantar leve se necessário.", "Dentro da bolsa entram apenas o essencial de alto desempenho: uma camisa de linho puro que funciona aberta sobre camiseta ou fechada à noite, uma malha fina para queda de temperatura, um único par de óculos em acetato atemporal e uma nécessaire compacta com três itens em frascos reutilizáveis.", "Ao separar um kit fixo de viagem — com máscara de seda, escova pequena e óleo facial em versão de 15 ml — preparar a mala deixa de consumir uma hora da quinta-feira e passa a levar cinco minutos."], "fieldNote": {"title": "Lista Fixa de 48 Horas", "items": ["No corpo: conjunto de algodão pima ou calça reta + camiseta limpa + tênis minimalista.", "Na bolsa: 1 camisa de linho, 1 tricô leve, 1 peça de descanso/banho, 1 par de óculos, 1 caderno pequeno.", "Nécessaire pronta: limpador 30 ml, óleo de esqualano 15 ml, protetor solar e máscara de seda."]}, "verdict": null, "relatedProducts": ["p-pijama-algodao-pima", "p-camisa-linho-puro", "p-oculos-acetato", "p-mascara-seda"], "sponsor": null}, {"id": "a-ritual-do-cha-tarde", "slug": "a-pausa-das-16h-o-ritual-do-cha-sem-teatro", "isCover": false, "pillar": "Ritual", "format": "Ensaio & Prática", "issue": "Edição Nº 14", "date": "São Paulo · Dezembro", "readTime": "5 min de leitura", "author": "Redação LAVI", "title": "A pausa das 16h: por que trocar o terceiro café por um bule pequeno de chá muda o fim do dia", "subtitle": "Sem cerimônia rígida nem esoterismo: o gesto físico de aquecer a água, infusionar folhas inteiras por noventa segundos e beber sem tela devolve foco limpo sem comprometer o sono da noite.", "art": "tea_ritual", "pullQuote": "Um bom ritual cabe perfeitamente entre duas reuniões — ele só precisa de três minutos sem pressa e um objeto que peça atenção.", "body": ["Por volta das quatro da tarde, quase todo mundo cai no mesmo automatismo: busca mais um expresso para atravessar as últimas duas horas de trabalho. O problema é conhecido — a meia-vida da cafeína se estende por seis a oito horas, cobrando a conta justamente quando o corpo precisaria entrar em sono profundo perto da meia-noite.", "A alternativa mais elegante não é abrir mão do prazer de uma bebida quente, mas mudar de ritmo e de química. Um chá verde japonês de boa colheita (como sencha ou genmaicha) ou um oolong levemente tostado combina cafeína mais branda com L-teanina, produzindo um estado de alerta sereno sem o pico de ansiedade do café tardio.", "O bule pequeno — como um kyusu de cerâmica crua de 300 ml — faz parte do mecanismo. Ele impede o consumo distraído em canecas gigantes de meio litro: você esquenta a água na temperatura certa (cerca de 75°C a 80°C para chás verdes), sente o aroma das folhas hidratando e toma duas xícaras pequenas em silêncio antes de retomar a tela.", "Em menos de uma semana, esse intervalo deixa de parecer um luxo de tempo e vira uma fronteira saudável dentro do expediente. O trabalho final rende melhor e a noite chega sem aquela sensação elétrica de cansaço agitado."], "fieldNote": {"title": "Proporção Simples para Começar Hoje", "items": ["Use 3g a 4g de folhas inteiras para 200 ml de água filtrada (evite sachês de pó fino).", "Para chá verde, deixe a água fervida descansar 2 minutos no bule aberto até baixar para ~78°C.", "Primeira infusão: 60 a 90 segundos. As mesmas folhas rendem facilmente uma segunda infusão mais curta."]}, "verdict": {"forWho": "Pessoas que consomem café à tarde por hábito e sentem o sono superficial ou agitação mental no fim do dia.", "whyIn": "Ritual tátil de baixo custo diário que melhora o foco vespertino e protege a arquitetura do sono.", "watchOut": "Para quem é extremamente sensível à cafeína, opte por hojicha (chá verde tostado de baixíssima cafeína) ou infusão de sobacha (trigo-sarraceno tostado)."}, "relatedProducts": ["p-kyusu-ceramica", "p-incenso-hinoki", "p-caderno-papel-algodao"], "sponsor": null}, {"id": "a-primeira-hora-sem-tela", "slug": "os-primeiros-45-minutos-sem-celular", "isCover": false, "pillar": "Ritual", "format": "Protocolo Prático", "issue": "Edição Nº 13", "date": "São Paulo · Novembro", "readTime": "5 min de leitura", "author": "Redação LAVI", "title": "Os primeiros 45 minutos sem tela: o experimento mais simples de higiene mental", "subtitle": "Não se trata de acordar às cinco da manhã nem de seguir rotinas performáticas. Apenas de deixar o celular fora do quarto e recuperar a posse do primeiro pensamento do dia.", "art": "morning_clock", "pullQuote": "Quando o celular é a primeira coisa que tocamos ao acordar, entregamos a pauta emocional da manhã inteira ao acaso.", "body": ["A literatura popular de produtividade transformou a manhã em uma corrida de obstáculos — banho gelado, diário de gratidão, meia hora de meditação e treino antes das sete. Na vida real, quase ninguém sustenta esse roteiro por mais de dez dias. O único hábito matinal que realmente resiste ao tempo e muda a qualidade do dia é muito mais discreto: adiar o primeiro contato com o telefone em 45 minutos.", "O segredo não está na força de vontade, que é mínima às sete da manhã, mas no desenho físico do quarto. Enquanto o celular exercer a função de despertador ao lado do travesseiro, o polegar sempre vencerá a intenção racional. Comprar um despertador analógico silencioso e deixar o carregador na sala resolve 80% do problema na primeira noite.", "Sem o fluxo imediato de mensagens, notícias e demandas de terceiros, a primeira hora volta a ter escala humana: abrir a janela para receber luz natural direta, beber um copo de água em temperatura ambiente, passar o café ou o chá e anotar em um caderno aberto as duas ou três prioridades reais do dia antes de abrir a caixa de entrada.", "Ao fim de duas semanas, o ganho mais perceptível não é fazer mais tarefas, mas atravessar a manhã sem aquela urgência artificial que normalmente começa antes mesmo de sair da cama."], "fieldNote": {"title": "Sequência Mínima de 45 Minutos", "items": ["Noite anterior: celular carregando fora do quarto e despertador analógico ajustado.", "Minutos 0–15: água na jarra + luz natural na janela ou varanda.", "Minutos 15–45: bebida quente, 3 linhas no caderno de notas com o foco do dia e só então ligar as notificações."]}, "verdict": null, "relatedProducts": ["p-despertador-analogico", "p-caderno-papel-algodao", "p-jarra-vidro-borossilicato"], "sponsor": null}, {"id": "a-olfato-e-encerramento", "slug": "incenso-japones-e-o-fechamento-do-expediente", "isCover": false, "pillar": "Ritual", "format": "Curadoria", "issue": "Edição Nº 12", "date": "São Paulo · Outubro", "readTime": "4 min de leitura", "author": "Clara Mendes", "title": "O encerramento do expediente em casa: o papel do olfato na transição para a noite", "subtitle": "Quando o escritório e a sala dividem o mesmo teto, o cérebro perde o trajeto de volta para casa. Como o incenso japonês de baixa fumaça cria uma linha nítida entre trabalho e descanso.", "art": "incense_smoke", "pullQuote": "Sem o deslocamento físico de volta para casa, precisamos inventar fronteiras sensoriais que encerrem o dia de trabalho.", "body": ["Quem trabalha em casa ou mantém agenda híbrida conhece bem a sensação de continuar mentalmente conectado às 21h, mesmo com o notebook fechado sobre a mesa. Sem o trajeto físico entre o escritório e a porta de entrada, os turnos se misturam e o descanso perde nitidez.", "Entre todos os sentidos, o olfato é o atalho mais direto para a memória e o sistema límbico. Associar um único aroma limpo e amadeirado — nunca doce nem enjoativo — ao fechamento do computador cria um condicionamento gentil em poucos dias. Diferente das varetas indianas tradicionais, que têm núcleo de bambu e produzem fumaça pesada, o incenso japonês artesanal de cipreste hinoki ou cedro é moldado apenas com pó de madeira e resina natural.", "Uma vareta curta queima por cerca de vinte minutos: o tempo exato de organizar a mesa, trocar a roupa de rua por uma peça confortável de algodão e acender a luz baixa da sala. Quando a última brasa se apaga, a casa já mudou de atmosfera."], "fieldNote": {"title": "Como Usar em Apartamentos", "items": ["Escolha sempre versões de baixa fumaça (low-smoke) feitas sem carvão sintético ou fragrância artificial.", "Mantenha uma fresta de janela aberta para circulação leve do ar.", "Use um único aroma fixo para o fim do expediente — consistência reforça o gatilho mental."]}, "verdict": null, "relatedProducts": ["p-incenso-hinoki", "p-difusor-pedra", "p-luminaria-washi"], "sponsor": null}], "newsletters": [{"id": "nl-14", "number": "Edição Nº 14", "date": "Domingo · 06 de Dezembro", "subject": "Por que sua casa cansa às 20h (e 3 ajustes sem reforma)", "readTime": "4 min", "intro": "Bom domingo. Nesta semana em São Paulo, dedicamos nossa edição de capa a um tema silencioso: o cansaço doméstico causado pela iluminação dura e pelo excesso de superfícies sintéticas. Reunimos também o guia prático para reconhecer linho puro na etiqueta e três descobertas que resistiram aos nossos testes de bancada.", "featuredArticleSlug": "arquitetura-silenciosa-do-descanso", "picks": [{"label": "Luz de fim de tarde", "text": "Desligar os spots de teto e trabalhar apenas com papel washi em 2200K mudou completamente a percepção da sala após as 19h.", "productSlug": "luminaria-papel-washi-mesa"}, {"label": "A camisa de terça a domingo", "text": "Testamos a camisa de linho puro 165g em dias acima de 30°C em SP — zero transparência e caimento seco mesmo sem ferro.", "productSlug": "camisa-linho-puro-alfaiataria"}, {"label": "Pausa das 16h", "text": "Trocar o terceiro café por um kyusu de 320 ml com sencha devolveu foco limpo sem cobrar a conta na hora de dormir.", "productSlug": "bule-kyusu-ceramica-tokoname"}], "sponsor": {"brand": "Mantiqueira Thermal House", "headline": "Silêncio mineral a 1.450 metros de altitude", "copy": "Oito casas de pedra, piscinas termais naturais a 38°C e cozinha de horta sazonal na Serra da Mantiqueira. Leitores da Carta Lavi têm prioridade de reserva para o calendário de outono.", "cta": "Solicitar calendário privado"}, "closing": "Uma semana calma e sem ruído. — Redação LAVI, São Paulo."}, {"id": "nl-13", "number": "Edição Nº 13", "date": "Domingo · 29 de Novembro", "subject": "Os 45 minutos sem tela + a mala de 48 horas", "readTime": "4 min", "intro": "Bom domingo. Esta edição nasce de um experimento simples feito pela equipe durante trinta dias: tirar o celular do quarto e substituí-lo por um despertador analógico silencioso. O resultado surpreendeu até os mais céticos — e abriu espaço para repensar também o peso da nossa mala de fim de semana.", "featuredArticleSlug": "os-primeiros-45-minutos-sem-celular", "picks": [{"label": "O objeto mais útil do quarto", "text": "Um despertador analógico de movimento contínuo custa menos que uma noite de hotel e devolve a primeira hora de todas as manhãs.", "productSlug": "despertador-analogico-silencioso"}, {"label": "Viagem sem excesso", "text": "O conjunto de algodão pima peruano resolveu voo, estrada e descanso doméstico em uma única troca limpa.", "productSlug": "conjunto-lounge-algodao-pima"}, {"label": "Suplementação sem barulho", "text": "Por que o bisglicinato quelado substituiu três fórmulas complexas na nossa rotina noturna.", "productSlug": "magnesio-bisglicinato-puro"}], "sponsor": {"brand": "Ateliê Nexo Alfaiataria", "headline": "Linho europeu cortado sob medida reduzida em São Paulo", "copy": "Tiragem numerada de verão em linho 165g sem logotipos externos. Atendimento presencial nos Jardins ou guia de medidas remoto.", "cta": "Ver a edição de verão"}, "closing": "Até domingo que vem. — Redação LAVI."}, {"id": "nl-12", "number": "Edição Nº 12", "date": "Domingo · 22 de Novembro", "subject": "Menos frascos na pia e o fim do poliéster no armário", "readTime": "3 min", "intro": "Bom domingo. Quando editamos o que sobra na bancada do banheiro e no cabideiro do quarto, sobra espaço mental para o que importa. Hoje falamos sobre o retorno das rotinas faciais de três passos e sobre por que a lã fria é o segredo mais subestimado para enfrentar o calor urbano com elegância.", "featuredArticleSlug": "menos-frascos-mais-barreira-rotina-noturna", "picks": [{"label": "Barreira em 3 gotas", "text": "Esqualano vegetal com óleo de camélia substituiu três séruns noturnos com toque seco e zero fragrância sintética.", "productSlug": "oleo-facial-esqualano-camelia"}, {"label": "Alfaiataria que respira", "text": "A calça de lã fria super 120s tom areia atravessou três viagens sem ver ferro de passar.", "productSlug": "calca-alfaiataria-la-fria-areia"}, {"label": "Fechamento do dia", "text": "Vinte minutos de incenso japonês de hinoki baixa fumaça para encerrar o expediente doméstico.", "productSlug": "incenso-japones-hinoki-cedro"}], "sponsor": {"brand": "Olaria Serra Negra", "headline": "Objetos de pedra-sabão e argila crua feitos em pequenos lotes", "copy": "Peças utilitárias torneadas à mão em Minas Gerais com envio protegido para todo o país.", "cta": "Explorar o catálogo"}, "closing": "Boa semana com tempo e clareza. — Redação LAVI."}, {"id": "nl-11", "number": "Edição Nº 11", "date": "Domingo · 15 de Novembro", "subject": "A ética da permanência: comprar menos, escolher melhor", "readTime": "3 min", "intro": "Bom domingo. Em meio à temporada mais barulhenta de descontos do calendário, nossa proposta é o oposto: uma lista curta de objetos que não entram em liquidação relâmpago porque foram desenhados para durar uma década. Do acetato italiano reparável ao papel pólen de costura aberta.", "featuredArticleSlug": "o-fim-do-poliester-guarda-roupa-capsula-clima-brasileiro", "picks": [{"label": "Óculos para dez anos", "text": "Acetato Mazzucchelli curado e dobradiça de cinco pinos: zero logo nas hastes, reparável em qualquer boa óptica.", "productSlug": "oculos-acetato-mazzucchelli-tartaruga"}, {"label": "Hidratação visível", "text": "Jarra de borossilicato com carvão binchotan sobre a escrivaninha — simples, silenciosa e sem plástico.", "productSlug": "jarra-agua-borossilicato-carvao"}, {"label": "Descarga mental no papel", "text": "Caderno de costura exposta que abre totalmente plano a 180° para fechar pendências fora da tela.", "productSlug": "caderno-costura-exposta-algodao"}], "sponsor": {"brand": "Seda Sul Brasil", "headline": "Seda amoreira 22 momme cultivada e tecida no Paraná", "copy": "Fronhas e máscaras de sono sem alvejantes ópticos, com rastreabilidade completa do casulo ao tear.", "cta": "Conhecer o processo"}, "closing": "Menos ruído, mais intenção. — Redação LAVI."}], "packages": [{"id": "pkg-carta", "name": "Apoio na Carta Lavi", "price": 2000, "priceLabel": "R$ 2.000", "unit": "por edição dominical", "ideal": "Lançamentos seletivos, ateliês autorais e marcas DTC em validação.", "deliverables": ["1 bloco editorial nativo na edição de domingo (A Carta Lavi)", "Redação dedicada no tom editorial da revista (sem banner gráfico)", "Link rastreável exclusivo com relatório de abertura e cliques em 7 dias"]}, {"id": "pkg-ensaio", "name": "Ensaio Editorial Patrocinado", "price": 4500, "priceLabel": "R$ 4.500", "unit": "por projeto", "ideal": "Marcas de Casa, Corpo, Estilo ou Ritual buscando autoridade perene em SEO.", "deliverables": ["1 artigo autoral de profundidade (1.200+ palavras) publicado na capa por 14 dias", "Direção de arte limpa e integração de até 3 produtos com rastreamento", "Destaque na edição da semana de A Carta Lavi + permanência perpétua no arquivo"]}, {"id": "pkg-dossie", "name": "Dossiê de Curadoria & Produto", "price": 6500, "priceLabel": "R$ 6.500", "unit": "por campanha", "ideal": "Hotelaria boutique, arquitetura, perfumaria autoral e alfaiataria.", "deliverables": ["Ensaio editorial completo + presença destacada em A Curadoria (The Edit) por 30 dias", "2 inserções de Apoio Editorial em A Carta Lavi ao longo do mês", "Inclusão contextual em 1 Protocolo Lavi relacionado + kit de recortes editoriais"]}, {"id": "pkg-360", "name": "Parceria Curadoria 360°", "price": 9000, "priceLabel": "R$ 9.000", "unit": "por ciclo mensal", "ideal": "Campanhas sazonais estruturadas com exclusividade de categoria no mês.", "deliverables": ["Exclusividade de categoria editorial por 30 dias em toda a revista", "2 artigos autorais (1 Ensaio de Capa + 1 Guia de Uso/Matéria-Prima)", "Presença integral nas 4 edições de A Carta Lavi do mês + relatório executivo completo"]}]}</script>
 
@@ -749,6 +827,7 @@
     function updateSavedBadge() {
       const total = STATE.savedArticles.length + STATE.savedProducts.length;
       document.getElementById('saved-count').textContent = String(total);
+      document.getElementById('btn-open-list').setAttribute('aria-label', 'Minha Lista ' + total + ', abrir');
     }
 
     function renderPlateSVG(artKey, label) {
@@ -913,7 +992,7 @@
       return `
         <div class="wrap">
           <section class="cover-grid">
-            <div class="plate plate-cover" style="cursor:pointer;" onclick="location.hash='#artigo/${cover.slug}'">
+            <div class="plate plate-cover" style="cursor:pointer;" aria-hidden="true" onclick="location.hash='#artigo/${cover.slug}'">
               ${renderPlateSVG(cover.art, cover.title)}
               <span class="plate-caption">${cover.issue} · ${cover.pillar}</span>
             </div>
@@ -925,7 +1004,7 @@
                 <span class="kicker">·</span>
                 <span class="kicker">${cover.readTime}</span>
               </div>
-              <h1 class="display-xl cover-title" onclick="location.hash='#artigo/${cover.slug}'">${cover.title}</h1>
+              <h1 class="display-xl cover-title"><a href="#artigo/${cover.slug}">${cover.title}</a></h1>
               <p class="lead cover-sub">${cover.subtitle}</p>
               <div class="cover-actions">
                 <a href="#artigo/${cover.slug}" class="btn btn-primary">Ler ensaio de capa</a>
@@ -954,7 +1033,7 @@
                 const saved = STATE.savedArticles.includes(a.id);
                 return `
                   <article class="art-card">
-                    <div class="plate plate-3-2" onclick="location.hash='#artigo/${a.slug}'">
+                    <div class="plate plate-3-2" aria-hidden="true" onclick="location.hash='#artigo/${a.slug}'">
                       ${renderPlateSVG(a.art, a.title)}
                       <span class="plate-caption">${a.pillar}</span>
                     </div>
@@ -962,7 +1041,7 @@
                       <span class="kicker kicker-clay">${a.format}</span>
                       <span class="kicker">${a.readTime}</span>
                     </div>
-                    <h3 onclick="location.hash='#artigo/${a.slug}'">${a.title}</h3>
+                    <h3><a href="#artigo/${a.slug}">${a.title}</a></h3>
                     <p>${a.subtitle}</p>
                     <div class="art-card-foot">
                       <span>${a.author}</span>
@@ -1003,8 +1082,8 @@
               <div>
                 ${STATE.subscribedEmail ? `
                   <div style="border:1px solid var(--moss); background:var(--bg); padding:24px;">
-                    <div class="kicker kicker-moss">Inscrição confirmada</div>
-                    <p style="margin-top:8px; font-size:14px;"><strong>${STATE.subscribedEmail}</strong> já está na lista da edição de domingo.</p>
+                    <div class="kicker kicker-moss">Pedido de inscrição preparado</div>
+                    <p style="margin-top:8px; font-size:14px;">Abrimos um e-mail para <strong>redacao@lavi.org</strong> com o endereço <strong>${STATE.subscribedEmail}</strong>. Envie a mensagem para concluir; a inscrição só vale depois disso.</p>
                     <button class="btn btn-ghost btn-sm" style="margin-top:14px;" onclick="resetSub()">Alterar e-mail</button>
                   </div>
                 ` : `
@@ -1017,7 +1096,7 @@
                       <label class="check-pill"><input type="checkbox" checked value="Ritual"/> Ritual</label>
                     </div>
                     <div class="field-row">
-                      <input type="email" required id="home-email" class="input-flat" placeholder="seu@email.com.br" />
+                      <input type="email" required id="home-email" name="email" autocomplete="email" aria-label="Seu e-mail" class="input-flat" placeholder="seu@email.com.br" />
                       <button type="submit" class="btn btn-primary">Assinar gratuitamente</button>
                     </div>
                     <p style="font-size:11px; color:var(--ink-muted); margin-top:10px;">Sem spam. Descadastro em um clique.</p>
@@ -1077,8 +1156,8 @@
                 <button class="btn btn-ghost btn-sm" style="${STATE.readerTheme === 'paper' ? 'border-color:var(--ink);font-weight:600;' : ''}" onclick="setReaderTheme('paper')">Papel</button>
                 <button class="btn btn-ghost btn-sm" style="${STATE.readerTheme === 'sepia' ? 'border-color:var(--ink);font-weight:600;' : ''}" onclick="setReaderTheme('sepia')">Sépia</button>
                 <button class="btn btn-ghost btn-sm" style="${STATE.readerTheme === 'dark' ? 'border-color:var(--ink);font-weight:600;' : ''}" onclick="setReaderTheme('dark')">Noturno</button>
-                <button class="btn btn-ghost btn-sm" onclick="adjustReaderSize(-1)" aria-label="Diminuir fonte">A-</button>
-                <button class="btn btn-ghost btn-sm" onclick="adjustReaderSize(1)" aria-label="Aumentar fonte">A+</button>
+                <button class="btn btn-ghost btn-sm" onclick="adjustReaderSize(-1)" aria-label="A-, diminuir fonte">A-</button>
+                <button class="btn btn-ghost btn-sm" onclick="adjustReaderSize(1)" aria-label="A+, aumentar fonte">A+</button>
                 <button class="btn btn-ghost btn-sm" onclick="copyCurrentUrl()">Copiar link</button>
                 <button class="btn ${saved ? 'btn-saved' : 'btn-ghost'} btn-sm" onclick="toggleSaveArticle('${art.id}')">${saved ? '✓ Salvo' : '+ Salvar'}</button>
               </div>
@@ -1118,18 +1197,18 @@
 
               ${art.verdict ? `
                 <div class="reader-card" style="border-color:var(--ink);">
-                  <div class="kicker kicker-clay">Veredito Lavi · Critério Editorial</div>
+                  <h2 class="kicker kicker-clay">Veredito Lavi · Critério Editorial</h2>
                   <div class="verdict-grid">
                     <div class="verdict-cell">
-                      <h4>Para quem é</h4>
+                      <h3>Para quem é</h3>
                       <p>${art.verdict.forWho}</p>
                     </div>
                     <div class="verdict-cell">
-                      <h4>Por que entrou</h4>
+                      <h3>Por que entrou</h3>
                       <p>${art.verdict.whyIn}</p>
                     </div>
                     <div class="verdict-cell">
-                      <h4>Ponto de atenção</h4>
+                      <h3>Ponto de atenção</h3>
                       <p>${art.verdict.watchOut}</p>
                     </div>
                   </div>
@@ -1183,7 +1262,7 @@
       const saved = STATE.savedProducts.includes(p.id);
       return `
         <div class="prod-card">
-          <div class="plate plate-1-1" onclick="openDossier('${p.id}')">
+          <div class="plate plate-1-1" aria-hidden="true" onclick="openDossier('${p.id}')">
             ${renderPlateSVG(p.art, p.name)}
             <span class="plate-caption">${p.pillar} · ${p.tag}</span>
           </div>
@@ -1192,7 +1271,7 @@
               <span class="kicker">${p.brand}</span>
               <button style="font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:${saved ? 'var(--moss)' : 'var(--ink-muted)'};" onclick="toggleSaveProduct('${p.id}')">${saved ? '✓ Salvo' : '+ Lista'}</button>
             </div>
-            <div class="prod-title" onclick="openDossier('${p.id}')">${p.name}</div>
+            <div class="prod-title" role="button" tabindex="0" onclick="openDossier('${p.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDossier('${p.id}')}">${p.name}</div>
             <div class="prod-brand">${p.origin}</div>
             <p class="prod-why">${p.why}</p>
             <div class="prod-foot">
@@ -1232,13 +1311,13 @@
                 `).join('')}
               </div>
               <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
-                <select class="input-flat" style="min-width:170px; padding:8px 12px; font-size:12px;" onchange="setCurFilter('curPrice', this.value)">
+                <select class="input-flat" aria-label="Filtrar por faixa de preço" style="min-width:170px; padding:8px 12px; font-size:12px;" onchange="setCurFilter('curPrice', this.value)">
                   <option value="Todas" ${STATE.curPrice==='Todas'?'selected':''}>Todas as faixas</option>
                   <option value="ate350" ${STATE.curPrice==='ate350'?'selected':''}>Até R$ 350</option>
                   <option value="350a900" ${STATE.curPrice==='350a900'?'selected':''}>R$ 350 a R$ 900</option>
                   <option value="acima900" ${STATE.curPrice==='acima900'?'selected':''}>Acima de R$ 900</option>
                 </select>
-                <select class="input-flat" style="min-width:170px; padding:8px 12px; font-size:12px;" onchange="setCurFilter('curSort', this.value)">
+                <select class="input-flat" aria-label="Ordenar curadoria" style="min-width:170px; padding:8px 12px; font-size:12px;" onchange="setCurFilter('curSort', this.value)">
                   <option value="curatorial" ${STATE.curSort==='curatorial'?'selected':''}>Ordem curatorial</option>
                   <option value="asc" ${STATE.curSort==='asc'?'selected':''}>Menor preço</option>
                   <option value="desc" ${STATE.curSort==='desc'?'selected':''}>Maior preço</option>
@@ -1307,9 +1386,11 @@
         </div>
       `;
       document.getElementById('dossier-content').innerHTML = html;
+      rememberFocus();
       document.getElementById('dossier-overlay').classList.add('open');
+      setTimeout(() => { const c = document.querySelector('#dossier-content .modal-close'); if (c) c.focus(); }, 30);
     }
-    function closeDossier() { document.getElementById('dossier-overlay').classList.remove('open'); }
+    function closeDossier() { const el = document.getElementById('dossier-overlay'); if (!el.classList.contains('open')) return; el.classList.remove('open'); restoreFocus(); }
 
     // VIEW 4: PROTOCOLOS LAVI
     const PROTOCOL_MAP = {
@@ -1449,7 +1530,7 @@
                 </div>
                 <div style="text-align:right;">
                   <div class="kicker">Soma dos 3 Objetos</div>
-                  <div class="display-lg" style="color:var(--clay);">${formatBRL(totalBRL)}</div>
+                  <div class="display-lg" style="color:var(--clay-text);">${formatBRL(totalBRL)}</div>
                 </div>
               </div>
 
@@ -1539,7 +1620,7 @@
                 <div style="border:1px solid var(--line); background:var(--surface); padding:20px; margin-top:20px;">
                   <div class="kicker kicker-moss" style="margin-bottom:8px;">Receba no domingo</div>
                   <form onsubmit="handleSubscribe(event, 'carta')">
-                    <input type="email" required id="carta-email" class="input-flat" style="width:100%; margin-bottom:10px;" placeholder="seu@email.com.br" />
+                    <input type="email" required id="carta-email" name="email" autocomplete="email" aria-label="Seu e-mail" class="input-flat" style="width:100%; margin-bottom:10px;" placeholder="seu@email.com.br" />
                     <button type="submit" class="btn btn-primary btn-sm" style="width:100%;">Assinar A Carta</button>
                   </form>
                 </div>
@@ -1569,7 +1650,7 @@
                     <div style="padding:14px 0; border-bottom:1px solid var(--line);">
                       <div style="font-weight:500; font-size:13.5px; margin-bottom:4px;">${pk.label}</div>
                       <p style="font-family:var(--font-serif); font-size:15.5px; color:var(--ink-soft); margin-bottom:6px;">${pk.text}</p>
-                      ${pObj ? `<button style="font-size:10.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--clay);" onclick="openDossier('${pObj.id}')">Ver dossiê (${pObj.priceLabel}) →</button>` : ''}
+                      ${pObj ? `<button style="font-size:10.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--clay-text);" onclick="openDossier('${pObj.id}')">Ver dossiê (${pObj.priceLabel}) →</button>` : ''}
                     </div>
                   `;
                 }).join('')}
@@ -1635,7 +1716,7 @@
               </div>
               <div style="text-align:right;">
                 <div class="kicker">Investimento Selecionado</div>
-                <div class="display-md" style="color:var(--clay);">${formatBRL(estTotal)}</div>
+                <div class="display-md" style="color:var(--clay-text);">${formatBRL(estTotal)}</div>
               </div>
             </div>
 
@@ -1650,7 +1731,7 @@
                           <div class="kicker">${pkg.unit}</div>
                           <h3 class="display-md" style="margin-top:4px;">${pkg.name}</h3>
                         </div>
-                        <div class="display-md" style="color:var(--clay); white-space:nowrap;">${pkg.priceLabel}</div>
+                        <div class="display-md" style="color:var(--clay-text); white-space:nowrap;">${pkg.priceLabel}</div>
                       </div>
                       <p style="font-size:12.5px; color:var(--ink-muted); margin-top:8px;">${pkg.ideal}</p>
                       <ul>
@@ -1679,16 +1760,16 @@
               </div>
 
               <form onsubmit="handleB2BSubmit(event)" style="display:flex; flex-direction:column; gap:12px;">
-                <input type="text" required id="b2b-brand" class="input-flat" placeholder="Nome da marca ou agência" />
-                <input type="email" required id="b2b-email" class="input-flat" placeholder="E-mail corporativo" />
-                <select id="b2b-pillar" class="input-flat">
+                <input type="text" required id="b2b-brand" name="organization" autocomplete="organization" aria-label="Nome da marca ou agência" class="input-flat" placeholder="Nome da marca ou agência" />
+                <input type="email" required id="b2b-email" name="email" autocomplete="email" aria-label="E-mail corporativo" class="input-flat" placeholder="E-mail corporativo" />
+                <select id="b2b-pillar" aria-label="Pilar principal" class="input-flat">
                   <option value="Casa">Pilar principal: Casa</option>
                   <option value="Corpo">Pilar principal: Corpo</option>
                   <option value="Estilo">Pilar principal: Estilo</option>
                   <option value="Ritual">Pilar principal: Ritual</option>
                   <option value="Transversal">Transversal (2 ou mais pilares)</option>
                 </select>
-                <textarea id="b2b-notes" rows="4" class="input-flat" placeholder="Conte brevemente sobre o lançamento, coleção ou período desejado..."></textarea>
+                <textarea id="b2b-notes" rows="4" aria-label="Sobre o lançamento ou período" class="input-flat" placeholder="Conte brevemente sobre o lançamento, coleção ou período desejado..."></textarea>
                 <div style="display:flex; gap:10px; flex-wrap:wrap;">
                   <button type="submit" class="btn btn-primary">Enviar briefing comercial</button>
                   <button type="button" class="btn btn-ghost btn-sm" onclick="copyB2BBrief()">Copiar briefing</button>
@@ -1726,7 +1807,7 @@
     function handleB2BSubmit(e) {
       e.preventDefault();
       const body = encodeURIComponent(buildB2BText());
-      toast('Briefing preparado · Redirecionando para parcerias@lavi.org');
+      toast('Briefing preparado · abrindo seu app de e-mail');
       setTimeout(() => {
         window.location.href = `mailto:parcerias@lavi.org?subject=Parceria%20Est%C3%BAdio%20LAVI&body=${body}`;
       }, 450);
@@ -1739,7 +1820,7 @@
           <section class="sec-block" style="max-width:820px; margin:0 auto;">
             <div class="kicker kicker-clay">Manifesto Editorial · São Paulo</div>
             <h1 class="display-xl" style="margin:12px 0 22px;">Menos pressa, menos excesso, mais critério.</h1>
-            <div class="reader-prose" style="--reader-size:19px;">
+            <div class="reader-prose no-dropcap" style="--reader-size:19px;">
               <p>A LAVI nasceu de um incômodo simples: sobram recomendações apressadas na internet e faltam filtros honestos. Entre portais cobertos de banners e listas infinitas de novidades semanais, escolher uma boa luminária, um linho durável ou uma rotina noturna limpa virou uma tarefa exaustiva.</p>
               <p>Nossa proposta é o caminho inverso. Editamos uma revista digital calma, simétrica e independente, organizada em quatro territórios que moldam a qualidade da vida cotidiana: <strong>Casa</strong> (o espaço que habitamos), <strong>Corpo</strong> (o cuidado baseado em evidência e conforto), <strong>Estilo</strong> (permanência e fibras naturais, nunca moda descartável) e <strong>Ritual</strong> (o ritmo que devolve presença ao dia).</p>
             </div>
@@ -1775,20 +1856,31 @@
       e.preventDefault();
       const input = document.getElementById(src === 'home' ? 'home-email' : 'carta-email');
       if (!input || !input.value.trim()) return;
-      STATE.subscribedEmail = input.value.trim();
+      const email = input.value.trim();
+      const form = input.closest('form');
+      const pillars = form ? Array.from(form.querySelectorAll('input[type=checkbox]:checked')).map(c => c.value) : [];
+      STATE.subscribedEmail = email;
       persist();
       renderRoute(false);
-      toast('Bem-vindo à A Carta Lavi');
+      toast('Pedido de inscrição preparado');
+      const body = encodeURIComponent('Quero receber A Carta Lavi.\nE-mail: ' + email + (pillars.length ? '\nPilares de interesse: ' + pillars.join(', ') : ''));
+      setTimeout(() => { window.location.href = 'mailto:redacao@lavi.org?subject=Assinar%20A%20Carta%20Lavi&body=' + body; }, 450);
     }
     function resetSub() { STATE.subscribedEmail = ''; persist(); renderRoute(false); }
+    let lastFocus = null;
+    function rememberFocus() { if (document.activeElement && document.activeElement !== document.body) lastFocus = document.activeElement; }
+    function restoreFocus() { if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true }); lastFocus = null; }
+    function openLayer() { return document.querySelector('.overlay.open, .drawer-overlay.open'); }
+
     function openSearch() {
+      rememberFocus();
       document.getElementById('search-overlay').classList.add('open');
       const inp = document.getElementById('search-input');
       inp.value = '';
       renderSearchResults('');
       setTimeout(() => inp.focus(), 50);
     }
-    function closeSearch() { document.getElementById('search-overlay').classList.remove('open'); }
+    function closeSearch() { const el = document.getElementById('search-overlay'); if (!el.classList.contains('open')) return; el.classList.remove('open'); restoreFocus(); }
     function runQuickSearch(term) {
       const inp = document.getElementById('search-input');
       inp.value = term;
@@ -1832,8 +1924,8 @@
       box.innerHTML = html;
     }
 
-    function openDrawer() { renderDrawer(); document.getElementById('list-drawer').classList.add('open'); }
-    function closeDrawer() { document.getElementById('list-drawer').classList.remove('open'); }
+    function openDrawer() { rememberFocus(); renderDrawer(); document.getElementById('list-drawer').classList.add('open'); setTimeout(() => document.getElementById('btn-close-list').focus(), 30); }
+    function closeDrawer() { const el = document.getElementById('list-drawer'); if (!el.classList.contains('open')) return; el.classList.remove('open'); restoreFocus(); }
     function renderDrawer() {
       const arts = STATE.savedArticles.map(id => DATA.articles.find(a => a.id === id)).filter(Boolean);
       const prods = STATE.savedProducts.map(id => DATA.products.find(p => p.id === id)).filter(Boolean);
@@ -1869,7 +1961,7 @@
       document.getElementById('drawer-foot').innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
           <span class="kicker">Soma estimada (objetos)</span>
-          <span class="display-md" style="color:var(--clay);">${formatBRL(sumBRL)}</span>
+          <span class="display-md" style="color:var(--clay-text);">${formatBRL(sumBRL)}</span>
         </div>
         <div style="display:flex; gap:10px;">
           <button class="btn btn-primary btn-sm" style="flex:1;" onclick="copySavedList()">Copiar minha lista</button>
@@ -1896,6 +1988,35 @@
       renderDrawer();
       renderRoute(false);
       toast('Lista limpa');
+    }
+
+    const ROUTE_META = {
+      revista: ['LAVI — Casa, Corpo, Estilo e Ritual', 'Revista digital independente e curadoria de permanência em Casa, Corpo, Estilo e Ritual. Menos ruído, mais critério. São Paulo, Brasil.'],
+      curadoria: ['A Curadoria — 16 objetos de permanência | LAVI', 'Dezesseis objetos escolhidos por material, origem e durabilidade, em Casa, Corpo, Estilo e Ritual. Seleção independente, sem banners.'],
+      protocolos: ['Protocolos Lavi — rotinas curtas por pilar | LAVI', 'Escolha um pilar, o momento do dia e o orçamento. A LAVI monta uma rotina enxuta com leituras e objetos de apoio.'],
+      carta: ['A Carta Lavi — newsletter dominical | LAVI', 'Um e-mail por semana, aos domingos: uma leitura de fundo, três objetos testados e nenhum alerta de liquidação.'],
+      estudio: ['Estúdio & Parcerias — conteúdo editorial para marcas | LAVI', 'Ensaios, guias e blocos nativos em A Carta, de R$ 2.000 a R$ 9.000. Sem banners programáticos, com contexto editorial.'],
+      sobre: ['Sobre & Critérios | LAVI', 'Como a LAVI escolhe, testa e recomenda: critérios editoriais, transparência sobre comissões e o que nunca entra na revista.']
+    };
+    function setMeta(title, desc) {
+      document.title = title;
+      const set = (sel, val) => { const el = document.querySelector(sel); if (el) el.setAttribute('content', val); };
+      set('meta[name="description"]', desc);
+      set('meta[property="og:title"]', title);
+      set('meta[property="og:description"]', desc);
+      set('meta[name="twitter:title"]', title);
+      set('meta[name="twitter:description"]', desc);
+    }
+
+    function closeMenu() {
+      const nav = document.getElementById('primary-nav');
+      nav.classList.remove('open');
+      document.getElementById('btn-menu').setAttribute('aria-expanded', 'false');
+    }
+    function toggleMenu() {
+      const nav = document.getElementById('primary-nav');
+      const open = nav.classList.toggle('open');
+      document.getElementById('btn-menu').setAttribute('aria-expanded', open ? 'true' : 'false');
     }
 
     function renderRoute(scrollTop = true) {
@@ -1925,7 +2046,17 @@
         app.innerHTML = renderHome();
       }
 
-      if (scrollTop) window.scrollTo({ top: 0, behavior: 'instant' });
+      let meta = ROUTE_META[route] || ROUTE_META.revista;
+      if (route === 'artigo' && parts[1]) {
+        const art = DATA.articles.find(a => a.slug === parts[1]);
+        if (art) meta = [art.title + ' | LAVI', art.subtitle];
+      }
+      setMeta(meta[0], meta[1]);
+
+      if (scrollTop) {
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        app.focus({ preventScroll: true });
+      }
       updateProgress();
     }
 
@@ -1935,7 +2066,10 @@
       document.getElementById('progress-bar').style.width = pct + '%';
     }
 
-    window.addEventListener('hashchange', () => renderRoute(true));
+    window.addEventListener('hashchange', () => { closeMenu(); renderRoute(true); });
+    document.getElementById('btn-menu').addEventListener('click', toggleMenu);
+    document.getElementById('primary-nav').addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
+    document.addEventListener('click', e => { if (!e.target.closest('header.masthead')) closeMenu(); });
     window.addEventListener('scroll', updateProgress, { passive: true });
     document.getElementById('btn-open-search').addEventListener('click', openSearch);
     document.getElementById('btn-close-search').addEventListener('click', closeSearch);
@@ -1953,6 +2087,16 @@
         openSearch();
       } else if (e.key === 'Escape') {
         closeSearch(); closeDossier(); closeDrawer();
+        if (document.getElementById('primary-nav').classList.contains('open')) { closeMenu(); document.getElementById('btn-menu').focus(); }
+      } else if (e.key === 'Tab') {
+        const layer = openLayer();
+        if (!layer) return;
+        const f = Array.from(layer.querySelectorAll('button, a[href], input, select, textarea, [tabindex]:not([tabindex="-1"])')).filter(el => !el.disabled && el.offsetParent !== null);
+        if (!f.length) return;
+        const first = f[0], last = f[f.length - 1];
+        if (!layer.contains(document.activeElement)) { e.preventDefault(); first.focus(); }
+        else if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
     });
 
