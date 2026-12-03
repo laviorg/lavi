@@ -32,3 +32,7 @@
 /manifest.json
   ! Cache-Control
   Cache-Control: public, max-age=86400
+
+/img/curadoria/*
+  ! Cache-Control
+  Cache-Control: public, max-age=2592000
