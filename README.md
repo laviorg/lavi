@@ -98,3 +98,11 @@ O build pré-renderiza cada rota em HTML real (`/`, `/casa/`, `/casa/<artigo>/`,
 Open Graph e JSON-LD por página, e gera `sitemap.xml`, `robots.txt`, `rss.xml` e `llms.txt`.
 `_site/` é a pasta enviada ao Cloudflare Pages (projeto `lavi`, branch `main`). Links antigos com
 `#artigo/slug` são convertidos para o caminho novo no navegador.
+
+## Formulários (A Carta e Estúdio)
+
+- `site/_worker.js` (modo avançado do Pages) atende só `/api/*` (`site/_routes.json`); o resto do site continua estático.
+- `POST /api/carta` guarda e-mail, pilares, consentimento e data no KV `lavi-leads` (binding `LEADS`). Cancelamento: `/carta/?cancelar=<token>` (o token volta na resposta da inscrição e deve ir no rodapé de cada edição como `https://lavi.org/api/carta/cancelar?t=<token>`; aceita POST one-click, RFC 8058).
+- `POST /api/estudio` guarda os briefings comerciais no mesmo KV (prefixo `estudio:`).
+- Exportar (CSV): `curl -H "Authorization: Bearer $EXPORT_TOKEN" "https://lavi.org/api/export?tipo=carta" -o carta.csv` (ou `tipo=estudio`). O token é um segredo do projeto no Cloudflare Pages (variável `EXPORT_TOKEN`), nunca vai para o navegador; para trocá-lo, edite a variável no painel do Pages e publique de novo.
+- Alternativa com wrangler (login da conta Cloudflare): `npx wrangler kv key list --namespace-id 5875c00dac744c3aa5bf51c5e804aa71 --prefix carta:`.
