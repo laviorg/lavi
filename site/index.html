@@ -244,6 +244,8 @@
     #app:focus { outline: none; }
     .art-card h3 a, .cover-title a { color: inherit; }
     .prod-title[role="button"] { cursor: pointer; }
+    .prod-act { display: inline-flex; align-items: center; min-height: 32px; min-width: 32px; padding: 6px 0; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
     .form-note { font-size: 12.5px; color: var(--ink-soft); margin-top: 10px; line-height: 1.55; }
     .noscript-note { max-width: 640px; margin: 80px auto; padding: 0 24px; font-family: var(--font-serif); font-size: 18px; line-height: 1.7; color: var(--ink-soft); }
     .noscript-note h1 { font-family: var(--font-display); font-weight: 400; font-size: 40px; color: var(--ink); margin-bottom: 14px; }
@@ -1482,7 +1484,7 @@
         const block = heading ? `<h2 class="reader-sub">${escapeHtml(part.slice(3))}</h2>` : `<p>${escapeHtml(part)}</p>`;
         if (i !== midpoint-1) return block;
         return block + `<figure class="story-detail"><img src="${escapeHtml(photo.src)}" alt="${escapeHtml(photo.alt)}" width="${photo.width}" height="${photo.height}" loading="lazy" decoding="async"><figcaption>${escapeHtml(photo.caption)} · Imagem ilustrativa</figcaption></figure>`
-          + (suggested ? `<aside class="story-object"><div class="kicker">Da Curadoria Lavi</div><button type="button" onclick="openDossier('${suggested.id}')">${escapeHtml(suggested.name)} ↗</button><p>${escapeHtml(art.curatorialNote || suggested.why)}</p></aside>` : '');
+          + (suggested ? `<aside class="story-object"><div class="kicker">Da Curadoria Lavi</div><button type="button" onclick="openDossier('${suggested.id}')">${escapeHtml(suggested.name)} ↗</button><p>${escapeHtml(suggested.asin ? suggested.why : (art.curatorialNote || suggested.why))}</p></aside>` : '');
       }).join('');
     }
 
@@ -1638,7 +1640,7 @@
     }
     function productLink(p, cls = '') {
       const url = productUrl(p);
-      return url ? `<a href="${escapeHtml(url)}" target="_blank" rel="${p.asin ? 'sponsored ' : ''}noopener" class="${cls}" aria-label="Ver ${escapeHtml(p.name)} ${p.asin?'na Amazon':'na loja'} (abre em nova aba)">${p.asin?'Ver na Amazon':'Ver na loja'} ↗</a>` : '';
+      return url ? `<a href="${escapeHtml(url)}" target="_blank" rel="${p.asin ? 'sponsored ' : ''}noopener" class="${cls}">${p.asin?'Ver na Amazon':'Ver na loja'}<span class="sr-only">: ${escapeHtml(p.name)} (abre em nova aba)</span> <span aria-hidden="true">↗</span></a>` : '';
     }
     function productText(p) {
       const url = productUrl(p);
@@ -1658,14 +1660,14 @@
           <div class="prod-body">
             <div class="prod-meta">
               <span class="kicker">${p.brand}</span>
-              <button style="font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:${saved ? 'var(--moss)' : 'var(--ink-muted)'};" onclick="toggleSaveProduct('${p.id}')">${saved ? '✓ Salvo' : '+ Lista'}</button>
+              <button class="prod-act" style="font-size:10px; letter-spacing:0.12em; text-transform:uppercase; color:${saved ? 'var(--moss)' : 'var(--ink-muted)'};" onclick="toggleSaveProduct('${p.id}')">${saved ? '✓ Salvo' : '+ Lista'}<span class="sr-only">: ${escapeHtml(p.name)}</span></button>
             </div>
             <div class="prod-title" role="button" tabindex="0" onclick="openDossier('${p.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDossier('${p.id}')}">${p.name}</div>
             <p class="prod-why">${p.why}</p>
             <div class="prod-foot">
               <div style="display:flex; gap:10px; align-items:center; width:100%; justify-content:space-between;">
-                <button style="font-size:10.5px; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink-soft);" onclick="openDossier('${p.id}')">Dossiê</button>
-                ${productLink(p)}
+                <button class="prod-act" style="font-size:10.5px; letter-spacing:0.12em; text-transform:uppercase; color:var(--ink-soft);" onclick="openDossier('${p.id}')">Dossiê<span class="sr-only">: ${escapeHtml(p.name)}</span></button>
+                ${productLink(p, 'prod-act')}
               </div>
             </div>
           </div>
@@ -1673,17 +1675,33 @@
       `;
     }
 
+    const CUR_PAGE = 12;
+    let curLimit = CUR_PAGE;
+    function sortedProducts() {
+      const rank = p => p.asin ? 0 : (p.url ? 1 : 2);
+      return DATA.products.filter(p => productUrl(p)).map((p, i) => [p, i]).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(x => x[0]);
+    }
+    function showMoreProducts() {
+      const before = curLimit;
+      curLimit += CUR_PAGE;
+      renderRoute(false, true);
+      const cards = document.querySelectorAll('.products-grid .prod-card');
+      const next = cards[before] && cards[before].querySelector('.prod-title');
+      if (next) next.focus();
+    }
     function renderCuradoria() {
-      let items = DATA.products.slice();
+      const all = sortedProducts();
+      let items = all;
       if (STATE.curPillar !== 'Todos') items = items.filter(p => p.pillar === STATE.curPillar);
+      const shown = items.slice(0, curLimit);
 
       return `
         <div class="wrap">
           <section class="sec-block">
-            <div class="kicker kicker-moss">Diretório Permanente · ${DATA.products.length} Objetos Selecionados</div>
+            <div class="kicker kicker-moss">Diretório Permanente · ${all.length} Objetos Selecionados</div>
             <h1 class="display-xl" style="margin:10px 0 14px;">A Curadoria (The Edit)</h1>
             <p class="lead" style="max-width:700px;">
-              Objetos escolhidos pelo uso, pelos materiais e pela facilidade de cuidado. Algumas fichas apontam para uma loja; outras mostram o que observar numa peça que você talvez já tenha em casa.
+              Objetos escolhidos pelo uso, pelos materiais e pela facilidade de cuidado. Cada ficha leva a um produto à venda, quase sempre na Amazon Brasil, com a foto do próprio anúncio.
             </p>
 
             <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; margin:32px 0 28px; padding:18px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
@@ -1694,11 +1712,12 @@
               </div>
             </div>
 
-            <div class="kicker" style="margin-bottom:8px;">Exibindo ${items.length} de ${DATA.products.length} objetos</div>
+            <div class="kicker" style="margin-bottom:8px;">Exibindo ${shown.length} de ${items.length} objetos${STATE.curPillar !== 'Todos' ? ' em ' + STATE.curPillar : ''}</div>
             <p class="form-note" style="margin:0 0 20px;">Como Associada da Amazon, a Lavi ganha com compras qualificadas. Isso não custa nada a mais para você.</p>
 
             ${items.length ? `
-              <div class="products-grid">${items.map(renderProductCard).join('')}</div>
+              <div class="products-grid">${shown.map(renderProductCard).join('')}</div>
+              ${items.length > shown.length ? `<div style="text-align:center; margin-top:32px;"><button class="btn btn-outline btn-sm" onclick="showMoreProducts()">Ver mais objetos (${items.length - shown.length})</button></div>` : ''}
             ` : `
               <div style="padding:48px; text-align:center; border:1px solid var(--line); background:var(--surface);">
                 <p class="lead">Nenhum objeto combina com esse recorte exato.</p>
@@ -1710,8 +1729,8 @@
       `;
     }
 
-    function setCurFilter(k, v) { STATE[k] = v; persist(); renderRoute(false, true); }
-    function resetCurFilters() { STATE.curPillar = 'Todos'; persist(); renderRoute(false, true); }
+    function setCurFilter(k, v) { STATE[k] = v; curLimit = CUR_PAGE; persist(); renderRoute(false, true); }
+    function resetCurFilters() { STATE.curPillar = 'Todos'; curLimit = CUR_PAGE; persist(); renderRoute(false, true); }
 
     function openDossier(prodId) {
       const p = DATA.products.find(x => x.id === prodId);
