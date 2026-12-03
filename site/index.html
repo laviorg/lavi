@@ -713,19 +713,20 @@
       curPillar: 'Todos',
       curPrice: 'Todas',
       curSort: 'curatorial',
-      protoGoal: 'sono',
+      protoGoal: 'corpo',
       protoBudget: 'curado',
       protoTime: 'noite',
       activeCarta: 'nl-14',
       selectedPackages: ['pkg-ensaio'],
-      subscribedEmail: '',
-      waitlistEmail: ''
+      subscribedEmail: ''
     };
 
     let STATE = Object.assign({}, defaultState);
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
       STATE = Object.assign(STATE, saved);
+      STATE.protoGoal = ({ sono: 'corpo', ritmo: 'ritual' })[STATE.protoGoal] || STATE.protoGoal;
+      delete STATE.waitlistEmail;
     } catch (e) {}
 
     function persist() {
@@ -1045,33 +1046,6 @@
               </div>
             </div>
           </section>
-
-          <section class="sec-block">
-            <div class="split-panel" style="background:var(--ink); color:var(--bg); border-color:var(--ink);">
-              <div>
-                <div class="kicker" style="color:#C5BFB3;">Lista Privada · Tiragem Numerada</div>
-                <h2 class="display-lg" style="margin:10px 0 14px; color:var(--bg);">Edições Lavi · Lote 01</h2>
-                <p style="font-family:var(--font-serif); font-size:16px; color:#D5CFC3; line-height:1.65;">
-                  Pequenas séries autorais desenvolvidas com oficinas brasileiras em Casa e Ritual: vela botânica de hinoki &amp; breu branco, bandeja em pedra-sabão torneada e manta em linho cru. Acesso antecipado exclusivo aos leitores inscritos.
-                </p>
-              </div>
-              <div>
-                ${STATE.waitlistEmail ? `
-                  <div style="border:1px solid #4A4841; padding:22px;">
-                    <div class="kicker" style="color:#C5BFB3;">Acesso reservado</div>
-                    <p style="margin-top:8px; font-size:13.5px;">Avisaremos <strong>${STATE.waitlistEmail}</strong> 48 horas antes da abertura do Lote 01.</p>
-                  </div>
-                ` : `
-                  <form onsubmit="handleWaitlist(event)">
-                    <div class="field-row">
-                      <input type="email" required id="waitlist-email" class="input-flat" style="background:#262521; border-color:#4A4841; color:#F7F5F0;" placeholder="E-mail para acesso antecipado" />
-                      <button type="submit" class="btn" style="background:#F7F5F0; color:#1C1B18; border-color:#F7F5F0;">Entrar na lista</button>
-                    </div>
-                  </form>
-                `}
-              </div>
-            </div>
-          </section>
         </div>
       `;
     }
@@ -1339,7 +1313,7 @@
 
     // VIEW 4: PROTOCOLOS LAVI
     const PROTOCOL_MAP = {
-      sono: {
+      corpo: {
         title: 'Protocolo de Descanso & Sono Profundo',
         summary: 'Desenhado para reduzir estímulos luminosos e digitais nas duas horas que antecedem o sono, preparando o quarto para recuperação real.',
         steps: {
@@ -1384,7 +1358,7 @@
           permanencia: ['p-calca-alfaiataria-la-fria', 'p-oculos-acetato', 'p-camisa-linho-puro']
         }
       },
-      ritmo: {
+      ritual: {
         title: 'Protocolo de Ritmo, Clareza & Foco',
         summary: 'Fronteiras analógicas simples para recuperar atenção profunda durante o dia e encerramento limpo no fim da tarde.',
         steps: {
@@ -1402,7 +1376,7 @@
     };
 
     function renderProtocolos() {
-      const cfg = PROTOCOL_MAP[STATE.protoGoal] || PROTOCOL_MAP.sono;
+      const cfg = PROTOCOL_MAP[STATE.protoGoal] || PROTOCOL_MAP.corpo;
       const steps = cfg.steps[STATE.protoTime] || cfg.steps.noite;
       const prodIds = cfg.productsByBudget[STATE.protoBudget] || cfg.productsByBudget.curado;
       const prods = prodIds.map(id => DATA.products.find(p => p.id === id)).filter(Boolean);
@@ -1423,10 +1397,10 @@
                 <div class="kicker">Passo 01 · Intenção</div>
                 <div class="proto-opt-list">
                   ${[
-                    ['sono', 'Descanso & Sono'],
-                    ['casa', 'Presença & Casa'],
-                    ['estilo', 'Guarda-Roupa Essencial'],
-                    ['ritmo', 'Ritmo & Foco']
+                    ['casa', 'Casa · Presença & Atmosfera'],
+                    ['corpo', 'Corpo · Descanso & Sono'],
+                    ['estilo', 'Estilo · Guarda-Roupa Essencial'],
+                    ['ritual', 'Ritual · Ritmo & Foco']
                   ].map(([k, lbl]) => `
                     <button class="proto-opt ${STATE.protoGoal === k ? 'active' : ''}" onclick="setProto('protoGoal','${k}')">
                       <span>${lbl}</span><span>${STATE.protoGoal === k ? '●' : '○'}</span>
@@ -1807,16 +1781,6 @@
       toast('Bem-vindo à A Carta Lavi');
     }
     function resetSub() { STATE.subscribedEmail = ''; persist(); renderRoute(false); }
-    function handleWaitlist(e) {
-      e.preventDefault();
-      const input = document.getElementById('waitlist-email');
-      if (!input || !input.value.trim()) return;
-      STATE.waitlistEmail = input.value.trim();
-      persist();
-      renderRoute(false);
-      toast('Acesso reservado para Edições Lavi · Lote 01');
-    }
-
     function openSearch() {
       document.getElementById('search-overlay').classList.add('open');
       const inp = document.getElementById('search-input');
