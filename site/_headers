@@ -36,3 +36,11 @@
 /img/curadoria/*
   ! Cache-Control
   Cache-Control: public, max-age=2592000
+
+/edicoes/2026-12-03/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/edicoes/catalogo.js
+  ! Cache-Control
+  Cache-Control: public, max-age=60, must-revalidate
