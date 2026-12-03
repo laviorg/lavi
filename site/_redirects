@@ -1,0 +1,49 @@
+# Redirecionamentos limpos de afiliação editorial LAVI (Cloudflare Pages)
+# Enquanto não houver link real, o destino é a própria Curadoria; os UTMs vão na query (antes do #) para a análise enxergá-los.
+# Substitua os destinos pelos links reais de afiliado/parceiro com UTMs antes de divulgar.
+
+# Endereços antigos do site anterior: 301 para a seção equivalente do site atual (hash routes).
+/diario  /#revista  301
+/diario/*  /#revista  301
+/pilares  /#revista  301
+/casa  /#revista  301
+/casa/*  /#revista  301
+/corpo  /#revista  301
+/corpo/*  /#revista  301
+/estilo  /#revista  301
+/estilo/*  /#revista  301
+/ritual  /#revista  301
+/ritual/*  /#revista  301
+/eixo/*  /#revista  301
+/volume/*  /#revista  301
+/guia  /#revista  301
+/buscar  /#revista  301
+/selecao  /#curadoria  301
+/curadoria  /#curadoria  301
+/protocolos  /#protocolos  301
+/protocolos/*  /#protocolos  301
+/carta  /#carta  301
+/carta/*  /#carta  301
+/edicoes  /#carta  301
+/obrigado  /#carta  301
+/estudio  /#estudio  301
+/para-marcas  /#estudio  301
+/sobre  /#sobre  301
+/etica  /#sobre  301
+
+/ir/luminaria-papel-washi-mesa  https://lavi.org/?ref=luminaria-papel-washi-mesa&utm_source=lavi&utm_medium=curadoria&utm_campaign=casa#curadoria  302
+/ir/jogo-lencol-linho-belga-cru  https://lavi.org/?ref=jogo-lencol-linho-belga-cru&utm_source=lavi&utm_medium=curadoria&utm_campaign=casa#curadoria  302
+/ir/difusor-ceramica-pedra-sabao  https://lavi.org/?ref=difusor-ceramica-pedra-sabao&utm_source=lavi&utm_medium=curadoria&utm_campaign=casa#curadoria  302
+/ir/jarra-agua-borossilicato-carvao  https://lavi.org/?ref=jarra-agua-borossilicato-carvao&utm_source=lavi&utm_medium=curadoria&utm_campaign=casa#curadoria  302
+/ir/oleo-facial-esqualano-camelia  https://lavi.org/?ref=oleo-facial-esqualano-camelia&utm_source=lavi&utm_medium=curadoria&utm_campaign=corpo#curadoria  302
+/ir/magnesio-bisglicinato-puro  https://lavi.org/?ref=magnesio-bisglicinato-puro&utm_source=lavi&utm_medium=curadoria&utm_campaign=corpo#curadoria  302
+/ir/escova-corporal-cerdas-tampico  https://lavi.org/?ref=escova-corporal-cerdas-tampico&utm_source=lavi&utm_medium=curadoria&utm_campaign=corpo#curadoria  302
+/ir/mascara-dormir-seda-22-momme  https://lavi.org/?ref=mascara-dormir-seda-22-momme&utm_source=lavi&utm_medium=curadoria&utm_campaign=corpo#curadoria  302
+/ir/camisa-linho-puro-alfaiataria  https://lavi.org/?ref=camisa-linho-puro-alfaiataria&utm_source=lavi&utm_medium=curadoria&utm_campaign=estilo#curadoria  302
+/ir/calca-alfaiataria-la-fria-areia  https://lavi.org/?ref=calca-alfaiataria-la-fria-areia&utm_source=lavi&utm_medium=curadoria&utm_campaign=estilo#curadoria  302
+/ir/oculos-acetato-mazzucchelli-tartaruga  https://lavi.org/?ref=oculos-acetato-mazzucchelli-tartaruga&utm_source=lavi&utm_medium=curadoria&utm_campaign=estilo#curadoria  302
+/ir/conjunto-lounge-algodao-pima  https://lavi.org/?ref=conjunto-lounge-algodao-pima&utm_source=lavi&utm_medium=curadoria&utm_campaign=estilo#curadoria  302
+/ir/bule-kyusu-ceramica-tokoname  https://lavi.org/?ref=bule-kyusu-ceramica-tokoname&utm_source=lavi&utm_medium=curadoria&utm_campaign=ritual#curadoria  302
+/ir/incenso-japones-hinoki-cedro  https://lavi.org/?ref=incenso-japones-hinoki-cedro&utm_source=lavi&utm_medium=curadoria&utm_campaign=ritual#curadoria  302
+/ir/caderno-costura-exposta-algodao  https://lavi.org/?ref=caderno-costura-exposta-algodao&utm_source=lavi&utm_medium=curadoria&utm_campaign=ritual#curadoria  302
+/ir/despertador-analogico-silencioso  https://lavi.org/?ref=despertador-analogico-silencioso&utm_source=lavi&utm_medium=curadoria&utm_campaign=ritual#curadoria  302
