@@ -81,3 +81,20 @@ O token Wrangler pode falhar nesta máquina; o código no repositório é a font
 ## Versão Gemini v3 (`site/`)
 
 A pasta `site/` contém a versão estática (HTML/CSS/JS único, 7 vistas por hash) gerada no Gemini, pronta para Cloudflare Pages (com `_headers`, `_redirects`, `robots.txt`, `sitemap.xml`, `manifest.json`, `favicon.svg`, `404.html`). Publicação por direct upload: `npx wrangler pages deploy site --project-name lavi --branch <branch>`. O projeto Astro na raiz permanece intacto; briefing em `docs/CONTEXTO_LAVI.md`.
+
+## Site atual (`site/` → `_site/`) — atualizado em 2026-12-03
+
+O site no ar (lavi.org) é o SPA em `site/index.html` + `site/edicoes/*.js`. O projeto Astro acima é legado.
+
+**Publicar sempre a partir do build**, não da pasta `site/` crua:
+
+```bash
+cd scripts && npm install   # só na primeira vez (puppeteer-core; usa o Chrome local, ou CHROME_PATH)
+npm run build               # gera ../_site/
+```
+
+O build pré-renderiza cada rota em HTML real (`/`, `/casa/`, `/casa/<artigo>/`, `/curadoria/`,
+`/carta/`, `/estudio/`, `/sobre/`, `/arquivo/2026-11/`...), com title, description, canonical,
+Open Graph e JSON-LD por página, e gera `sitemap.xml`, `robots.txt`, `rss.xml` e `llms.txt`.
+`_site/` é a pasta enviada ao Cloudflare Pages (projeto `lavi`, branch `main`). Links antigos com
+`#artigo/slug` são convertidos para o caminho novo no navegador.

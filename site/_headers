@@ -52,3 +52,12 @@
 /edicoes/arquivo-novembro-2026.js
   ! Cache-Control
   Cache-Control: public, max-age=60, must-revalidate
+
+/assets/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/editorial/*
+  ! Cache-Control
+  Cache-Control: public, max-age=2592000
+

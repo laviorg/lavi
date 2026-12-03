@@ -1,34 +1,79 @@
 # Redirecionamentos LAVI (Cloudflare Pages)
-# Links de produto da Curadoria vão direto à Amazon (com tag de afiliada); /ir/* é só um atalho antigo e leva à Curadoria.
+# As páginas reais (/, /casa/, /casa/<artigo>/, /curadoria/, /carta/...) são geradas pelo build (scripts/build-site.mjs).
+# Atenção: no Pages, uma regra aqui vence o arquivo estático. Não crie regras que cubram páginas reais.
+# Links antigos com #hash (#artigo/slug, #curadoria...) são convertidos no navegador pelo próprio site.
 
+# Endereços do site anterior (Astro) que não existem mais: 301 para a seção equivalente.
+/casa/quarto  /casa/  301
+/casa/quarto/  /casa/  301
+/casa/banheiro  /casa/  301
+/casa/banheiro/  /casa/  301
+/casa/cozinha  /casa/  301
+/casa/cozinha/  /casa/  301
+/casa/lavanderia  /casa/  301
+/casa/lavanderia/  /casa/  301
+/casa/sala  /casa/  301
+/casa/sala/  /casa/  301
+/corpo/banho  /corpo/  301
+/corpo/banho/  /corpo/  301
+/corpo/sono  /corpo/  301
+/corpo/sono/  /corpo/  301
+/casa/casa-que-acalma  /casa/  301
+/casa/casa-que-acalma/  /casa/  301
+/casa/dormir-bem-seda-e-linho  /casa/  301
+/casa/dormir-bem-seda-e-linho/  /casa/  301
+/casa/luz-que-acompanha-o-dia  /casa/  301
+/casa/luz-que-acompanha-o-dia/  /casa/  301
+/casa/mesa-posta-sem-esforco  /casa/  301
+/casa/mesa-posta-sem-esforco/  /casa/  301
+/casa/quarto-de-hotel-em-casa  /casa/  301
+/casa/quarto-de-hotel-em-casa/  /casa/  301
+/corpo/banho-premium-em-casa  /corpo/  301
+/corpo/banho-premium-em-casa/  /corpo/  301
+/corpo/cabelo-de-salao-em-casa  /corpo/  301
+/corpo/cabelo-de-salao-em-casa/  /corpo/  301
+/corpo/oleo-corporal-de-luxo  /corpo/  301
+/corpo/oleo-corporal-de-luxo/  /corpo/  301
+/corpo/ritual-da-noite  /corpo/  301
+/corpo/ritual-da-noite/  /corpo/  301
+/corpo/sabonetes-de-luxo  /corpo/  301
+/corpo/sabonetes-de-luxo/  /corpo/  301
+/corpo/skincare-minimalista  /corpo/  301
+/corpo/skincare-minimalista/  /corpo/  301
+/corpo/spa-em-casa-kit-minimo  /corpo/  301
+/corpo/spa-em-casa-kit-minimo/  /corpo/  301
+/corpo/suplementos-com-evidencia  /corpo/  301
+/corpo/suplementos-com-evidencia/  /corpo/  301
+/estilo/armario-capsula-de-luxo  /estilo/  301
+/estilo/armario-capsula-de-luxo/  /estilo/  301
+/estilo/atelies-brasileiros  /estilo/  301
+/estilo/atelies-brasileiros/  /estilo/  301
+/estilo/homewear-de-luxo  /estilo/  301
+/estilo/homewear-de-luxo/  /estilo/  301
+/estilo/linho-no-corpo  /estilo/  301
+/estilo/linho-no-corpo/  /estilo/  301
+/ritual/cha-da-noite  /ritual/  301
+/ritual/cha-da-noite/  /ritual/  301
+/ritual/manha-lenta  /ritual/  301
+/ritual/manha-lenta/  /ritual/  301
+/ritual/o-caderno-de-papel  /ritual/  301
+/ritual/o-caderno-de-papel/  /ritual/  301
+/ritual/perfume-casa-e-pele  /ritual/  301
+/ritual/perfume-casa-e-pele/  /ritual/  301
+/carta/nl-01  /carta/  301
+/carta/nl-01/  /carta/  301
+/diario  /  301
+/diario/*  /  301
+/pilares  /  301
+/eixo/*  /  301
+/volume/*  /  301
+/guia  /  301
+/buscar  /  301
+/selecao  /curadoria/  301
+/edicoes  /carta/  301
+/obrigado  /carta/  301
+/para-marcas  /estudio/  301
+/etica  /sobre/  301
 
-# Endereços antigos do site anterior: 301 para a seção equivalente do site atual (hash routes).
-/diario  /#revista  301
-/diario/*  /#revista  301
-/pilares  /#revista  301
-/casa  /#revista  301
-/casa/*  /#revista  301
-/corpo  /#revista  301
-/corpo/*  /#revista  301
-/estilo  /#revista  301
-/estilo/*  /#revista  301
-/ritual  /#revista  301
-/ritual/*  /#revista  301
-/eixo/*  /#revista  301
-/volume/*  /#revista  301
-/guia  /#revista  301
-/buscar  /#revista  301
-/selecao  /#curadoria  301
-/curadoria  /#curadoria  301
-/protocolos  /#protocolos  301
-/protocolos/*  /#protocolos  301
-/carta  /#carta  301
-/carta/*  /#carta  301
-/edicoes  /#carta  301
-/obrigado  /#carta  301
-/estudio  /#estudio  301
-/para-marcas  /#estudio  301
-/sobre  /#sobre  301
-/etica  /#sobre  301
-
-/ir/*  /#curadoria  302
+# Atalho antigo de produto: leva à Curadoria.
+/ir/*  /curadoria/  302

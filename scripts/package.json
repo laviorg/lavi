@@ -1,0 +1,12 @@
+{
+  "name": "lavi-site-build",
+  "private": true,
+  "type": "module",
+  "description": "Build do site estático da LAVI (site/ → _site/): pré-renderiza cada rota em HTML real.",
+  "scripts": {
+    "build": "node build-site.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "26.0.0"
+  }
+}
