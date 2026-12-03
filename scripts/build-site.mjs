@@ -196,7 +196,7 @@ fs.writeFileSync(path.join(OUT, 'rss.xml'), `<?xml version="1.0" encoding="UTF-8
   recent.map(a => `<item><title>${esc(a.title)}</title><link>${ORIGIN}${artUrl(a)}</link><guid isPermaLink="true">${ORIGIN}${artUrl(a)}</guid><pubDate>${rfc(pubDate(a))}</pubDate><category>${esc(a.pillar)}</category><description>${esc(a.subtitle)}</description></item>`).join('\n') + '\n</channel>\n</rss>\n');
 fs.writeFileSync(path.join(OUT, 'llms.txt'), `# LAVI\n\n> Revista digital independente de Casa, Corpo, Estilo e Ritual, editada em São Paulo. Ensaios e guias práticos, uma curadoria de objetos e a newsletter A Carta Lavi.\n\n## Seções\n\n- [Revista](${ORIGIN}/)\n` +
   Object.keys(PILLAR_SLUG).map(p => `- [${p}](${ORIGIN}/${PILLAR_SLUG[p]}/)`).join('\n') +
-  `\n- [A Curadoria](${ORIGIN}/curadoria/)\n- [A Carta Lavi](${ORIGIN}/carta/)\n- [Estúdio & Parcerias](${ORIGIN}/estudio/)\n- [Sobre & Critérios](${ORIGIN}/sobre/)\n\n## Leituras\n\n` +
+  `\n- [A Curadoria](${ORIGIN}/curadoria/)\n- [A Carta Lavi](${ORIGIN}/carta/)\n- [Estúdio & Parcerias](${ORIGIN}/estudio/)\n- [Sobre & Critérios](${ORIGIN}/sobre/)\n- [Política de Privacidade](${ORIGIN}/privacidade/)\n- [Termos de Uso](${ORIGIN}/termos/)\n\n## Editor\n\nEditado por Nicholas Nishimura, em São Paulo.\n\n## Leituras\n\n` +
   data.articles.map(a => `- [${a.title}](${ORIGIN}${artUrl(a)}): ${a.subtitle}`).join('\n') + `\n\n## Contato\n\n- Redação: redacao@lavi.org\n- Parcerias: parcerias@lavi.org\n`);
 
 console.log(`OK: ${routes.length} páginas em _site/ · ${appName}`);
