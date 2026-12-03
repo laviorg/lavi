@@ -654,6 +654,14 @@
     }
     .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 13px; }
     .footer-col a:hover { color: var(--clay-text); }
+    .consent-row { display: flex; gap: 10px; align-items: flex-start; font-size: 12.5px; line-height: 1.5; color: var(--ink-soft); margin-top: 12px; cursor: pointer; }
+    .consent-row input { width: 18px; height: 18px; margin-top: 1px; flex: none; accent-color: var(--ink); }
+    .consent-row a { border-bottom: 1px solid currentColor; }
+    .hp-field { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+    .form-status { font-size: 12.5px; margin-top: 10px; min-height: 1em; color: var(--ink-soft); }
+    .form-status:empty { display: none; }
+    .form-status.is-error { color: var(--clay-text); }
+    .form-status.is-ok { color: var(--moss); }
     .footer-legal { display: flex; gap: 16px; flex-wrap: wrap; }
     .footer-legal a { display: inline-block; padding: 4px 0; border-bottom: 1px solid var(--line); }
     .footer-legal a:hover { color: var(--clay-text); }
@@ -1002,7 +1010,8 @@
       protoGoal: 'corpo',
       protoTime: 'noite',
       selectedPackages: ['pkg-ensaio'],
-      subscribedEmail: ''
+      subscribedEmail: '',
+      unsubPath: ''
     };
 
     let STATE = Object.assign({}, defaultState);
@@ -1337,28 +1346,7 @@
                 <a href="/carta/" class="btn btn-ghost btn-sm">Conhecer A Carta →</a>
               </div>
               <div>
-                ${STATE.subscribedEmail ? `
-                  <div style="border:1px solid var(--moss); background:var(--bg); padding:24px;">
-                    <div class="kicker kicker-moss">Pedido de inscrição preparado</div>
-                    <p style="margin-top:8px; font-size:14px;">Abrimos um e-mail para <strong>redacao@lavi.org</strong> com o endereço <strong>${STATE.subscribedEmail}</strong>. Envie a mensagem para concluir; a inscrição só vale depois disso.</p>
-                    <button class="btn btn-ghost btn-sm" style="margin-top:14px;" onclick="resetSub()">Alterar e-mail</button>
-                  </div>
-                ` : `
-                  <form onsubmit="handleSubscribe(event, 'home')">
-                    <div class="kicker" style="margin-bottom:8px;">Quais pilares mais interessam?</div>
-                    <div class="check-pills">
-                      <label class="check-pill"><input type="checkbox" checked value="Casa"/> Casa</label>
-                      <label class="check-pill"><input type="checkbox" checked value="Corpo"/> Corpo</label>
-                      <label class="check-pill"><input type="checkbox" checked value="Estilo"/> Estilo</label>
-                      <label class="check-pill"><input type="checkbox" checked value="Ritual"/> Ritual</label>
-                    </div>
-                    <div class="field-row">
-                      <input type="email" required id="home-email" name="email" autocomplete="email" aria-label="Seu e-mail" class="input-flat" placeholder="seu@email.com.br" />
-                      <button type="submit" class="btn btn-primary">Assinar gratuitamente</button>
-                    </div>
-                    <p style="font-size:11px; color:var(--ink-muted); margin-top:10px;">Sem spam. Descadastro em um clique.</p>
-                  </form>
-                `}
+                ${renderCartaForm('home')}
               </div>
             </div>
           </section>
@@ -1958,31 +1946,13 @@
             <div class="kicker kicker-clay">Newsletter · Às sextas-feiras</div>
             <h1 class="display-xl" style="margin:10px 0 14px;">A Carta Lavi</h1>
             <p class="lead" style="max-width:680px; margin-bottom:36px;">
-              Toda sexta-feira cedo, antes de a cidade acelerar, uma edição curta chega à sua caixa de entrada. A primeira edição ainda está sendo preparada; a inscrição reserva o seu lugar na lista.
+              Toda sexta-feira cedo, antes de a cidade acelerar, uma edição curta chega à sua caixa de entrada. A primeira edição ainda está sendo preparada; a inscrição já reserva o seu lugar na lista.
             </p>
 
             <div class="carta-layout">
               <div>
                 <div style="border:1px solid var(--line); background:var(--surface); padding:28px 24px;">
-                  ${STATE.subscribedEmail ? `
-                    <div class="kicker kicker-moss">Pedido de inscrição preparado</div>
-                    <p style="margin-top:10px; font-size:14px; line-height:1.65;">Abrimos um e-mail para <strong>redacao@lavi.org</strong> com o endereço <strong>${STATE.subscribedEmail}</strong>. Envie a mensagem para concluir; a inscrição só vale depois disso.</p>
-                    <button class="btn btn-ghost btn-sm" style="margin-top:16px;" onclick="resetSub()">Alterar e-mail</button>
-                  ` : `
-                    <div class="kicker kicker-moss" style="margin-bottom:10px;">Receber A Carta</div>
-                    <p style="font-size:13.5px; color:var(--ink-soft); margin-bottom:16px; line-height:1.6;">Diga quais pilares mais interessam. Vamos usar isso só para editar o que enviamos.</p>
-                    <form onsubmit="handleSubscribe(event, 'carta')">
-                      <div class="check-pills" style="margin:0 0 16px;">
-                        <label class="check-pill"><input type="checkbox" checked value="Casa"/> Casa</label>
-                        <label class="check-pill"><input type="checkbox" checked value="Corpo"/> Corpo</label>
-                        <label class="check-pill"><input type="checkbox" checked value="Estilo"/> Estilo</label>
-                        <label class="check-pill"><input type="checkbox" checked value="Ritual"/> Ritual</label>
-                      </div>
-                      <input type="email" required id="carta-email" name="email" autocomplete="email" aria-label="Seu e-mail" class="input-flat" style="width:100%; margin-bottom:10px;" placeholder="seu@email.com.br" />
-                      <button type="submit" class="btn btn-primary" style="width:100%;">Assinar A Carta</button>
-                    </form>
-                    <p class="form-note">Ainda não há sistema de envio automático: o pedido sai do seu e-mail para a redação.</p>
-                  `}
+                  ${renderCartaCancel() || renderCartaForm('carta')}
                 </div>
               </div>
 
@@ -2099,8 +2069,9 @@
                 </div>
               </div>
 
+              ${b2bSent ? `<div role="status" style="border:1px solid var(--moss); padding:22px;"><div class="kicker kicker-moss">Briefing recebido</div><p style="margin-top:10px; font-size:14px; line-height:1.65;">Obrigado. Vamos responder por e-mail. Se preferir, escreva para <a href="mailto:parcerias@lavi.org" style="border-bottom:1px solid var(--ink);">parcerias@lavi.org</a>.</p><button class="btn btn-ghost btn-sm" style="margin-top:14px;" onclick="b2bSent=false; renderRoute(false);">Enviar outro briefing</button></div>` : `
               <form onsubmit="handleB2BSubmit(event)" style="display:flex; flex-direction:column; gap:12px;">
-                <input type="text" required id="b2b-brand" name="organization" autocomplete="organization" aria-label="Nome da marca ou agência" class="input-flat" placeholder="Nome da marca ou agência" />
+                <input type="text" required maxlength="120" id="b2b-brand" name="organization" autocomplete="organization" aria-label="Nome da marca ou agência" class="input-flat" placeholder="Nome da marca ou agência" />
                 <input type="email" required id="b2b-email" name="email" autocomplete="email" aria-label="E-mail corporativo" class="input-flat" placeholder="E-mail corporativo" />
                 <select id="b2b-pillar" aria-label="Pilar principal" class="input-flat">
                   <option value="Casa">Pilar principal: Casa</option>
@@ -2109,12 +2080,15 @@
                   <option value="Ritual">Pilar principal: Ritual</option>
                   <option value="Transversal">Transversal (2 ou mais pilares)</option>
                 </select>
-                <textarea id="b2b-notes" rows="4" aria-label="Sobre o lançamento ou período" class="input-flat" placeholder="Conte brevemente sobre o lançamento, coleção ou período desejado..."></textarea>
+                <textarea id="b2b-notes" rows="4" maxlength="2000" aria-label="Sobre o lançamento ou período" class="input-flat" placeholder="Conte brevemente sobre o lançamento, coleção ou período desejado..."></textarea>
+                <div class="hp-field" aria-hidden="true"><label>Deixe em branco <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
                 <div style="display:flex; gap:10px; flex-wrap:wrap;">
                   <button type="submit" class="btn btn-primary">Enviar briefing comercial</button>
                   <button type="button" class="btn btn-ghost btn-sm" onclick="copyB2BBrief()">Copiar briefing</button>
                 </div>
-              </form>
+                <p class="form-status" role="status" aria-live="polite"></p>
+                <p style="font-size:11.5px; color:var(--ink-muted);">Usamos estes dados só para responder ao pedido. Veja a <a href="/privacidade/" style="border-bottom:1px solid currentColor;">Política de Privacidade</a>.</p>
+              </form>`}
             </div>
           </section>
         </div>
@@ -2144,13 +2118,30 @@
       toast('Briefing copiado para a área de transferência');
     }
 
-    function handleB2BSubmit(e) {
+    let b2bSent = false;
+    async function handleB2BSubmit(e) {
       e.preventDefault();
-      const body = encodeURIComponent(buildB2BText());
-      toast('Briefing preparado · abrindo seu app de e-mail');
-      setTimeout(() => {
-        window.location.href = `mailto:parcerias@lavi.org?subject=Parceria%20Est%C3%BAdio%20LAVI&body=${body}`;
-      }, 450);
+      const form = e.target; const btn = form.querySelector('button[type=submit]');
+      const chosen = DATA.packages.filter(p => !p.soon && STATE.selectedPackages.includes(p.id)).map(p => p.id);
+      const data = {
+        brand: document.getElementById('b2b-brand').value.trim(),
+        email: document.getElementById('b2b-email').value.trim(),
+        pillar: document.getElementById('b2b-pillar').value,
+        notes: document.getElementById('b2b-notes').value.trim(),
+        packages: chosen,
+        website: form.website.value
+      };
+      btn.disabled = true; btn.textContent = 'Enviando…';
+      setFormStatus(form, 'Enviando o briefing…');
+      try {
+        await postForm('/api/estudio', data);
+        b2bSent = true;
+        renderRoute(false);
+        toast('Briefing recebido');
+      } catch (err) {
+        btn.disabled = false; btn.textContent = 'Enviar briefing comercial';
+        setFormStatus(form, err.message + ' Você também pode copiar o briefing e enviar para parcerias@lavi.org.', 'error');
+      }
     }
 
     // VIEW 7: SOBRE & CRITÉRIOS
@@ -2296,21 +2287,106 @@
     }
 
     // FORMS, SEARCH, DRAWER & ROUTER
-    function handleSubscribe(e, src) {
-      e.preventDefault();
-      const input = document.getElementById(src === 'home' ? 'home-email' : 'carta-email');
-      if (!input || !input.value.trim()) return;
-      const email = input.value.trim();
-      const form = input.closest('form');
-      const pillars = form ? Array.from(form.querySelectorAll('input[type=checkbox]:checked')).map(c => c.value) : [];
-      STATE.subscribedEmail = email;
-      persist();
-      renderRoute(false);
-      toast('Pedido de inscrição preparado');
-      const body = encodeURIComponent('Quero receber A Carta Lavi.\nE-mail: ' + email + (pillars.length ? '\nPilares de interesse: ' + pillars.join(', ') : ''));
-      setTimeout(() => { window.location.href = 'mailto:redacao@lavi.org?subject=Assinar%20A%20Carta%20Lavi&body=' + body; }, 450);
+    const PILLAR_NAMES = ['Casa', 'Corpo', 'Estilo', 'Ritual'];
+    function renderCartaForm(src) {
+      const box = src === 'home' ? 'border:1px solid var(--moss); background:var(--bg); padding:24px;' : '';
+      if (STATE.subscribedEmail) return `
+        <div style="${box}" role="status">
+          <div class="kicker kicker-moss">Inscrição confirmada</div>
+          <p style="margin-top:10px; font-size:14px; line-height:1.65;">O endereço <strong>${escapeHtml(STATE.subscribedEmail)}</strong> está na lista de A Carta Lavi. A primeira edição chega quando estiver pronta; cada edição traz um link para cancelar.</p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:14px;">
+            <button class="btn btn-ghost btn-sm" onclick="resetSub()">Inscrever outro e-mail</button>
+            ${STATE.unsubPath ? `<a class="btn btn-ghost btn-sm" href="${escapeHtml(STATE.unsubPath)}">Cancelar inscrição</a>` : ''}
+          </div>
+        </div>`;
+      const stacked = src !== 'home';
+      return `
+        <form onsubmit="handleSubscribe(event, '${src}')" ${stacked ? '' : `style="${box}"`}>
+          ${stacked ? `<div class="kicker kicker-moss" style="margin-bottom:10px;">Receber A Carta</div>
+          <p style="font-size:13.5px; color:var(--ink-soft); margin-bottom:16px; line-height:1.6;">Diga quais pilares mais interessam. Vamos usar isso só para editar o que enviamos.</p>` : `<div class="kicker" style="margin-bottom:8px;">Quais pilares mais interessam?</div>`}
+          <fieldset class="check-pills" style="border:0; padding:0; margin:0 0 16px;">
+            <legend class="sr-only">Pilares de interesse</legend>
+            ${PILLAR_NAMES.map(p => `<label class="check-pill"><input type="checkbox" name="pillars" checked value="${p}"/> ${p}</label>`).join('')}
+          </fieldset>
+          <div class="${stacked ? '' : 'field-row'}">
+            <input type="email" required maxlength="254" id="${src}-email" name="email" autocomplete="email" aria-label="Seu e-mail" class="input-flat" ${stacked ? 'style="width:100%; margin-bottom:10px;"' : ''} placeholder="seu@email.com.br" />
+            <button type="submit" class="btn btn-primary" ${stacked ? 'style="width:100%;"' : ''}>${stacked ? 'Assinar A Carta' : 'Assinar gratuitamente'}</button>
+          </div>
+          <label class="consent-row"><input type="checkbox" name="consent" required /> <span>Quero receber A Carta Lavi por e-mail e li a <a href="/privacidade/">Política de Privacidade</a>.</span></label>
+          <div class="hp-field" aria-hidden="true"><label>Deixe em branco <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+          <p class="form-status" id="${src}-status" role="status" aria-live="polite"></p>
+          <p style="font-size:11px; color:var(--ink-muted); margin-top:8px;">Sem spam. Cancele quando quiser pelo link em cada edição.</p>
+        </form>`;
     }
-    function resetSub() { STATE.subscribedEmail = ''; persist(); renderRoute(false); }
+    function setFormStatus(form, msg, kind) {
+      const el = form.querySelector('.form-status');
+      if (!el) return;
+      el.textContent = msg;
+      el.className = 'form-status' + (kind ? ' is-' + kind : '');
+      el.setAttribute('role', kind === 'error' ? 'alert' : 'status');
+    }
+    async function postForm(path, data) {
+      const res = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+      let out = {};
+      try { out = await res.json(); } catch (e) { /* resposta vazia */ }
+      if (!res.ok || !out.ok) throw new Error(out.message || 'Não foi possível concluir agora. Tente de novo em instantes.');
+      return out;
+    }
+    async function handleSubscribe(e, src) {
+      e.preventDefault();
+      const form = e.target;
+      const btn = form.querySelector('button[type=submit]');
+      const email = form.email.value.trim();
+      if (!email) return;
+      if (!form.consent.checked) { setFormStatus(form, 'Marque a caixa de consentimento para assinar.', 'error'); form.consent.focus(); return; }
+      const pillars = Array.from(form.querySelectorAll('input[name=pillars]:checked')).map(c => c.value);
+      btn.disabled = true; const label = btn.textContent; btn.textContent = 'Enviando…';
+      setFormStatus(form, 'Enviando sua inscrição…');
+      try {
+        const out = await postForm('/api/carta', { email, pillars, consent: true, website: form.website.value, source: src });
+        STATE.subscribedEmail = email;
+        STATE.unsubPath = out.unsubscribe || '';
+        persist();
+        renderRoute(false);
+        toast(out.status === 'atualizado' ? 'Inscrição atualizada' : 'Inscrição confirmada');
+      } catch (err) {
+        btn.disabled = false; btn.textContent = label;
+        setFormStatus(form, err.message || 'Não foi possível concluir agora.', 'error');
+      }
+    }
+    function resetSub() { STATE.subscribedEmail = ''; STATE.unsubPath = ''; persist(); renderRoute(false); }
+    let cancelState = '';
+    function renderCartaCancel() {
+      const t = new URLSearchParams(location.search).get('cancelar');
+      if (t === null) return '';
+      if (cancelState === 'cancelado' || cancelState === 'ja-cancelado') return `
+        <div role="status"><div class="kicker kicker-moss">Inscrição cancelada</div>
+        <p style="margin-top:10px; font-size:14px; line-height:1.65;">Seu e-mail saiu da lista de A Carta Lavi e não vai receber novas edições. Se mudar de ideia, é só assinar de novo.</p>
+        <a class="btn btn-ghost btn-sm" style="margin-top:14px;" href="/carta/">Voltar para A Carta</a></div>`;
+      return `
+        <form onsubmit="confirmCancel(event)">
+          <div class="kicker kicker-clay">Cancelar inscrição</div>
+          <p style="margin:10px 0 16px; font-size:14px; line-height:1.65;">Confirme para tirar seu e-mail da lista de A Carta Lavi.</p>
+          <input type="hidden" name="t" value="${escapeHtml(t)}" />
+          <button type="submit" class="btn btn-primary" style="width:100%;">Confirmar cancelamento</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>`;
+    }
+    async function confirmCancel(e) {
+      e.preventDefault();
+      const form = e.target; const btn = form.querySelector('button');
+      btn.disabled = true; btn.textContent = 'Cancelando…';
+      try {
+        const out = await postForm('/api/carta/cancelar', { t: form.t.value });
+        cancelState = out.status;
+        STATE.subscribedEmail = ''; STATE.unsubPath = ''; persist();
+        renderRoute(false);
+        toast('Inscrição cancelada');
+      } catch (err) {
+        btn.disabled = false; btn.textContent = 'Confirmar cancelamento';
+        setFormStatus(form, err.message, 'error');
+      }
+    }
     let lastFocus = null;
     function rememberFocus() { if (document.activeElement && document.activeElement !== document.body) lastFocus = document.activeElement; }
     function restoreFocus() { if (lastFocus && document.contains(lastFocus)) lastFocus.focus({ preventScroll: true }); lastFocus = null; }
