@@ -1,12 +1,16 @@
 // LAVI · API mínima (Cloudflare Pages, modo avançado). Só /api/* passa por aqui (ver _routes.json);
 // o resto do site é estático e continua com _headers e _redirects.
-// KV: binding LEADS. Segredo: EXPORT_TOKEN (configurado no projeto; nunca vai para o navegador).
+// KV: binding LEADS. Segredos: EXPORT_TOKEN e BEEHIIV_API_KEY (configurados no projeto; nunca vão para o navegador).
+// beehiiv: cada inscrição válida (com consentimento) também vira assinante da publicação "A Carta Lavi".
+// O KV continua sendo a cópia local; sem BEEHIIV_API_KEY o cadastro só fica no KV e /api/beehiiv/sync envia depois.
 
 const ORIGINS = /^https:\/\/((www\.)?lavi\.org|([a-z0-9-]+\.)?lavi-910\.pages\.dev)$/;
 const EMAIL_RE = /^[^\s@<>()[\]\\,;:"]{1,64}@[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)+$/i;
 const PILLARS = ['Casa', 'Corpo', 'Estilo', 'Ritual'];
 const PACKAGES = ['pkg-carta', 'pkg-ensaio', 'pkg-dossie', 'pkg-360'];
 const CONSENT_TEXT = 'Quero receber A Carta Lavi por e-mail e li a Política de Privacidade (lavi.org/privacidade/).';
+const BEEHIIV_PUB_ID = 'pub_755418f6-d72a-43fe-9019-e3dcbf39dce6';
+const BEEHIIV_API = 'https://api.beehiiv.com/v2/publications/';
 const SEC_HEADERS = {
   'X-Content-Type-Options': 'nosniff',
   'Referrer-Policy': 'strict-origin-when-cross-origin',
@@ -63,6 +67,57 @@ function originAllowed(request) {
   return !o || ORIGINS.test(o);
 }
 
+
+// ---- beehiiv (API v2). Nunca derruba a inscrição: falha vira status "pendente" no KV. ----
+async function beehiivFetch(env, path, init = {}) {
+  const pub = env.BEEHIIV_PUB_ID || BEEHIIV_PUB_ID;
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 6000);
+  try {
+    return await fetch(BEEHIIV_API + pub + path, {
+      ...init,
+      signal: ctl.signal,
+      headers: { Authorization: 'Bearer ' + env.BEEHIIV_API_KEY, 'Content-Type': 'application/json', Accept: 'application/json' }
+    });
+  } finally { clearTimeout(timer); }
+}
+
+// Retorna 'ok' | 'sem-chave' | 'erro'
+async function beehiivSubscribe(env, rec) {
+  if (!env.BEEHIIV_API_KEY) return 'sem-chave';
+  try {
+    const r = await beehiivFetch(env, '/subscriptions', {
+      method: 'POST',
+      body: JSON.stringify({
+        email: rec.email,
+        reactivate_existing: true, // quem envia o formulário com consentimento está se inscrevendo de propósito
+        send_welcome_email: true,
+        double_opt_override: 'not_set', // vale a regra de confirmação da própria publicação
+        utm_source: 'lavi.org',
+        utm_medium: 'site',
+        utm_campaign: 'carta-' + rec.source,
+        utm_content: rec.pillars.join(',').toLowerCase(),
+        referring_site: 'https://lavi.org/carta/'
+      })
+    });
+    return r.ok ? 'ok' : 'erro';
+  } catch (e) { return 'erro'; }
+}
+
+// Retorna 'ok' | 'sem-chave' | 'erro'. Descadastra (não apaga) para o beehiiv lembrar que não deve enviar mais.
+async function beehiivUnsubscribe(env, email) {
+  if (!env.BEEHIIV_API_KEY) return 'sem-chave';
+  try {
+    const f = await beehiivFetch(env, '/subscriptions/by_email/' + encodeURIComponent(email));
+    if (f.status === 404) return 'ok'; // nunca esteve lá
+    if (!f.ok) return 'erro';
+    const id = (await f.json())?.data?.id;
+    if (!id) return 'erro';
+    const u = await beehiivFetch(env, '/subscriptions/' + id, { method: 'PUT', body: JSON.stringify({ unsubscribe: true }) });
+    return u.ok ? 'ok' : 'erro';
+  } catch (e) { return 'erro'; }
+}
+
 async function carta(request, env) {
   if (!originAllowed(request)) return bad(403, 'origem', 'Origem não permitida.');
   let b; try { b = await readBody(request); } catch (e) { return bad(400, 'formato', 'Não foi possível ler o formulário.'); }
@@ -82,9 +137,12 @@ async function carta(request, env) {
     consent: true, consentText: CONSENT_TEXT, consentAt: prev?.consentAt || nowIso(), updatedAt: nowIso(),
     unsubToken: token
   };
+  const bh = await beehiivSubscribe(env, rec);
+  rec.beehiiv = { status: bh === 'ok' ? 'ok' : 'pendente', at: nowIso() };
   await env.LEADS.put(key, JSON.stringify(rec), { metadata: { at: rec.consentAt } });
   await env.LEADS.put('unsub:' + token, email);
   await env.LEADS.delete('carta-cancelado:' + await sha256(email));
+  await env.LEADS.delete('beehiiv-unsub:' + await sha256(email));
   return ok({ status: prev ? 'atualizado' : 'inscrito', unsubscribe: '/carta/?cancelar=' + token });
 }
 
@@ -100,9 +158,13 @@ async function cancelar(request, env, url) {
   if (await rateLimited(env, request, 'cancelar')) return bad(429, 'limite', 'Muitas tentativas. Tente de novo em alguns minutos.');
   const email = await env.LEADS.get('unsub:' + t);
   if (!email) return ok({ status: 'ja-cancelado' });
+  const h = await sha256(email);
+  // Descadastra no beehiiv antes de apagar a cópia local. Se falhar, guarda o e-mail por 30 dias para /api/beehiiv/sync tentar de novo.
+  const bh = await beehiivUnsubscribe(env, email);
+  if (bh === 'erro') await env.LEADS.put('beehiiv-unsub:' + h, email, { expirationTtl: 2592000 });
   await env.LEADS.delete('carta:' + email);
   await env.LEADS.delete('unsub:' + t);
-  await env.LEADS.put('carta-cancelado:' + await sha256(email), JSON.stringify({ at: nowIso() }));
+  await env.LEADS.put('carta-cancelado:' + h, JSON.stringify({ at: nowIso() }));
   return ok({ status: 'cancelado' });
 }
 
@@ -127,6 +189,41 @@ async function estudio(request, env) {
   return ok({ status: 'recebido' });
 }
 
+
+// Envio em lote ao beehiiv (protegido pelo mesmo token da exportação). Até 25 itens por chamada (limite do plano grátis: 30 req/min).
+async function beehiivSync(request, env) {
+  if (!env.EXPORT_TOKEN) return bad(503, 'config', 'Sincronização não configurada.');
+  const auth = request.headers.get('Authorization') || '';
+  const given = auth.startsWith('Bearer ') ? auth.slice(7).trim() : '';
+  if (!given || !safeEqual(given, env.EXPORT_TOKEN)) return bad(401, 'auth', 'Não autorizado.');
+  if (!env.BEEHIIV_API_KEY) return bad(503, 'config', 'BEEHIIV_API_KEY não configurada.');
+  const done = { inscritos: 0, descadastrados: 0, erros: 0, restantes: 0 };
+  let budget = 12; // cada inscrição = 1 chamada; cada descadastro = 2 chamadas
+  let cursor;
+  do {
+    const page = await env.LEADS.list({ prefix: 'carta:', cursor });
+    for (const k of page.keys) {
+      const rec = await env.LEADS.get(k.name, 'json');
+      if (!rec || rec.beehiiv?.status === 'ok') continue;
+      if (budget <= 0) { done.restantes++; continue; }
+      budget--;
+      const r = await beehiivSubscribe(env, rec);
+      if (r === 'ok') { rec.beehiiv = { status: 'ok', at: nowIso() }; await env.LEADS.put(k.name, JSON.stringify(rec), { metadata: { at: rec.consentAt } }); done.inscritos++; }
+      else done.erros++;
+    }
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+  const un = await env.LEADS.list({ prefix: 'beehiiv-unsub:' });
+  for (const k of un.keys) {
+    if (budget < 2) { done.restantes++; continue; }
+    budget -= 2;
+    const email = await env.LEADS.get(k.name);
+    if (!email) continue;
+    if (await beehiivUnsubscribe(env, email) === 'ok') { await env.LEADS.delete(k.name); done.descadastrados++; } else done.erros++;
+  }
+  return ok(done);
+}
+
 const csvCell = v => {
   let s = Array.isArray(v) ? v.join('; ') : String(v ?? '');
   if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; // evita fórmula ao abrir no Excel/Sheets
@@ -140,14 +237,14 @@ async function exportar(request, env, url) {
   if (!given || !safeEqual(given, env.EXPORT_TOKEN)) return bad(401, 'auth', 'Não autorizado.');
   const tipo = url.searchParams.get('tipo') === 'estudio' ? 'estudio' : 'carta';
   const cols = tipo === 'carta'
-    ? ['email', 'pillars', 'status', 'source', 'consentAt', 'consentText', 'updatedAt']
+    ? ['email', 'pillars', 'status', 'source', 'consentAt', 'consentText', 'updatedAt', 'beehiiv']
     : ['createdAt', 'brand', 'email', 'pillar', 'packages', 'notes'];
   const rows = [cols.join(',')];
   let cursor;
   do {
     const page = await env.LEADS.list({ prefix: tipo + ':', cursor });
     const vals = await Promise.all(page.keys.map(k => env.LEADS.get(k.name, 'json')));
-    for (const v of vals) if (v) rows.push(cols.map(c => csvCell(v[c])).join(','));
+    for (const v of vals) if (v) rows.push(cols.map(c => csvCell(c === 'beehiiv' ? v.beehiiv?.status : v[c])).join(','));
     cursor = page.list_complete ? undefined : page.cursor;
   } while (cursor);
   if (url.searchParams.get('formato') === 'json') return json(200, { tipo, total: rows.length - 1, csv: rows.join('\n') });
@@ -169,6 +266,7 @@ export default {
       if (p === '/api/carta' && m === 'POST') return await carta(request, env);
       if (p === '/api/carta/cancelar' && (m === 'POST' || m === 'GET')) return await cancelar(request, env, url);
       if (p === '/api/estudio' && m === 'POST') return await estudio(request, env);
+      if (p === '/api/beehiiv/sync' && m === 'POST') return await beehiivSync(request, env);
       if (p === '/api/export' && m === 'GET') return await exportar(request, env, url);
       return bad(404, 'rota', 'Rota não encontrada.');
     } catch (e) {
