@@ -781,6 +781,203 @@
     .archive-nav { margin-top:28px; }
     .archive-posted { margin-top:8px; color:var(--ink-muted); font-size:12px; }
     @media(max-width:640px){ .archive-head .display-xl { font-size:clamp(2.7rem,11vw,4.5rem); } }
+
+    /* ===== Ferramentas (/ferramentas/) ===== */
+    .tl-page { padding-bottom: 24px; }
+    .tl-head { max-width: 780px; padding: 44px 0 30px; }
+    .tl-h1 { margin: 12px 0 14px; }
+    .tl-intro { max-width: 680px; }
+    .tl-privacy { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font-size: 12px; letter-spacing: .04em; color: var(--moss); }
+    .tl-privacy svg { width: 15px; height: 15px; flex: none; }
+    .tl-tool { background: var(--surface); border: 1px solid var(--ink); padding: 34px; }
+    .tl-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; align-items: start; }
+    .tl-grid-2 { grid-template-columns: 1fr 1fr; }
+    .tl-grid-tea { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+    .tl-grid-timer { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+    .tl-sub { margin-top: 34px; padding-top: 30px; border-top: 1px solid var(--line); }
+    .tl-form { display: flex; flex-direction: column; gap: 20px; }
+    .tl-field { border: 0; min-width: 0; }
+    .tl-label { display: block; font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); font-weight: 500; margin-bottom: 8px; padding: 0; }
+    .tl-input { width: 100%; min-height: 48px; padding: 11px 14px; background: var(--bg); border: 1px solid var(--line-strong); font-size: 16px; color: var(--ink); border-radius: 0; font-variant-numeric: tabular-nums; }
+    .tl-input:focus { border-color: var(--ink); background: #fff; outline: none; }
+    .tl-input:focus-visible { outline: 2px solid var(--clay-text); outline-offset: 1px; }
+    .tl-select { appearance: none; -webkit-appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--ink-soft) 50%), linear-gradient(135deg, var(--ink-soft) 50%, transparent 50%); background-position: calc(100% - 19px) 50%, calc(100% - 14px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 36px; }
+    .tl-inputwrap { position: relative; }
+    .tl-inputwrap .tl-input { padding-right: 56px; }
+    .tl-unit { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-size: 12px; color: var(--ink-muted); pointer-events: none; }
+    .tl-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; }
+    .tl-row3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .tl-seg { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tl-seg-stack { flex-direction: column; }
+    .tl-opt { position: relative; display: block; cursor: pointer; }
+    .tl-opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .tl-opt span { display: flex; align-items: center; min-height: 46px; padding: 10px 16px; border: 1px solid var(--line-strong); background: var(--bg); font-size: 13.5px; line-height: 1.35; transition: background .18s, color .18s, border-color .18s; }
+    .tl-opt:hover span { border-color: var(--ink); }
+    .tl-opt input:checked + span { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+    .tl-opt input:focus-visible + span { outline: 2px solid var(--clay-text); outline-offset: 2px; }
+    .tl-out { min-height: 120px; }
+    .tl-out-wide { margin-top: 30px; padding-top: 26px; border-top: 1px solid var(--line); min-height: 0; }
+    .tl-out-wide:focus { outline: none; }
+    .tl-out-head { font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--clay-text); font-weight: 500; margin-bottom: 10px; }
+    .tl-out-head strong { font-weight: 600; }
+    .tl-out-sub { font-family: var(--font-serif); font-size: 16px; line-height: 1.55; color: var(--ink-soft); margin: 6px 0 14px; }
+    .tl-big { font-family: var(--font-display); font-weight: 400; font-size: clamp(52px, 6vw, 76px); line-height: 1; letter-spacing: -.01em; font-variant-numeric: lining-nums tabular-nums; }
+    .tl-big span { font-family: var(--font-sans); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-muted); }
+    .tl-big-sm { font-size: clamp(34px, 3.6vw, 46px); display: inline-block; }
+    .tl-note { font-size: 12.5px; line-height: 1.6; color: var(--ink-soft); margin-top: 10px; }
+    .tl-mt { margin-top: 26px; }
+    .tl-h3 { font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; font-weight: 500; color: var(--ink); margin-bottom: 12px; }
+    .tl-times { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 6px 0 4px; }
+    .tl-time { border: 1px solid var(--line-strong); background: var(--bg); padding: 16px 14px; display: flex; flex-direction: column; gap: 4px; }
+    .tl-time.is-best { border-color: var(--ink); background: #fff; }
+    .tl-time-v { font-family: var(--font-display); font-size: 44px; line-height: 1; font-variant-numeric: lining-nums tabular-nums; }
+    .tl-time-s { font-size: 12.5px; color: var(--ink-soft); }
+    .tl-time-b { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-muted); margin-top: 4px; }
+    .tl-time.is-best .tl-time-b { color: var(--clay-text); font-weight: 600; }
+    .tl-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    .tl-table th, .tl-table td { text-align: left; padding: 9px 8px 9px 0; border-bottom: 1px solid var(--line); font-weight: 400; vertical-align: top; }
+    .tl-table thead th { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-muted); font-weight: 500; }
+    .tl-table tbody th { color: var(--ink-soft); }
+    .tl-table td { font-variant-numeric: tabular-nums; }
+    .tl-table-wrap { overflow-x: auto; margin-top: 8px; }
+    .tl-fert { color: var(--clay-text); font-weight: 600; }
+    .tl-check { list-style: none; display: flex; flex-direction: column; }
+    .tl-check li { border-bottom: 1px solid var(--line); }
+    .tl-check label { display: flex; gap: 12px; align-items: flex-start; padding: 11px 0; cursor: pointer; font-size: 14px; line-height: 1.45; min-height: 44px; }
+    .tl-check input, .tl-switch input { width: 18px; height: 18px; margin-top: 1px; accent-color: var(--ink); flex: none; }
+    .tl-check input:checked + span { color: var(--ink-muted); text-decoration: line-through; text-decoration-color: var(--line-strong); }
+    .tl-switch { display: flex; gap: 10px; align-items: center; font-size: 13.5px; cursor: pointer; min-height: 44px; }
+    .tl-cups-box { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line); }
+    .tl-cups-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 4px; }
+    .tl-cups-head .tl-h3 { margin: 0; }
+    .tl-cups { display: flex; flex-wrap: wrap; gap: 4px; }
+    .tl-cup { width: 44px; height: 52px; display: inline-flex; align-items: center; justify-content: center; color: var(--ink-soft); }
+    .tl-cup svg { width: 30px; height: 36px; }
+    .tl-cup .cup-fill { fill: transparent; transition: fill .2s; }
+    .tl-cup.is-full { color: var(--ink); }
+    .tl-cup.is-full .cup-fill { fill: var(--clay); }
+    .tl-cup:hover { color: var(--ink); }
+    .tl-tea { border-top: 1px solid var(--ink); padding-top: 18px; }
+    .tl-tea-name { margin: 0; }
+    .tl-tea-latin { font-size: 13px; color: var(--ink-muted); margin: 4px 0 16px; }
+    .tl-tea-note { font-family: var(--font-serif); font-size: 16px; line-height: 1.6; color: var(--ink-soft); margin: 14px 0 8px; }
+    .tl-dl { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 22px; }
+    .tl-dl > div { border-top: 1px solid var(--line); padding-top: 9px; }
+    .tl-dl dt { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 3px; }
+    .tl-dl dd { font-size: 14px; line-height: 1.5; }
+    .tl-dl-wide { margin-top: 16px; }
+    .tl-care { font-size: 12.5px; line-height: 1.55; color: var(--clay-text); margin-top: 8px; }
+    .tl-alts { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 22px; }
+    .tl-alts li { border-top: 1px solid var(--line); padding-top: 10px; display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; line-height: 1.5; }
+    .tl-alts strong { font-family: var(--font-display); font-size: 22px; font-weight: 500; }
+    .tl-alts em { font-size: 12px; color: var(--ink-muted); }
+    .tl-alts span { color: var(--ink-soft); }
+    .tl-quiz-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 26px 34px; }
+    .tl-q { display: flex; gap: 10px; text-transform: none; letter-spacing: 0; font-size: 15px; font-weight: 500; color: var(--ink); line-height: 1.4; margin-bottom: 12px; }
+    .tl-qn { flex: none; width: 24px; height: 24px; border: 1px solid var(--ink); display: inline-flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600; }
+    .tl-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 6px; }
+    .tl-actions .tl-note { margin: 0; color: var(--clay-text); }
+    .tl-actions-c { justify-content: center; margin-top: 18px; }
+    .tl-actions .btn, .tl-cups-head .btn { min-height: 46px; }
+    .tl-result-name { margin: 0 0 6px; }
+    .tl-result-sub { font-size: .55em; color: var(--ink-muted); font-style: italic; }
+    .tl-steps { list-style: none; counter-reset: s; display: flex; flex-direction: column; }
+    .tl-steps li { counter-increment: s; display: grid; grid-template-columns: 28px 1fr; column-gap: 8px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.5; }
+    .tl-steps li::before { content: counter(s); grid-row: span 2; font-family: var(--font-display); font-size: 22px; line-height: 1; color: var(--clay-text); }
+    .tl-steps strong { font-weight: 600; }
+    .tl-steps span { color: var(--ink-soft); }
+    .tl-tip { margin: 20px 0 16px; padding: 14px 16px; background: var(--surface-alt); font-size: 14px; line-height: 1.55; }
+    .tl-bar { position: relative; height: 14px; background: var(--surface-alt); border: 1px solid var(--line); margin-top: 20px; }
+    .tl-bar-eat { position: absolute; top: 0; bottom: 0; background: var(--ink); }
+    .tl-bar-scale { display: flex; justify-content: space-between; font-size: 10.5px; color: var(--ink-muted); margin-top: 4px; font-variant-numeric: tabular-nums; }
+    .tl-timer-box, .tl-clock-box { text-align: left; }
+    .tl-timer-box { margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .tl-timer-box .btn { min-height: 46px; margin-top: 4px; }
+    .tl-timer { font-family: var(--font-display); font-size: clamp(48px, 6vw, 72px); line-height: 1.05; font-variant-numeric: lining-nums tabular-nums; letter-spacing: .01em; }
+    .tl-timer-xl { font-size: clamp(76px, 11vw, 132px); line-height: 1; margin: 4px 0 6px; }
+    .tl-clock-box { text-align: center; border: 1px solid var(--line); background: var(--bg); padding: 30px 20px; }
+    .tl-clock-box[data-mode="curta"], .tl-clock-box[data-mode="longa"] { background: var(--surface-alt); }
+    .tl-clock-box .tl-switch { justify-content: center; margin-top: 10px; }
+    .tl-prog { height: 6px; background: var(--surface-alt); margin: 14px 0 6px; overflow: hidden; }
+    .tl-prog span { display: block; height: 100%; width: 0; background: var(--clay); }
+    .tl-dots { display: flex; gap: 8px; justify-content: center; margin-top: 8px; min-height: 10px; }
+    .tl-dots span { width: 9px; height: 9px; border: 1px solid var(--ink); border-radius: 50%; }
+    .tl-dots .is-done { background: var(--ink); }
+    .tl-dots .is-now { background: var(--clay); border-color: var(--clay); }
+    .tl-breath-box { text-align: center; border: 1px solid var(--line); background: var(--bg); padding: 30px 20px 22px; }
+    .tl-breath { position: relative; width: min(260px, 70vw); aspect-ratio: 1; margin: 0 auto 18px; display: flex; align-items: center; justify-content: center; }
+    .tl-ring { position: absolute; inset: 0; border: 1px solid var(--line-strong); border-radius: 50%; }
+    .tl-orb { position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 50% 42%, #C9A48F 0%, var(--clay) 62%, #86563F 100%); opacity: .9; transform: scale(.5); will-change: transform; }
+    .tl-breath-phase { font-family: var(--font-display); font-size: 34px; line-height: 1.1; min-height: 38px; }
+    .tl-breath-count { font-size: 15px; color: var(--ink-muted); font-variant-numeric: tabular-nums; min-height: 24px; }
+    .tl-breath-box .tl-out-sub { font-size: 13px; font-family: var(--font-sans); margin-top: 12px; font-variant-numeric: tabular-nums; }
+    .tl-brew { list-style: none; display: flex; flex-direction: column; }
+    .tl-brew li { display: grid; grid-template-columns: 56px 1fr; gap: 12px; padding: 12px 10px; border-bottom: 1px solid var(--line); border-left: 2px solid transparent; transition: background .2s, border-color .2s; }
+    .tl-brew-t { font-family: var(--font-display); font-size: 24px; line-height: 1; font-variant-numeric: lining-nums tabular-nums; color: var(--ink-muted); }
+    .tl-brew-d { display: flex; flex-direction: column; gap: 2px; font-size: 13.5px; line-height: 1.5; }
+    .tl-brew-d span { color: var(--ink-soft); }
+    .tl-brew li.is-now { background: #fff; border-left-color: var(--clay); }
+    .tl-brew li.is-now .tl-brew-t { color: var(--clay-text); }
+    .tl-brew li.is-done { opacity: .55; }
+    .tl-warn { border-left: 2px solid var(--clay); background: var(--surface-alt); padding: 14px 16px; font-size: 13.5px; line-height: 1.55; margin-bottom: 26px; }
+    .tl-disclaimer { max-width: 780px; margin: 18px 0 0; font-size: 12.5px; line-height: 1.6; color: var(--ink-soft); border-left: 2px solid var(--line-strong); padding-left: 14px; }
+    .tl-article-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; padding: 54px 0 20px; align-items: start; }
+    .tl-byline { font-size: 12px; letter-spacing: .06em; color: var(--ink-muted); }
+    .tl-byline a { color: var(--ink-soft); border-bottom: 1px solid var(--line-strong); }
+    .tl-prose { --reader-size: 18px; margin-top: 14px; }
+    .tl-prose h2.reader-sub:first-child { margin-top: 10px; }
+    .tl-sources { margin-top: 30px; padding-top: 18px; border-top: 1px solid var(--line); }
+    .tl-sources ol { padding-left: 18px; display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+    .tl-sources li { font-size: 12.5px; line-height: 1.55; color: var(--ink-soft); }
+    .tl-sources a { border-bottom: 1px solid var(--line-strong); }
+    .tl-sources a:hover { color: var(--ink); border-color: var(--ink); }
+    .tl-faq { position: sticky; top: 140px; }
+    .tl-faq h2 { margin-bottom: 12px; }
+    .tl-qa { border-top: 1px solid var(--line); }
+    .tl-qa:last-child { border-bottom: 1px solid var(--line); }
+    .tl-qa summary { list-style: none; cursor: pointer; padding: 15px 30px 15px 0; position: relative; font-family: var(--font-display); font-size: 20px; line-height: 1.3; min-height: 44px; }
+    .tl-qa summary::-webkit-details-marker { display: none; }
+    .tl-qa summary::after { content: "+"; position: absolute; right: 4px; top: 14px; font-family: var(--font-sans); font-size: 18px; color: var(--ink-muted); }
+    .tl-qa[open] summary::after { content: "−"; }
+    .tl-qa p { font-family: var(--font-serif); font-size: 16px; line-height: 1.65; color: var(--ink-soft); padding: 0 0 18px; }
+    .tl-aff { font-size: 12px; color: var(--ink-muted); max-width: 420px; }
+    .tl-others { padding: 34px 0 10px; border-top: 1px solid var(--line); }
+    .tl-others ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .tl-others a { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 14px; border: 1px solid var(--line); background: var(--surface); font-size: 13px; }
+    .tl-others a:hover { border-color: var(--ink); }
+    .tl-hub-sec { padding: 18px 0 40px; }
+    .tl-hub-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .tl-hub-grid-2 { grid-template-columns: repeat(2, 1fr); }
+    .tl-card { display: flex; flex-direction: column; gap: 8px; background: var(--surface); border: 1px solid var(--line); padding: 24px 22px 20px; transition: border-color .2s, background .2s; min-height: 100%; }
+    .tl-card:hover { border-color: var(--ink); background: #fff; }
+    .tl-ic { width: 34px; height: 34px; color: var(--clay); margin-bottom: 8px; }
+    .tl-card-t { font-family: var(--font-display); font-size: 26px; font-weight: 500; line-height: 1.15; }
+    .tl-card p { font-size: 13.5px; line-height: 1.55; color: var(--ink-soft); flex: 1; }
+    .tl-card-cta { font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); margin-top: 8px; }
+    .tl-hub-note { max-width: 760px; padding: 20px 0 30px; border-top: 1px solid var(--line); }
+    .tl-hub-note h2 { margin: 14px 0 10px; }
+    .tl-hub-note p { font-family: var(--font-serif); font-size: 17px; line-height: 1.65; color: var(--ink-soft); margin-bottom: 12px; }
+    [hidden] { display: none !important; }
+    @media (max-width: 1060px) { .tl-hub-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 900px) {
+      .tl-grid, .tl-grid-2, .tl-grid-tea, .tl-grid-timer, .tl-article-grid { grid-template-columns: 1fr; gap: 28px; }
+      .tl-faq { position: static; }
+      .tl-quiz-list { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .tl-head { padding: 26px 0 22px; }
+      .tl-tool { padding: 20px 16px; margin: 0 -2px; }
+      .tl-times { grid-template-columns: 1fr; }
+      .tl-time { flex-direction: row; flex-wrap: wrap; align-items: baseline; column-gap: 12px; }
+      .tl-time-v { font-size: 38px; }
+      .tl-row3 { grid-template-columns: 1fr 1fr; }
+      .tl-row3 .tl-field:last-child { grid-column: span 2; }
+      .tl-dl, .tl-alts { grid-template-columns: 1fr; }
+      .tl-hub-grid, .tl-hub-grid-2 { grid-template-columns: 1fr; }
+      .tl-article-grid { padding-top: 36px; }
+      .tl-qa summary { font-size: 19px; }
+      .tl-actions .btn { flex: 1 1 auto; }
+    }
   </style>
 </head>
 <body>
@@ -832,6 +1029,7 @@
       <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
         <a href="/" class="nav-link" data-nav="revista">Revista</a>
         <a href="/curadoria/" class="nav-link" data-nav="curadoria">A Curadoria</a>
+        <a href="/ferramentas/" class="nav-link" data-nav="ferramentas">Ferramentas</a>
         <a href="/protocolos/" class="nav-link" data-nav="protocolos">Protocolos</a>
         <a href="/carta/" class="nav-link" data-nav="carta">A Carta</a>
         <a href="/estudio/" class="nav-link" data-nav="estudio">Estúdio &amp; Parcerias</a>
@@ -880,6 +1078,7 @@
           <h2>Plataforma</h2>
           <ul>
             <li><a href="/curadoria/">A Curadoria</a></li>
+            <li><a href="/ferramentas/">Ferramentas</a></li>
             <li><a href="/protocolos/">Protocolos Lavi</a></li>
             <li><a href="/carta/">A Carta Lavi</a></li>
             <li><a href="/sobre/">Critérios &amp; Transparência</a></li>
@@ -947,6 +1146,7 @@
 
   <script src="/edicoes/catalogo.js"></script>
   <script src="/edicoes/arquivo-novembro-2026.js"></script>
+  <script src="/js/ferramentas.js"></script>
   <script>
     const DATA = JSON.parse(document.getElementById('lavi-data').textContent);
     const edition = window.LAVI_EDICOES;
@@ -974,6 +1174,11 @@
       const [a, b] = parts;
       if (SLUG_PILLAR[a]) return b ? { route: 'artigo', slug: b } : { route: 'pilar', pillar: SLUG_PILLAR[a] };
       if (a === 'arquivo') return { route: 'arquivo', id: b };
+      if (a === 'ferramentas' && window.LAVI_TOOLS) {
+        if (parts.length === 1) return { route: 'ferramentas' };
+        if (parts.length === 2 && LAVI_TOOLS.has(b)) return { route: 'ferramenta', slug: b };
+        return { route: 'desconhecida' };
+      }
       if (LEGAL_ROUTES.includes(a) && parts.length === 1) return { route: 'legal', key: a };
       if (PAGE_ROUTES.includes(a) && parts.length === 1) return { route: a };
       return { route: 'desconhecida' };
@@ -2185,7 +2390,7 @@
     }
 
     // PÁGINAS LEGAIS (pré-renderizadas no build: /privacidade/, /cookies/, /termos/)
-    const LEGAL_UPDATED = '3 de dezembro de 2026';
+    const LEGAL_UPDATED = '4 de dezembro de 2026';
     const LEGAL_PAGES = {
       privacidade: {
         kicker: 'LGPD · Lei nº 13.709/2018',
@@ -2204,7 +2409,7 @@
             <li><strong>Segurança e entrega do site.</strong> Como todo site, a LAVI é entregue por uma infraestrutura (Cloudflare) que processa o endereço IP e dados técnicos da conexão para entregar as páginas e bloquear abuso. Esses registros técnicos não são usados para identificar leitores.</li>
           </ul>
           <h2>O que fica só no seu aparelho</h2>
-          <p>A lista de leituras e objetos salvos, o tamanho de letra e o tema de leitura, e os formatos marcados no Estúdio ficam no armazenamento local do seu navegador (localStorage). Esses dados não são enviados para a LAVI. Você pode apagá-los limpando os dados do site no navegador. Mais detalhes na <a href="/cookies/">Política de Cookies</a>.</p>
+          <p>A lista de leituras e objetos salvos, o tamanho de letra e o tema de leitura, os formatos marcados no Estúdio e, nas Ferramentas, o marcador de copos de água, os ajustes do Pomodoro e o cronômetro de jejum ficam no armazenamento local do seu navegador (localStorage). Esses dados não são enviados para a LAVI. Você pode apagá-los limpando os dados do site no navegador. Mais detalhes na <a href="/cookies/">Política de Cookies</a>.</p>
           <h2>Links de afiliado</h2>
           <p>Alguns objetos de A Curadoria levam à Amazon Brasil com um código que identifica a LAVI como Associada da Amazon. Como Associada da Amazon, a LAVI ganha com compras qualificadas. Ao clicar, você passa a estar no site da Amazon, que trata seus dados e cookies segundo a política dela. A LAVI não envia à Amazon nenhum dado seu e recebe apenas relatórios agregados de vendas, sem identificar quem comprou.</p>
           <h2>Com quem compartilhamos</h2>
@@ -2236,6 +2441,7 @@
             <li>filtros da Curadoria e dos Protocolos e formatos marcados no Estúdio;</li>
             <li>se você já enviou uma inscrição para A Carta neste aparelho.</li>
           </ul>
+          <p>As <a href="/ferramentas/">Ferramentas</a> usam mais três chaves, só quando você usa a ferramenta: <code>lavi-agua</code> (copos marcados no dia), <code>lavi-pomodoro</code> (tempos escolhidos) e <code>lavi-jejum</code> (hora de início do cronômetro). A calculadora de período fértil não grava nada.</p>
           <p>Esses dados ficam só no seu aparelho e não são enviados para a LAVI. Para apagar, limpe os dados do site lavi.org nas configurações do navegador.</p>
           <h2>Medição de audiência</h2>
           <p>O Cloudflare Web Analytics, que usamos para contar visitas, funciona sem cookies e sem identificadores persistentes no navegador.</p>
@@ -2415,12 +2621,25 @@
       if (!searchIndex) searchIndex = DATA.articles.map(a => [a, normalizeSearch(a.title + ' ' + a.subtitle + ' ' + a.pillar), normalizeSearch((a.body || []).join(' ') + ' ' + (a.curatorialNote || ''))]);
       const arts = !term ? DATA.articles.slice(0, 8) : searchIndex.filter(x => x[1].includes(term) || x[2].includes(term)).sort((x, y) => (y[1].includes(term) ? 1 : 0) - (x[1].includes(term) ? 1 : 0)).map(x => x[0]).slice(0, 8);
       const prods = DATA.products.filter(p => !term || normalizeSearch(p.name + ' ' + p.brand + ' ' + p.spec + ' ' + p.why + ' ' + p.pillar + ' ' + p.tag).includes(term)).slice(0, 5);
+      const tools = term && window.LAVI_TOOLS ? LAVI_TOOLS.list.filter(t => normalizeSearch(t.name + ' ' + t.card + ' ' + t.desc).includes(term)).slice(0, 3) : [];
 
-      if (!arts.length && !prods.length) {
+      if (!arts.length && !prods.length && !tools.length) {
         box.innerHTML = '<p style="font-size:13px; color:var(--ink-muted); padding:16px 0;">Nenhum resultado encontrado para "' + escapeHtml(q) + '".</p>';
         return;
       }
       let html = '';
+      if (tools.length) {
+        html += '<div class="kicker" style="margin-bottom:6px;">Ferramentas</div>';
+        html += tools.map(t => `
+          <a class="search-row" href="/ferramentas/${t.slug}/" onclick="closeSearch()">
+            <div>
+              <div style="font-family:var(--font-display); font-size:20px;">${t.name}</div>
+              <div class="kicker" style="margin-top:2px;">Ferramenta · ${t.pillar}</div>
+            </div>
+            <span class="kicker">Abrir →</span>
+          </a>
+        `).join('') + '<div style="height:12px"></div>';
+      }
       if (arts.length) {
         html += '<div class="kicker" style="margin-bottom:6px;">Leituras</div>';
         html += arts.map(a => `
@@ -2455,7 +2674,7 @@
       const prods = STATE.savedProducts.map(id => DATA.products.find(p => p.id === id)).filter(Boolean);
 
       let body = '';
-      if (!arts.length && !prods.length) {
+      if (!arts.length && !prods.length && !tools.length) {
         body = '<p style="font-family:var(--font-serif); font-size:16px; color:var(--ink-muted); padding:28px 0;">Sua lista ainda está vazia. Salve leituras ou objetos de A Curadoria para montar sua referência pessoal.</p>';
       } else {
         if (arts.length) {
@@ -2492,7 +2711,7 @@
     function copySavedList() {
       const arts = STATE.savedArticles.map(id => DATA.articles.find(a => a.id === id)).filter(Boolean);
       const prods = STATE.savedProducts.map(id => DATA.products.find(p => p.id === id)).filter(Boolean);
-      if (!arts.length && !prods.length) { toast('Lista vazia'); return; }
+      if (!arts.length && !prods.length && !tools.length) { toast('Lista vazia'); return; }
       let txt = 'MINHA LISTA — LAVI (lavi.org)\n\n';
       if (arts.length) txt += 'Leituras:\n- ' + arts.map(a => a.title).join('\n- ') + '\n\n';
       if (prods.length) txt += 'Objetos:\n- ' + prods.map(p => productText(p)).join('\n- ');
@@ -2574,9 +2793,10 @@
       const R = parsePath(location.pathname);
       const route = R.route;
       const app = document.getElementById('app');
+      if (window.LAVI_TOOLS) LAVI_TOOLS.unmount();
 
       document.querySelectorAll('.nav-link').forEach(el => {
-        const active = el.dataset.nav === (['artigo','arquivo','pilar'].includes(route) ? 'revista' : route);
+        const active = el.dataset.nav === (['artigo','arquivo','pilar'].includes(route) ? 'revista' : route === 'ferramenta' ? 'ferramentas' : route);
         el.classList.toggle('active', active);
         if (active) el.setAttribute('aria-current', 'page');
         else el.removeAttribute('aria-current');
@@ -2600,6 +2820,10 @@
         app.innerHTML = renderSobre();
       } else if (route === 'legal') {
         app.innerHTML = renderLegal(R.key);
+      } else if (route === 'ferramentas') {
+        app.innerHTML = LAVI_TOOLS.renderHub();
+      } else if (route === 'ferramenta') {
+        app.innerHTML = LAVI_TOOLS.render(R.slug);
       } else {
         app.innerHTML = renderHome();
       }
@@ -2608,11 +2832,14 @@
       let image = null;
       if (route === 'pilar') meta = [R.pillar + ' — ensaios e guias | LAVI', PILLAR_INFO[R.pillar].desc];
       if (route === 'legal') meta = LEGAL_PAGES[R.key].meta;
+      if (route === 'ferramentas') meta = LAVI_TOOLS.meta();
+      if (route === 'ferramenta') meta = LAVI_TOOLS.meta(R.slug);
       if (route === 'artigo') {
         const art = DATA.articles.find(a => a.slug === R.slug);
         if (art) { meta = [art.title + ' | LAVI', art.subtitle]; image = articleImage(art); }
       }
       setMeta(meta[0], meta[1], image);
+      if (route === 'ferramenta') LAVI_TOOLS.mount(R.slug, app);
 
       if (scrollTop) {
         window.scrollTo({ top: 0, behavior: 'instant' });
