@@ -2788,7 +2788,7 @@
       });
     }
 
-    function renderRoute(scrollTop = true, animate) {
+    function renderRoute(scrollTop = true, animate, keepPrerendered = false) {
       if (animate === undefined) animate = !!scrollTop;
       const R = parsePath(location.pathname);
       const route = R.route;
@@ -2821,9 +2821,9 @@
       } else if (route === 'legal') {
         app.innerHTML = renderLegal(R.key);
       } else if (route === 'ferramentas') {
-        app.innerHTML = LAVI_TOOLS.renderHub();
+        if (!keepPrerendered) app.innerHTML = LAVI_TOOLS.renderHub();
       } else if (route === 'ferramenta') {
-        app.innerHTML = LAVI_TOOLS.render(R.slug);
+        if (!keepPrerendered) app.innerHTML = LAVI_TOOLS.render(R.slug);
       } else {
         app.innerHTML = renderHome();
       }
@@ -2910,7 +2910,8 @@
       const app = document.getElementById('app');
       const pre = app.dataset.prerendered === location.pathname;
       delete app.dataset.prerendered;
-      renderRoute(false, !pre);
+      // Ferramentas: o HTML pré-renderizado já é o mesmo que render() gera; manter evita repintar o LCP no boot.
+      renderRoute(false, !pre, pre && /^\/ferramentas\//.test(location.pathname));
     })();
   </script>
 </body>
