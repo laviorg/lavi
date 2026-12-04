@@ -1,7 +1,7 @@
 /* LAVI · Ferramentas (lavi.org/ferramentas/)
  * Calculadoras e timers que rodam só no navegador. Nada do que se digita é enviado.
  * Carregado antes do app principal; o app chama LAVI_TOOLS.renderHub/render/mount/unmount.
- * Conteúdo editorial assinado por Nicholas Nishimura. Fórmulas e fontes citadas em cada página.
+ * Conteúdo editorial assinado por SHIMENAWA. Fórmulas e fontes citadas em cada página.
  */
 (function () {
   'use strict';
@@ -1113,7 +1113,7 @@
         <section class="tl-hub-note">
           <h2 class="display-md">Como fazemos</h2>
           <p>Cada ferramenta usa uma fórmula ou referência publicada, citada no fim da página, e vem com um texto curto que explica a conta e os limites dela. As de saúde trazem estimativas educativas, que não substituem uma consulta. Os únicos dados guardados ficam no seu próprio navegador, como o marcador de copos de água ou os tempos do Pomodoro, e somem quando você limpa os dados do site.</p>
-          <p class="tl-byline">Por <a href="/sobre/">Nicholas Nishimura</a> · Atualizado em ${UPDATED}</p>
+          <p class="tl-byline">Por <a href="/sobre/">SHIMENAWA</a> · Atualizado em ${UPDATED}</p>
         </section>
       </div>`;
   }
@@ -1139,7 +1139,7 @@
         <div class="tl-article-grid">
           <article class="tl-article" aria-labelledby="tl-art-h">
             <h2 class="sr-only" id="tl-art-h">Como funciona</h2>
-            <p class="tl-byline">Por <a href="/sobre/">Nicholas Nishimura</a> · Atualizado em ${UPDATED}</p>
+            <p class="tl-byline">Por <a href="/sobre/">SHIMENAWA</a> · Atualizado em ${UPDATED}</p>
             <div class="reader-prose no-dropcap tl-prose">${body}</div>
             <section class="tl-sources" aria-labelledby="tl-src-h">
               <h2 class="kicker" id="tl-src-h">Fontes</h2>

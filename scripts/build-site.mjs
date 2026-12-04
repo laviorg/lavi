@@ -111,7 +111,11 @@ const pubDate = a => a.publishedAt || isoFromPt(a.date) || TODAY;
 
 const ORG = { '@type': 'Organization', '@id': ORIGIN + '/#org', name: 'LAVI', url: ORIGIN + '/', logo: { '@type': 'ImageObject', url: ORIGIN + '/icon-512.png' }, email: 'redacao@lavi.org', address: { '@type': 'PostalAddress', addressLocality: 'São Paulo', addressRegion: 'SP', addressCountry: 'BR' } };
 const crumbs = list => ({ '@type': 'BreadcrumbList', itemListElement: list.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, item: ORIGIN + url })) });
-const author = name => /^reda[cç][aã]o/i.test(name || '') ? { '@type': 'Organization', name: 'Redação LAVI', url: ORIGIN + '/sobre/' } : { '@type': 'Person', name, url: ORIGIN + '/sobre/' };
+const author = name => {
+  if (/^reda[cç][aã]o/i.test(name || '')) return { '@type': 'Organization', name: 'Redação LAVI', url: ORIGIN + '/sobre/' };
+  if (/^shimenawa$/i.test(name || '')) return { '@type': 'Organization', name: 'SHIMENAWA', url: ORIGIN + '/sobre/' };
+  return { '@type': 'Person', name, url: ORIGIN + '/sobre/' };
+};
 
 const routes = [];
 const add = (url, kind, extra = {}) => routes.push({ url, kind, ...extra });
@@ -147,7 +151,7 @@ function jsonld(r, title, desc, img) {
   } else if (r.kind === 'ferramenta') {
     const t = r.tool;
     const strip = s => String(s).replace(/<[^>]+>/g, '');
-    graph.push({ '@type': 'WebApplication', '@id': url + '#app', name: t.name, url, description: t.desc, applicationCategory: t.category, operatingSystem: 'Qualquer (navegador)', browserRequirements: 'Requer JavaScript', inLanguage: 'pt-BR', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' }, author: { '@type': 'Person', name: 'Nicholas Nishimura', url: ORIGIN + '/sobre/' }, publisher: { '@id': ORIGIN + '/#org' }, dateModified: data.toolsUpdated, citation: t.sources.map(([name, u]) => ({ '@type': 'CreativeWork', name, url: u })) });
+    graph.push({ '@type': 'WebApplication', '@id': url + '#app', name: t.name, url, description: t.desc, applicationCategory: t.category, operatingSystem: 'Qualquer (navegador)', browserRequirements: 'Requer JavaScript', inLanguage: 'pt-BR', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' }, author: { '@type': 'Organization', name: 'SHIMENAWA', url: ORIGIN + '/sobre/' }, publisher: { '@id': ORIGIN + '/#org' }, dateModified: data.toolsUpdated, citation: t.sources.map(([name, u]) => ({ '@type': 'CreativeWork', name, url: u })) });
     graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: t.faq.map(([q, a]) => ({ '@type': 'Question', name: strip(q), acceptedAnswer: { '@type': 'Answer', text: strip(a) } })) });
     graph.push(crumbs([['Revista', '/'], ['Ferramentas', '/ferramentas/'], [t.name, r.url]]));
   } else {
@@ -210,7 +214,7 @@ fs.writeFileSync(path.join(OUT, 'rss.xml'), `<?xml version="1.0" encoding="UTF-8
   recent.map(a => `<item><title>${esc(a.title)}</title><link>${ORIGIN}${artUrl(a)}</link><guid isPermaLink="true">${ORIGIN}${artUrl(a)}</guid><pubDate>${rfc(pubDate(a))}</pubDate><category>${esc(a.pillar)}</category><description>${esc(a.subtitle)}</description></item>`).join('\n') + '\n</channel>\n</rss>\n');
 fs.writeFileSync(path.join(OUT, 'llms.txt'), `# LAVI\n\n> Revista digital independente de Casa, Corpo, Estilo e Ritual, editada em São Paulo. Ensaios e guias práticos, uma curadoria de objetos e a newsletter A Carta Lavi.\n\n## Seções\n\n- [Revista](${ORIGIN}/)\n` +
   Object.keys(PILLAR_SLUG).map(p => `- [${p}](${ORIGIN}/${PILLAR_SLUG[p]}/)`).join('\n') +
-  `\n- [Ferramentas](${ORIGIN}/ferramentas/): calculadoras e timers de bem-estar que rodam no navegador\n- [A Curadoria](${ORIGIN}/curadoria/)\n- [A Carta Lavi](${ORIGIN}/carta/)\n- [Estúdio & Parcerias](${ORIGIN}/estudio/)\n- [Sobre & Critérios](${ORIGIN}/sobre/)\n- [Política de Privacidade](${ORIGIN}/privacidade/)\n- [Termos de Uso](${ORIGIN}/termos/)\n\n## Editor\n\nEditado por Nicholas Nishimura, em São Paulo.\n\n## Leituras\n\n` +
+  `\n- [Ferramentas](${ORIGIN}/ferramentas/): calculadoras e timers de bem-estar que rodam no navegador\n- [A Curadoria](${ORIGIN}/curadoria/)\n- [A Carta Lavi](${ORIGIN}/carta/)\n- [Estúdio & Parcerias](${ORIGIN}/estudio/)\n- [Sobre & Critérios](${ORIGIN}/sobre/)\n- [Política de Privacidade](${ORIGIN}/privacidade/)\n- [Termos de Uso](${ORIGIN}/termos/)\n\n## Editor\n\nEditado por SHIMENAWA, em São Paulo.\n\n## Leituras\n\n` +
   data.articles.map(a => `- [${a.title}](${ORIGIN}${artUrl(a)}): ${a.subtitle}`).join('\n') + `\n\n## Ferramentas\n\n` + data.tools.map(t => `- [${t.name}](${ORIGIN}/ferramentas/${t.slug}/): ${t.card}`).join('\n') + `\n\n## Contato\n\n- Redação: redacao@lavi.org\n- Parcerias: parcerias@lavi.org\n`);
 
 console.log(`OK: ${routes.length} páginas em _site/ · ${appName}`);
