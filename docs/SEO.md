@@ -5,7 +5,7 @@ Escopo: revista atual, arquivo, ferramentas, curadoria e Diário preservado. As 
 - **Páginas canônicas:** o HTML do Astro incluía a extensão `.html` em 105 páginas preservadas. O Cloudflare redireciona esse endereço para a versão sem extensão. A URL canônica, o sitemap, o Open Graph e os atalhos de idioma agora usam a URL pública final.
 - **Descoberta:** o sitemap unificado cobre 208 páginas (103 atuais e 105 legadas, nesta edição). O sitemap inclui imagens reais dos ensaios atuais. As datas de modificação saem do histórico editorial; páginas sem data confiável não recebem a data artificial de compilação.
 - **Navegação:** os artigos atuais ganharam links HTML para leituras do mesmo assunto, além da navegação já existente por edição. Os previews sociais usam o texto alternativo da foto quando disponível.
-- **Celular:** a folha de estilos versionada pode ser reutilizada entre páginas, e o leitor e a home não remontam a imagem principal sem necessidade. As fontes e os controles de leitura foram preservados.
+- **Celular:** o leitor preserva o HTML e a foto principais na primeira visita se não houver preferências salvas. As fontes e os controles de leitura foram preservados.
 - **Validação:** o build verifica que as páginas do mapa existem, não redirecionam pelas regras explícitas, não têm `noindex`, e que suas URLs canônicas, títulos, descrições e imagens do mapa são válidos. Páginas utilitárias continuam fora do mapa.
 
 ## Referência do Search Console

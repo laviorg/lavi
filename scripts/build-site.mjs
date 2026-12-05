@@ -66,11 +66,7 @@ mainJs = mainJs.replace(dataLine, 'const DATA = ' + jm[1] + ';');
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 const appName = `/assets/app.${hash(mainJs)}.js`;
 fs.writeFileSync(path.join(OUT, appName), mainJs);
-tpl = tpl.replace(/<style>([\s\S]*?)<\/style>/, (_, css) => {
-  const name = `/assets/site.${hash(css)}.css`;
-  fs.writeFileSync(path.join(OUT, name), css);
-  return `<link rel="stylesheet" href="${name}" />`;
-});
+
 
 tpl = tpl.slice(0, mainStart) + '\n' + tpl.slice(mainEnd + '</script>'.length);
 tpl = tpl.replace(jsonRe, '');

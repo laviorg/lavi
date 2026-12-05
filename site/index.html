@@ -64,6 +64,7 @@
   <!-- Tipografia auto-hospedada: Cormorant Garamond (display), Newsreader (leitura), Inter (interface) -->
   <link rel="preload" href="/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/inter-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin />
 
   <style>
     @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 300 700; font-display: swap; src: url(/fonts/cormorant-garamond-normal.woff2) format('woff2'); }
@@ -2999,12 +3000,11 @@
       const app = document.getElementById('app');
       const pre = app.dataset.prerendered === location.pathname;
       delete app.dataset.prerendered;
-      // Não recrie a capa ou a foto do ensaio se a versão estática já serve à visita.
+      // Não recrie o leitor e a foto do ensaio se a versão estática já serve à visita.
       const route = parsePath(location.pathname).route;
       const noSaves = !STATE.savedArticles.length && !STATE.savedProducts.length;
-      const defaultHome = noSaves && STATE.homePillar === 'Todos' && !STATE.subscribedEmail;
       const defaultReader = noSaves && STATE.readerTheme === 'paper' && STATE.readerSize === defaultState.readerSize;
-      const keep = ['ferramentas', 'ferramenta'].includes(route) || (route === 'revista' && defaultHome)
+      const keep = ['ferramentas', 'ferramenta'].includes(route)
         || (route === 'artigo' && defaultReader);
       renderRoute(false, !pre, pre && !legacy && keep);
     })();
