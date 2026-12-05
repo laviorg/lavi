@@ -2,7 +2,7 @@
 /**
  * Build do site da LAVI.
  *
- *   cd scripts && npm install && npm run build      (gera ../_site/)
+ *   npm ci && npm --prefix scripts ci && npm --prefix scripts run build
  *
  * Fonte: site/ (SPA em site/index.html + site/edicoes/*.js).
  * Saída: _site/ — é ESTA pasta que vai para o Cloudflare Pages.
@@ -24,6 +24,8 @@ import http from 'node:http';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer-core';
+import { execFileSync } from 'node:child_process';
+import { preserveLegacy } from './preserve-legacy.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(ROOT, 'site');
@@ -203,10 +205,12 @@ for (const r of [...routes.slice(1), routes[0]]) {
 await browser.close();
 server.close();
 
-// 4. sitemap, robots, rss, llms
+// 4. preserve the Astro editorial archive and publish a unified sitemap.
+execFileSync('npm', ['run', 'build'], { cwd: ROOT, stdio: 'inherit' });
+const legacy = preserveLegacy(path.join(ROOT, 'dist'), OUT);
 const lastmod = r => r.kind === 'artigo' ? pubDate(r.art) : (r.kind === 'ferramenta' || r.kind === 'ferramentas') ? data.toolsUpdated : TODAY;
 fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-  routes.map(r => `  <url><loc>${ORIGIN}${r.url}</loc><lastmod>${lastmod(r)}</lastmod></url>`).join('\n') + '\n</urlset>\n');
+  [...routes.map(r => `  <url><loc>${ORIGIN}${r.url}</loc><lastmod>${lastmod(r)}</lastmod></url>`), ...legacy.map(url => `  <url><loc>${ORIGIN}${esc(url)}</loc></url>`)].join('\n') + '\n</urlset>\n');
 fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 const recent = data.articles.slice().sort((a, b) => pubDate(b).localeCompare(pubDate(a))).slice(0, 30);
 const rfc = d => new Date(d + 'T09:00:00-03:00').toUTCString();
@@ -217,4 +221,4 @@ fs.writeFileSync(path.join(OUT, 'llms.txt'), `# LAVI\n\n> Revista digital indepe
   `\n- [Ferramentas](${ORIGIN}/ferramentas/): calculadoras e timers de bem-estar que rodam no navegador\n- [A Curadoria](${ORIGIN}/curadoria/)\n- [A Carta Lavi](${ORIGIN}/carta/)\n- [Estúdio & Parcerias](${ORIGIN}/estudio/)\n- [Sobre & Critérios](${ORIGIN}/sobre/)\n- [Política de Privacidade](${ORIGIN}/privacidade/)\n- [Termos de Uso](${ORIGIN}/termos/)\n\n## Editor\n\nEditado por SHIMENAWA, em São Paulo.\n\n## Leituras\n\n` +
   data.articles.map(a => `- [${a.title}](${ORIGIN}${artUrl(a)}): ${a.subtitle}`).join('\n') + `\n\n## Ferramentas\n\n` + data.tools.map(t => `- [${t.name}](${ORIGIN}/ferramentas/${t.slug}/): ${t.card}`).join('\n') + `\n\n## Contato\n\n- Redação: redacao@lavi.org\n- Parcerias: parcerias@lavi.org\n`);
 
-console.log(`OK: ${routes.length} páginas em _site/ · ${appName}`);
+console.log(`OK: ${routes.length} páginas atuais e ${legacy.length} URLs legadas indexáveis em _site/ · ${appName}`);

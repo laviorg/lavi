@@ -686,6 +686,15 @@
     .cover-grid .plate-cover { border: 0; }
     .cover-title, .reader-header h1 { text-wrap: balance; }
     .art-card h3 { text-wrap: pretty; }
+    .home-latest { padding-top: 0; }
+    .home-latest .sec-head { margin-bottom: 4px; border-bottom: 0; }
+    .home-latest-picks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+    .home-latest-picks a { display: flex; min-height: 54px; flex-direction: column; justify-content: center; border-top: 1px solid var(--line); gap: 7px; padding: 13px 0; color: var(--ink); }
+    .home-latest-picks a:hover .home-latest-title { text-decoration: underline; text-underline-offset: .2em; }
+    .home-latest-title { display: block; font: 600 26px/1.1 var(--font-display); text-wrap: pretty; }
+    .home-pillar-links { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; margin-top: 13px; padding-top: 16px; border-top: 1px solid var(--line); }
+    .home-pillar-links .btn { min-height: 44px; justify-content: center; }
+    .home-history { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; }
     .filter-tab[aria-pressed="true"] { background: var(--moss); border-color: var(--moss); color: #fff; }
     .reader-options-toggle { display: none; }
     .reader-text-size { display: inline-flex; align-items: center; gap: 3px; }
@@ -718,7 +727,13 @@
       .cover-meta .kicker { letter-spacing: .1em; font-size: 9px; }
       .cover-title { margin-bottom: 11px; text-wrap: pretty; }
       .cover-sub { margin-bottom: 17px; font-size: 17px; line-height: 1.48; }
+      .cover-grid .plate-cover { aspect-ratio: 3 / 2; }
       .cover-actions { gap: 8px; display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,1fr); }
+      .home-latest { padding-top: 0; }
+      .home-latest .sec-head { margin-bottom: 4px; }
+      .home-latest-picks { grid-template-columns: 1fr; gap: 0; }
+      .home-latest-title { font-size: 24px; }
+      .home-pillar-links .btn { padding: 7px 2px; letter-spacing: .04em; font-size: 10px; }
       .cover-actions .btn { min-height: 46px; padding: 8px 6px; font-size: 9px; letter-spacing: .08em; text-align: center; white-space: normal; justify-content: center; }
       .sec-block { padding: 34px 0; }
       .sec-head { display: grid; gap: 14px; margin-bottom: 21px; padding-bottom: 12px; }
@@ -1448,7 +1463,10 @@
     }
     function renderHome() {
       const cover = DATA.articles.find(a => a.isCover) || DATA.articles[0];
-      const rest = DATA.articles.filter(a => !a.isCover && !a.archive);
+      const newest = DATA.articles.filter(a => !a.isCover && !a.archive && a.publishedAt)
+        .sort((a,b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0,3);
+      const newestIds = new Set(newest.map(a => a.id));
+      const rest = DATA.articles.filter(a => !a.isCover && !a.archive && (STATE.homePillar !== 'Todos' || !newestIds.has(a.id)));
       const filtered = STATE.homePillar === 'Todos' ? rest : rest.filter(a => a.pillar === STATE.homePillar);
       const featuredEdit = (edition?.featured || ['p-lampada-filamento', 'p-oleo-lavanda', 'p-camiseta-pima', 'p-hario-v60'])
         .map(id => DATA.products.find(p => p.id === id)).filter(Boolean);
@@ -1473,7 +1491,7 @@
               <h1 class="display-xl cover-title"><a href="${artUrl(cover)}">${cover.title}</a></h1>
               <p class="lead cover-sub">${cover.subtitle}</p>
               <div class="cover-actions">
-                <a href="${artUrl(cover)}" class="btn btn-primary">Ler ensaio de capa</a>
+                <a href="${artUrl(cover)}" class="btn btn-primary">Ler o ensaio</a>
                 <button class="btn ${isCoverSaved ? 'btn-saved' : 'btn-ghost'}" onclick="toggleSaveArticle('${cover.id}')">
                   ${isCoverSaved ? '✓ Salvo na Lista' : '+ Salvar leitura'}
                 </button>
@@ -1481,12 +1499,31 @@
             </div>
           </section>
 
+          <section class="sec-block home-latest" aria-labelledby="home-latest-title">
+            <div class="sec-head"><div>
+              <div class="kicker kicker-moss">Da redação</div>
+              <h2 id="home-latest-title" class="display-lg" style="margin-top:6px;">Leituras recentes</h2>
+            </div></div>
+            <ul class="home-latest-picks">
+              ${newest.map(a => `<li><a href="${artUrl(a)}">
+                <span class="kicker kicker-clay">${escapeHtml(a.pillar)} · ${escapeHtml(a.readTime)}</span>
+                <span class="home-latest-title">${escapeHtml(a.title)}</span>
+              </a></li>`).join('')}
+            </ul>
+            <nav class="home-pillar-links" aria-label="Explorar por pilar">
+              ${Object.entries(PILLAR_SLUG).map(([label,slug]) => `<a class="btn btn-outline btn-sm" href="/${slug}/">${escapeHtml(label)}</a>`).join('')}
+            </nav>
+          </section>
+
           <section class="sec-block">
             <div class="sec-head">
               <div>
                 <div class="kicker">Edições &amp; Cadernos</div>
                 <h2 class="display-lg" style="margin-top:6px;">Leituras de Permanência</h2>
-                ${november?.articles?.length ? '<a class="archive-link btn btn-ghost btn-sm" href="/arquivo/2026-11/">Arquivo · Novembro 2026 →</a>' : ''}
+                <div class="home-history">
+                  <a class="btn btn-ghost btn-sm" href="/diario">Diário e volumes →</a>
+                  ${november?.articles?.length ? '<a class="btn btn-ghost btn-sm" href="/arquivo/2026-11/">Arquivo · Novembro 2026 →</a>' : ''}
+                </div>
               </div>
               <div class="filter-bar">
                 ${['Todos', 'Casa', 'Corpo', 'Estilo', 'Ritual'].map(p => `
@@ -1540,7 +1577,7 @@
             </div>
           </section>
 
-          <section class="sec-block">
+          <section class="sec-block" id="cartas">
             <div class="split-panel">
               <div>
                 <div class="kicker kicker-clay">Newsletter · Às sextas-feiras</div>

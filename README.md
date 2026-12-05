@@ -89,13 +89,15 @@ O site no ar (lavi.org) é o SPA em `site/index.html` + `site/edicoes/*.js`. O p
 **Publicar sempre a partir do build**, não da pasta `site/` crua:
 
 ```bash
-cd scripts && npm install   # só na primeira vez (puppeteer-core; usa o Chrome local, ou CHROME_PATH)
-npm run build               # gera ../_site/
+npm ci                      # dependências do Diário legado em Astro
+npm --prefix scripts ci    # puppeteer-core; usa Chrome local ou CHROME_PATH
+npm --prefix scripts run build   # gera _site/
 ```
 
 O build pré-renderiza cada rota em HTML real (`/`, `/casa/`, `/casa/<artigo>/`, `/curadoria/`,
 `/carta/`, `/estudio/`, `/sobre/`, `/arquivo/2026-11/`...), com title, description, canonical,
 Open Graph e JSON-LD por página, e gera `sitemap.xml`, `robots.txt`, `rss.xml` e `llms.txt`.
+O build também compila o Astro e preserva o Diário, os volumes e as páginas legadas ligadas a eles, sem substituir rotas atuais nem copiar regras de deploy do Astro.
 `_site/` é a pasta enviada ao Cloudflare Pages (projeto `lavi`, branch `main`). Links antigos com
 `#artigo/slug` são convertidos para o caminho novo no navegador.
 
