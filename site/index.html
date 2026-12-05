@@ -458,6 +458,22 @@
     .reader-shell.theme-dark .plate { background: #262420; border-color: #34322D; }
     .reader-shell.theme-dark .prod-card { background: #1F1E1B; border-color: #34322D; color: #EAE5DA; }
     .reader-shell.theme-dark .prod-why { color: #C5BFB3; }
+    /* Fotos de produto no modo Noturno: quadro claro e cores originais, sem multiply nem filtro. */
+    .reader-shell.theme-dark .plate:has(.plate-img),
+    .reader-shell.theme-dark .prod-card .plate {
+      background: #FCFBF8;
+      border-color: #E2DDD2;
+    }
+    .reader-shell.theme-dark .plate-img {
+      mix-blend-mode: normal;
+      filter: none;
+      opacity: 1;
+    }
+    .reader-shell.theme-dark .plate-caption {
+      color: #5A574F;
+      background: rgba(252, 251, 248, 0.94);
+      border-color: #E2DDD2;
+    }
 
     .reader-toolbar {
       display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
