@@ -420,7 +420,7 @@
       background: var(--surface); border: 1px solid var(--line); padding: 44px;
       align-items: center;
     }
-    @media (max-width: 860px) { .split-panel { grid-template-columns: 1fr; padding: 26px; gap: 24px; } }
+    @media (max-width: 860px) { .split-panel { grid-template-columns: minmax(0,1fr); padding: clamp(14px, 5vw, 26px); gap: 24px; } }
 
     .field-row { display: flex; gap: 10px; flex-wrap: wrap; }
     .input-flat {
@@ -429,7 +429,7 @@
       font-size: 13.5px; outline: none;
     }
     .input-flat:focus { border-color: var(--ink); background: var(--surface); }
-    .check-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+    .check-pills { min-inline-size: 0; display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
     .check-pill {
       display: inline-flex; align-items: center; gap: 6px;
       font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
@@ -768,7 +768,7 @@
       .reader-card { padding: 16px; }
       .footer-grid { column-gap: 18px; row-gap: 22px; }
       .site-footer li a { display: inline-flex; align-items: center; min-height: 36px; }
-      .input-flat { font-size: 16px; }
+      .input-flat { font-size: 16px; min-width: 0; }
       .field-row .btn { min-height: 44px; }
     }
     @media (max-width: 359px) {
