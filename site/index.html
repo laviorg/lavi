@@ -8,6 +8,8 @@
   <link rel="canonical" href="https://lavi.org/" />
   <meta name="theme-color" content="#F7F5F0" />
   <meta name="color-scheme" content="light" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <link rel="alternate" type="application/rss+xml" title="Revista Lavi" href="/rss.xml" />
 
   <!-- Open Graph & Social -->
   <meta property="og:type" content="website" />
@@ -24,6 +26,7 @@
   <meta name="twitter:title" content="LAVI — Casa, Corpo, Estilo e Ritual" />
   <meta name="twitter:description" content="Curadoria editorial independente em Casa, Corpo, Estilo e Ritual." />
   <meta name="twitter:image" content="https://lavi.org/og-image.png" />
+  <meta name="twitter:image:alt" content="LAVI — revista de Casa, Corpo, Estilo e Ritual" />
 
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -61,7 +64,6 @@
   <!-- Tipografia auto-hospedada: Cormorant Garamond (display), Newsreader (leitura), Inter (interface) -->
   <link rel="preload" href="/fonts/cormorant-garamond-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/inter-normal.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="/fonts/newsreader-normal.woff2" as="font" type="font/woff2" crossorigin />
 
   <style>
     @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 300 700; font-display: swap; src: url(/fonts/cormorant-garamond-normal.woff2) format('woff2'); }
@@ -499,6 +501,10 @@
     .legal-prose li { margin-bottom: 12px; }
     .legal-prose a { border-bottom: 1px solid currentColor; }
     .legal-prose code { font-family: var(--font-sans); font-size: 0.82em; background: var(--surface); padding: 1px 5px; border: 1px solid var(--line); }
+    .story-related { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); }
+    .story-related ul { list-style: none; padding: 0; margin: 8px 0 0; }
+    .story-related a { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); text-underline-offset: 3px; }
+    .story-related a:hover, .story-related a:focus-visible { text-decoration: underline; }
     .reader-prose h2.reader-sub { font-family: var(--font-display); font-weight: 500; font-size: 1.5em; line-height: 1.25; margin: 44px 0 16px; }
     .reader-prose p:first-of-type::first-letter {
       font-family: var(--font-display); float: left;
@@ -1751,6 +1757,28 @@
       button.setAttribute('aria-expanded', String(readerOptionsOpen));
       document.getElementById('reader-controls').classList.toggle('is-expanded', readerOptionsOpen);
     }
+    // Indique leituras por assunto, sem repetir as duas vizinhas de edição.
+    function relatedReadings(article, excluded) {
+      const terms = text => new Set((String(text || '').normalize('NFD').replace(/\p{Diacritic}/gu, '')
+        .toLowerCase().match(/[a-z]{4,}/g) || []).map(word => word.replace(/s$/, ''))
+        .filter(word => !/^(para|como|mais|menos|troca|trocar|quando|todo|toda|depois|entre|melhor|ainda|mesmo|mesma|sobre|pouco|pouca|algum|parte|outro|outra|junto|dentro|habito|precisa|antes|apena|pode|vale|feito|fazer|agora|jeito)$/.test(word)));
+      const title = terms(article.title), subtitle = terms(article.subtitle);
+      const score = peer => {
+        const peerTitle = terms(peer.title), peerSubtitle = terms(peer.subtitle);
+        let points = 0;
+        for (const word of new Set([...title, ...peerTitle])) {
+          if (title.has(word) && peerTitle.has(word)) points += 4;
+          else if ((title.has(word) && peerSubtitle.has(word)) || (peerTitle.has(word) && subtitle.has(word))) points += 2;
+        }
+        if (!points) return 0;
+        return points + (peer.pillar === article.pillar ? 1 : 0);
+      };
+      return DATA.articles.filter(peer => !excluded.includes(peer.id))
+        .map(peer => ({ peer, points: score(peer) }))
+        .filter(row => row.points > 0)
+        .sort((a,b) => b.points - a.points)
+        .slice(0, 3).map(row => row.peer);
+    }
     function renderArticle(slug) {
       const idx = DATA.articles.findIndex(a => a.slug === slug);
       const art = idx >= 0 ? DATA.articles[idx] : DATA.articles[0];
@@ -1758,6 +1786,7 @@
       const seriesIndex = series.findIndex(a => a.id === art.id);
       const prevArt = series[(seriesIndex - 1 + series.length) % series.length];
       const nextArt = series[(seriesIndex + 1) % series.length];
+      const related = relatedReadings(art, [art.id, prevArt.id, nextArt.id]);
       const saved = STATE.savedArticles.includes(art.id);
       const relProducts = (art.relatedProducts || []).map(id => DATA.products.find(p => p.id === id)).filter(Boolean);
       const themeClass = STATE.readerTheme === 'sepia' ? 'theme-sepia' : (STATE.readerTheme === 'dark' ? 'theme-dark' : '');
@@ -1790,7 +1819,7 @@
                 <p class="lead">${art.subtitle}</p>
                 <div class="reader-byline" style="margin-top:22px;">
                   <span>Por ${art.author}</span>
-                  <span>${art.editorialDate ? `Data editorial: <time datetime="${art.editorialDate}">${escapeHtml(art.date)}</time>` : art.date}</span>
+                  <span>${art.editorialDate ? `Data editorial: <time datetime="${art.editorialDate}">${escapeHtml(art.date)}</time>` : art.publishedAt ? `<time datetime="${escapeHtml(art.publishedAt)}">${escapeHtml(art.date)}</time>` : escapeHtml(art.date)}</span>
                   <span>${art.readTime}</span>
                 </div>
                 ${art.publishedDate ? `<p class="archive-posted">Publicado no site em <time datetime="${art.publishedAt}">${escapeHtml(art.publishedDate)}</time></p>` : ''}
@@ -1856,7 +1885,12 @@
               </section>
               ` : ''}
 
-              <nav style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:48px; padding-top:28px; border-top:1px solid var(--line);">
+              ${related.length ? `<section class="story-related" aria-labelledby="story-related-heading">
+                <h2 class="display-md" id="story-related-heading">Leituras relacionadas</h2>
+                <ul>${related.map(a => `<li><a href="${artUrl(a)}">${escapeHtml(a.title)}</a></li>`).join('')}</ul>
+              </section>` : ''}
+
+              <nav aria-label="Outras leituras da edição" style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:48px; padding-top:28px; border-top:1px solid var(--line);">
                 <a href="${artUrl(prevArt)}" style="text-align:left;">
                   <div class="kicker">← Leitura anterior</div>
                   <div class="display-md" style="font-size:20px; margin-top:6px;">${prevArt.title}</div>
@@ -2855,7 +2889,9 @@
         else el.removeAttribute('aria-current');
       });
 
-      if (route === 'artigo') {
+      if (keepPrerendered) {
+        // O HTML inicial já está pronto; mantenha também a imagem prioritária.
+      } else if (route === 'artigo') {
         app.innerHTML = renderArticle(R.slug);
       } else if (route === 'pilar') {
         app.innerHTML = renderPillar(R.pillar);
@@ -2891,7 +2927,7 @@
         const art = DATA.articles.find(a => a.slug === R.slug);
         if (art) { meta = [art.title + ' | LAVI', art.subtitle]; image = articleImage(art); }
       }
-      setMeta(meta[0], meta[1], image);
+      if (!keepPrerendered) setMeta(meta[0], meta[1], image);
       if (route === 'ferramenta') LAVI_TOOLS.mount(R.slug, app);
 
       if (scrollTop) {
@@ -2963,8 +2999,14 @@
       const app = document.getElementById('app');
       const pre = app.dataset.prerendered === location.pathname;
       delete app.dataset.prerendered;
-      // Ferramentas: o HTML pré-renderizado já é o mesmo que render() gera; manter evita repintar o LCP no boot.
-      renderRoute(false, !pre, pre && /^\/ferramentas\//.test(location.pathname));
+      // Não recrie a capa ou a foto do ensaio se a versão estática já serve à visita.
+      const route = parsePath(location.pathname).route;
+      const noSaves = !STATE.savedArticles.length && !STATE.savedProducts.length;
+      const defaultHome = noSaves && STATE.homePillar === 'Todos' && !STATE.subscribedEmail;
+      const defaultReader = noSaves && STATE.readerTheme === 'paper' && STATE.readerSize === defaultState.readerSize;
+      const keep = ['ferramentas', 'ferramenta'].includes(route) || (route === 'revista' && defaultHome)
+        || (route === 'artigo' && defaultReader);
+      renderRoute(false, !pre, pre && !legacy && keep);
     })();
   </script>
 </body>

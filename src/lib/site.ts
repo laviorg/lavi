@@ -547,7 +547,9 @@ export function orgJsonLd() {
 
 export function absoluteUrl(path: string): string {
   if (path.startsWith("http")) return path;
-  if (!path || path === "/") return SITE.url;
+  if (!path || path === "/") return SITE.url + "/";
+  // As seções compartilhadas pertencem à revista atual e exigem barra final.
+  if (/^\/(casa|corpo|estilo|ritual|sobre)$/.test(path)) path += "/";
   return `${SITE.url}${path.startsWith("/") ? path : `/${path}`}`;
 }
 

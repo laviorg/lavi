@@ -34,7 +34,7 @@ const {
   ogType = "website",
   ogImage = "/images/og-home.jpg",
   ogImageAlt = "Lavi — curadoria silenciosa de casa, corpo e ritual",
-  robots = "index,follow",
+  robots = "index,follow,max-image-preview:large",
   jsonLd,
   current,
   flush = false,
@@ -42,7 +42,7 @@ const {
   modified,
 } = Astro.props;
 
-const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const path = Astro.url.pathname.replace(/\.html$/, "").replace(/\/$/, "") || "/";
 const canonicalUrl = canonical ?? absoluteUrl(path);
 const imageUrl = absoluteUrl(ogImage);
 const fullTitle =
@@ -56,7 +56,7 @@ const ld = jsonLd ?? (ogType === "website" ? orgJsonLd() : undefined);
 <html lang="pt-BR">
   <head>
     <meta charset="utf-8" />
-    {robots.includes("index") && (
+    {!robots.split(",").some((directive) => directive.trim() === "noindex") && (
       <meta name="google-site-verification" content={SITE.verification} />
     )}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
