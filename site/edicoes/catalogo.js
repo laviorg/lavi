@@ -1,6 +1,276 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1206-um-lugar-onde-a-mala-pode-ficar-aberta",
+      "slug": "um-lugar-onde-a-mala-pode-ficar-aberta",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 6 de dezembro",
+      "date": "6 de dezembro de 2026",
+      "publishedAt": "2026-12-06",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Um lugar onde a mala pode ficar aberta",
+      "subtitle": "No apartamento, preparar uma viagem e voltar dela fica mais simples quando a mala tem onde pousar sem tomar o resto da casa.",
+      "body": [
+        "Há malas que tomam a casa assim que se abrem. Uma metade ocupa a cama, a outra tampa a porta do armário, e alguém acaba jantando na sala para deixar a mesa livre para a próxima etapa. Acontece com os preparativos de uma viagem e, de modo um pouco diferente, com a volta. No primeiro caso, a mala vai reunindo o que falta decidir. No segundo, traz uma porção de coisas que precisam recuperar seu lugar. As duas tarefas pedem um ponto de apoio temporário, com espaço para deixar algo por fazer sem interromper todos os outros usos do apartamento.",
+        "Um lugar para abrir a mala pode ser tão simples quanto um trecho de piso que ninguém precisa atravessar naquela semana. Em outra casa, é um banco estável ou uma superfície livre perto do armário. Não é necessário reservar permanentemente o melhor canto para um objeto que passa a maior parte do ano fechado. É mais interessante reconhecer uma posição que possa ser usada quando a viagem se aproxima, sem que alguém precise descobrir de novo onde dormir ou procurar a chave de casa em cima das roupas.",
+        "## Conte o tamanho da mala aberta",
+        "Na vertical, uma mala comum se acomoda atrás da porta ou no fundo do armário. Aberta, ela se espalha pelo lado da tampa, pelo lado das dobradiças e pelo espaço em que a pessoa se abaixa para mexer nela. Antes de escolher o canto, abra a mala vazia sobre uma base apropriada. Veja se a tampa fica firme conforme o desenho da peça e se cabem os movimentos necessários para retirar o que ficou no fundo. Não conte como espaço livre o trecho em que a porta precisa abrir, ou aquela área em que outra pessoa coloca os pés para se vestir.",
+        "Considere também o segundo movimento: fechar a mala e tirá-la dali. Talvez o lugar seja amplo quando ela está vazia, mas uma peça cheia precisa poder mudar de posição sem ser erguida por cima de outro móvel. Se alguém tiver dificuldade para se ajoelhar ou levantar peso, procure um apoio estável de altura conveniente, com capacidade adequada e espaço suficiente para a mala inteira, sem bordas pendendo. Uma cadeira estreita parece resolver até a tampa deslocar o peso. Um apoio que pede equilíbrio constante não desocupa a cabeça de quem ainda tem uma viagem para preparar.",
+        "## Deixe a cama continuar sendo cama",
+        "Arrumar a mala sobre a cama é tentador. A superfície é larga, a luz do quarto costuma ser conhecida e o armário está perto. Se a mala vai sair em poucos minutos e a capa da cama pode ser protegida de acordo com a rotina da casa, talvez seja o caminho mais fácil. O problema aparece quando a tarefa é interrompida. A mala passa a ocupar o lugar em que alguém pretende dormir, e as decisões que estavam em aberto precisam ser tomadas de uma vez. Tirar a mala à noite e repor tudo na manhã seguinte consome mais tempo do que escolher outra superfície para a etapa demorada.",
+        "Se não houver outro lugar, separe a hora de espalhar os objetos da hora de deixar a tarefa em pausa. A cama pode receber temporariamente o que precisa ser visto em conjunto, enquanto a mala descansa num ponto em que a circulação permanece livre. Use uma proteção lavável adequada à superfície se o fundo da mala tiver passado por ambientes em que acumulou sujeira. Na volta, pense onde os sapatos e objetos trazidos da rua podem pousar até serem tratados. É mais fácil distinguir esses destinos antes de pousar tudo no mesmo lençol.",
+        "## Faça espaço para a dúvida, não para a bagunça toda",
+        "Uma viagem raramente se resolve numa sessão. Ainda falta secar uma roupa, decidir se uma peça precisa de ajuste ou confirmar o horário em que a casa ficará fechada. Se esse assunto ocupa a mesa inteira, cada pausa espalha a mesma decisão por mais lugares. Reserve uma área temporária pequena para o que continua pendente, sem bloquear prateleiras e puxadores que as outras pessoas já usam. Às vezes basta um cesto que já existe, um canto de superfície ou um gancho no trecho privado do quarto. Dê preferência ao que pode ser removido de uma vez quando o cômodo voltar à função habitual.",
+        "Mantenha documentos e itens indispensáveis em local seguro e reconhecível, separado do amontoado de possibilidades. Não é preciso expô-los para lembrar que existem. Se duas pessoas compartilham a mala ou o quarto, combinem onde se pode apoiar algo sem confundir o que já foi resolvido com o que ainda espera decisão. Uma casa pequena costuma funcionar melhor com um combinado simples do que com muitas divisórias. Saber que determinado apoio será devolvido ao uso comum naquela noite pode fazer toda a diferença: a mala continua presente, mas a casa não fica em suspenso.",
+        "## Na volta, deixe a mala apontar para os lugares certos",
+        "Desfazer a mala tem um ritmo diferente de prepará-la. A prioridade do primeiro momento talvez seja encontrar o carregador, tirar algo que chegou úmido ou separar o que merece cuidado, não colocar cada objeto de volta em seu endereço definitivo. Por isso vale abrir a mala onde a primeira separação pode ser feita sem carregar tudo para a cama ou o sofá. Roupas que seguem para a lavagem podem ir de lá até o local habitual da casa. Objetos limpos e secos podem voltar ao armário depois, num momento em que seja possível olhar para eles com calma.",
+        "Observe a parte externa antes de fechar e guardar. Limpe e seque de acordo com o material e com as instruções do fabricante. Se a mala tem bolsos, passe por eles enquanto ainda é fácil devolver o que apareceu. Uma peça que permanece aberta por alguns dias não é um fracasso doméstico. O arranjo funciona se ela ocupa um lugar previsto, se ninguém precisa contorná-la no escuro e se você consegue guardar o que sai dela sem remontar todo o cômodo. Quando isso não acontece, mudar o ponto de apoio ajuda mais do que apertar o tempo de quem acabou de chegar.",
+        "## Preserve o que funciona quando não há viagem",
+        "Antes de pensar num banco novo ou numa mobília específica, olhe para o que fica disponível em datas normais. Um apoio existente talvez possa mudar de uso por uma tarde. Um trecho de piso usado só de dia pode servir à mala por uma parte da manhã, se for liberado depois. Se o apartamento é compartilhado, a posição mais óbvia para uma pessoa pode ser justamente o caminho de outra. Vale ensaiar a abertura fora da correria, definir quando a área volta ao uso comum e guardar a mala onde ela possa sair sem deslocar um móvel inteiro.",
+        "Viajar mexe com o ritmo da casa antes de mexer com o calendário. A melhor maneira de acolher essa mudança é dar a ela um espaço com começo e fim. Quando há um lugar confiável para abrir a mala, o quarto ainda pode escurecer na hora de dormir, a porta ainda abre até o fim e a mesa ainda recebe o jantar. Alguns dias depois, na volta, o mesmo ponto serve para pôr as coisas em ordem sem pressa. A mala fica aberta o tempo de que precisa. O resto da casa continua em uso."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-06/um-lugar-onde-a-mala-pode-ficar-aberta-1.webp",
+          "alt": "Mala escura aberta sobre um banco de madeira, com roupas claras dobradas.",
+          "caption": "Um apoio firme libera a cama enquanto a mala está aberta.",
+          "width": 352,
+          "height": 352
+        },
+        {
+          "src": "/edicoes/2026-12-06/um-lugar-onde-a-mala-pode-ficar-aberta-2.webp",
+          "alt": "Mãos ajeitam a mala de tecido sobre o banco ao lado de uma bolsa pequena.",
+          "caption": "O apoio também facilita guardar a mala quando a viagem acaba.",
+          "width": 352,
+          "height": 352
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1206-banco"
+      ],
+      "curatorialNote": "Se já houver um banco firme em casa, experimente como apoio temporário antes de comprar outra peça.",
+      "wordCount": 1177
+    },
+    {
+      "id": "a-1206-chegar-de-bicicleta-e-seguir-o-dia",
+      "slug": "chegar-de-bicicleta-e-seguir-o-dia",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 6 de dezembro",
+      "date": "6 de dezembro de 2026",
+      "publishedAt": "2026-12-06",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Chegar de bicicleta e seguir o dia",
+      "subtitle": "Entre guardar o capacete e abrir a mochila, algumas escolhas fazem a transição da rua para o próximo compromisso caber em poucos minutos.",
+      "body": [
+        "O trecho mais complicado de uma ida de bicicleta pode ser o que acontece depois de guardar a bicicleta. Você prende o cadeado, entra no prédio e, antes de entender onde pôr a mochila, já está cumprimentando alguém. A camisa que estava bem quando saiu de casa agora incomoda entre as costas e o tecido da bolsa. O cabelo conserva o desenho do capacete, e os poucos minutos que pareciam suficientes na rua passam depressa num corredor em que não há onde apoiar nada. Nessa hora, uma troca de roupa completa talvez fosse boa, mas não é a única resposta. Chegar com algum conforto depende de dar um destino a cada coisa na ordem em que ela deixa de ser necessária.",
+        "Comece pelo lugar da chegada. Um escritório com bicicletário no térreo e banheiro no andar de cima permite um arranjo diferente de um café onde você tem de entrar já com a bolsa fechada. Em alguns prédios, há espaço para guardar o capacete e deixar um objeto secar; em outros, o que veio na mochila precisa continuar lá durante o dia. Pergunte sobre as regras do local e pense no intervalo que realmente existe entre desmontar e começar o próximo compromisso. Um plano de dois minutos pode funcionar melhor que um ritual de dez cuja primeira etapa só acontece nos dias raros em que ninguém está esperando.",
+        "## Entre o cadeado e a porta",
+        "Faça primeiro o que exige as duas mãos. Guarde a bicicleta no ponto permitido, prenda o cadeado e só então retire o que não vai mais usar no trajeto. Se precisa levar uma luz removível ou a chave da trava, dê a essas peças um bolso em que não se misturem com a roupa limpa. Chave, capacete e cartão de entrada podem pedir destinos diferentes, ainda que ocupem a mesma mão quando você desce. Reserve um pequeno momento para transferi-los de maneira previsível. A cena que vale evitar é a que obriga a reabrir a mochila ao pé de uma catraca com outras pessoas esperando, enquanto o capacete escorrega do braço.",
+        "Se houver um lugar adequado e você tiver tempo, tire a mochila das costas antes de lidar com o que veio dentro dela. Deixar o peso num apoio firme, ainda que por um minuto, torna mais fácil abrir a bolsa sem amassar a camisa de troca e sem equilibrar um capacete no ombro. Não conte com uma bancada vazia se nunca a encontrou vazia naquele horário. Procure uma superfície autorizada e estável ou escolha um bolso que possa abrir com a bolsa no colo. Para jornadas repetidas, pode ser útil chegar alguns minutos antes nas primeiras vezes e descobrir quanto dura esse trecho final sem a pressão de acertar tudo de primeira.",
+        "## Trocar a peça certa, em vez de carregar todas",
+        "Num percurso curto, talvez o desconforto esteja concentrado na camiseta que ficou sob as alças. Trocar apenas essa camada pode bastar. Quem chega de camisa ao trabalho pode levar uma peça leve exclusiva para o trajeto e transportar a camisa que vai usar depois. Dobre de maneira que seja possível retirá-la sem encostar no cadeado ou raspar num fecho. Se ela costuma chegar marcada, experimente colocar uma peça plana e leve por baixo para reduzir as dobras apertadas. Em outro tipo de compromisso, manter uma camiseta seca e uma camada para vestir por cima já resolve a diferença entre o conjunto da rua e o que funciona dentro do prédio.",
+        "Nem todos os dias exigem a mesma troca. Um trajeto com subida, outro que inclui espera em pé no sol e uma volta curta em horário mais fresco pedem decisões distintas. Observe em que parte da roupa costuma sentir vontade de mudar ao chegar. Talvez sejam as meias num dia em que atravessou rua molhada, talvez apenas a gola num dia em que usou mochila. Para um encontro informal, trazer uma camisa extra pode não compensar o volume. Quando há uma reunião longa logo após a chegada, a mesma peça pode justificar o espaço. O critério é o próximo uso, não a ideia de ter um kit pronto para toda ocasião.",
+        "## Uma toalha pequena e uma volta possível",
+        "Uma toalha leve de mão pode ajudar a secar rosto e pescoço quando existe um lugar para usá-la com privacidade. Não precisa fazer o papel de toalha de banho nem absorver a roupa inteira. Escolha uma que consiga dobrar sem capricho e levar separada das peças limpas. Se você já dispõe de papel ou toalha no local, talvez não precise carregar nada. Um pente pequeno faz sentido se é o que você já usa para ajeitar o cabelo. Para outras pessoas, as mãos bastam. Olhe de perto o que aconteceu com o penteado, não o volume de produtos disponíveis para reconstruí-lo. A maioria dos ajustes em trânsito trabalha com a forma que o cabelo já assumiu.",
+        "Se alguma peça precisar voltar úmida, separe-a de cadernos, documentos e da troca limpa. Um saco lavável ajuda no transporte quando a construção e o fechamento servem para esse fim; não substitui um local para arejar ou lavar depois, conforme as orientações do tecido. Abra quando chegar a um ponto em que possa retirar as peças. Se você pedala também na volta, considere em que condições estará o que usou na ida e se prefere reservar uma camada seca para vestir de novo. Em alguns lugares, dá para deixar uma peça de troca no armário. Em outros, reduzir o kit é melhor do que depender de algo que só funciona recorrendo a uma instalação que não existe.",
+        "## Preparar o próximo gesto",
+        "Depois de algumas idas, identifique o passo que ainda ocupa mais tempo. Se a camisa limpa está sempre no fundo, coloque-a perto da abertura, separada do que veio da bicicleta. Se a dificuldade é guardar o capacete, encontre primeiro um ponto seguro para ele; nada melhora por trocar os frascos da nécessaire. Se o horário faz você chegar direto à mesa, experimente deslocar parte do preparo para a véspera, como pendurar a camisa que levará e deixar a chave da trava no lugar de sempre. Mude uma coisa por vez. Você logo percebe o que resolveu uma dificuldade concreta e o que apenas deu ao kit uma aparência organizada.",
+        "A bicicleta pode continuar sendo o meio mais agradável de atravessar um trecho da cidade mesmo que o final nunca saia igual. Um dia chove, noutro o elevador demora, e às vezes a pessoa que você ia encontrar já está na entrada. O arranjo bom tolera esses imprevistos. Permite guardar a chave, pousar a bolsa e escolher entre secar o rosto, trocar uma peça ou simplesmente seguir. Depois, o que precisa voltar para casa tem lugar próprio. Quando você consegue chegar e prestar atenção a quem veio receber você, em vez de procurar onde pôr o capacete, a transição já encontrou o tamanho certo."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-06/chegar-de-bicicleta-e-seguir-o-dia-1.webp",
+          "alt": "Bicicleta estacionada, com capacete no guidão e garrafa no quadro.",
+          "caption": "A troca começa quando cada objeto do percurso encontra seu lugar.",
+          "width": 352,
+          "height": 352
+        },
+        {
+          "src": "/edicoes/2026-12-06/chegar-de-bicicleta-e-seguir-o-dia-2.webp",
+          "alt": "Camiseta clara, toalha pequena e garrafa de água sobre um banco de madeira.",
+          "caption": "Deixe a troca seca ao alcance da mão.",
+          "width": 352,
+          "height": 352
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-toalha-egipcio"
+      ],
+      "curatorialNote": "Uma toalha pequena, limpa e fácil de separar do que voltou úmido ajuda na transição.",
+      "wordCount": 1118
+    },
+    {
+      "id": "a-1206-o-branco-que-voce-gosta-de-vestir",
+      "slug": "o-branco-que-voce-gosta-de-vestir",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 6 de dezembro",
+      "date": "6 de dezembro de 2026",
+      "publishedAt": "2026-12-06",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O branco que você gosta de vestir",
+      "subtitle": "Entre o marfim, o neutro e o frio, a escolha fica mais fácil quando sai da vitrine e encontra a janela, a roupa de sempre e os lugares do seu dia.",
+      "body": [
+        "Uma camisa comprada como branca pode chegar em casa e mudar de nome diante da janela. Ao lado da camiseta de sempre, ela parece marfim. Depois, numa sala iluminada por uma lâmpada fria, a diferença diminui e a camiseta antiga ganha uma borda azulada que nunca tinha chamado atenção. As duas peças continuam brancas em situações comuns. O que mudou foi a comparação, e é justamente por isso que escolher um branco olhando uma única foto ou confiando no nome impresso na etiqueta costuma dar menos segurança do que vestir a peça com algo conhecido.",
+        "Em vez de procurar o branco certo para uma pessoa, vale procurar um branco que agrade em circunstâncias reais. A escolha inclui o que acontece perto do rosto, mas também a distância entre uma camisa e a calça que você usa toda semana, a textura sob a luz, a necessidade de uma segunda camada e até a vontade que dá de repetir a roupa. Não há razão para transformar essa observação em diagnóstico. Duas pessoas podem gostar de efeitos opostos no mesmo conjunto, e a mesma pessoa pode preferir um branco suave para o trabalho e outro mais nítido no fim de semana.",
+        "## Dê uma referência ao olho",
+        "Traga três peças para perto da janela, sem sol batendo diretamente sobre uma só. Pode ser uma camisa antiga, uma toalha branca e um lenço claro, desde que você saiba que está comparando superfícies diferentes. Junte as bordas. Uma delas talvez pareça mais creme, outra faça o fundo parecer mais azul e uma terceira se situe entre as duas. Esses nomes descrevem posições naquele grupo, não a essência de cada objeto. A folha de papel, se estiver à mão, também pode ajudar a enxergar o contraste, mas não precisa virar um padrão absoluto. Papel, tecido e luz se comportam de modos diferentes.",
+        "Marfim costuma ser o nome útil para um branco com inclinação mais quente, que pode lembrar papel antigo ou porcelana de tonalidade levemente cremosa. Um branco neutro parece menos inclinado a um dos lados quando comparado com os outros que estão à mesa. Um branco frio dá uma impressão mais nítida e, em alguns casos, discretamente azulada. Na loja, as mesmas palavras podem nomear cores diferentes. Se a foto de um produto branco é feita sobre fundo também branco, procure imagens em outra luz ou alguma referência visual que não dependa só da tela.",
+        "Faça primeiro a comparação de perto e depois afaste as peças um pouco. Um par de brancos cuja diferença é evidente quando as bordas se encostam talvez conviva muito bem quando uma faixa de tecido escuro fica entre elas. O contrário também acontece: duas peças parecem combinar sobre a mesa e, no corpo, uma gola acaba desenhando uma moldura que destaca mais a diferença. Compare na posição em que pretende usar. Uma camisa perto do rosto não faz o mesmo trabalho que uma saia branca ou o punho claro aparente sob outra manga.",
+        "## Experimente com o armário que realmente sai de casa",
+        "Escolha duas peças de baixo familiares. Uma pode ser a calça escura de trabalho; a outra, uma saia cor de areia ou uma peça cinza. Vista o primeiro branco com ambas antes de passar para o segundo. Perto de uma calça cor de pedra, um branco quente pode formar uma passagem suave. Com preto ou azul escuro, um branco frio pode deixar os limites bem visíveis, enquanto um marfim dá outra leitura ao contraste. Nenhum desses resultados determina qual é o melhor. Você está decidindo se quer enxergar a roupa em duas áreas muito definidas ou se prefere uma transição menos marcada.",
+        "Quando quiser vestir branco com branco, considere onde as camadas se tocam. Uma gola neutra pode aparecer bem sobre uma peça mais cremosa quando a textura de cada uma é legível. Duas peças lisas e muito próximas podem parecer uma tentativa de repetir exatamente a cor, deixando a pequena diferença mais evidente. Se isso incomoda, acentue a distância com uma trama diferente ou um acessório que já tem. É uma resposta mais econômica do que procurar um tecido que corresponda ao outro em todas as luzes.",
+        "Preste atenção à roupa íntima e à camada de baixo que você já usa com peças claras. Uma camisa pode parecer opaca dobrada no balcão e transparente quando recebe luz por trás ou fica esticada nos ombros. Experimente em pé e sentada, de frente e de perfil. Veja se o branco que você escolheu continua interessante quando outra camada entra por necessidade. A textura também muda o efeito: um tecido brilhante devolve pontos de luz mais definidos, enquanto uma trama de superfície irregular cria regiões pequenas de sombra. Às vezes, o incômodo atribuído à cor vem da maneira como o material recebe luz ou mostra o que está sob ele.",
+        "## Confira outra luz antes de decidir",
+        "Leve as duas versões preferidas para um corredor ou uma sala semelhante àquela em que você vai passar mais tempo. Se vai usá-las à noite, faça a prova sob luz artificial. Não espere o mesmo resultado observado na janela. O que importa é saber se a mudança continua agradável para você. Uma fotografia das duas versões no mesmo enquadramento pode guardar a comparação, mas a câmera ajusta a imagem de acordo com a cena. Use a foto para lembrar o conjunto, não para validar qual tecido era de fato mais branco.",
+        "Se estiver escolhendo para uma rotina de trabalho, experimente por alguns minutos, com as mangas na posição em que costumam ficar e a parte de baixo que realmente veste. No fim da prova, pergunte mais sobre uso do que sobre efeito: qual peça você já consegue imaginar na segunda e na quinta? Qual exige providenciar outra roupa para não ficar desconfortável ou para preservar uma intenção que só aparecia numa luz? O branco mais fácil de repetir não precisa ser o menos expressivo. Precisa apenas combinar com uma parte suficientemente real da vida.",
+        "Quem estiver olhando uma peça emprestada ou de segunda mão pode também reparar em como o branco se manteve entre a gola e as áreas menos expostas. Uma diferença pequena pode fazer parte do aspecto de uma peça já usada. Compare só o que importa para vesti-la, sem exigir que todo branco pareça recém-saído da caixa.",
+        "Antes de procurar um tom novo, volte à peça branca que você já põe para lavar com frequência. Talvez seja ela que ensine qual contraste você gosta, em qual tecido vale repetir uma compra ou por que a versão guardada há meses nunca encontra companhia. Se as duas preferidas funcionam em lugares diferentes, deixe que continuem assim. A camisa marfim não precisa substituir a branca fria, e a branca fria não precisa provar que serve para qualquer combinação. Quando o tom escolhido sai de casa sem exigir uma nova teoria a cada manhã, a comparação já cumpriu o seu papel."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-06/o-branco-que-voce-gosta-de-vestir-1.webp",
+          "alt": "Três camisas claras de tons diferentes, em cabides junto à janela.",
+          "caption": "A diferença entre os brancos aparece melhor quando as peças estão próximas.",
+          "width": 352,
+          "height": 352
+        },
+        {
+          "src": "/edicoes/2026-12-06/o-branco-que-voce-gosta-de-vestir-2.webp",
+          "alt": "Mãos comparam dois tecidos claros sobre uma peça de jeans.",
+          "caption": "Um tecido que você já usa ajuda a decidir qual branco faz sentido.",
+          "width": 352,
+          "height": 352
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-ed-corpo-5"
+      ],
+      "curatorialNote": "Coloque duas camisas em cabides e compare junto à janela, com uma peça de baixo que você usa sempre.",
+      "wordCount": 1125
+    },
+    {
+      "id": "a-1206-a-visita-que-ainda-nao-acabou",
+      "slug": "a-visita-que-ainda-nao-acabou",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 6 de dezembro",
+      "date": "6 de dezembro de 2026",
+      "publishedAt": "2026-12-06",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A visita que ainda não acabou",
+      "subtitle": "Entre chegar em casa e contar como foi, cabe um intervalo para reparar no detalhe que voltou com você.",
+      "body": [
+        "Quando a porta fecha por dentro, ainda dá para ouvir na cabeça o modo como alguém se despediu. Você põe a chave no lugar, tira os sapatos e se lembra de uma frase que, na hora, quase passou batida. A visita terminou há vinte minutos, mas não chegou a acabar. Quem volta de uma tarde na casa de alguém traz um resto de movimento: o caminho até a estação, a mão que embrulhou um pedaço de bolo, a pergunta que surgiu quando já estavam procurando o elevador. Em casa, esse resto costuma encontrar duas saídas rápidas. Ou vira uma imagem mostrada a outros, ou desaparece sob as primeiras coisas que precisam ser feitas.",
+        "Pode haver uma terceira saída, sem grande invenção. Antes de explicar para alguém como foi, repare no que ainda está acontecendo com você. Não é preciso adiar mensagens urgentes nem entrar em casa em silêncio. Se alguém pediu que você avise quando chegar, avise. Se há um cachorro esperando ou uma criança com sono, cuide disso. A pausa de que se fala aqui vem no primeiro ponto em que já não é preciso responder a nada. Às vezes é no caminho da porta à cozinha; às vezes é só quando você apaga a luz.",
+        "## Abra o que veio com você",
+        "Se a pessoa entregou comida, guarde como deve ser guardada. Se devolveu um livro, ponha num lugar onde você consiga reabrir. O gesto concreto ajuda a recordar o que cercava aquele objeto. Talvez o bolo viesse de uma forma que a mãe da pessoa usava, ou o livro tenha voltado com um pedaço de papel dentro, não para marcar uma página importante, mas para interromper a leitura quando chamaram para a mesa. Repare nesse detalhe antes de arrumar o resto. Se não veio nada na mão, a bolsa talvez ainda traga o papel com o endereço ou o casaco tenha guardado o cheiro de chuva do trajeto.",
+        "Não procure imediatamente o detalhe mais bonito. A memória de uma visita não depende de uma cena exemplar. De um almoço ótimo pode sobrar na cabeça o barulho da gaveta que enroscava. De uma reunião difícil pode ficar a lembrança de alguém que baixou o tom para perguntar se você queria água. Dê lugar ao que volta espontaneamente. A curiosidade de pensar por que determinada frase ficou vai trazer mais da tarde do que abrir a câmera e escolher a foto em que ninguém piscou.",
+        "## Escreva alguma coisa que a fotografia não mostra",
+        "Se tiver vontade de anotar, experimente duas ou três linhas no caderno ou num papel que já esteja perto. Ponha a data se isso for útil. Depois dê nome ao que seria difícil recuperar só olhando uma imagem: a história que fez alguém rir antes de terminar, a chuva que chegou quando o café estava sendo passado ou a direção em que a vizinha apontou para falar de uma rua antiga. Não precisa registrar a conversa inteira. Quando contém duas palavras exatas ou um gesto particular, uma frase curta já devolve a tarde com mais precisão que uma página cheia de elogios genéricos.",
+        "Há lembranças que pertencem também às outras pessoas. Se alguém falou de um assunto reservado, não o transforme em legenda, recado para terceiros ou história que vai circular sem a voz de quem contou. Deixar de escrever pode ser a escolha mais delicada. O mesmo cuidado se aplica às fotografias. Uma sala, um retrato de família no fundo ou alguém que não esperava aparecer na sua imagem podem trazer mais informação do que você percebeu quando tocou na tela. Se quiser compartilhar e o contexto não deixar claro se todos se sentem à vontade, combine antes.",
+        "## Agradeça pelo que aconteceu, sem narrar o encontro inteiro",
+        "Talvez a única coisa que você queira mandar nessa volta seja uma mensagem a quem recebeu. Em vez de selecionar a imagem mais apresentável, diga que gostou de passar aquela hora juntos ou retome algo que tenha acontecido. Contar que o caminho de volta ficou mais leve depois da conversa, se foi o caso, já diz bastante. A mensagem não precisa abrir uma segunda visita por telefone. Um agradecimento que não cobra resposta pode encerrar o encontro com gentileza, principalmente quando quem recebeu ainda está guardando copos ou dando atenção a outras pessoas.",
+        "Se houve algo mal resolvido, não use a pausa como obrigação de produzir uma versão agradável da tarde. Você pode demorar um pouco para decidir se vale retomar o assunto. Escrever sem enviar talvez ajude a separar o que gostaria que tivesse sido diferente daquilo que já merece uma conversa clara. Se é algo prático, como combinar a devolução de uma travessa, resolva diretamente. Uma visita pode ter sido preciosa e cansativa, familiar e estranha, sem que uma coisa precise anular a outra para sair bem num relato.",
+        "## Escolha mais tarde o que vale dividir",
+        "No dia seguinte, veja se ainda quer publicar. Algumas imagens vão perder a urgência sem perder valor. Talvez queira mandar uma delas só para quem estava lá. Talvez prefira guardá-la junto das poucas que mostram aquela casa nos dias em que você a conheceu. Se publicar, escolha a fotografia pelo que ela realmente conta e confirme se pode expor quem aparece. Uma legenda pode completar a cena sem falar por todas as pessoas da mesa. E uma lembrança que permanece privada não vale menos: às vezes ela precisa da intimidade do lugar onde aconteceu para continuar inteira.",
+        "Você também pode descobrir que o dia deixou uma vontade prática. Fazer de novo o prato servido, devolver o livro numa data possível ou convidar a pessoa para uma tarde que caiba nas duas agendas são maneiras de estender o encontro sem reconstruí-lo. Escolha um único gesto que tenha relação com o que vocês viveram. Se cada visita gerar uma lista de providências, a pausa perde a leveza. Às vezes a coisa mais fiel a fazer é comer o bolo no dia seguinte e perceber, com a boca cheia, de qual bolo a pessoa estava falando.",
+        "## Dê ao próximo dia o espaço que sobrou",
+        "Se nenhuma imagem chamou de novo, a pausa não falhou. Algumas tardes se acomodam sem deixar um objeto ou uma frase que se possa exibir. Elas alteram só um detalhe: você pega a rua por onde voltou, reconhece a voz de quem fez companhia no ônibus ou resolve abrir a janela da cozinha um pouco antes de escurecer. O gesto pequeno não exige que você o anote. Sua vantagem é caber na volta, depois da porta e antes de o resto do dia recomeçar, sem cobrar outra forma de atenção de quem já esteve atento a tanta coisa.",
+        "Na próxima visita, talvez você tire muitas fotos e mostre uma logo que chegue. Isso também pode fazer parte do prazer, quando o que você quer é dividir. O intervalo ficou disponível para outra vez: pôr a chave no lugar, lembrar como alguém se despediu e deixar que esse detalhe encontre seu próprio destino. A casa de que você voltou ainda existe a algumas ruas ou horas dali. Por um instante, há um pedaço dela na sua cozinha, antes de qualquer legenda."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-06/a-visita-que-ainda-nao-acabou-1.webp",
+          "alt": "Mão pousa um papel dobrado ao lado das chaves sobre um móvel de madeira.",
+          "caption": "O que volta no bolso já conta uma parte da visita.",
+          "width": 352,
+          "height": 352
+        },
+        {
+          "src": "/edicoes/2026-12-06/a-visita-que-ainda-nao-acabou-2.webp",
+          "alt": "Copo de água e caderno fechado junto à janela no começo da noite.",
+          "caption": "O registro pode esperar até você voltar a reparar no dia.",
+          "width": 352,
+          "height": 352
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-ed-ritual-1"
+      ],
+      "curatorialNote": "Um caderno pequeno guarda uma frase ou um detalhe sem exigir um relato completo.",
+      "wordCount": 1152
+    },
+    {
+      "id": "a-1206-uma-luz-para-o-que-se-faz-com-as-maos",
+      "slug": "uma-luz-para-o-que-se-faz-com-as-maos",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 6 de dezembro",
+      "date": "6 de dezembro de 2026",
+      "publishedAt": "2026-12-06",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Uma luz para o que se faz com as mãos",
+      "subtitle": "Enfiar a linha na agulha ou descobrir por onde uma peça se soltou pede claridade no ponto certo. Como montar um lugar temporário para pequenos consertos, sem tirar da mesa seus outros usos.",
+      "body": [
+        "Um botão cai na hora de vestir a camisa, mas só encontra de novo o caminho até o tecido à noite. A essa altura, a mesa já serviu de tudo: bancada para abrir correspondência, superfície para dobrar roupa, lugar de jantar. Sob a luz do teto, dá para encontrar o carretel, mas o furo da agulha parece sumir quando a mão se aproxima. A primeira reação é abaixar a cabeça. Em seguida, vem a tentativa de girar a cadeira ou levar a camisa até a pia. O que falta ali não é mais claridade em toda a casa. É luz onde duas mãos têm de se encontrar.",
+        "Uma luminária pequena muda o uso da mesa sem precisar convertê-la em oficina. Seu trabalho é iluminar a tarefa, seja ela recolocar a dobradiça de uma caixa de madeira ou fazer a primeira dobra de uma bainha. Depois, a luminária pode sair de cena junto com o pano, as peças e os alfinetes. A vantagem aparece justamente em casas onde não se pode deixar um projeto armado de um dia para o outro. Um arranjo simples precisa ser bom tanto para começar quanto para guardar.",
+        "## Descubra para onde vai a sombra",
+        "Comece com a cadeira em que você realmente se senta e com um objeto que já conhece. Pode ser uma camisa de algodão escuro ou a pequena caixa cujas emendas aparecem quando se passa o dedo. Ponha a luz de lado e olhe o que acontece quando você leva a mão até o ponto de trabalho. Se escreve ou costura com a mão direita, experimente primeiro iluminar pela esquerda, e vice-versa. Na prática, quem segura o tecido, quem guia a ferramenta e quem precisa ver a ponta podem mudar de posição no meio da tarefa.",
+        "Também vale deslocar a própria peça. Uma tampa de madeira virada um pouco de lado pode mostrar melhor a linha onde se encaixa do que quando fica alinhada à borda da mesa. Luz lateral também ajuda a perceber o relevo de um ponto solto ou de uma costura que repuxa. Para comparar dois botões quase iguais, talvez seja mais fácil trazê-los para o centro de um facho mais amplo. Se o gesto exige que você vire sempre o objeto com a mesma mão que o mantém firme, ajuste a direção da cúpula antes de continuar.",
+        "## Escolha um fundo que ajude a ver",
+        "Uma mesa escura faz sumir um parafuso escuro. Uma toalha estampada pode esconder o início de um fio ou o fecho mínimo de um brinco. Em vez de mudar o tampo, coloque sob o objeto uma folha opaca, uma bandeja rasa ou um retalho liso e firme. Escolha a cor pelo contraste que ela oferece naquele momento. Linha branca aparece melhor sobre um fundo mais escuro; um trilho ou um fecho de metal escurecido pode ficar mais fácil de distinguir sobre papel claro. Uma superfície removível ainda permite levantar todas as peças de uma vez quando chega a hora do jantar.",
+        "Se o metal devolve um ponto muito intenso de luz, vire o objeto um pouco de cada vez ou desloque a luminária para que o reflexo deixe a linha de visão. Faça o mesmo com a agulha, se o brilho encobre justamente o furo que se quer achar. Uma boa posição revela a parte da peça que interessa sem obrigar ninguém a olhar de frente para a fonte de luz. Às vezes, o que melhora a visão é tirar o excesso de brilho de um lugar, não aumentar o brilho de todos os outros.",
+        "## Preserve o espaço do gesto",
+        "Antes de decidir onde deixar a base da luminária, abra inteira a roupa que vai receber a bainha. Um braço que parece curto quando se olha só para a agulha pode atravessar bem a área útil. Uma base que parecia pequena pode ocupar exatamente o lugar de que a mão precisa para estender o tecido sem amassar a dobra. Em mesa compartilhada, reserve um lado para o material e outro para o movimento. Uma bandeja que acompanha o trabalho ajuda: parafusos, botões e ferragens ficam separados do tecido e não somem por baixo de uma manga.",
+        "Se fizer sentido usar uma luminária de apoio, prefira colocá-la onde não balance quando alguém encosta nos móveis. Se o modelo prende na borda, confira se essa posição é compatível com o tampo e se deixa espaço para se sentar. Pense também no trajeto do cabo, se houver, antes de começar: ele não precisa atravessar a passagem de quem divide a casa. São cuidados de arranjo, como puxar a cadeira para mais perto em vez de trabalhar debruçado. A luminária deve se adaptar ao gesto, sem virar mais um objeto a ser contornado.",
+        "A altura da cadeira também interfere nesse pequeno mapa. Quem trabalha com os cotovelos suspensos tende a trazer a peça mais para perto do rosto, até aparecer uma sombra que não existia com o tecido pousado. Antes de mexer na luminária outra vez, apoie os antebraços e recupere o lugar da peça. O ponto de luz pode estar onde devia; eram as mãos que já tinham saído dele.",
+        "## Reserve um lugar para o que ainda não terminou",
+        "Um conserto costuma ficar pela metade por motivos comuns. Falta um botão do tamanho certo, a cola precisa descansar, alguém chama da cozinha. Antes de apagar a luz, reúna as partes numa caixa rasa ou num envelope junto do objeto. Se houver parafusos de formatos diferentes, separe-os em recipientes pequenos e escreva onde cada grupo estava. Para costura, guarde agulhas e alfinetes num estojo ou almofada próprios em vez de deixá-los atravessados no tecido. O ganho é não precisar começar de novo procurando o que estava à sua frente poucos minutos antes.",
+        "Há tarefas que podem esperar pelo dia seguinte. Comparar o tom de um remendo com o de uma roupa é uma delas, especialmente quando as duas cores parecem iguais àquela hora e você pretende usar a peça à luz do dia. Se as mãos já se cansaram de procurar o mesmo ponto, também não há vantagem em insistir. Um apoio de luz serve para facilitar o trabalho, não para estender a noite até que tudo esteja resolvido.",
+        "## Curadoria: um foco que muda de posição",
+        "Uma luminária pequena merece espaço nessa rotina se for fácil orientar o foco e se permanecer na posição escolhida enquanto você trabalha. Vale prestar atenção à altura que deixa as mãos livres e ao quanto da superfície fica iluminada quando a peça é aberta. Talvez a luminária que já acompanha a leitura tenha essas qualidades: leve-a à mesa antes de procurar outra. O melhor sinal não está no aspecto da luz vista da porta. Está na hora em que a linha passa, a caixa fecha de novo e sobra lugar para pousar a xícara."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-06/uma-luz-para-o-que-se-faz-com-as-maos-1.webp",
+          "alt": "Luminária escura ilumina linha e botão sobre uma mesa de madeira.",
+          "caption": "A claridade vai para o lugar onde as mãos trabalham.",
+          "width": 352,
+          "height": 352
+        },
+        {
+          "src": "/edicoes/2026-12-06/uma-luz-para-o-que-se-faz-com-as-maos-2.webp",
+          "alt": "Mãos costuram um botão numa camisa sobre a mesa.",
+          "caption": "Tecido, linha e botão ficam mais fáceis de distinguir com luz dirigida.",
+          "width": 352,
+          "height": 352
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1206-luminaria"
+      ],
+      "curatorialNote": "Experimente a luminária de leitura que já tem antes de escolher outra para pequenos reparos.",
+      "wordCount": 1097
+    },
+    {
       "id": "a-moda-guia-de-casacos",
       "slug": "guia-de-casacos",
       "pillar": "Estilo",
@@ -2027,6 +2297,34 @@ window.LAVI_EDICOES = {
       "alt": "Fotografia em preto e branco apoiada em um móvel, dentro de uma moldura de madeira.",
       "imageWidth": 504,
       "imageHeight": 248
+    },
+    {
+      "id": "p-1206-banco",
+      "slug": "p-1206-banco",
+      "name": "Banco firme para apoiar a mala",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Organização",
+      "why": "Use como apoio provisório quando viajar. Entre viagens, devolva o banco ao lugar em que ele já tem função.",
+      "spec": "Prefira um apoio firme, com área para as duas metades da mala e sem obstruir portas e passagens.",
+      "img": "/edicoes/2026-12-06/um-lugar-onde-a-mala-pode-ficar-aberta-1.webp",
+      "alt": "Mala escura aberta sobre um banco de madeira, com roupas claras dobradas.",
+      "imageWidth": 352,
+      "imageHeight": 352
+    },
+    {
+      "id": "p-1206-luminaria",
+      "slug": "p-1206-luminaria",
+      "name": "Luminária pequena de foco ajustável",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Luz",
+      "why": "Direcione a claridade para a costura ou o conserto sem ocupar toda a mesa.",
+      "spec": "Base firme, articulação que segura a posição e comando ao alcance. Compare a sombra da sua mão nos dois lados antes de escolher.",
+      "img": "/edicoes/2026-12-06/uma-luz-para-o-que-se-faz-com-as-maos-1.webp",
+      "alt": "Luminária escura ilumina linha e botão sobre uma mesa de madeira.",
+      "imageWidth": 352,
+      "imageHeight": 352
     }
   ],
   "featured": [
