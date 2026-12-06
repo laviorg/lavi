@@ -101,7 +101,7 @@ await page.setViewport({ width: 1280, height: 900 });
 page.on('pageerror', e => fail('erro de JS no navegador: ' + e.message));
 await page.goto(BASE + '/', { waitUntil: 'networkidle0' });
 const data = await page.evaluate(() => ({
-  articles: DATA.articles.map(a => ({ slug: a.slug, title: a.title, subtitle: a.subtitle, pillar: a.pillar, author: a.author, date: a.date, publishedAt: a.publishedAt, photos: a.photos, archive: a.archive, format: a.format, words: (a.body || []).join(' ').split(/\s+/).length, img: articleImage(a) })),
+  articles: DATA.articles.map(a => ({ slug: a.slug, title: a.title, subtitle: a.subtitle, pillar: a.pillar, section: a.section, author: a.author, date: a.date, publishedAt: a.publishedAt, photos: a.photos, archive: a.archive, format: a.format, words: (a.body || []).join(' ').split(/\s+/).length, img: articleImage(a) })),
   products: DATA.products.map(p => ({ id: p.id, name: p.name, brand: p.brand, img: p.img, pillar: p.pillar, url: productUrl(p) })),
   legal: typeof LEGAL_PAGES !== 'undefined' ? Object.keys(LEGAL_PAGES) : [],
   tools: window.LAVI_TOOLS ? LAVI_TOOLS.list.map(t => ({ slug: t.slug, name: t.name, title: t.title, desc: t.desc, card: t.card, category: t.category, pillar: t.pillar, faq: t.faq, sources: t.sources })) : [],
@@ -126,6 +126,7 @@ const routes = [];
 const add = (url, kind, extra = {}) => routes.push({ url, kind, ...extra });
 add('/', 'home');
 for (const p of Object.keys(PILLAR_SLUG)) add(`/${PILLAR_SLUG[p]}/`, 'pilar', { pillar: p });
+if (data.articles.some(a => a.section === 'moda')) add('/estilo/moda/', 'moda');
 add('/arquivo/2026-11/', 'arquivo');
 for (const r of ['curadoria', 'protocolos', 'carta', 'estudio', 'sobre']) add(`/${r}/`, r);
 for (const r of data.legal) add(`/${r}/`, 'legal');
@@ -140,12 +141,12 @@ function jsonld(r, title, desc, img) {
     graph.push({ '@type': 'WebSite', '@id': SITE_ID, name: 'LAVI', url: ORIGIN + '/', inLanguage: 'pt-BR', publisher: { '@id': ORIGIN + '/#org' } });
   } else if (r.kind === 'artigo') {
     const a = r.art;
-    graph.push({ '@type': 'Article', '@id': url + '#artigo', headline: a.title, description: a.subtitle, ...(storyImages(a).length ? { image: storyImages(a).map(src => ORIGIN + src) } : {}), ...(pubDate(a) ? { datePublished: pubDate(a) } : {}), author: author(a.author), publisher: { '@id': ORIGIN + '/#org' }, mainEntityOfPage: url, inLanguage: 'pt-BR', articleSection: a.pillar, wordCount: a.words, isAccessibleForFree: true });
-    graph.push(crumbs([['Revista', '/'], [a.pillar, `/${PILLAR_SLUG[a.pillar]}/`], [a.title, r.url]]));
-  } else if (r.kind === 'pilar' || r.kind === 'arquivo') {
-    const list = data.articles.filter(a => r.kind === 'pilar' ? a.pillar === r.pillar : a.archive === '2026-11');
+    graph.push({ '@type': 'Article', '@id': url + '#artigo', headline: a.title, description: a.subtitle, ...(storyImages(a).length ? { image: storyImages(a).map(src => ORIGIN + src) } : {}), ...(pubDate(a) ? { datePublished: pubDate(a) } : {}), author: author(a.author), publisher: { '@id': ORIGIN + '/#org' }, mainEntityOfPage: url, inLanguage: 'pt-BR', articleSection: a.section === 'moda' ? 'Moda' : a.pillar, wordCount: a.words, isAccessibleForFree: true });
+    graph.push(crumbs([['Revista', '/'], [a.pillar, `/${PILLAR_SLUG[a.pillar]}/`], ...(a.section === 'moda' ? [['Moda', '/estilo/moda/']] : []), [a.title, r.url]]));
+  } else if (r.kind === 'pilar' || r.kind === 'arquivo' || r.kind === 'moda') {
+    const list = data.articles.filter(a => r.kind === 'pilar' ? a.pillar === r.pillar : r.kind === 'moda' ? a.section === 'moda' : a.archive === '2026-11');
     graph.push({ '@type': 'CollectionPage', '@id': url, name: title, description: desc, url, inLanguage: 'pt-BR', isPartOf: { '@id': SITE_ID }, mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: ORIGIN + artUrl(a), name: a.title })) } });
-    graph.push(crumbs([['Revista', '/'], [r.kind === 'pilar' ? r.pillar : 'Arquivo de Novembro de 2026', r.url]]));
+    graph.push(crumbs([['Revista', '/'], ...(r.kind === 'moda' ? [['Estilo','/estilo/'], ['Moda',r.url]] : [[r.kind === 'pilar' ? r.pillar : 'Arquivo de Novembro de 2026', r.url]])]));
   } else if (r.kind === 'curadoria') {
     const list = data.products.filter(p => p.url);
     graph.push({ '@type': 'CollectionPage', '@id': url, name: title, description: desc, url, inLanguage: 'pt-BR', mainEntity: { '@type': 'ItemList', numberOfItems: list.length, itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, image: ORIGIN + p.img })) } });
@@ -171,7 +172,7 @@ function setTag(html, re, replacement) {
   return html.replace(re, replacement);
 }
 
-const NAV = { ferramentas: 'ferramentas', ferramenta: 'ferramentas', home: 'revista', pilar: 'revista', artigo: 'revista', arquivo: 'revista', curadoria: 'curadoria', protocolos: 'protocolos', carta: 'carta', estudio: 'estudio', sobre: 'sobre' };
+const NAV = { ferramentas: 'ferramentas', ferramenta: 'ferramentas', home: 'revista', pilar: 'revista', moda: 'revista', artigo: 'revista', arquivo: 'revista', curadoria: 'curadoria', protocolos: 'protocolos', carta: 'carta', estudio: 'estudio', sobre: 'sobre' };
 for (const r of [...routes.slice(1), routes[0]]) {
   await page.goto(BASE + r.url, { waitUntil: 'networkidle0' });
   await page.waitForFunction(() => document.querySelector('#app > *:not(noscript)'));
@@ -220,6 +221,7 @@ const lastmod = r => {
   if (r.kind === 'ferramenta' || r.kind === 'ferramentas') return data.toolsUpdated;
   if (r.kind === 'home') return dates(data.articles.filter(a => !a.archive));
   if (r.kind === 'pilar') return dates(data.articles.filter(a => a.pillar === r.pillar));
+  if (r.kind === 'moda') return dates(data.articles.filter(a => a.section === 'moda'));
   if (r.kind === 'arquivo') return dates(data.articles.filter(a => a.archive === '2026-11'));
   return null; // Não indicar a data de compilação para páginas sem alteração comprovada.
 };

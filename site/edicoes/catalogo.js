@@ -1,6 +1,170 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-moda-guia-de-casacos",
+      "slug": "guia-de-casacos",
+      "pillar": "Estilo",
+      "section": "moda",
+      "isCover": false,
+      "format": "Guia",
+      "issue": "Caderno de Moda",
+      "date": "5 de dezembro de 2026",
+      "publishedAt": "2026-12-05",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Como escolher um casaco: tecido, corte e uso no inverno brasileiro",
+      "subtitle": "Da jaqueta jeans ao sobretudo, um guia para identificar o que cada peça oferece, o que ela não resolve e como comparar modelos antes de comprar.",
+      "body": [
+        "Há casacos que impressionam pela espessura e acabam saindo pouco do armário. Outros, que parecem modestos no cabide, resolvem boa parte do inverno. A diferença está no tipo de frio que você encontra. Em uma manhã com vento e pouca chuva, uma camada externa bem fechada pode ser mais útil que uma malha grossa. Para horas em um ambiente frio, você talvez sinta falta de uma camada que retenha calor sem restringir os braços. Em vez de buscar o casaco definitivo, este guia da Lavi, revisto para a edição de 2026, propõe separar as funções e comparar as peças por aquilo que entregam.",
+        "O inverno brasileiro não oferece uma única régua. Em cidades elevadas ou sujeitas a frio mais intenso, o que você veste para esperar o transporte pode precisar de uma construção diferente da roupa usada em um percurso quase todo coberto. Dentro da mesma cidade, a distância até o ponto de ônibus e o tempo parado já mudam a resposta. Antes de olhar a arara, lembre-se dos dias mais difíceis do último inverno. Anote se o problema era o vento que entrava pela roupa, a chuva, o frio que permanecia mesmo em lugar abrigado ou a falta de espaço para combinar camadas. O resultado vale mais que vestir pela temperatura anunciada.",
+        "## Jaqueta jeans ou sarja: estrutura para frio moderado",
+        "Jaquetas de jeans e sarja costumam oferecer uma linha definida no ombro e combinar com diferentes partes de baixo. Uma versão sem enchimento, com espaço para uma camisa ou malha fina, serve quando você quer acrescentar uma camada sem levar o peso de um sobretudo. As peças podem variar bastante de espessura. Examine a frente fechada e o punho: onde há abertura, o ar entra. Sem indicação específica do fabricante, não conte com proteção contra chuva. Essa jaqueta é uma escolha sólida para tempo mais seco e para quem encontra frio por períodos curtos.",
+        "## Cardigã e casaco de malha: calor que se ajusta",
+        "Uma malha de trama fechada costuma funcionar melhor em ambiente abrigado do que outra cheia de aberturas, mas vale comparar o tecido real. O cardigã permite regular a cobertura abrindo ou fechando botões e costuma caber sob uma camada externa no vento. Confira se a parte de cima da manga desliza por cima da roupa mais grossa com que pretende usá-lo. Quando a manga repuxa, o cardigã pode servir melhor sozinho. Para comprar, verifique também o cuidado da peça: a forma de secar e guardar varia, e uma malha pesada nem sempre deve passar meses pendurada.",
+        "## Corta-vento, capa e trench coat: proteção externa com funções distintas",
+        "Uma jaqueta corta-vento pode ser fina e compacta, adequada quando o principal desconforto é o ar passando pela roupa. Ela não substitui uma camada quente. Se a peça promete repelir água, confirme na descrição o que isso significa naquele modelo; resistência a respingos não equivale a impermeabilidade. Uma capa indicada para chuva precisa oferecer fechamento que proteja as áreas expostas, e vale examinar capuz, punhos e costuras. Se o vendedor não especifica o desempenho, não trate o tecido liso como garantia.",
+        "O trench coat oferece cobertura mais longa e um desenho geralmente estruturado por lapela, botões ou faixa. Uma versão leve é útil como camada externa moderada. Há peças que resistem à água e outras em que o corte foi adotado só pelo estilo; a aparência não distingue as duas. Compare o comprimento pelo movimento, especialmente se você vai subir degraus ou pedalar. Caso precise guardar a capa com frequência, a leveza e o volume depois de dobrada podem interessar mais do que os detalhes da gola.",
+        "## Casaco acolchoado e sobretudo: duas formas de lidar com frio mais persistente",
+        "O casaco acolchoado reserva espaço para uma camada de isolamento. É uma possibilidade quando o frio dura mais do que um trecho no caminho, desde que a quantidade de enchimento e a construção não prejudiquem o movimento. Consulte a descrição para entender a composição e passar da impressão de volume para o que realmente está comprando. Um acolchoado curto libera a cintura e pode acomodar-se bem num assento; um mais comprido oferece cobertura extra. Repare se a gola fecha de forma confortável e se ainda é possível subir o braço com a camada de baixo.",
+        "O sobretudo acrescenta cobertura e pode organizar visualmente um conjunto com alfaiataria ou malha. Tecidos com lã têm construções diferentes, e o percentual na etiqueta não determina sozinho a sensação térmica ou a duração. Observe o peso, a densidade que sente no toque e a presença de forro. Uma boa abertura atrás ou outro recurso de mobilidade, quando existe, precisa funcionar enquanto você anda. O sobretudo mais pesado talvez seja exatamente o que faltava para o seu inverno; se você tem pouco espaço de guarda ou se desloca por horas carregando coisas, inclua o peso na conta.",
+        "## Leia tecido, forro e fechamento como partes de uma mesma peça",
+        "Um forro ajuda algumas mangas a deslizar sobre a roupa e pode mudar como o casaco se acomoda, mas forro não é sinônimo de isolamento. Uma frente com abotoamento sobreposto cobre melhor a abertura que outra com um vão entre os botões, dependendo do corte. Um fecho que vai até a gola oferece outra resposta ao vento do que uma lapela sempre aberta. Abra a peça e observe o interior: costuras firmes, forro sem tensão e bolsos bem presos dizem mais sobre a construção que uma ferragem vistosa. Pense também em como faria um reparo simples, como substituir um botão ou ajustar um fecho.",
+        "Se você usa o mesmo casaco com camadas muito diferentes, prove com a mais volumosa e depois com a que usa na maior parte dos dias. Feche a frente, junte os braços como se fosse pegar algo numa prateleira, sente e levante. Veja se pode caminhar sem abrir a peça à força. Em vez de subir de tamanho assim que sentir tensão, compare outro corte: às vezes o espaço que falta está nas costas ou no encaixe da manga. Um tamanho maior pode acrescentar tecido em lugares que já estavam folgados.",
+        "## Quando faz sentido ter dois",
+        "Um armário pequeno pode ganhar mais com duas peças de funções claramente separadas do que com três casacos parecidos. Uma malha média e uma camada externa leve resolvem situações diferentes, e podem trabalhar juntas. Em frio persistente, quem passa tempo parado ao ar livre talvez prefira acrescentar um acolchoado ou sobretudo adequado à sua rotina. Quem usa o mesmo casaco quase sempre só precisa descobrir qual condição ainda ficou sem resposta. Se a única lacuna aparece duas vezes por ano, emprestar, alugar ou reaproveitar uma combinação que já existe pode fazer mais sentido do que ocupar um cabide o ano inteiro.",
+        "Leve para a prova a blusa mais importante da sua semana e duas situações bem definidas. No fim, escolha a construção que resolve a mais recorrente sem atrapalhar a outra. O casaco certo começa a demonstrar sua utilidade quando você consegue explicar, com simplicidade, em qual dia vai tirá-lo do armário."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/moda-2026/guia-de-casacos-1.webp",
+          "alt": "Três casacos em cabides: trench claro, sobretudo marrom e acolchoado verde.",
+          "caption": "A comparação começa pelo peso, pela proteção e pelo espaço para outra camada.",
+          "width": 758,
+          "height": 331
+        },
+        {
+          "src": "/edicoes/moda-2026/guia-de-casacos-2.webp",
+          "alt": "Mão conferindo o punho de um casaco escuro por cima de uma malha clara.",
+          "caption": "Prove o casaco com a camada que vai usar por baixo e veja se o punho ainda se move bem.",
+          "width": 758,
+          "height": 331
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-ed-estilo-1"
+      ],
+      "curatorialNote": "Meça um casaco confortável, fechado e apoiado numa mesa. Compare peito, manga e comprimento com a ficha da outra peça; a letra do tamanho não basta.",
+      "wordCount": 1109
+    },
+    {
+      "id": "a-moda-como-escolher-jeans",
+      "slug": "como-escolher-jeans",
+      "pillar": "Estilo",
+      "section": "moda",
+      "isCover": false,
+      "format": "Guia",
+      "issue": "Caderno de Moda",
+      "date": "5 de dezembro de 2026",
+      "publishedAt": "2026-12-05",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Jeans em 2026: como escolher o corte e montar três looks",
+      "subtitle": "Reta, ampla ou afunilada? Compare o que muda no corpo, faça a prova sentado e monte três composições a partir do que você já tem.",
+      "body": [
+        "A calça de que você mais gosta em pé talvez não seja a que você escolheria para passar duas horas à mesa. É uma diferença difícil de perceber no provador, onde o espelho pede que a pessoa recue um passo, ajeite a barra e pare de se mexer. O jeans, no entanto, vai dobrar quando você sentar, encontrar a borda do sapato quando andar e mudar de posição cada vez que meter a mão no bolso. Escolher o corte pensando nesses gestos ajuda a separar o que parece bom por um minuto do que funciona com a roupa que você realmente veste. As três composições abaixo partem dessa ideia: cada uma organiza a silhueta sem depender de comprar um guarda-roupa novo.",
+        "Antes de decidir entre uma perna reta, ampla ou afunilada, pegue uma calça que costuma usar sem pensar. Observe onde o cós repousa, quanto de tecido sobra ao redor da coxa e a que altura a barra encontra o calçado. Depois veja a que vive voltando para o fundo da gaveta. Talvez tenha a mesma etiqueta de tamanho, mas exija que você puxe a cintura para cima toda vez que se levanta. Use as duas como referência de medidas e de sensações. A palavra estampada no cabide é só uma pista; uma reta pode ser mais larga no quadril que a ampla de outra marca, e uma afunilada nem sempre é estreita na coxa.",
+        "## Reta: uma linha que não precisa ser justa",
+        "No corte reto, a perna tende a manter uma largura parecida do joelho até a barra. Na prática, olhe de lado e de frente, com os pés a uma distância natural. Se o tecido prende na panturrilha enquanto você anda, a linha pode parecer interrompida mesmo quando a peça tem o nome certo. Veja ainda como o jeans acomoda a região do bolso da frente. Você deve poder colocar a mão sem puxar a braguilha para um lado. Quem gosta de uma silhueta mais próxima do corpo pode escolher uma reta de pouca folga; quem prefere movimento pode procurar uma mais solta sem abandonar o desenho.",
+        "**Primeira composição: jeans reto, camisa e sapato baixo.** Experimente uma calça azul escura, uma camisa branca ou azul clara e um mocassim que já funciona no seu trajeto. Se a camisa for comprida, coloque a parte da frente por dentro para ver o encontro com o cós; solte tudo se preferir uma linha mais longa e a barra da camisa não esconder os bolsos por completo. Escolha o comprimento da calça com o sapato no pé. Uma pequena dobra sobre o peito do pé pode ser bonita; três dobras espessas podem disputar espaço com o couro. O conjunto serve para uma mesa de trabalho informal e continua de pé quando você tira a camisa e usa uma camiseta lisa por baixo.",
+        "## Ampla: movimento da coxa até a barra",
+        "Uma calça ampla funciona quando o volume tem espaço para cair, em vez de ficar preso em vários pontos. Observe onde a largura começa: duas peças com barras parecidas podem oferecer folgas muito diferentes no quadril e na coxa. Uma costura lateral que gira para a frente ou um bolso que se abre quando você senta podem indicar que vale provar outra modelagem. O peso do tecido também muda a sensação. Um jeans firme segura a forma e pode ser interessante se você gosta de ver o desenho da perna. Um tecido com mais movimento interfere menos no passo, mas vai se acomodar de outro modo sobre o calçado.",
+        "**Segunda composição: jeans amplo, malha curta e tênis simples.** Use uma camiseta ou malha que termine perto do cós, sem precisar ser colada ao corpo. Se o que você tem é uma camiseta mais comprida, experimente prendê-la por dentro sem acumular tecido na frente. A ideia é deixar visível onde o volume começa, o que ajuda a perceber a proporção do conjunto. Um tênis de perfil discreto mantém a atenção na queda da perna, mas pode ser substituído pelo par que você usa para caminhar mais. Dê alguns passos: a barra não deve ficar embaixo do calcanhar nem exigir que você segure a calça na escada.",
+        "## Afunilada: espaço em cima, desenho mais estreito embaixo",
+        "O corte afunilado começa mais folgado e reduz a largura na direção do tornozelo. Ele interessa a quem quer acomodar coxas e quadril sem acumular tecido sobre um sapato baixo. Para diferenciar uma boa proporção de uma restrição, não veja apenas a barra. Passe o pé pela abertura e repare se a perna volta ao lugar quando você caminha depois de se sentar. Se o jeans sobe e não desce sozinho, experimente outro tamanho ou um corte cujo afunilamento comece mais abaixo. Uma calça bem afinada não precisa separar o corpo em duas partes; pode apenas deslocar um pouco da atenção para o sapato.",
+        "**Terceira composição: jeans afunilado, jaqueta curta e bota baixa.** Comece com uma camiseta de cor parecida com a calça e use uma jaqueta que termine pouco abaixo da cintura. A bota deixa o desenho mais interessante quando o cano encontra a barra sem amontoar tecido. Teste a altura com o pé em movimento: se a calça prende no cano, tente uma dobra única ou use outra bota, em vez de contar com ajustes no meio da rua. Uma jaqueta leve de sarja dá uma camada para tirar quando você chega. Se o conjunto parecer excessivamente estruturado, deixe o fechamento aberto e permita que apareça o tecido mais macio por baixo.",
+        "## A prova que falta no espelho",
+        "Sente-se com os pés apoiados e permaneça assim por tempo suficiente para reparar no cós. Depois, incline o tronco como faria para pegar uma bolsa e levante sem ajeitar a cintura. O bolso da frente deve voltar a uma posição natural; o de trás não precisa ficar tão baixo que pareça puxar a peça para longe do corpo. Suba um degrau se houver um disponível ou faça um passo um pouco mais comprido. Se puder, prove com o calçado que usa mais. Uma barra perfeita de meia pode mudar inteiramente de posição com uma sola alta, assim como o jeans que parece confortável em pé pode pedir atenção constante ao sentar.",
+        "Com a decisão quase feita, fotografe a peça com duas partes de cima que já possui, se puder repetir a prova em casa. Não procure a imagem mais bonita: compare a que pede menos correções enquanto você se move. Se gosta da calça mas só consegue imaginar uma composição que depende de sapato, jaqueta e cinto novos, talvez ela não seja prioridade. Um corte diferente pode ampliar muito as possibilidades quando já conversa com parte do seu armário. O que faz a escolha valer é sair num dia comum com a calça e descobrir que, além de gostar do que vê, você passou a tarde sem precisar lembrar o que estava vestindo."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/moda-2026/como-escolher-jeans-1.webp",
+          "alt": "Três calças jeans de cortes e lavagens diferentes sobre uma superfície de madeira.",
+          "caption": "Compare o caimento das pernas antes de escolher a lavagem.",
+          "width": 758,
+          "height": 331
+        },
+        {
+          "src": "/edicoes/moda-2026/como-escolher-jeans-2.webp",
+          "alt": "Mulher caminha diante de uma parede ocre com camisa branca e jeans.",
+          "caption": "Camisa branca e jeans reto: a mesma base muda com o sapato e a camada de cima.",
+          "width": 758,
+          "height": 331
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-ed-estilo-1"
+      ],
+      "curatorialNote": "Meça o cós, a altura do gancho e a largura da barra numa calça que você usa de verdade. Use os números como referência, sem dispensar a prova sentada.",
+      "wordCount": 1114
+    },
+    {
+      "id": "a-moda-bolsas-para-cada-ocasiao",
+      "slug": "bolsas-para-cada-ocasiao",
+      "pillar": "Estilo",
+      "section": "moda",
+      "isCover": false,
+      "format": "Guia",
+      "issue": "Caderno de Moda",
+      "date": "5 de dezembro de 2026",
+      "publishedAt": "2026-12-05",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Qual bolsa usar no trabalho, no fim de semana e à noite",
+      "subtitle": "Da bolsa estruturada à transversal leve e ao modelo compacto, o formato certo depende do que vai dentro e de como você circula.",
+      "body": [
+        "A bolsa que resolve uma ida ao escritório pode atrapalhar quando a noite pede um casaco no braço, um copo na mão e passagem entre cadeiras próximas. A pequena que funciona nesse jantar talvez deixe você carregando a garrafa de água por todo o caminho até a feira. Faz sentido trocar de formato quando muda o que a bolsa precisa fazer. O ponto de partida é a ocasião como ela realmente será: quanto tempo você passa com a bolsa no corpo, o que precisa alcançar sem parar e onde vai apoiá-la quando chegar.",
+        "Não há obrigação de ter uma para cada programa. Se duas peças já cobrem tudo, uma terceira só tem razão de entrar quando resolve um incômodo recorrente. Pense em três situações comuns: um dia de trabalho com deslocamento, algumas horas de fim de semana fora de casa e uma saída à noite. Em cada uma, a mesma roupa pode aceitar bolsas muito diferentes. A escolha muda com o conteúdo e com a maneira de circular, e é isso que dá ao acessório presença sem fazer dele o assunto inteiro do visual.",
+        "## Trabalho: estrutura onde existe peso",
+        "Para quem leva computador, papéis e almoço, uma bolsa de ombro de corpo firme costuma ser fácil de abrir numa mesa e de conferir antes de sair. Compare a medida interna com a do maior objeto que vai carregar, incluindo a capa do computador. Uma bolsa que parece larga de frente pode estreitar justamente no zíper. Verifique também se a base aceita a largura do recipiente de comida sem que ele tenha de viajar de lado. Na rua, o fechamento e a posição dos bolsos merecem mais atenção que qualquer detalhe de acabamento. Chegar sem precisar rearrumar tudo no trajeto é parte da boa aparência.",
+        "O modelo de mão com alça longa removível serve a quem circula entre ambientes diferentes e leva carga moderada. De mão, fica perto do corpo numa sala de reunião; no ombro, libera os dedos para abrir a porta. Se a rotina inclui transporte lotado, subidas e um computador pesado, uma mochila de linhas simples pode funcionar melhor. Confira como as duas alças assentam com a peça cheia e se você consegue colocar o que precisa em um compartimento que não obriga a tirar tudo. Uma mochila pode ser mais coerente com roupa bem cortada do que uma bolsa grande usada sempre torta para compensar um ombro cansado.",
+        "Para o trabalho em que o essencial é um caderno, a carteira e as chaves, uma bolsa média com base firme pode ser suficiente. Não é necessário vestir a mesma bolsa de quem carrega outro escritório no caminho. Observe a escala ao lado da roupa que você de fato usa. Uma alça curta pode sentar bem sobre uma camisa e perder espaço quando entra um casaco. Antes de escolher, vista uma camada a mais e simule o gesto de tirar o cartão de transporte. Uma pessoa descobre bastante sobre proporção nesse movimento, muito antes de olhar o resultado de frente no espelho.",
+        "## Fim de semana: alguma liberdade para as mãos",
+        "Um sábado de feira, caminhada e almoço pede uma bolsa que aguente mudança de plano. Uma transversal leve resolve quando se quer pagar, abrir um portão ou carregar outra coisa sem administrar a alça a cada minuto. Ajuste o comprimento de modo que ela não bata no quadril a cada passo; se o corpo da bolsa gira para a frente quando você se inclina, experimente encurtar um pouco. Um fecho simples e um bolso interno acessível dão lugar a chaves e cartões sem que a bolsa inteira precise abrir na rua. Para roupa solta, vale testar onde a alça atravessa o corpo, especialmente se fica puxando o tecido ao caminhar.",
+        "Quando há compras previstas ou um livro grande para levar, uma sacola leve pode entrar no lugar da transversal ou dobrada dentro dela. Veja se o fundo suporta a carga e se as alças não concentram peso num ponto estreito. Não escolha capacidade como se precisasse usar todo o volume. Uma sacola enorme com pouca coisa pode atrapalhar ao sentar em um café; uma pequena demais pode forçar você a guardar a fruta delicada sob uma garrafa. Em passeios ao ar livre, tecido firme que possa ser limpo com facilidade costuma resolver melhor o imprevisto que um acabamento que exige cuidados longe de casa.",
+        "## À noite: tire volume antes de acrescentar brilho",
+        "O tamanho de uma bolsa de noite depende do programa. Para jantar sentado, uma bolsa compacta com alça curta pode ter lugar no colo ou perto da cadeira. Para dançar, ficar em pé ou entrar e sair de várias áreas, uma alça de ombro bem ajustada tende a deixar o movimento mais livre. Uma bolsa de mão sem alça funciona quando você aceita carregá-la no percurso inteiro; se toda hora precisa encontrar onde pousá-la, talvez a alça discreta resolva melhor. Experimente abrir o fecho num canto com pouca luz antes de confiar nele.",
+        "Comece a arrumar na ordem do essencial: chaves, identificação, meio de pagamento e o telefone, se pretende levá-lo. Depois coloque o que o programa realmente exige. Se tudo entra apenas pressionando, pode ser trabalhoso fechar de novo a cada uso. Um pequeno volume a mais, bem distribuído, costuma ficar visualmente mais tranquilo do que uma bolsa curta forçada pelas pontas. A distinção pode vir da textura, do contorno e do jeito como a peça acompanha a roupa. Uma bolsa fosca ganha contraste com uma peça de tecido fluido; uma bolsa mais rígida pode conversar com um casaco amplo. Cor ou brilho entram quando você gosta deles, sem que a ocasião imponha uma fórmula.",
+        "## O mesmo modelo pode cruzar dois convites",
+        "Uma transversal pequena serve ao sábado de dia e à noite se o material, o fecho e a capacidade funcionam nos dois momentos. Uma bolsa de mão com alça removível pode passar do escritório a um jantar, desde que o trabalho daquele dia não exija carregar um notebook. Essa sobreposição costuma ser mais útil do que manter três bolsas escolhidas por regras fixas. Olhe os programas em que você realmente se vê nos próximos meses. Quando há apenas uma ocasião formal rara, emprestar uma peça, se houver oportunidade, pode ser mais sensato que comprar para atender uma ideia abstrata de armário resolvido.",
+        "Para trocar sem esquecer o que importa, deixe o básico reunido num porta-cartões ou numa pequena bolsa interna que caiba nos dois modelos. Transfira o conjunto e pare antes de transferir também tudo que aquele novo programa dispensa. Tire os recibos, o caderno que não vai sair do lugar e as chaves que você não usa naquele trajeto. A assinatura de um bom acessório está nesse ajuste quase invisível. A bolsa certa para a ocasião não precisa parecer escolhida para uma fotografia. Quem vê nota a proporção; quem usa sente que conseguiu passar pela catraca, carregar o almoço ou chegar ao salão sem que a bolsa tivesse de ser carregada como uma preocupação."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/moda-2026/bolsas-para-cada-ocasiao-1.webp",
+          "alt": "Três bolsas em um banco de pedra: tote marrom, bolsa pequena preta e transversal verde.",
+          "caption": "A carga e a ocasião determinam o melhor formato, não a tendência.",
+          "width": 758,
+          "height": 332
+        },
+        {
+          "src": "/edicoes/moda-2026/bolsas-para-cada-ocasiao-2.webp",
+          "alt": "Uma tote aberta, uma bolsa pequena, um caderno e um porta-chaves sobre madeira.",
+          "caption": "Coloque o conteúdo necessário lado a lado antes de decidir o tamanho.",
+          "width": 758,
+          "height": 332
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-ed-estilo-1"
+      ],
+      "curatorialNote": "Meça o maior objeto do dia antes de comparar bolsas. A medida da abertura vale tanto quanto a largura por fora.",
+      "wordCount": 1133
+    },
+    {
       "id": "a-dia-o-tapete-que-fica-no-lugar-certo",
       "slug": "o-tapete-que-fica-no-lugar-certo",
       "pillar": "Casa",

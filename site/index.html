@@ -1210,6 +1210,7 @@
       const parts = String(pathname || '/').replace(/index\.html$/, '').split('/').filter(Boolean).map(s => { try { return decodeURIComponent(s); } catch (e) { return s; } });
       if (!parts.length) return { route: 'revista' };
       const [a, b] = parts;
+      if (a === 'estilo' && b === 'moda' && parts.length === 2) return { route: 'moda' };
       if (SLUG_PILLAR[a]) return b ? { route: 'artigo', slug: b } : { route: 'pilar', pillar: SLUG_PILLAR[a] };
       if (a === 'arquivo') return { route: 'arquivo', id: b };
       if (a === 'ferramentas' && window.LAVI_TOOLS) {
@@ -1702,6 +1703,18 @@
           <p>${escapeHtml(a.subtitle)}</p>
         </article>`;
     }
+    function renderModa() {
+      const guides = DATA.articles.filter(a => a.section === 'moda');
+      return `<div class="wrap"><section class="sec-block">
+        <nav class="crumbs" aria-label="Você está em"><a href="/">Revista</a> <span aria-hidden="true">/</span> <a href="/estilo/">Estilo</a> <span aria-hidden="true">/</span> <span aria-current="page">Moda</span></nav>
+        <div class="kicker kicker-clay">Caderno de Estilo · 2026</div>
+        <h1 class="display-xl" style="margin:10px 0 14px;">Moda</h1>
+        <p class="lead" style="max-width:660px;">Guias para vestir melhor o que você já tem e escolher com calma o que falta. Cortes, tecidos e combinações pensados para o clima e a rotina no Brasil.</p>
+        <div class="articles-grid" style="margin-top:30px;">${guides.map(renderPillarCard).join('')}</div>
+        <a class="btn btn-outline btn-sm" style="margin-top:22px;" href="/estilo/">Todas as leituras de Estilo →</a>
+      </section></div>`;
+    }
+
     function renderPillar(pillar) {
       const info = PILLAR_INFO[pillar] || PILLAR_INFO.Casa;
       const arts = DATA.articles.filter(a => a.pillar === pillar);
@@ -1716,6 +1729,12 @@
             <nav class="filter-bar pillar-nav" aria-label="Outros pilares">
               ${Object.keys(PILLAR_SLUG).map(p => `<a class="filter-tab ${p === pillar ? 'active' : ''}" href="/${PILLAR_SLUG[p]}/"${p === pillar ? ' aria-current="page"' : ''}>${p}</a>`).join('')}
             </nav>
+            ${pillar === 'Estilo' ? `<div class="reader-card" style="margin:28px 0 0;">
+              <div class="kicker kicker-clay">Caderno de Estilo · 2026</div>
+              <h2 class="display-md" style="margin:6px 0;">Moda</h2>
+              <p>Cortes, tecidos e combinações para usar melhor o guarda-roupa.</p>
+              <a href="/estilo/moda/" class="btn btn-outline btn-sm" style="margin-top:12px;">Ver guias de Moda →</a>
+            </div>` : ''}
             <div class="kicker" style="margin:30px 0 16px;">${arts.length} leituras em ${pillar}</div>
             <div class="articles-grid">${arts.map(renderPillarCard).join('')}</div>
           </section>
@@ -1783,7 +1802,7 @@
     function renderArticle(slug) {
       const idx = DATA.articles.findIndex(a => a.slug === slug);
       const art = idx >= 0 ? DATA.articles[idx] : DATA.articles[0];
-      const series = DATA.articles.filter(a => a.archive === art.archive);
+      const series = DATA.articles.filter(a => art.section === 'moda' ? a.section === 'moda' : a.archive === art.archive);
       const seriesIndex = series.findIndex(a => a.id === art.id);
       const prevArt = series[(seriesIndex - 1 + series.length) % series.length];
       const nextArt = series[(seriesIndex + 1) % series.length];
@@ -1796,7 +1815,7 @@
         <div class="reader-shell ${themeClass}">
           <div class="wrap">
             <div class="reader-toolbar">
-              <a href="${art.archive ? '/arquivo/'+art.archive+'/' : (PILLAR_SLUG[art.pillar] ? '/'+PILLAR_SLUG[art.pillar]+'/' : '/')}" class="btn btn-ghost btn-sm reader-back">← Voltar para ${art.archive ? 'o Arquivo' : escapeHtml(art.pillar)}</a>
+              <a href="${art.section === 'moda' ? '/estilo/moda/' : art.archive ? '/arquivo/'+art.archive+'/' : (PILLAR_SLUG[art.pillar] ? '/'+PILLAR_SLUG[art.pillar]+'/' : '/')}" class="btn btn-ghost btn-sm reader-back">← Voltar para ${art.section === 'moda' ? 'Moda' : art.archive ? 'o Arquivo' : escapeHtml(art.pillar)}</a>
               <button type="button" class="reader-options-toggle" aria-expanded="${readerOptionsOpen}" aria-controls="reader-controls" onclick="toggleReaderOptions(this)">Opções de leitura</button>
               <div class="reader-controls${readerOptionsOpen ? ' is-expanded' : ''}" id="reader-controls">
                 <span class="kicker" style="margin-right:4px;">Leitura:</span>
@@ -2816,6 +2835,7 @@
     }
 
     const ROUTE_META = {
+      moda: ['Moda: guias de roupas, tecidos e acessórios | LAVI', 'Guias de moda da LAVI sobre cortes, tecidos e combinações para a rotina brasileira. Aprenda a escolher jeans, casacos e bolsas com critério.'],
       revista: ['LAVI — Casa, Corpo, Estilo e Ritual', 'Revista digital independente e curadoria de permanência em Casa, Corpo, Estilo e Ritual. Menos ruído, mais critério. São Paulo, Brasil.'],
       curadoria: ['A Curadoria | LAVI', 'Objetos para Casa, Corpo, Estilo e Ritual. Curadoria independente por material, cuidado e uso no dia a dia.'],
       protocolos: ['Protocolos Lavi — rotinas curtas por pilar | LAVI', 'Escolha um pilar, o momento do dia e o orçamento. A LAVI monta uma rotina enxuta com leituras e objetos de apoio.'],
@@ -2884,7 +2904,7 @@
       if (window.LAVI_TOOLS) LAVI_TOOLS.unmount();
 
       document.querySelectorAll('.nav-link').forEach(el => {
-        const active = el.dataset.nav === (['artigo','arquivo','pilar'].includes(route) ? 'revista' : route === 'ferramenta' ? 'ferramentas' : route);
+        const active = el.dataset.nav === (['artigo','arquivo','pilar','moda'].includes(route) ? 'revista' : route === 'ferramenta' ? 'ferramentas' : route);
         el.classList.toggle('active', active);
         if (active) el.setAttribute('aria-current', 'page');
         else el.removeAttribute('aria-current');
@@ -2894,6 +2914,8 @@
         // O HTML inicial já está pronto; mantenha também a imagem prioritária.
       } else if (route === 'artigo') {
         app.innerHTML = renderArticle(R.slug);
+      } else if (route === 'moda') {
+        app.innerHTML = renderModa();
       } else if (route === 'pilar') {
         app.innerHTML = renderPillar(R.pillar);
       } else if (route === 'arquivo' && R.id === '2026-11' && november?.articles?.length) {
