@@ -1,6 +1,286 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1207-a-janela-antes-da-chuva",
+      "slug": "a-janela-antes-da-chuva",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 7 de dezembro",
+      "date": "7 de dezembro de 2026",
+      "publishedAt": "2026-12-07",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A janela antes da chuva",
+      "subtitle": "Entre o ar que faz falta e a água que entra de lado, pequenos arranjos ajudam a deixar a casa pronta para a mudança do tempo.",
+      "body": [
+        "Há uma hora da tarde em que a chuva ainda está do outro lado da cidade. O céu escurece numa direção, a janela continua aberta, e alguém precisa decidir se vai até lá agora ou se espera mais um pouco. Quem mora num apartamento de frente para uma rua estreita conhece o engano: a chuva parece cair reta até que uma rajada a dobra contra o vidro. Nessa hora, não basta lembrar da janela. É preciso conseguir chegar a ela.",
+        "Uma janela preparada para a chuva não é uma janela que fica sempre fechada. É aquela que você consegue fechar sem tirar uma cadeira do caminho, recolher três coisas do peitoril e procurar onde pôr cada uma. Deixar esse movimento simples é um jeito de manter a casa aberta por mais tempo, não de viver à espera do próximo temporal.",
+        "## Qual janela molha primeiro?",
+        "Quando a chuva começar num dia em que você estiver em casa, repare onde caem os primeiros pingos do lado de dentro. Nem sempre é a abertura maior. Uma janela estreita, de frente para um vão entre prédios, pode receber água antes daquela que parece mais exposta. A rua interfere: a fachada vizinha, o recuo de uma varanda e a direção do vento mudam o jeito como a chuva chega. Vale observar mais de uma tarde antes de concluir que todas as janelas precisam ficar fechadas ao menor escurecimento do céu.",
+        "Esse mapa não precisa ir para o papel. Basta saber que, nesta casa, a janela da mesa pede atenção antes da janela do quarto. A diferença ajuda sobretudo quando há mais de uma pessoa em casa. Em vez de anunciar da cozinha que alguém deveria fechar tudo, dá para pedir uma coisa específica. E, se a chuva afrouxar, você sabe por qual abertura vale começar a devolver ar aos cômodos.",
+        "## Deixe livre o caminho da mão",
+        "Uma cadeira junto à janela pode ser o melhor lugar da casa para sentar. O problema aparece quando o encosto precisa ser contornado com um prato numa mão e a outra procurando o fecho. Em vez de afastar o móvel por princípio, experimente mudar só o ângulo. Às vezes, girar a cadeira na direção da mesa deixa espaço suficiente para chegar de frente à janela. Com a abertura fechada, faça o movimento inteiro uma vez: caminhe até ela, alcance o puxador e veja onde seu corpo precisa caber.",
+        "No peitoril, a pergunta é parecida. O que você gosta de ver ali pode continuar, desde que seja fácil tirar do caminho. Um vaso no canto talvez não atrapalhe; uma fileira de objetos pequenos bem na frente do fecho pode atrapalhar todos os dias. Reserve um trecho livre junto à parte que se move. Se um objeto precisa mudar de lugar sempre que o vento vira, escolha desde já o lugar para onde ele vai. A pressa piora quando cada coisa nas mãos exige uma decisão nova.",
+        "## O pano tem hora de sair do peitoril",
+        "Se entrar um pouco de água, dá para secar a superfície com um pano de algodão que já exista em casa. Um prato de cerâmica numa prateleira próxima pode reunir o pano dobrado e aquele pequeno objeto que vive precisando sair do caminho. No próprio peitoril, ele só faz sentido onde não pega respingos nem disputa espaço com a folha da janela. O conjunto da foto serve para lembrar uma ideia simples: o que ajuda deve ficar perto, não necessariamente no lugar em que será usado.",
+        "Depois de secar, leve o pano para onde ele possa ficar estendido. Devolvê-lo molhado ao prato resolve a aparência do peitoril, mas deixa a tarefa pela metade. E não conte com um pano para conter água que volta a aparecer com a janela fechada. Se o ponto molha repetidamente, observe por onde parece chegar, fotografe sem se inclinar para fora e converse com quem cuida do imóvel. A foto de uma marca no canto, tirada antes de secar, costuma dizer mais do que a memória reconstruída no dia seguinte.",
+        "## Ao sair, pense no tempo em que a casa fica só",
+        "Abrir uma janela enquanto você está por perto é uma escolha diferente de deixá-la aberta até a noite. Para uma saída curta, pode bastar fechar a que dá para a fachada mais exposta. Se a casa ficar vazia durante uma tarde de tempo instável, vale fechar também as que você ainda não conhece bem sob chuva de vento. Não é preciso transformar a saída num inventário: começar sempre pelo mesmo cômodo ajuda a lembrar do que estava aberto sem voltar da porta para conferir duas vezes.",
+        "Se a janela tem mais de uma posição, evite confiar na menor fresta só porque ela parece discreta com céu claro. Veja o que acontece de dentro de casa quando venta, respeitando o funcionamento da peça. Se o fecho não firma ou exige força, isso é outro assunto: registre o problema em vez de acrescentar um calço improvisado. A boa rotina começa com uma abertura que você consegue operar normalmente, sem precisar fazer força às pressas.",
+        "Em casa compartilhada, combine o gesto, não uma lista de proibições. Se alguém costuma sair por último, pode fechar a janela mais exposta; quem voltar primeiro decide se já dá para abri-la. Se ninguém tem hora certa, deixe o pano onde qualquer pessoa saiba encontrá-lo. A regra vale enquanto ajuda. Nos dias em que só uma janela dá passagem ao ar, o mais sensato talvez seja mudar o que fica perto dela, em vez de pedir que todo mundo se lembre de fechá-la a cada saída.",
+        "## A chuva passou, mas o vento pode não ter passado",
+        "O primeiro silêncio no vidro dá vontade de abrir tudo. Antes, olhe a parte de baixo da janela e o piso mais próximo. Se houver água acumulada do lado de dentro, seque antes de mexer na folha, para não arrastar os pingos para um canto difícil de alcançar. Abra primeiro a janela que recebe menos vento. O movimento da água sobre os prédios vizinhos ajuda a ver se a chuva diminuiu de fato ou só mudou de direção. Não há nada de errado em esperar um pouco; a casa não precisa responder inteira à primeira trégua.",
+        "Na manhã seguinte, com tempo firme, repare no que ficou fora do lugar. A cadeira voltou para perto da janela ou funcionou melhor ligeiramente virada? O pano foi fácil de achar? O peitoril ficou mais agradável com uma coisa a menos ou perdeu um detalhe de que você gostava? Essas perguntas se respondem melhor depois de usar a casa do que antes de arrumá-la. O bom arranjo não é o que fica com cara de pronto. É o que permite abrir a janela de novo por prazer, sem esquecer como fechá-la quando a chuva volta."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-07/a-janela-antes-da-chuva-1.webp",
+          "alt": "Janela de madeira com gotas de chuva e prédios desfocados atrás do vidro.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-07/a-janela-antes-da-chuva-2.webp",
+          "alt": "Prato de cerâmica clara e pano dobrado sobre um peitoril de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1207-casa"
+      ],
+      "curatorialNote": "Um prato de cerâmica de borda baixa pode dar pouso ao pano seco fora da área de respingos. Aproveite o que já tem: importa mais poder alcançá-lo sem atravessar o cômodo do que combinar o objeto com a janela.",
+      "wordCount": 1090
+    },
+    {
+      "id": "a-1207-o-ouvido-depois-de-um-dia-barulhento",
+      "slug": "o-ouvido-depois-de-um-dia-barulhento",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 7 de dezembro",
+      "date": "7 de dezembro de 2026",
+      "publishedAt": "2026-12-07",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O ouvido depois de um dia barulhento",
+      "subtitle": "Entre o último som da rua e o primeiro escolhido em casa, tirar o fone pode devolver à chegada um pouco de espaço.",
+      "body": [
+        "Na volta para casa, há dias em que você continua ouvindo a rua mesmo depois de fechar a porta. Não é o ônibus que ficou lá fora, nem a música da loja, nem a reunião da qual você saiu com uma frase por dizer. É a disposição de prestar atenção em tudo. A chave bate na tigela da entrada, chega um áudio, alguém pergunta se você vai jantar. Cada coisa é pequena. Juntas, elas pedem a mesma atenção que você acabou de distribuir por horas. O fone ainda está na cabeça quando você percebe que não quer ouvir mais nada por ele.",
+        "É fácil imaginar que a solução seria uma casa em silêncio. Mas talvez você goste de ouvir água correndo na pia, os passos de quem chegou antes ou a brincadeira de alguém no corredor. O que muda ao voltar não é necessariamente a quantidade de som que você aceita. É a chance de perceber quais sons quer acompanhar e quais podem passar sem resposta. Essa escolha, quando existe, é uma das coisas que fazem uma casa parecer sua, ainda que você divida o endereço ou só tenha um quarto para chamar de seu.",
+        "## O instante entre um lugar e outro",
+        "Tirar o fone é um gesto pequeno o bastante para escapar de qualquer lista de hábitos. Ele pode acontecer perto da janela, antes de pôr a bolsa no chão, ou depois de terminar uma fala que você realmente quer escutar. A diferença está em não deixar que o som seguinte seja escolhido por inércia. Você pode interromper um episódio na metade, voltar nele mais tarde e não perder o fio. Pode salvar a música que queria ouvir inteira, em vez de deixá-la começar enquanto procura onde pôs as chaves.",
+        "Ao tirar o fone, não precisa procurar um som bonito para substituí-lo. Deixe que apareça o que já estava ali. Talvez a geladeira esteja trabalhando; talvez chegue uma voz do andar de baixo, indistinta demais para virar conversa. O som de um prato pousando na mesa tem começo e fim, ao contrário da fileira de recados que aguardam no telefone. Um não é melhor que o outro. Só que o prato não exige que você descubra se a mensagem é urgente antes de decidir o que fazer.",
+        "## Uma casa não ouve como uma pessoa só",
+        "Quem chega desejando menos conversa pode encontrar alguém que passou a tarde esperando companhia. É uma diferença comum e por vezes difícil de explicar. Dizer que você quer ficar um pouco sem falar é mais claro do que responder pela metade até que a outra pessoa desista. O pedido pode ser tão concreto quanto terminar de tirar o sapato, beber água e então sentar perto. Não há motivo para fazer desses minutos uma regra para todo mundo. Nos dias em que o primeiro desejo é contar o que aconteceu na rua, o mesmo acordo pode dar lugar à conversa.",
+        "Num espaço pequeno, a diferença aparece de outras maneiras. Um vídeo aberto na mesa alcança quem prepara o jantar, ainda que a tela esteja virada para longe. Um áudio ouvido mais tarde não deixa de ser importante. E uma televisão que ninguém está vendo pode ficar desligada sem que a sala perca sua função. Há também o contrário: alguém escolhe deixar a partida ligada porque gosta da narração enquanto dobra roupa. Nesse caso, vale perguntar se é possível fechar uma porta ou combinar em qual cômodo se ouve o jogo. Não se trata de decidir qual distração é legítima, mas de reconhecer quando ela passa a ser compartilhada.",
+        "## O som que você resolveu ouvir",
+        "Depois de um trajeto cheio, às vezes é uma voz conhecida que você procura. Pode ser uma ligação com alguém que não espera nenhum relato extraordinário, ou a fala da pessoa na cozinha, agora que você tem tempo para perguntar de novo. Um som escolhido não precisa ser discreto para fazer sentido. O que o distingue é saber por que ele começou. A conversa que você aceitou ter é diferente de três vozes concorrendo com um vídeo que continuou tocando porque ninguém lembrou de fechar a aba.",
+        "Uma boa maneira de perceber a diferença é deixar apenas uma dessas coisas em andamento enquanto você faz algo simples. Se decidiu ouvir o recado, pode esperar para ligar a chaleira. Se quer acompanhar a conversa, talvez o vídeo fique para depois. A ideia não é fazer uma coisa de cada vez o resto da vida. É evitar que, na primeira meia hora em casa, cada som conhecido se torne mais um fundo em que você precisa separar o que importa.",
+        "## Deixe o fone ter um lugar de chegada",
+        "O objeto pode ajudar justamente quando sai de cena. Uma prateleira perto da janela, ao alcance da mão, dá ao fone um lugar onde ele não precisa dividir espaço com a louça nem se misturar às coisas dentro da bolsa. Se você prefere deixá-lo à vista, vale escolher um ponto em que seja fácil pegá-lo sem deslocar outros objetos. Se o melhor lugar for um canto do aparador ou a gaveta que você já abre ao chegar, não há vantagem em inventar uma estação mais elaborada.",
+        "Há uma razão prática para que o fone não chegue até a mesa por mero costume. Deitado ali, ao lado do telefone e da xícara, ele parece pronto para retomar qualquer coisa que ficou no caminho. Na prateleira, é mais fácil notar que você decidiu buscá-lo. O gesto é discreto, mas deixa aberta a possibilidade de pôr o fone de novo por um motivo preciso: terminar aquela entrevista, conversar com alguém sem tomar a cozinha, ou escutar uma canção até o fim.",
+        "O mesmo vale para as coisas que ficam esperando no telefone. Uma mensagem de voz pode ser escutada quando suas mãos já estão livres, sem que a chaleira ou a sacola rasgando ocupem metade da fala. E nem todo registro de som precisa ser usado naquele dia. A entrevista que você interrompeu no ponto de ônibus pode virar companhia para lavar a louça amanhã, quando a vontade voltar. Guardar para depois não é deixar uma tarefa por fazer. É permitir que aquilo volte a ser escuta, não pendência.",
+        "Nem toda chegada precisa mudar. Às vezes você atravessa a porta já no meio de uma ligação boa e só tira o fone depois de rir, se despedir e guardar o telefone. Outras vezes chega sem vontade de conversar, abre a janela e escuta por um momento os mesmos carros que ouviu lá embaixo. O som não mudou de cidade; mudou sua posição diante dele. Você pode deixá-lo lá fora enquanto corta uma fruta ou decide o que vai fazer do resto da tarde. E, quando alguém chama seu nome do outro cômodo, você tem espaço para responder sem precisar interromper outras três coisas."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-07/o-ouvido-depois-de-um-dia-barulhento-1.webp",
+          "alt": "Pessoa de camisa clara pousa fones bege sobre um aparador de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-07/o-ouvido-depois-de-um-dia-barulhento-2.webp",
+          "alt": "Fones bege apoiados numa prateleira de madeira sob a sombra da janela.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1207-corpo"
+      ],
+      "curatorialNote": "Aqui, o fone é um objeto de passagem. Quando há um ponto simples para pousá-lo na chegada, fica mais fácil buscá-lo de novo só para aquilo que você decidiu ouvir.",
+      "wordCount": 1106
+    },
+    {
+      "id": "a-1207-o-guarda-chuva-que-cabe-no-trajeto",
+      "slug": "o-guarda-chuva-que-cabe-no-trajeto",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 7 de dezembro",
+      "date": "7 de dezembro de 2026",
+      "publishedAt": "2026-12-07",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O guarda-chuva que cabe no trajeto",
+      "subtitle": "Entre a portaria, o ônibus e a volta para casa, importa tanto como o guarda-chuva fecha quanto o espaço que ele cobre.",
+      "body": [
+        "O primeiro teste de um guarda-chuva na cidade raramente é a chuva. É a saída do prédio, quando uma mão segura a porta, a outra procura o botão e alguém, do lado de fora, também quer passar. Depois vêm a calçada estreita, a entrada do ônibus e a chegada ao trabalho, com a pergunta que ninguém faz na hora de comprar: onde vai parar esse objeto molhado? O guarda-chuva que funciona é o que deixa atravessar essas cenas sem precisar interromper todas elas.",
+        "Por isso, no lugar de imaginar uma caminhada inteira sob a chuva, vale pensar no intervalo entre dois tetos. Da portaria ao ponto; da estação à padaria; da esquina à mesa onde já estão esperando. Cada trecho tem um ritmo. Quem sai de casa com uma bolsa grande e o almoço numa sacola não leva o mesmo corpo para a rua que alguém com as mãos livres. O melhor tamanho começa nessa diferença, não numa fotografia do objeto aberto.",
+        "## Antes de abrir, encontre um lugar para abrir",
+        "Uma marquise curta pode ser mais útil que a porta. Dá para sair do fluxo, baixar a bolsa do ombro se for preciso e abrir a cobertura apontando para um espaço vazio. Do lado de dentro, há o risco de bater no batente ou ocupar uma passagem que não é só sua. Na calçada, espere o pedestre mais próximo passar antes de levantar o guarda-chuva. Essa pequena demora costuma ser mais agradável que abri-lo no susto e ter de pedir desculpa com o braço ainda no ar.",
+        "Se estiver escolhendo um modelo, repare onde a mão naturalmente pega no cabo e em que direção a cobertura se move quando abre. Um botão pode simplificar a saída do prédio, mas vale experimentar o gesto de fechar também, sem fazer força em direção ao próprio rosto. A facilidade que interessa é a do percurso inteiro. Um mecanismo que abre com elegância e só fecha quando as duas mãos estão desocupadas talvez não seja tão bom para quem quase sempre leva uma sacola.",
+        "## Na calçada, a parte mais larga é a que você divide",
+        "Um guarda-chuva largo pode proteger melhor as mangas e a bolsa numa rua com espaço. Em uma calçada tomada por postes, mesas e gente saindo do metrô, essa mesma largura vira algo a administrar. Às vezes convém andar alguns passos atrás de outra pessoa em vez de tentar passar a qualquer custo. É um objeto que muda o tamanho do corpo em público, sobretudo quando está na altura dos olhos de quem vem no sentido contrário. Não é preciso encolher os ombros o trajeto inteiro, só perceber a borda.",
+        "Pense também em como você carrega o que precisa chegar seco. Uma bolsa que passa quase toda fora da cobertura não fica protegida só porque você está. Se for confortável, traga-a um pouco para a frente do corpo antes de sair. Documentos ou um livro podem ir num compartimento interno da bolsa. Não é uma questão de criar um uniforme para dias molhados: é usar o que já veste de um jeito que poupe a mão livre de ter de corrigir tudo a cada esquina.",
+        "## Feche antes de precisar das duas mãos",
+        "A entrada do ônibus é um bom exemplo de um fim de trecho que começa antes do degrau. Quando já estiver sob abrigo e fora da fila, feche o guarda-chuva; deixe a mão que procura o cartão ou a que segura o corrimão disponível. Em uma loja, olhe se há um lugar para depositá-lo antes de seguir pelos corredores. Se não houver, segure-o fechado, com a ponta baixa e voltada para longe das outras pessoas. Sacudir a água na calçada aberta é melhor do que fazê-la cair onde todo mundo vai pisar.",
+        "No caminho de volta, talvez você faça a transição várias vezes, em poucos quarteirões. Uma capa simples para acomodar o guarda-chuva fechado ajuda quando o próximo trecho é curto e você vai abri-lo logo. Mas veja onde essa capa fica durante o passeio. Se tiver de procurar no fundo da bolsa enquanto segura água pingando, é ela quem está determinando o ritmo. Um bolso externo ou um canto que você encontre sem olhar resolve mais do que uma sequência complicada de dobras.",
+        "## Cor, cabo e a vontade de levar",
+        "Um guarda-chuva marrom contra a calçada escura não precisa combinar com os sapatos. A cor aparece como aparece um casaco visto de longe: uma superfície inteira que muda conforme o céu, as vitrines e os carros. Aritmética de paleta importa pouco quando se está decidindo se vale carregar o objeto até o fim da tarde. Pode ser mais divertido levar uma cor que você reconhece rápido no canto de um restaurante do que procurar a que conversa com todas as roupas no armário.",
+        "Faça a escolha com a bolsa que costuma usar, ou com a ideia mais concreta possível dela. Um modelo dobrável tem onde pousar enquanto está seco? Um comprido, que talvez seja agradável de segurar, vai ocupar a mão que você usa para carregar compras? Também é válido mudar a resposta conforme o dia. Se a caminhada é a parte importante do percurso, você pode aceitar carregar algo maior. Se vai entrar e sair de vários lugares, o peso de uma mão ocupada talvez conte mais que o diâmetro da cobertura.",
+        "Se já tem um guarda-chuva, vale observá-lo antes de pensar em trocar. Veja se há uma vareta solta, se a tira ainda prende o tecido ou se você simplesmente nunca encontra o objeto no momento de sair. São problemas diferentes. Às vezes uma costura basta; às vezes não é preciso mexer em nada além do lugar onde ele fica.",
+        "## O trajeto acaba quando ele volta a secar",
+        "Em casa, ajuda ter um ponto perto da entrada para receber o guarda-chuva sem molhar tapete ou encostar em roupa limpa. Não precisa ser um objeto comprado para isso. Uma superfície lavável e, depois, um lugar ventilado onde ele consiga secar sem atrapalhar a passagem bastam. Só volte a fechar e pendurar quando estiver seco. A ideia não é certificar a arrumação da casa: é não ter de lembrar, enquanto tira os sapatos, onde no apartamento ainda cabe uma coisa pingando.",
+        "Na manhã seguinte, um guarda-chuva dobrado no gancho devolve uma decisão simples. Dá para levá-lo ou deixá-lo ali, sem ter de resgatá-lo molhado dentro da sacola de ontem. O gesto final é discreto, mas é parte do jeito de se vestir para a rua. Um acessório que você sabe abrir, levar de um teto ao outro e devolver à entrada tem uma vantagem sobre muita coisa mais vistosa: não pede que o dia inteiro se organize em torno dele."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-07/o-guarda-chuva-que-cabe-no-trajeto-1.webp",
+          "alt": "Pedestre em roupa marrom e bege passa com guarda-chuva por uma calçada molhada.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-07/o-guarda-chuva-que-cabe-no-trajeto-2.webp",
+          "alt": "Guarda-chuva marrom fechado e pendurado pela alça num gancho de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1207-estilo"
+      ],
+      "curatorialNote": "Na curadoria, um gancho perto da entrada é um lugar simples para devolver o guarda-chuva já seco. Escolha o ponto pelo gesto de chegar e sair, sem ocupar a passagem.",
+      "wordCount": 1072
+    },
+    {
+      "id": "a-1207-a-fruta-que-ja-esta-madura",
+      "slug": "a-fruta-que-ja-esta-madura",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 7 de dezembro",
+      "date": "7 de dezembro de 2026",
+      "publishedAt": "2026-12-07",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A fruta que já está madura",
+      "subtitle": "Entre a lista que planeja a semana e a pera que pede para ser aberta agora, há espaço para um lanche, uma pausa ou uma partilha de cinco minutos.",
+      "body": [
+        "Uma pera pode dar ordens muito discretas. Não muda o tom da cozinha, não toca um alarme. Só deixa de ser a pera que poderia esperar. Quem passa pela fruteira talvez perceba uma diferença no perfume, na cor ou no peso aparente da fruta entre as outras. Há dias em que esse detalhe basta para mudar o rumo de um lanche. O pão fica para depois. A pera entra na conversa.",
+        "A lista de compras trabalha com outro relógio. Nela, quatro peras são quatro peras, e a terça-feira tem o mesmo espaço para anotações que a quarta. Em casa, uma pode amadurecer antes, e a vontade de comer fruta pode chegar num horário que ninguém reservou. O pequeno ritual começa no intervalo entre esses dois calendários. Não é preciso renunciar à lista. Basta não pedir que ela decida também a hora da mordida.",
+        "## A primeira da fila",
+        "Quando tudo entra na fruteira junto, é mesmo razoável esquecer que cada fruta chegou num ponto. A maçã mais vistosa ocupa o alto da pilha; a banana com manchas fica virada para a parede. A organização que agradou no domingo pode não ajudar na segunda. Em vez de arrumar tudo de novo, dá para fazer uma só mudança: trazer para a frente o que você tem vontade de abrir primeiro.",
+        "A ordem, nesse caso, não é uma escala de qualidade. Uma fruta bonita e firme tem seu dia, assim como a que perdeu a aparência de fotografia. A primeira da fila só ganhou a vez. Amanhã será outra. É uma maneira de usar a fruteira como se usa uma estante pequena: o que se pretende pegar fica perto, e o resto não precisa competir pela atenção.",
+        "Se a cozinha for compartilhada, o gesto pode ganhar uma frase. “Essa pera está no ponto, quer dividir?” soa diferente de “Tem que comer as peras”. Na primeira, há uma coisa concreta para fazer, e a resposta pode muito bem ser não. Na segunda, a compra inteira vira tarefa de alguém. Nem sempre a fruta pede um plano melhor. Às vezes, só pede uma oferta que chegue a tempo.",
+        "Há quem coloque um prato menor na frente da fruteira para marcar essa vez. A diferença é que o prato costuma ficar vazio quando a fruta sai. É um lembrete para quem passa pela cozinha, não um recado que outra pessoa vai ter de apagar.",
+        "## O corpo não lê a lista",
+        "Há uma diferença entre ter escolhido o lanche na véspera e querer aquele lanche agora. Talvez o que parecesse pouco na hora de planejar seja exatamente o que cabe entre duas saídas. Talvez a fruta seja só o começo, e o pão volte para a mesa. O interesse está em notar o tamanho da pausa e o que se deseja dela antes de repetir, por hábito, o almoço em miniatura ou o café tomado de pé.",
+        "Abrir uma fruta ocupa as mãos de um jeito particular. Um gomo pede que se tire a casca; uma pera pede só a atenção de uma faca e uma tábua. Por um minuto, o olhar tem onde pousar. Não é uma promessa de sossego. Pode haver louça, um telefone tocando e alguém à procura de uma chave. Ainda assim, dá para terminar uma coisa pequena no meio das que continuam abertas.",
+        "Nem toda pausa exige sentar. Se houver tempo, porém, pôr a fruta num prato muda a escala do que acabou de acontecer. Em vez de duas mordidas ao lado da geladeira, há alguma coisa servida. O prato não precisa ser uma peça especial. Pode ser aquele que cabe na mão sem que o polegar encoste no que foi cortado. O interesse está menos em montar a cena do que em poder levá-la consigo.",
+        "## Partir é outra maneira de oferecer",
+        "Uma pera inteira sobre a mesa costuma gerar uma pergunta silenciosa: é minha, é sua ou vai ficar aí? Em fatias, ela já anuncia que pode passar de uma mão a outra. Não há compromisso de aceitar tudo. Quem chega primeiro pega uma ponta; a outra pessoa escolhe a fatia mais grossa. Mesmo quando não dá exatamente a metade para cada um, o gesto pode ser inteiro.",
+        "É também um jeito bastante simples de receber gente sem fazer cerimônia. Alguém aparece para buscar um livro e fica mais cinco minutos. Se o assunto continua, a fruta que já estava em casa pode acompanhar. Não se troca de louça, não se transforma a visita em convite para jantar. O intervalo fica do tamanho que as duas pessoas querem dar a ele. E, se ninguém quiser a fruta, segue sendo uma visita boa.",
+        "Para quem come só, a ideia de repartir ainda serve. Não porque seja preciso fracionar tudo, mas porque a faca ajuda a decidir a quantidade com que se quer começar. Uma pera inteira pode ser comida inteira. Pode também acontecer de se querer duas fatias enquanto se escolhe em que página retomar o livro. Nada obriga a fazer da fruta o centro da pausa. Ela cabe ali ao lado.",
+        "## Fazer as pazes com o que mudou",
+        "Há semanas em que a compra não acompanha a casa. Um jantar sai do calendário, alguém viaja, e a fruteira continua operando como se as pessoas fossem aparecer nas horas de sempre. Isso não torna a escolha do domingo um erro. Torna visível uma diferença entre o que se esperava da semana e o que ela acabou sendo. Não seria estranho rever a compra seguinte depois de notar o descompasso.",
+        "Ajustar pode significar comprar menos de uma variedade que ninguém alcançou, ou voltar mais tarde para buscar a que acabou depressa. Pode também significar manter a quantidade e mudar o endereço dentro da própria casa: um prato na mesa para o tempo em que há gente nela, em vez de toda a fruta onde só uma pessoa costuma passar. Não é uma regra para o resto do ano. É uma resposta ao que se conseguiu observar naquela semana.",
+        "A fruteira pode continuar alegre sem parecer montada para ninguém. Basta que dê para enxergar o que há nela e tirar uma fruta sem derrubar as outras. Um prato pequeno, de borda baixa, pode cumprir a parte seguinte: receber as fatias e permitir que duas pessoas alcancem a última. São objetos que ajudam mais quando saem de cena depressa, fáceis de pegar, de usar e de devolver ao armário.",
+        "Na próxima vez que a pera ganhar a frente da fila, talvez a melhor ideia ainda seja a mais curta: parti-la enquanto há companhia ou sem companhia nenhuma. O calendário continua com seus quadrados e seus lembretes. A fruta acaba, a faca volta à gaveta, e quem estava à mesa decide se fica mais um pouco."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-07/a-fruta-que-ja-esta-madura-1.webp",
+          "alt": "Banana com pintas, pera e outra fruta numa tigela sobre bancada de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-07/a-fruta-que-ja-esta-madura-2.webp",
+          "alt": "Pera cortada sobre um prato de cerâmica, com luz lateral sobre a mesa.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1207-ritual"
+      ],
+      "curatorialNote": "Um prato pequeno de cerâmica, com borda baixa, deixa a fruta cortada à vista e passa de mão em mão sem ocupar a mesa toda.",
+      "wordCount": 1096
+    },
+    {
+      "id": "a-1207-o-caminho-da-roupa-ate-o-varal",
+      "slug": "o-caminho-da-roupa-ate-o-varal",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 7 de dezembro",
+      "date": "7 de dezembro de 2026",
+      "publishedAt": "2026-12-07",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O caminho da roupa até o varal",
+      "subtitle": "Entre tirar uma peça da máquina e dobrá-la seca, há um trajeto inteiro. Em apartamentos pequenos, cuidar desse percurso vale mais do que encontrar o varal perfeito.",
+      "body": [
+        "A tampa da máquina se abre e a roupa parece ter mudado de escala. O que entrou como uma pilha relativamente dócil agora sai pesado, úmido e unido pelas mangas. A toalha se enrolou no lençol, o lençol se prendeu à porta e o cesto, que parecia suficiente na véspera, já não parece. É nesse momento, antes mesmo de pendurar a primeira peça, que o tamanho da área de serviço se revela. Não tanto pelos metros quadrados, mas pelo número de vezes que é preciso largar uma coisa para conseguir pegar outra.",
+        "Um bom percurso de lavanderia não precisa ocupar um cômodo inteiro. Pode atravessar a cozinha, terminar perto da janela da sala e voltar à mesa quando tudo estiver seco. O que ele precisa é de uma certa continuidade. Cada etapa deve ter onde começar e onde acabar. Se a roupa não tem um lugar para pousar enquanto se abre o varal, aquela cadeira que parecia uma solução de cinco minutos ganha uma função para a qual nunca foi escolhida.",
+        "## Abra o varal antes de tirar a roupa",
+        "Parece uma inversão insignificante, mas experimentar o varal aberto com as mãos livres mostra o que o corpo aprende depressa. Há espaço para se abaixar sem encostar no móvel? A porta continua abrindo? Dá para chegar ao outro lado sem passar por baixo de uma toalha? Olhar o objeto recolhido contra a parede não responde a nenhuma dessas perguntas. Na loja ele se mede pelos centímetros anunciados; em casa, pelo chão que sobra para quem precisa passar.",
+        "Vale fazer o teste num dia comum, com os obstáculos que de fato existem: uma mochila perto da porta, o carrinho da feira, o banco que ninguém pretende arrastar toda vez. Não é necessário que o varal desapareça da vista. É suficiente que tenha uma posição aberta sustentável durante algumas horas, sem obrigar a casa inteira a mudar de rumo. Quando duas pessoas dividem o apartamento, uma pode atravessar o espaço enquanto a outra estende a roupa. É um bom jeito de descobrir o que a planta não mostra.",
+        "## Dê ao cesto um lugar de chegada",
+        "Entre a máquina e o varal, um cesto firme funciona como um intervalo que pode ser movido. Se a distância é curta, o que costuma atrapalhar não é o peso do trajeto, mas a falta de chão livre para apoiar e retomar. Para quem tira roupa de uma máquina de abertura frontal, por exemplo, pode fazer mais sentido deixar o cesto ao lado da porta do que bem em frente. Quem estende tudo longe da máquina talvez prefira duas viagens leves a atravessar o apartamento com uma carga que exige os dois braços.",
+        "Se um lençol arrasta no caminho, não é preciso encontrar um cesto maior para todos os dias. Pode bastar separar as peças grandes e levá-las por último, quando os fios já estão livres para recebê-las. O cesto não precisa dar conta ao mesmo tempo de roupa suja, úmida e pronta para dobrar. Se for usado para mais de uma função, deixe-o limpo e seco antes de devolver a ele as peças que acabaram de sair do varal.",
+        "## Pendure na ordem em que a casa permite",
+        "Começar pelo que é maior facilita enxergar os lugares que ainda estão disponíveis. Uma toalha larga ocupa não só o fio onde se apoia, mas o espaço por onde as mãos alcançam os fios vizinhos. Em vez de intercalar peças de qualquer jeito, experimente reservar um lado para o que cai mais baixo e manter acessível o lado das peças pequenas. Num varal encostado à parede, guarde para o fim o que vai na borda, para não ter de afastar tecido molhado toda vez que estende uma meia.",
+        "Às vezes é a carga, e não o varal, que está grande demais para aquele dia. Uma rodada pode caber perfeitamente na máquina e não caber bem aberta na área disponível. Isso fica mais visível quando chegam duas toalhas de banho e um jogo de cama de uma vez. Se o percurso termina com tecido dobrado sobre tecido por falta de espaço, tente dividir esse grupo de peças em dias diferentes, se a rotina permitir. O critério prático é olhar para o varal antes de encher a máquina.",
+        "## Tire as peças conforme ficam prontas",
+        "Uma camiseta fina pode estar seca enquanto a borda de uma toalha ainda conserva umidade. Retirar as primeiras peças não exige recolher a carga inteira, nem significa começar outra tarefa do zero. Ao tirar o que já está pronto, aparecem os pontos que antes estavam escondidos e o próprio varal deixa de ocupar tanto o olhar. Se houver dúvida, toque as costuras, as dobras e os cantos mais espessos antes de empilhar a peça. É ali que vale prestar atenção, mais do que na parte lisa ao centro.",
+        "Quando o único espaço livre é uma passagem, pode ser tentador recolher tudo para fechar o varal antes de uma refeição ou de uma visita. Nesse caso, separar o que ainda precisa ficar estendido é melhor do que apressar a dobra. Uma ou duas peças podem voltar para um suporte que já existe, desde que ele seja adequado e estável, enquanto o volume maior sai do caminho. É uma pequena negociação com o espaço, não uma derrota da organização.",
+        "O mesmo vale para os pregadores. Se eles ficam longe, o gesto de estender se parte em pequenas idas à gaveta. Deixar alguns no ponto de uso, num recipiente que possa sair dali junto com o varal, evita que precisem ficar espalhados pela casa. É um detalhe que só merece solução se estiver de fato interrompendo o trabalho.",
+        "## Termine numa superfície que já existe",
+        "Para dobrar, não é necessário reservar uma bancada permanente. Um trecho limpo e seco da mesa serve, desde que esteja realmente desocupado pelo tempo da tarefa. Liberar esse trecho antes de recolher evita que o monte passe do cesto para a mesa e da mesa de volta ao cesto quando chega a hora do jantar. Uma toalha pode ser dobrada em três ou em quatro, conforme o lugar para onde vai; acertar a medida pela prateleira é mais útil do que seguir uma regra de dobra.",
+        "Fechar o varal e devolver o cesto ao seu lugar faz parte da mesma tarefa. É o gesto que resolve a circulação para o resto do dia. Da próxima vez, se algo emperrar, vale localizar o ponto exato: a porta que não abre, a travessia comprida, a borda molhada, a mesa indisponível. Mudar um desses pontos costuma ajudar mais do que reorganizar a área de serviço inteira. A roupa atravessa a casa outra vez na semana seguinte. O melhor arranjo é aquele que você não precisa reaprender a cada lavagem."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-07/o-caminho-da-roupa-ate-o-varal-1.webp",
+          "alt": "Toalhas claras estendidas num varal dobrável ao lado da janela de um apartamento.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-07/o-caminho-da-roupa-ate-o-varal-2.webp",
+          "alt": "Mãos dobram uma toalha clara sobre uma bancada de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1207-varal"
+      ],
+      "curatorialNote": "Um varal dobrável pode ser mais útil quando abre sem esforço e deixa uma passagem livre. Antes de escolher o modelo, marque no chão o espaço com as abas abertas e faça o trajeto segurando o cesto. É a medida em uso, não a largura recolhida, que decide se ele cabe.",
+      "wordCount": 1084
+    },
+    {
       "id": "a-1206-um-lugar-onde-a-mala-pode-ficar-aberta",
       "slug": "um-lugar-onde-a-mala-pode-ficar-aberta",
       "pillar": "Casa",
@@ -2325,6 +2605,76 @@ window.LAVI_EDICOES = {
       "alt": "Luminária escura ilumina linha e botão sobre uma mesa de madeira.",
       "imageWidth": 352,
       "imageHeight": 352
+    },
+    {
+      "id": "p-1207-casa",
+      "slug": "p-1207-casa",
+      "name": "Prato raso para o peitoril",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Peitoril",
+      "why": "Reúne objetos pequenos no lugar onde a janela ganha atenção antes da chuva.",
+      "spec": "Escolha uma peça estável e use apenas se houver superfície interior firme e longe da folha da janela.",
+      "img": "/edicoes/2026-12-07/a-janela-antes-da-chuva-2.webp",
+      "alt": "Prato de cerâmica clara e pano dobrado sobre um peitoril de madeira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1207-corpo",
+      "slug": "p-1207-corpo",
+      "name": "Fones de arco",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Escuta",
+      "why": "Dão um destino à escuta pessoal sem ocupar a sala com o som de uma pessoa só.",
+      "spec": "Antes de trocar de fone, observe se consegue colocá-lo e guardá-lo com facilidade no lugar em que escuta.",
+      "img": "/edicoes/2026-12-07/o-ouvido-depois-de-um-dia-barulhento-2.webp",
+      "alt": "Fones bege apoiados numa prateleira de madeira sob a sombra da janela.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1207-estilo",
+      "slug": "p-1207-estilo",
+      "name": "Gancho individual de entrada",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Acessórios",
+      "why": "Dá um lugar ao guarda-chuva seco sem reuni-lo com as roupas do dia.",
+      "spec": "Verifique a fixação e a largura da alça. Deixe espaço para tirar o guarda-chuva sem puxar outros objetos.",
+      "img": "/edicoes/2026-12-07/o-guarda-chuva-que-cabe-no-trajeto-2.webp",
+      "alt": "Guarda-chuva marrom fechado e pendurado pela alça num gancho de madeira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1207-ritual",
+      "slug": "p-1207-ritual",
+      "name": "Prato de fruta de borda baixa",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "À mesa",
+      "why": "Deixa uma porção pequena pronta para dividir sem a cerimônia de montar a mesa.",
+      "spec": "Um pires largo que já esteja no armário também serve; escolha uma borda que segure o sumo da fruta.",
+      "img": "/edicoes/2026-12-07/a-fruta-que-ja-esta-madura-2.webp",
+      "alt": "Pera cortada sobre um prato de cerâmica, com luz lateral sobre a mesa.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1207-varal",
+      "slug": "p-1207-varal",
+      "name": "Varal dobrável para passagem estreita",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Cuidado têxtil",
+      "why": "Pode abrir só na hora de secar a roupa e libera a passagem quando volta a ficar dobrado.",
+      "spec": "Meça o varal aberto, não só fechado. Confira se ainda consegue circular ao lado com um cesto.",
+      "img": "/edicoes/2026-12-07/o-caminho-da-roupa-ate-o-varal-1.webp",
+      "alt": "Toalhas claras estendidas num varal dobrável ao lado da janela de um apartamento.",
+      "imageWidth": 506,
+      "imageHeight": 250
     }
   ],
   "featured": [
