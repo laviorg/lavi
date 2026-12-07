@@ -192,23 +192,23 @@
     .nav-link:hover { color: var(--ink); }
     .nav-link.active { color: var(--ink); border-bottom-color: var(--ink); font-weight: 500; }
 
-    .nav-cadernos { position: relative; height: 100%; }
-    .nav-cadernos > summary { display: flex; gap: 8px; cursor: pointer; list-style: none; }
-    .nav-cadernos > summary::-webkit-details-marker { display: none; }
-    .nav-cadernos > summary svg { width: 12px; height: 12px; }
-    .nav-cadernos[open] > summary { color: var(--ink); }
-    .nav-cadernos[open] > summary svg { transform: rotate(180deg); }
-    .nav-cadernos-links {
+    .nav-disclosure { position: relative; height: 100%; }
+    .nav-disclosure > summary { display: flex; gap: 8px; cursor: pointer; list-style: none; }
+    .nav-disclosure > summary::-webkit-details-marker { display: none; }
+    .nav-disclosure > summary svg { width: 12px; height: 12px; }
+    .nav-disclosure[open] > summary { color: var(--ink); }
+    .nav-disclosure[open] > summary svg { transform: rotate(180deg); }
+    .nav-disclosure-links {
       position: absolute; top: 100%; left: 0;
       min-width: 208px; padding: 5px 14px; background: var(--bg);
       border: 1px solid var(--line); box-shadow: 0 12px 24px rgba(44,37,27,.08);
     }
-    .nav-cadernos-links a {
+    .nav-disclosure-links a {
       display: flex; align-items: center; min-height: 44px;
       padding: 0 8px; font-size: 13px; color: var(--ink-soft); white-space: nowrap;
     }
-    .nav-cadernos-links a + a { border-top: 1px solid var(--line); }
-    .nav-cadernos-links a:hover, .nav-cadernos-links a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
+    .nav-disclosure-links a + a { border-top: 1px solid var(--line); }
+    .nav-disclosure-links a:hover, .nav-disclosure-links a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
 
     .menu-btn { display: none; }
     .lbl-m { display: none; }
@@ -218,7 +218,7 @@
     .masthead-left .icon-btn { margin-left: -10px; }
     .masthead-left .icon-btn + .icon-btn { margin-left: 0; }
 
-    @media (min-width: 901px) and (max-width: 1080px) {
+    @media (min-width: 901px) and (max-width: 1160px) {
       nav.primary-nav { gap: 14px; }
       .nav-link { font-size: 10px; letter-spacing: .1em; }
     }
@@ -249,9 +249,9 @@
       .nav-link.active { border-bottom-color: var(--line); border-left-color: var(--clay); }
       .nav-link:last-child.active { border-bottom: 0; }
       nav.primary-nav > * { flex-shrink: 0; }
-      .nav-cadernos { height: auto; border-bottom: 1px solid var(--line); }
-      .nav-cadernos > summary { justify-content: space-between; padding-right: 12px; }
-      .nav-cadernos-links { position: static; box-shadow: none; border: 0; min-width: 0; padding: 0 12px 6px 22px; }
+      .nav-disclosure { height: auto; border-bottom: 1px solid var(--line); }
+      .nav-disclosure > summary { justify-content: space-between; padding-right: 12px; }
+      .nav-disclosure-links { position: static; box-shadow: none; border: 0; min-width: 0; padding: 0 12px 6px 22px; }
     }
     @media (max-width: 640px) {
       .tm-narrow { display: none; }
@@ -1092,12 +1092,22 @@
 
       <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
         <a href="/" class="nav-link" data-nav="revista">Revista</a>
-        <details class="nav-cadernos" id="nav-cadernos">
+        <details class="nav-disclosure" id="nav-cadernos">
           <summary class="nav-link">Cadernos
             <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="m2.5 4 3.5 3.5L9.5 4"/></svg>
           </summary>
-          <div class="nav-cadernos-links">
-            <a href="/estilo/moda/">Moda</a>
+          <div class="nav-disclosure-links">
+            <a href="/casa/">Casa</a>
+            <a href="/corpo/">Corpo</a>
+            <a href="/estilo/">Estilo</a>
+            <a href="/ritual/">Ritual</a>
+          </div>
+        </details>
+        <details class="nav-disclosure" id="nav-edicoes">
+          <summary class="nav-link">Edições
+            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="m2.5 4 3.5 3.5L9.5 4"/></svg>
+          </summary>
+          <div class="nav-disclosure-links">
             <a href="/diario">Diário e volumes</a>
             <a href="/arquivo/2026-11/">Arquivo de novembro</a>
           </div>
@@ -1759,10 +1769,10 @@
         <div class="wrap">
           <section class="sec-block">
             <nav class="crumbs" aria-label="Você está em"><a href="/">Revista</a> <span aria-hidden="true">/</span> <span aria-current="page">${pillar}</span></nav>
-            <div class="kicker kicker-clay">Pilar da revista</div>
+            <div class="kicker kicker-clay">Caderno da revista</div>
             <h1 class="display-xl" style="margin:10px 0 14px;">${pillar}</h1>
             <p class="lead" style="max-width:700px;">${info.intro}</p>
-            <nav class="filter-bar pillar-nav" aria-label="Outros pilares">
+            <nav class="filter-bar pillar-nav" aria-label="Outros cadernos">
               ${Object.keys(PILLAR_SLUG).map(p => `<a class="filter-tab ${p === pillar ? 'active' : ''}" href="/${PILLAR_SLUG[p]}/"${p === pillar ? ' aria-current="page"' : ''}>${p}</a>`).join('')}
             </nav>
             ${pillar === 'Estilo' ? `<div class="reader-card" style="margin:28px 0 0;">
@@ -2896,17 +2906,23 @@
       set('meta[name="twitter:description"]', desc);
     }
 
+    function closeNavDisclosures(except) {
+      document.querySelectorAll('.nav-disclosure[open]').forEach(group => {
+        if (group !== except) group.open = false;
+      });
+    }
+
     function closeMenu() {
       const nav = document.getElementById('primary-nav');
       nav.classList.remove('open');
-      document.getElementById('nav-cadernos').open = false;
+      closeNavDisclosures();
       document.getElementById('btn-menu').setAttribute('aria-expanded', 'false');
     }
     function toggleMenu() {
       const nav = document.getElementById('primary-nav');
       const open = nav.classList.toggle('open');
       document.getElementById('btn-menu').setAttribute('aria-expanded', open ? 'true' : 'false');
-      if (!open) document.getElementById('nav-cadernos').open = false;
+      if (!open) closeNavDisclosures();
     }
 
     function prefersReducedMotion() {
@@ -2942,13 +2958,15 @@
       if (window.LAVI_TOOLS) LAVI_TOOLS.unmount();
 
       document.querySelectorAll('.nav-link[data-nav]').forEach(el => {
-        const active = el.dataset.nav === (['artigo','arquivo','pilar','moda'].includes(route) ? 'revista' : route === 'ferramenta' ? 'ferramentas' : route);
+        const active = el.dataset.nav === (route === 'ferramenta' ? 'ferramentas' : route);
         el.classList.toggle('active', active);
         if (active) el.setAttribute('aria-current', 'page');
         else el.removeAttribute('aria-current');
       });
 
-      document.querySelectorAll('.nav-cadernos-links a').forEach(el => {
+      document.querySelector('#nav-cadernos > summary').classList.toggle('active', ['artigo','pilar','moda'].includes(route));
+      document.querySelector('#nav-edicoes > summary').classList.toggle('active', route === 'arquivo');
+      document.querySelectorAll('.nav-disclosure-links a').forEach(el => {
         if (el.getAttribute('href') === location.pathname) el.setAttribute('aria-current', 'page');
         else el.removeAttribute('aria-current');
       });
@@ -3027,13 +3045,14 @@
     });
     document.getElementById('btn-menu').addEventListener('click', toggleMenu);
     document.getElementById('primary-nav').addEventListener('click', e => { if (e.target.closest('a')) closeMenu(); });
-    const cadernos = document.getElementById('nav-cadernos');
     document.addEventListener('click', e => {
       if (!e.target.closest('header.masthead')) closeMenu();
-      else if (!cadernos.contains(e.target)) cadernos.open = false;
+      else closeNavDisclosures(e.target.closest('.nav-disclosure'));
     });
-    cadernos.addEventListener('focusout', e => {
-      if (e.relatedTarget && !cadernos.contains(e.relatedTarget)) cadernos.open = false;
+    document.querySelectorAll('.nav-disclosure').forEach(group => {
+      group.addEventListener('focusout', e => {
+        if (e.relatedTarget && !group.contains(e.relatedTarget)) group.open = false;
+      });
     });
     window.addEventListener('scroll', updateProgress, { passive: true });
     document.getElementById('btn-open-search').addEventListener('click', openSearch);
@@ -3051,9 +3070,10 @@
         e.preventDefault();
         openSearch();
       } else if (e.key === 'Escape') {
-        if (cadernos.open && !openLayer()) {
-          cadernos.open = false;
-          cadernos.querySelector('summary').focus();
+        const group = document.querySelector('.nav-disclosure[open]');
+        if (group && !openLayer()) {
+          group.open = false;
+          group.querySelector('summary').focus();
           return;
         }
         closeSearch(); closeDossier(); closeDrawer();
