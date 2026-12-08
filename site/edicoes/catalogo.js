@@ -1,6 +1,286 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1208-o-primeiro-prato-da-casa",
+      "slug": "o-primeiro-prato-da-casa",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 8 de dezembro",
+      "date": "8 de dezembro de 2026",
+      "publishedAt": "2026-12-08",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O primeiro prato da casa",
+      "subtitle": "Num endereço novo, escolher a louça peça por peça deixa que a cozinha ensine o que de fato faz falta.",
+      "body": [
+        "No primeiro dia num endereço novo, a louça que importa talvez esteja embrulhada no último papel de uma caixa sem nome. Há um prato que alguém emprestou, um copo trazido na mochila e uma colher apanhada na cozinha de onde você saiu. O resto ainda pertence a uma versão futura da casa. A mesa pode ser uma tábua sobre cavaletes, um móvel que já estava ali ou a ponta livre da bancada. Não há urgência em decidir a aparência de tudo. É suficiente ter onde pousar a primeira refeição sem precisar abrir mais uma caixa.",
+        "É tentador chegar com um jogo completo. Comprar seis de cada peça dá a impressão de que uma parte da mudança está resolvida. Mas a casa que você conheceu vazia e a casa em que vai morar não têm exatamente os mesmos hábitos. O prato que parecia pequeno na loja pode acabar sendo o único que cabe bem no escorredor. A tigela que ninguém previu talvez seja mais útil do que os pratos de sobremesa. Nas primeiras semanas, vale comprar devagar e deixar que essas diferenças apareçam.",
+        "## Comece pelo que você precisou ontem",
+        "Quando a rotina está por fazer, é mais fácil recordar uma falta do que planejar um conjunto. Ontem você precisou de um prato fundo para o feijão? A comida que chegou da padaria pedia um prato raso ou foi direto para um guardanapo? Houve um segundo copo porque o primeiro ainda estava na pia? A resposta de um dia não decide o armário inteiro, mas a repetição ajuda. Se em três noites você procurou uma tigela, provavelmente ela merece entrar antes da travessa que imaginou usar num domingo distante.",
+        "No primeiro prato, procure o espaço que a comida realmente ocupa. Dois pratos com o mesmo diâmetro podem servir de maneiras diferentes: um tem borda larga e pouco fundo aproveitável; o outro acomoda o almoço quase até a beirada. Em casa, experimente servir uma refeição comum na peça disponível antes de decidir que é pequena. Veja se sobra lugar para cortar o que precisa ser cortado e se a borda contém o caldo na caminhada da panela à mesa. É uma avaliação de poucos minutos que dificilmente acontece sob a luz da loja.",
+        "## O avulso permite mudar de ideia",
+        "Um prato branco escolhido sozinho não obriga os próximos a serem brancos. Se você gosta de alguma unidade visual, teste um acordo simples entre as peças: alturas parecidas, a mesma espessura de borda ou tons que se dão bem sob a luz da sua cozinha. A diferença entre dois esmaltes claros pode ser mais sutil à mesa do que lado a lado numa prateleira. E há casas em que o contraste entre um prato liso e outro verde é justamente o que faz a louça parecer escolhida, em vez de comprada às pressas para preencher o espaço.",
+        "Comprar avulso também facilita substituir o que quebrou sem fazer uma segunda compra do que permaneceu inteiro. Se achar importante conseguir a mesma peça depois, pergunte se é linha regular e anote o nome exato; isso ajuda a buscar, não garante reposição. Se o prato vier de uma feira ou de um acervo familiar, confira se está em bom estado e se é adequado para servir alimentos. Uma peça decorativa herdada pode continuar bonita na parede, sem precisar virar prato de uso diário só porque veio parar na cozinha.",
+        "## Separe o emprestado do que vai ficar",
+        "Numa mudança, as pessoas oferecem o que têm. Na falta de papel de seda, embrulham o prato num pano de cozinha e pedem que você não tenha pressa. Às vezes é um prato de que não sentem falta; às vezes emprestam justamente aquele de que gostam porque sabem que no primeiro dia você vai precisar. Vale esclarecer na hora qual é o caso. Se for empréstimo, guarde junto dele um papel com o nome de quem trouxe ou anote a devolução junto com as outras pequenas pendências da mudança. Quando as caixas desaparecem, a origem dos utensílios se embaralha depressa. Esse cuidado deixa você usar a peça à vontade, sem depender da memória para entregá-la mais tarde.",
+        "Pode acontecer de o prato provisório virar a medida de todos os outros. Você aprende a segurá-lo na borda, descobre que ele cabe no cesto estreito da lava-louças ou gosta do som que faz ao pousar na mesa de madeira. Ao devolvê-lo, não precisa procurar um igual. Anote o motivo pelo qual você sentiu falta dele. Se era fácil de carregar, um prato parecido, mas muito mais pesado, não vai preencher o mesmo lugar. O que interessa levar adiante é a descoberta, não necessariamente o desenho.",
+        "## Experimente o copo que já está na mesa",
+        "O primeiro copo é um bom teste de escala. Há modelos que parecem discretos na prateleira, mas têm a boca tão larga que a mão se abre inteira para segurá-los. Outros ficam confortáveis na mão e, no entanto, tombam facilmente no pedaço de mesa que sobrou ao lado do prato. Experimente o copo existente com água, no lugar onde costuma sentar. Repare se é fácil pegá-lo pela lateral, se a base fica firme e se o alcance continua bom depois que o prato e os talheres entram em cena. Antes de trocar, às vezes basta mudar a posição.",
+        "Se faltar um copo, a escolha da curadoria é um modelo baixo de vidro para uso cotidiano, com base que assente por inteiro e borda lisa. Não precisa vir em conjunto. No endereço novo, vale mais poder usar, lavar e guardar uma peça todos os dias do que ganhar outras cinco cuja utilidade ainda é teórica. Para casas com crianças pequenas ou onde vidro não seja uma boa opção, mantenha um copo de outro material apropriado que já funcione. A medida se tira do gesto, não da coleção.",
+        "## Dê tempo à segunda peça",
+        "Uma semana depois, veja o que faltou quando o primeiro prato estava em uso. Se outra pessoa morando ali também precisava de um, a próxima compra talvez seja idêntica. Se o prato funcionou para quase tudo, mas só uma tigela resolveria o caldo ou a fruta cortada, compre a tigela. A diferença parece pequena diante de uma mudança inteira. Ainda assim, é uma escolha que você terá feito depois de viver alguns dias no lugar, em vez de tentar adivinhar a casa que queria montar.",
+        "Mais adiante, o primeiro prato talvez deixe de chamar a atenção. Ele vai aparecer com pão de queijo, arroz do dia anterior ou só duas fatias de goiaba. Pode se mudar com você outra vez. Ao olhar a mesa agora, ainda sem o conjunto previsto, não falta necessariamente alguma coisa. Há um prato que saiu da caixa, um copo posto ao lado e espaço suficiente para descobrir o que faz sentido trazer amanhã."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-08/o-primeiro-prato-da-casa-1.webp",
+          "alt": "Prato claro e copo de vidro sobre mesa de madeira, com caixas de mudança ao fundo.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-08/o-primeiro-prato-da-casa-2.webp",
+          "alt": "Mão pousa um copo de água junto a um prato claro.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1208-casa"
+      ],
+      "curatorialNote": "Antes de comprar um conjunto, use o copo que já tem numa refeição comum. Se faltar um, procure um copo baixo de uso diário, de borda lisa, que fique firme na mesa e seja fácil de segurar.",
+      "wordCount": 1097
+    },
+    {
+      "id": "a-1208-o-corpo-quando-o-trabalho-pede-ficar-de-pe",
+      "slug": "o-corpo-quando-o-trabalho-pede-ficar-de-pe",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 8 de dezembro",
+      "date": "8 de dezembro de 2026",
+      "publishedAt": "2026-12-08",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O corpo quando o trabalho pede ficar de pé",
+      "subtitle": "Entre o balcão e a porta, pequenas mudanças de lugar e intervalos que cabem no expediente.",
+      "body": [
+        "A livraria acabou de abrir. O balcão de madeira ainda está livre, com um livro separado para retirada e a caneca da manhã no canto. A primeira cliente quer saber se o romance que viu na vitrine é o mesmo que leu na adolescência. A conversa demora o tempo bom das conversas sobre livros. Só depois que ela sai a pessoa do caixa percebe que não mudou de lugar desde que tirou a chave da porta.",
+        "Há dias em que o trabalho parece feito de idas e vindas, mas boa parte dele acontece no mesmo retângulo de piso. É ali que se responde a uma pergunta, confere um pedido, espera a máquina reconhecer um cartão. A pessoa se ocupa com o que está à sua frente e quase não percebe a repetição. No fim da tarde, porém, descobre que ficou muito mais tempo parada do que teria imaginado.",
+        "## O trabalho tem mais de um lugar",
+        "No começo do dia, vale olhar quais tarefas realmente pedem o balcão inteiro. Atender alguém, receber um pagamento e entregar um pacote têm lugar conhecido. Conferir a lista de encomendas talvez possa ser feito na outra ponta, onde há luz para ler e espaço para abrir a pasta. Não é preciso inventar um percurso para cada coisa. Basta deixar que uma mudança de tarefa seja também, quando couber, uma mudança de lugar.",
+        "Isso não significa espalhar o que precisa estar à mão. Fita, tesoura e embalagens continuam juntas se são usadas juntas. O que pode mudar é a ordem: preparar primeiro os pacotes de retirada, levar a pilha pronta para a prateleira e voltar para conferir os nomes, em vez de fazer tudo inclinado sobre o mesmo canto. Há dias em que a loja cheia dita outro ritmo. Em outros, essa pequena diferença cabe sem pedir atenção extra.",
+        "Um posto também muda conforme o que se deixa para depois. Se o corredor está vazio, é mais simples recolher agora os livros que ficaram na mesa de demonstração do que voltar a eles na hora em que chegam as caixas da tarde. Não há vantagem em largar um atendimento pela metade para fazer essa volta. A ideia é aproveitar o momento em que a tarefa e o espaço disponíveis coincidem, sem espalhar pequenas pendências por toda a loja.",
+        "## A pausa precisa de lugar na fila",
+        "Uma pausa que depende de a loja ficar completamente vazia pode nunca chegar. Aparece uma pessoa quando a outra sai, toca o telefone enquanto o cartão passa, chega a caixa que ninguém esperava. Se duas pessoas dividem o atendimento, uma combinação costuma servir mais do que um aceno vago: quando esta fila acabar, você fica aqui e eu vou à copa. A segunda pessoa sabe o que está assumindo e a primeira pode de fato sair.",
+        "A pausa também não precisa ser preenchida até a borda. Às vezes a primeira vontade é aproveitar aqueles minutos para responder a uma mensagem, abrir uma encomenda pessoal ou terminar de explicar algo a quem ficou no balcão. Nada disso é proibido nem precisa ser abandonado. Mas dá para escolher um intervalo do dia em que beber a água, comer ou sentar seja a tarefa inteira, e não o fundo de outras três.",
+        "Quem trabalha sem companhia tem menos margem para combinar esse revezamento. Ainda assim, pode valer reconhecer a diferença entre uma brecha de dois minutos e o intervalo em que é possível deixar o posto. Não é preciso que uma resolva o problema da outra. Na brecha, cabe afastar-se um pouco da máquina enquanto ela reinicia. Para comer com calma, talvez seja preciso usar o arranjo de fechamento ou cobertura que já existe no lugar.",
+        "## Uma banqueta que não precise ser disputada",
+        "Na ponta do balcão, a banqueta vazia ao lado da bolsa de almoço parece marcar uma fronteira: aqui termina o espaço de atendimento e começa um canto que pode ser usado de outro jeito. Faz sentido quando fica firme num piso regular, há espaço para puxá-la e seu uso é permitido. Não funciona se a pessoa precisa se espremer contra a prateleira, interromper a circulação ou levantar para cada pergunta feita dali.",
+        "Antes de trazer outra para o lugar, observe se já existe um assento que pode ficar disponível sem deslocar o problema. O banco junto à vitrine talvez seja usado por quem espera atendimento; a cadeira do escritório pode fazer falta a quem confere as notas. Uma banqueta comum só é uma boa escolha se encontra um canto que ninguém precisa atravessar e pode esperar vazia, em vez de acabar coberta por caixas e bolsas.",
+        "A mesma pergunta vale onde não há assento no salão: de que adianta saber que há uma cadeira na copa se para chegar a ela é preciso atravessar um estoque que vive ocupado? Às vezes o melhor lugar já está ali, atrás de uma porta que todo mundo sabe abrir. Outras vezes, interessa mais combinar quem pode ir até ele do que procurar um móvel novo.",
+        "## Da metade para o fim do dia",
+        "Depois do almoço, o balcão costuma voltar de repente: uma nova pilha de livros, um pedido que saiu trocado, a pergunta sobre o horário de fechar. É a hora em que um acordo bom pela manhã merece ser revisto. Talvez a colega que cobriria o caixa tenha ido ao estoque. Talvez o movimento do lado de fora tenha mudado. Em vez de levar ao pé da letra o plano antigo, combine de novo o próximo momento possível.",
+        "Também ajuda distinguir a tarefa parada da tarefa pequena. Um pedido de informação pode levar um minuto e ainda exigir que você permaneça no mesmo lugar. Já guardar três livros devolvidos pode render uma ida curta à estante que, de qualquer maneira, precisaria ser feita. Não vale juntar deslocamentos só para cumprir uma meta invisível; vale lembrar que, quando há liberdade de escolha, o dia não precisa ser inteiramente conduzido de costas para a mesma prateleira.",
+        "Na hora de fechar, há dois gestos parecidos que às vezes são confundidos. Um é terminar o trabalho: conferir o caixa, guardar as chaves, deixar a lista para amanhã. O outro é dar ao dia uma saída que não seja correr para o próximo compromisso. Se houver tempo antes do ônibus, um momento sentado ou uma ida sem urgência até a porta pode separar uma parte da outra. Se não houver, amanhã talvez o intervalo aconteça em outro ponto.",
+        "O dia seguinte não precisa começar com uma promessa grandiosa. Pode começar com uma informação encontrada ontem: havia espaço na outra ponta do balcão para abrir os pedidos; o canto do assento ficou livre até a primeira caixa chegar; o revezamento funcionou melhor quando alguém disse a hora em voz alta. Cada descoberta muda uma coisa pequena. Na livraria, já é bastante entrar, guardar a bolsa, olhar o lugar e perceber que não será preciso atravessar as mesmas horas do mesmo jeito."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-08/o-corpo-quando-o-trabalho-pede-ficar-de-pe-1.webp",
+          "alt": "Pessoa em pé atrás de um balcão de madeira, entre estantes de livros.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-08/o-corpo-quando-o-trabalho-pede-ficar-de-pe-2.webp",
+          "alt": "Banqueta de madeira e bolsa de lona junto à extremidade de um balcão.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1208-corpo"
+      ],
+      "curatorialNote": "Quando o local permite, uma banqueta firme num canto livre pode ficar à disposição de quem precisa sentar. Antes de comprar, observe se já há um assento que não atrapalhe a passagem nem faça falta em outro posto.",
+      "wordCount": 1124
+    },
+    {
+      "id": "a-1208-o-bolso-que-faz-falta",
+      "slug": "o-bolso-que-faz-falta",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 8 de dezembro",
+      "date": "8 de dezembro de 2026",
+      "publishedAt": "2026-12-08",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O bolso que faz falta",
+      "subtitle": "O lugar do cartão, o peso do celular e o caimento da roupa ensinam a escolher um bolso pelo uso, não pela aparência.",
+      "body": [
+        "Na porta da padaria, uma pessoa segura o pão contra o peito, passa a sacola de uma mão à outra e procura o cartão na bolsa. A roupa que vestiu de manhã não parece ter nada a ver com essa pequena demora. Até que, num outro dia, o cartão sai de um bolso da camisa sem que ela apoie o pão em lugar nenhum. Parte do que gostamos numa roupa aparece assim: não na primeira olhada no espelho, mas no instante em que ela deixa uma mão livre.",
+        "Um bolso bom não precisa guardar de tudo. Aliás, alguns ficam piores justamente quando se espera isso deles. O que cabe na camisa é diferente do que vale levar numa calça, e nenhuma das duas precisa substituir uma bolsa inteira. Antes de procurar uma peça nova, faça uma lista mental dos objetos que pega e devolve durante o dia. O crachá da entrada talvez passe várias vezes pela sua mão. A chave de casa, não. Os dois ocupam pouco espaço, mas pedem lugares diferentes.",
+        "## O que sai primeiro da mão",
+        "Escolha uma situação que se repete. Pode ser descer para buscar uma encomenda, pagar o café ou passar pelo portão do trabalho. Qual objeto precisa aparecer ali sem que você mexa no resto? Com um cartão, um bolso frontal simples pode bastar durante um trajeto curto e previsível; chegando ao destino, ele volta para o lugar habitual. Para uma chave que só sai uma vez, um compartimento fechado da bolsa costuma resolver melhor. A diferença é entre o que está à espera de uso e o que só precisa chegar com você.",
+        "Quem usa fones pequenos com estojo conhece outro problema: o volume é discreto na mão, mas aparece numa camisa fina como um botão grande demais. Não é preciso escolher entre levar o fone e preservar o caimento. Pode ser mais agradável trocar o estojo de lugar e deixar no bolso da camisa apenas um papel ou um cartão leve. Se nada pede acesso rápido, não há mal em sair com aquele bolso vazio. A costura pode ter um papel visual mesmo quando não tem tarefa.",
+        "## A abertura também tem altura",
+        "Abra o armário e escolha duas peças com bolsos parecidos. Vista uma de cada vez e tente alcançar o fundo com a mão que usa normalmente, olhando para a frente. Na camisa, veja se precisa levantar demais o cotovelo ou puxar a frente da peça para abrir espaço. Na calça, experimente repetir o gesto sentado. Uma abertura estreita que parece suficiente em pé pode fechar quando o tecido se dobra na altura do quadril. É difícil perceber essa diferença segurando a roupa pelo cabide.",
+        "Olhe também o que acontece na hora de devolver um objeto. Um bolso estável recebe um cartão sem enrolar a borda para dentro. Outro, de abertura muito mole, talvez peça a segunda mão justamente quando ela está ocupada. Para avaliar profundidade, use o objeto real. Uma carteira fina e uma capa volumosa de celular podem ter largura parecida, mas puxam o tecido de modos diferentes. O teste interessa por isso: profundidade, abertura e peso só contam quando trabalham juntos.",
+        "## Quando o bolso muda a linha da roupa",
+        "Diante do espelho, coloque no bolso apenas aquilo que pretende levar e deixe os braços descansarem junto ao corpo. Abotoe a camisa como costuma usar. Se a linha dos botões começa a pender de um lado, o bolso pode não ser o melhor lugar para aquele objeto, ainda que ele entre inteiro. Numa calça, repare se o conteúdo avança para a frente da coxa ou se fica junto à lateral. Não existe obrigação de esconder todo volume. Vale só distinguir um contorno de que você gosta de um incômodo que acabará tentando ajeitar na rua.",
+        "A cor e o desenho também dizem alguma coisa. Numa camisa azul de algodão, a linha do bolso pode passar quase despercebida se acompanha o resto do tecido. Sobre uma base branca, a peça aberta ganha contraste pela frente, sem que o bolso tenha de chamar atenção. Quando há uma estampa, um recorte que não coincide com o desenho pode ser uma escolha visível, não um defeito automático. O essencial, se você quer mesmo usar a abertura, é saber se ela leva a um compartimento. Algumas peças trazem só uma aba ou uma costura de enfeite. Se estiver examinando uma roupa emprestada ou numa loja, pergunte antes de soltar qualquer ponto.",
+        "## Escolha pelo dia que você leva no corpo",
+        "Na caminhada com bolsa leve, talvez você queira só alcançar o cartão sem tirar a alça do ombro. No ônibus cheio, faz mais sentido guardar celular e documentos num compartimento fechado e deixar o bolso mais acessível para um papel dobrado, se precisar. No trabalho, um bolso frontal pode acolher o crachá enquanto você atravessa a portaria; depois, ele sai dali se for incomodar ao se inclinar sobre a mesa. Não é a roupa que decide qual objeto deve ficar perto. É o percurso.",
+        "Se a melhor roupa para aquele dia é um vestido sem bolsos, não tente corrigir o vestido. Uma bolsa que abre com uma mão pode resolver o mesmo gesto. Veja se consegue pegar o objeto sem largar a alça; o acesso depende tanto do fecho quanto da maneira de carregar.",
+        "Há horas em que o bolso da peça de cima perde o sentido por outro motivo: a camisa vai sair do corpo. Antes de pendurá-la numa cadeira, passe a mão no bolso e tire o que não pode ficar para trás. O mesmo gesto serve antes de pôr a roupa para lavar. Um cartão esquecido e um recibo que se desfaz são razões suficientes para não usar aquele espaço como destino permanente. A melhor rotina é curta: o que entrou para atravessar a rua sai quando você chega.",
+        "## Abra o armário antes da loja",
+        "Uma camisa antiga pode já ter o bolso certo, mas só funcionar quando usada de outro jeito. Experimente-a aberta sobre a camiseta que você veste com frequência, sem acrescentar nada além do objeto que quer alcançar. Passe o dia assim uma vez e veja se realmente usou a abertura. Talvez descubra que o bolso mais útil estava na calça que você deixou de vestir por não combinar com uma blusa específica. Trocar a combinação custa menos do que trocar a roupa e ensina melhor o que você procura.",
+        "Se faltar mesmo um bolso, leve à loja a medida mais concreta: o objeto que precisa caber. Não é a quantidade de compartimentos que faz uma peça trabalhar melhor. É encontrar, no momento em que está com as mãos ocupadas, o lugar em que já esperava que a coisa estivesse. A camisa pode continuar sendo aquela de sempre. O que muda é a facilidade com que ela acompanha o dia."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-08/o-bolso-que-faz-falta-1.webp",
+          "alt": "Camisa azul aberta sobre camiseta branca, com bolso visível, junto a um muro de pedra.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-08/o-bolso-que-faz-falta-2.webp",
+          "alt": "Mão retira um cartão escuro do bolso frontal de uma camisa azul.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1208-estilo"
+      ],
+      "curatorialNote": "Uma camisa de algodão com bolso frontal pode dar pouso breve a um cartão ou crachá. Antes de procurar outra, experimente a que já tem: vista-a, alcance o bolso com uma mão e veja como o tecido cai com o objeto dentro.",
+      "wordCount": 1098
+    },
+    {
+      "id": "a-1208-o-bilhete-que-entra-no-embrulho",
+      "slug": "o-bilhete-que-entra-no-embrulho",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 8 de dezembro",
+      "date": "8 de dezembro de 2026",
+      "publishedAt": "2026-12-08",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O bilhete que entra no embrulho",
+      "subtitle": "Duas linhas podem explicar por que você escolheu um presente. Não precisam medir o afeto, entregar uma intimidade nem colocar quem recebe na obrigação de responder.",
+      "body": [
+        "Há um instante, depois que o embrulho está pronto, em que a fita parece segurar mais do que o papel. Resta dizer por que aquilo vai para aquela pessoa. Talvez seja um livro que ela procurou numa livraria de passagem, ou uma concha de servir que se parece com a que falta na cozinha dela. O bilhete resolve esse pequeno intervalo. Não precisa registrar a história inteira da amizade; basta fazer caber ali a parte que explica a escolha.",
+        "Num aniversário cheio, é fácil que um pacote se separe de quem o levou. Em casa, acontece o inverso: a pessoa sabe de quem é o presente, mas pode não entender logo a graça de uma coisa simples que veio junto. Uma colher de pau parece uma colher de pau até alguém dizer: “Foi da feirinha onde a gente sempre toma caldo de cana”. O papel acrescenta uma informação que não estava no objeto. É isso que merece espaço.",
+        "## Diga de onde veio a ideia",
+        "Se a primeira frase emperrar, experimente completá-la em voz baixa: “Escolhi isso porque…”. Você não precisa escrever essas palavras, só descobrir o que vem depois. “Para as tardes em que o sol bate na sua mesa”, ao lado de um marcador de livro, contém uma imagem que a pessoa reconhece. “Você falou que o pegador antigo estava abrindo no meio”, junto de outro pegador, faz um presente útil parecer menos genérico. Nenhum dos dois precisa de floreio.",
+        "Há presentes em que a história é de quem já usou o objeto. Se você vai entregar um livro seu, diga que é o seu exemplar e se há alguma coisa entre as páginas. Talvez a dedicatória antiga faça parte da graça, talvez a pessoa prefira uma cópia sem marcas. O que vale explicar é o que muda ao receber: “Essa edição era minha; deixei um papel na página do conto que te falei”. Não transforme a leitura do conto numa tarefa.",
+        "Uma comida feita em casa pede outra espécie de bilhete. Diga o que é antes de sugerir quando abrir ou com que servir. Se houver um ingrediente que a pessoa precise conhecer, ponha a informação num lugar visível e confirme com ela se tem dúvida; uma linha de carinho não substitui uma indicação clara. Separar o recado prático da frase pessoal evita que o primeiro se perca. Quem dá uma geleia não precisa escrever uma crônica sobre o café da manhã.",
+        "## Não escreva a resposta do outro",
+        "“Quero uma foto quando usar” soa leve até virar mais uma pendência na semana de quem recebeu. “Guarda para uma ocasião especial” pode fazer uma xícara passar anos no fundo do armário. Em vez de imaginar a cena que você quer ver depois, deixe a escolha aberta. Se a pessoa gosta de usar as coisas novas logo, que use. Se não é bem o tamanho, a cor ou o tipo de objeto de que precisa, uma troca pode ser o melhor destino.",
+        "Isso importa também para quem não trocou presentes naquele dia. Um pacote não precisa vir acompanhado da insistência de que foi “só uma lembrancinha”, como se o destinatário tivesse de concordar que não vale nada. Dá para entregar sem fazer conta e sem escrever sobre a conta: “Vi e lembrei do seu cachorro dormindo ao sol”. Se houve um combinado de não levar presentes, respeite. O bilhete pode circular sozinho, no meio da conversa ou na volta para casa.",
+        "Preste atenção a quem mais pode ler. Se o pacote vai passar pelas mãos de crianças, colegas ou parentes, evite a frase que torna pública uma notícia ainda particular. Uma tira de papel sob a fita não protege nada; ela só deixa o recado fácil de achar. Nessa posição, o nome de quem recebe e uma indicação neutra podem bastar. Uma lembrança íntima pode ir dobrada por dentro, ou ser contada mais tarde, quando os dois tiverem tempo.",
+        "## Deixe a leitura ao alcance",
+        "Um recorte liso, de um lado claro, serve bem. A tira mínima que sobra ao cortar o embrulho pode até ficar bonita, mas não ajuda se você precisa apertar seis palavras num centímetro. Escreva com letras que a pessoa consiga separar e deixe margem para segurar a borda. Uma caneta escura num cartão claro costuma ser mais fácil de ler que lápis pálido num fundo estampado. No embrulho de papel pardo, a folha clara também se distingue sem mais enfeite.",
+        "Quem não se sente à vontade com a escrita à mão pode digitar. Um recado em mensagem de texto, enviado depois que o presente chegou, cumpre a mesma função e pode ser lido no aparelho da pessoa. Se ela prefere ouvir, a frase dita na entrega ou uma nota de voz breve funciona sem precisar imitar o papel. Pergunte só quando não souber o que facilita. Há quem goste de deixar o pacote fechado até a casa ficar quieta; não é preciso observar a abertura.",
+        "Em presentes de grupo, prefira nomes legíveis a uma nuvem de assinaturas que ninguém consegue decifrar. Se o embrulho vai para uma mesa com muitos outros, identifique o destinatário por fora e mantenha o recado por dentro. Evite usar a dobra como único fecho: um cartão solto pode ficar no fundo da sacola. Para um pacote que vai mudar de mãos várias vezes, colocar a nota logo acima do objeto, sob o papel que o protege, costuma facilitar.",
+        "Se o presente vier de uma loja e seguir direto para o endereço da pessoa, confira o que aparece no espaço da mensagem antes de confirmar. Quando a loja não oferece esse campo, um texto separado basta. Mandá-lo depois da entrega preserva a surpresa e evita que o recado chegue antes do objeto.",
+        "## O que já existe na gaveta",
+        "Na curadoria desta edição, o cartão é só um pedaço firme de papel claro. O verso limpo de uma capa de caderno ou uma sobra de cartolina podem fazer o trabalho. Confira se não há impressão que apareça do outro lado, marque a dobra com a mão e deixe a tinta secar antes de encostar o papel no tecido. Se a fita já faz parte do embrulho, ela pode segurar o cartão dobrado. Não é preciso comprar um conjunto para escrever uma frase.",
+        "Antes de fechar, releia o bilhete como leria alguém que só abriu o pacote agora. Há alguma instrução que ficou escondida? A brincadeira funciona sem você ao lado? Se as respostas estiverem claras, assine com o nome que essa pessoa usa para chamar você e pare por aí. O bilhete não precisa ser guardado, mostrado a ninguém nem respondido. Cumpre o que veio fazer no momento em que quem recebe entende um pouco melhor por que aquela coisa chegou às suas mãos."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-08/o-bilhete-que-entra-no-embrulho-1.webp",
+          "alt": "Mãos seguram um cartão claro sem escrita ao lado de um embrulho de papel pardo.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-08/o-bilhete-que-entra-no-embrulho-2.webp",
+          "alt": "Bilhete de papel claro dobrado sob a fita verde de um embrulho de papel pardo.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1208-ritual"
+      ],
+      "curatorialNote": "Um recorte firme de papel claro, como o verso liso de uma capa de caderno, sustenta duas linhas sem pedir material novo. Confira se o contraste facilita a leitura e dobre se a nota for pessoal.",
+      "wordCount": 1098
+    },
+    {
+      "id": "a-1208-quando-a-visita-precisa-de-uma-tomada",
+      "slug": "quando-a-visita-precisa-de-uma-tomada",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 8 de dezembro",
+      "date": "8 de dezembro de 2026",
+      "publishedAt": "2026-12-08",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Quando a visita precisa de uma tomada",
+      "subtitle": "Uma cadeira, um apoio livre e um caminho desimpedido ajudam a receber quem precisa carregar o celular sem sair da conversa.",
+      "body": [
+        "A conversa está no meio quando alguém olha a tela e diz que precisa de uma tomada. Pode ser a irmã que veio almoçar e ainda vai buscar a filha, o amigo que espera uma corrida ou a vizinha que passou para devolver uma travessa. O pedido é pequeno. Mesmo assim, às vezes faz a pessoa levantar, atravessar a sala, abaixar atrás de um móvel e ficar longe de onde estava. A bateria ganhou um lugar. A visita, por alguns minutos, perdeu o dela.",
+        "Há casas em que se resolve isso sem pensar. A tomada fica perto de uma cadeira, e a cadeira tem ao lado uma mesa com espaço para um copo e mais alguma coisa. Em outras, ninguém sabe ao certo onde deixar o aparelho. A melhor solução costuma começar sem compra alguma: observar o que acontece com uma pessoa e seu telefone entre o momento em que ela pede ajuda e o momento em que volta a se sentar.",
+        "## Experimente o caminho de quem não mora ali",
+        "Sente no lugar em que você costuma acomodar quem chega. Olhe dali, não da porta, para a tomada que indicaria. Ela fica à vista ou atrás de uma cortina pesada? Dá para chegar perto sem puxar um móvel? Há um apoio próximo para o telefone, ou ele acabaria no chão? É mais revelador fazer esse exercício com a sala como está numa terça-feira do que no dia em que você resolveu arrumar tudo.",
+        "Quem conhece a casa passa sem pensar pelo vão estreito entre o sofá e a mesa. Para quem esteve ali duas vezes, aquele talvez seja apenas um caminho apertado, com uma bolsa no meio e nenhuma certeza sobre o que pode ser afastado. Se a melhor tomada está em outro canto, indique antes um assento naquele lado e veja se ainda dá para conversar com o resto da sala. Faça caber a visita onde o aparelho precisa ficar, não o contrário.",
+        "Pense também em quem chegou para passar a noite. Ainda de dia, mostre qual apoio fica fácil de alcançar a partir da cama, em vez de deixar a pessoa descobrir depois de apagar a luz. Uma cadeira firme perto do lugar onde ela costuma pôr os óculos pode servir de mesa por uma noite, se ninguém precisar atravessar o quarto para chegar a ela. Na manhã seguinte, volta a ser cadeira. O quarto não precisa ficar montado como se todo mundo que dorme ali tivesse a mesma rotina.",
+        "## Abra um espaço, não uma estação",
+        "Uma mesa lateral pode estar ocupada por um abajur, um livro aberto e o copo de quem estava sentado cinco minutos antes. Não é preciso esvaziar tudo. Às vezes basta retirar o livro ou aproximar o abajur de uma das bordas para deixar um trecho de superfície livre. O telefone não precisa disputar o único canto plano com uma xícara cheia, nem ficar escondido debaixo do jornal.",
+        "Em salas pequenas, esse apoio pode ser a beirada livre de um aparador baixo, desde que seja firme e fique a uma distância cômoda de onde a pessoa se senta. Teste o lugar antes de dá-lo por certo: se o fio atravessaria a passagem, prefira outro ponto em vez de pedir que todos passem por cima dele. Também vale usar uma mesa que já circula pela casa. Ela não precisa morar junto ao sofá nos dias em que ninguém vem.",
+        "O melhor apoio é o que continua útil quando não há telefone. Nele cabem os óculos que alguém tirou para mostrar uma foto, a chave que não deve se perder entre as almofadas ou o livro que ficou para depois. É por isso que uma bandeja rasa funciona melhor como pouso do que como equipamento dedicado. A madeira é agradável de pegar, mas aqui o que interessa é a borda discreta: ela indica um lugar sem tomar conta da mesa.",
+        "## Pergunte de que a pessoa precisa",
+        "“Sua tomada é ali” e “quer ficar aqui perto enquanto carrega?” resolvem problemas diferentes. A primeira frase dá uma direção. A segunda deixa a pessoa dizer se precisa acompanhar uma ligação, se prefere esquecer o telefone por um tempo ou se já tem o cabo dentro da bolsa. Talvez ela só queira saber onde apoiar o aparelho enquanto procura o que trouxe. Nem todo pedido exige que o anfitrião vá buscar alguma coisa.",
+        "Em vez de assumir que todo mundo usa o mesmo carregador, pergunte antes de ir abrir uma gaveta. Se você tem algo compatível e quer emprestar, mostre onde está. Se não houver, dizer isso com naturalidade é melhor do que fazer a pessoa esperar enquanto a casa inteira procura. Também não é necessário pegar no telefone para ajudar. Há quem prefira conectar o próprio aparelho, vê-lo de onde está e recolhê-lo sem ter de pedir licença outra vez.",
+        "Essa diferença aparece com mais nitidez quando a visita não se move bem, está com uma criança no colo ou tem o braço ocupado com uma sacola. Nesse caso, vale indicar o lugar antes de apontar para o rodapé e oferecer uma ajuda concreta: “Posso trazer a mesa para mais perto?” A pessoa pode aceitar a mesa sem querer que ninguém toque no aparelho. O gesto fica mais fácil quando as duas coisas não vêm no mesmo pacote.",
+        "## Onde o telefone vai estar na hora de ir embora?",
+        "A visita acaba em movimento: alguém procura a sandália, alguém abre a porta, alguém se lembra de uma história no corredor. O telefone que ficou atrás da almofada não participa desse roteiro. Se precisou ser levado a outro cômodo, vale avisar exatamente onde ficou, sem contar com a memória de quem está saindo. Um lugar visível ao lado do assento evita a pequena expedição de fim de tarde para juntar as coisas espalhadas.",
+        "Em encontros mais cheios, o cuidado é outro. Não há razão para reunir todos os aparelhos no mesmo ponto só porque a primeira pessoa parou ali. Se a mesa já ganhou travessas, copos e cotovelos, ofereça um cantinho diferente ou avise com calma que o melhor lugar é fora do caminho de quem está servindo. A ideia é tornar a casa mais fácil de usar, não acrescentar mais um objeto à fila do que precisa ser movido.",
+        "Na próxima vez que a sala estiver vazia, olhe para a mesa ao lado do sofá e imagine o gesto inteiro: sentar, alcançar o telefone, levantar e levá-lo consigo. Talvez esteja tudo resolvido. Talvez seja só questão de dar alguns centímetros ao livro, ou de escolher como primeiro assento aquele que já tem tudo à mão. Quem chega não precisa perceber esse arranjo. Basta que possa cuidar do que tem para fazer e, se quiser, ficar mais um pouco na conversa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-08/quando-a-visita-precisa-de-uma-tomada-1.webp",
+          "alt": "Mesa lateral com celular de tela apagada e luminária, ao lado do sofá.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-08/quando-a-visita-precisa-de-uma-tomada-2.webp",
+          "alt": "Celular de tela apagada pousado em uma bandeja de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1208-casa2"
+      ],
+      "curatorialNote": "Uma bandeja rasa de madeira marca um lugar para pousar o telefone, os óculos ou as chaves. Antes de procurar uma nova, experimente a que já tem sobre uma mesa lateral: o essencial é deixar o apoio fácil de ver e alcançar.",
+      "wordCount": 1091
+    },
+    {
       "id": "a-1207-a-janela-antes-da-chuva",
       "slug": "a-janela-antes-da-chuva",
       "pillar": "Casa",
@@ -2673,6 +2953,76 @@ window.LAVI_EDICOES = {
       "spec": "Meça o varal aberto, não só fechado. Confira se ainda consegue circular ao lado com um cesto.",
       "img": "/edicoes/2026-12-07/o-caminho-da-roupa-ate-o-varal-1.webp",
       "alt": "Toalhas claras estendidas num varal dobrável ao lado da janela de um apartamento.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1208-casa",
+      "slug": "p-1208-casa",
+      "name": "Copo baixo de vidro",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Primeira louça",
+      "why": "Um copo avulso para começar sem comprar um jogo inteiro.",
+      "spec": "Prefira uma base que apoie inteira na mesa e um formato que a mão abrace sem esforço.",
+      "img": "/edicoes/2026-12-08/o-primeiro-prato-da-casa-2.webp",
+      "alt": "Mão pousa um copo de água junto a um prato claro.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1208-corpo",
+      "slug": "p-1208-corpo",
+      "name": "Banqueta firme",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Pausa no trabalho",
+      "why": "Oferece um assento simples quando a rotina e o espaço permitem sentar.",
+      "spec": "Escolha um assento estável, fácil de usar e que não fique no trajeto de outras pessoas.",
+      "img": "/edicoes/2026-12-08/o-corpo-quando-o-trabalho-pede-ficar-de-pe-2.webp",
+      "alt": "Banqueta de madeira e bolsa de lona junto à extremidade de um balcão.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1208-estilo",
+      "slug": "p-1208-estilo",
+      "name": "Camisa de algodão com bolso frontal",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Roupa em uso",
+      "why": "Um bolso acessível para um objeto leve que vai e volta durante o dia.",
+      "spec": "Confira a abertura com a mão e o caimento com o que você põe no bolso normalmente.",
+      "img": "/edicoes/2026-12-08/o-bolso-que-faz-falta-2.webp",
+      "alt": "Mão retira um cartão escuro do bolso frontal de uma camisa azul.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1208-ritual",
+      "slug": "p-1208-ritual",
+      "name": "Recorte de papel claro",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Bilhete",
+      "why": "Um pequeno suporte para escrever algumas linhas sem comprar papel de presente.",
+      "spec": "Uma sobra firme e fácil de ler basta; deixe espaço nas bordas para o bilhete dobrar sem esconder a mensagem.",
+      "img": "/edicoes/2026-12-08/o-bilhete-que-entra-no-embrulho-2.webp",
+      "alt": "Bilhete de papel claro dobrado sob a fita verde de um embrulho de papel pardo.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1208-casa2",
+      "slug": "p-1208-casa2",
+      "name": "Bandeja rasa de madeira",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Apoio na sala",
+      "why": "Reúne pequenos objetos e indica onde o celular pode ser pousado.",
+      "spec": "Use como apoio para organizar o móvel, sem depender dela para carregar o aparelho.",
+      "img": "/edicoes/2026-12-08/quando-a-visita-precisa-de-uma-tomada-2.webp",
+      "alt": "Celular de tela apagada pousado em uma bandeja de madeira.",
       "imageWidth": 506,
       "imageHeight": 250
     }
