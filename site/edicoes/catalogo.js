@@ -1,6 +1,278 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1209-o-puxador-que-a-mao-encontra-no-escuro",
+      "slug": "o-puxador-que-a-mao-encontra-no-escuro",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 9 de dezembro",
+      "date": "9 de dezembro de 2026",
+      "publishedAt": "2026-12-09",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O puxador que a mão encontra no escuro",
+      "subtitle": "Antes de escolher a ferragem pela aparência, repare em como a mão chega à porta, encontra apoio e abre o armário no começo do dia.",
+      "body": [
+        "Antes de o café começar a cheirar, alguém estende a mão na direção do armário. Procura a caneca de sempre e, antes dela, procura um pequeno relevo na madeira. A mão passa um pouco da altura, volta, encontra a curva. Quem mora ali há tempo faz isso quase sem olhar. Quem chegou ontem talvez encoste na porta inteira antes de perceber onde abrir. A diferença não é só familiaridade. Certos puxadores dizem pelo toque onde começam; outros parecem continuar a superfície que deveriam ajudar a mover.",
+        "É uma peça fácil de escolher olhando de longe. Alinhada com as outras, pode ficar discreta ou marcar o ritmo das portas. Mas ela é usada de perto, por uma mão que nem sempre chega livre. Na cozinha, às vezes a outra segura um prato; no quarto, sustenta uma pilha de roupa que já começou a escorregar. Vale olhar o móvel de frente e depois repetir o gesto nessas condições comuns. Um puxador que funciona bem na foto pode exigir uma precisão que ninguém gostaria de praticar toda manhã.",
+        "## A altura não conta a história toda",
+        "Num armário suspenso, procure perceber a posição do punho quando os dedos chegam ao puxador. Na porta baixa, faça o mesmo sem mudar a postura só para o teste parecer bem-sucedido. Uma peça pode ficar perfeitamente alinhada às demais e, ainda assim, pedir que você dobre a mão para pegar por baixo. Em outra porta, a mesma peça cai naturalmente entre os dedos. A distância em relação ao chão diz uma parte; o sentido em que a porta abre e o espaço que o corpo tem para se aproximar dizem outra.",
+        "Uma gaveta que abre de frente não se parece com a porta junto à parede. A segunda convida a puxar de lado, talvez com o cotovelo perto do corpo. Por isso, uma opinião sobre o puxador da gaveta não basta para escolher o da última porta. Experimente abrir devagar, uma vez da posição que já usa e outra da posição que imaginava usar. Se há diferença, veja qual delas a cozinha permite quando alguém está passando. A maçaneta favorável ao movimento real costuma ser menos vistosa que a solução desenhada para uma pessoa parada no meio do cômodo.",
+        "## Onde entram os dedos",
+        "Uma alça oferece apoio em mais de um ponto, mas só se houver folga atrás dela. Entre uma barra muito próxima da madeira e uma saliência que permite passar dois dedos sem raspar os nós, a diferença aparece antes de a porta começar a se mover. Um botão pequeno pode ir bem numa portinhola leve que abre pouco. Numa gaveta que sai todo dia carregada de talheres, talvez vire um ponto minúsculo entre o polegar e o indicador. Em vez de comparar apenas a largura da peça, compare o que da largura se deixa usar.",
+        "Há também a borda. Passe a mão pelo lado que ficará voltado para dentro, não apenas pela face que aparece quando o móvel está fechado. A curva bonita por fora não informa como é o encontro da peça com os dedos. Uma borda arredondada e contínua pode ser agradável justamente onde a mão aperta em movimento. Nas extremidades, repare se o pano que você usa para limpar pode prender. O puxador não precisa ser macio: precisa ser avaliado no ponto em que você de fato encosta.",
+        "## Nem sempre a peça é o problema",
+        "Se a porta pede força só no primeiro centímetro, faça a distinção entre alcançar o puxador e vencer a resistência da abertura. Talvez seja um fecho firme ou uma folha que esteja esbarrando antes de sair. Um desenho mais generoso pode dar melhor apoio sem corrigir a causa. Observe se o esforço muda com a gaveta quase vazia ou com a porta vizinha já aberta. Não force nem desmonte para concluir. Descrever onde o movimento prende ajuda mais, na conversa com quem cuida do móvel, do que pedir um puxador maior por tentativa.",
+        "A peça que se move junto com a mão merece outro olhar. Às vezes a primeira impressão é de que a pegada está ruim, mas o que incomoda é a pequena folga antes de abrir. Enquanto você identifica o que precisa de revisão, compare com outra porta que tenha ferragem parecida e esteja firme. Essa comparação não exige comprar nada. Ela também ajuda a separar a vontade de mudar o acabamento de uma necessidade concreta. As duas podem existir, mas não precisam virar a mesma encomenda.",
+        "## Escolha um exemplar, não uma fileira",
+        "Se decidir trocar, comece por uma porta conhecida. Antes de comprar, confira a distância entre os centros das fixações existentes e a espessura da frente do móvel; leve essas medidas e uma foto. Um puxador que parece do mesmo tamanho pode ter outra distância entre os furos. Confira também quanto a peça avança: em móveis de canto, duas portas abertas podem se encontrar num ponto que o desenho em vista frontal não mostra. Se a montagem exige adaptar a frente, vale conversar com quem instalou ou vai instalar antes de fazer uma compra para a casa inteira.",
+        "Um puxador de bordas arredondadas é a escolha da curadoria para quem percebe que os dedos pressionam uma quina sempre no mesmo lugar. Entre dois modelos, observe o perfil e experimente o espaço de entrada da mão. Na loja, se houver uma amostra montada, abra uma vez usando a mão que menos usa e veja se a aproximação é evidente. Em casa, teste o exemplar no ritmo habitual por alguns dias. Se a peça antiga já oferece apoio e não atrapalha o movimento, não há razão para trocar só porque a nova parece mais uniforme.",
+        "## A casa tem mais de uma mão",
+        "Quem divide armários raramente abre todos do mesmo jeito. Uma pessoa pega a caneca pela esquerda; outra chega do corredor e usa a direita. Pergunte onde a mão da outra pessoa costuma parar antes de dizer qual peça ganhou o teste. Pode ser que a mesma alça sirva nas duas direções, ou que a porta mais usada peça uma exceção. Manter um formato diferente num ponto não significa abandonar o desenho da cozinha. É como deixar mais espaço entre duas cadeiras no trecho por onde todo mundo passa: a pequena diferença tem um motivo.",
+        "No próximo amanhecer, tente reparar apenas no primeiro contato. Antes de a porta abrir, antes da caneca escolhida, há uma fração de segundo em que o objeto diz à mão o que fazer. Você talvez descubra que nunca precisou de uma peça nova ali. Em outro ponto, a troca pode fazer sentido. A melhor medida não é conseguir atravessar a cozinha sem acender a luz. É encontrar, mesmo num começo de dia ainda distraído, um gesto que não peça mais atenção do que merece."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-09/o-puxador-que-a-mao-encontra-no-escuro-1.webp",
+          "alt": "Puxadores de metal em armários de madeira clara, sob luz suave de cozinha.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-09/o-puxador-que-a-mao-encontra-no-escuro-2.webp",
+          "alt": "Mão alcançando um puxador em uma porta de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1209-puxador"
+      ],
+      "curatorialNote": "Compare a distância entre os furos e a folga para os dedos. Verifique se a peça invade a abertura da porta vizinha.",
+      "wordCount": 1094
+    },
+    {
+      "id": "a-1209-o-corpo-na-volta-da-piscina",
+      "slug": "o-corpo-na-volta-da-piscina",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 9 de dezembro",
+      "date": "9 de dezembro de 2026",
+      "publishedAt": "2026-12-09",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O corpo na volta da piscina",
+      "subtitle": "Entre o banco do vestiário e a primeira quadra, pequenos gestos ajudam a sair da água sem levar a pressa na mochila.",
+      "body": [
+        "O primeiro relógio que você vê depois de nadar costuma parecer um pouco adiantado. Na piscina, a hora tinha o tamanho da próxima borda. Agora, alguém destranca um armário com pressa, o telefone acende dentro da mochila e o piso faz o chinelo chiar. Você ainda está com a marca dos óculos no rosto quando precisa descobrir pra que lado fica a saída. Num clube de bairro ou numa piscina municipal, essa passagem pode durar só um corredor. Mesmo assim, há um intervalo curioso entre o último impulso na parede e o momento em que você volta a andar na velocidade de quem já está na rua.",
+        "Há quem vá à piscina antes do trabalho, com uma troca de roupa que precisa sair em ordem da mochila. Há quem entre na água num passeio de domingo, depois de um almoço que se estendeu, e saia quando alguém já está juntando as chaves do carro. O assunto é parecido nos dois casos: como voltar sem transformar o vestiário numa segunda travessia. Algumas decisões cabem antes mesmo de entrar na água, enquanto a camiseta ainda está seca e você consegue lembrar em qual bolso deixou o bilhete do ônibus ou o cartão do estacionamento.",
+        "## O que sai primeiro da mochila",
+        "É tentador enfiar tudo no fundo, fechar o zíper e aproveitar o tempo de piscina. Para a volta, ajuda pensar na ordem em que você vai se vestir naquele banco, com gente passando dos dois lados. Uma camiseta que dá para tirar sozinha é mais prática que um conjunto arrumado com cuidado dentro de uma sacola funda. O que tem de continuar seco pode ficar de um lado, com um bolso fácil para a chave. Assim, quando você abre a bolsa, não precisa espalhar seu dia inteiro no único pedaço livre do banco.",
+        "Uma vez vestido, você ainda tem nas mãos um pequeno conjunto de coisas que não encontrou lugar: o maiô ou a sunga, a touca, os óculos que pingam quando virados para baixo. Nessa hora, uma nécessaire impermeável de abertura larga é mais útil que um estojo que parece bom na foto, mas obriga a apertar o tecido para passar pelo zíper. Ela serve para separar os molhados no trajeto. Não precisa receber água acumulada, nem virar depósito até a semana seguinte. Se uma sacola reutilizável já resolve isso para você, mantenha a sacola; o importante é saber em que canto ela fica.",
+        "## Um banco perto da saída",
+        "Quando dá para sentar, alguns instantes fora do fluxo do vestiário podem ser a melhor parte da volta. O banco não tem de ser bonito. Pode ficar ao lado da catraca, perto de um mural de avisos ou num trecho de sombra em que ainda se ouve a água do lado de dentro. É onde você percebe que amarrou um cadarço deixando o outro solto. Ou onde termina de respirar naturalmente antes de começar a procurar o ponto no mapa, sobretudo quando o dia lá fora é mais quente do que parecia pelo vidro.",
+        "Quem não fez o passeio sozinho pode preferir marcar esse banco como lugar de encontro. Em vez de uma pessoa esperar ao lado do chuveiro e a outra sair procurando todo mundo, cada um termina de se arrumar e encontra os demais já perto da rua. Para quem está com criança, o intervalo é ocasião para conferir se a roupa de banho ficou do lado correto da bolsa, sem abrir tudo de novo. Se o banco estiver ocupado, tudo bem. Encostar de lado, fora da passagem, com as duas mãos livres por um momento, já devolve alguma ordem à saída.",
+        "## A rua pede outras coisas",
+        "Na primeira quadra, chama a atenção quanta coisa tem de ser vista ao mesmo tempo. A moto que dobra, o toldo baixo, o automóvel parado sobre a faixa, a pessoa a quem você precisa perguntar onde fica o ponto. Faz pouco tempo, você enxergava a linha escura do fundo da piscina e a borda onde ia parar. Em certas tardes a volta inclui uma padaria com as portas ainda abertas; em outras, é preciso pegar o ônibus antes que a hora do almoço acabe. Não dá para encomendar um fim de tarde inteiro à volta de toda aula. Dá para escolher em que momento abrir o telefone.",
+        "O passeio ganha um final diferente conforme o que vem depois. Se você vai direto para outro compromisso, compensa deixar aquilo que vai usar na rua, como os óculos, a carteira ou um casaco leve, fora da parte da bolsa que ainda está úmida. Um banho de piscina num sítio pode terminar com estrada, banco de carro aquecido e uma parada para comprar pão no caminho. A mesma separação funciona ali. O detalhe é evitar que a bagagem molhada vire um volume esquecido no porta-malas quando todo mundo desce para ajudar com as compras.",
+        "## Abra a bolsa enquanto ainda se lembra dela",
+        "Ao chegar, abra a nécessaire de trajeto e tire o que ficou úmido. Tire a touca do meio da roupa e deixe tudo secar conforme costuma cuidar de cada peça. A própria bolsa precisa ficar aberta, sem fingir que o bolso impermeável resolve essa parte. Se você guarda as coisas para nadar num lugar fixo, reserve esse lugar para quando o conjunto já estiver seco. Outra possibilidade é deixar a nécessaire vazia à vista até acabar de arrumar tudo. É um lembrete mais discreto do que descobrir, na noite seguinte, que o maiô ainda está misturado às chaves.",
+        "Há idas que terminam na cozinha, com você ainda de chinelo, bebendo água encostado na pia. Em outras, não se volta para casa imediatamente. O jeito de cuidar dos molhados pode esperar até onde for possível abri-los, desde que você saiba qual volume vai procurar e não o confunda com a roupa da próxima saída. É nesse momento que o objeto mais banal do passeio justifica o espaço que ocupa. A nécessaire divide a mochila por algumas horas e depois fica vazia, sem exigir que a casa inteira se organize em torno dela.",
+        "Na próxima vez, talvez você nade menos e fique mais tempo conversando na borda. Talvez chegue atrasado e já saia calculando o próximo ônibus. Vale guardar apenas o que ajudou: o bolso que você achou sem olhar, o banco onde foi possível reencontrar alguém, a camiseta que saiu seca. Não é preciso prolongar deliberadamente o que aconteceu na água. Quando tudo está no seu lugar, sobra a chance de notar uma coisa qualquer da volta: o barulho da sola no primeiro degrau, a luz na calçada ou o vento entrando pelo ônibus, enquanto você já pensa em outra parte do dia."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-09/o-corpo-na-volta-da-piscina-1.webp",
+          "alt": "Bolsa de tecido num banco ao lado de uma piscina azul.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-09/o-corpo-na-volta-da-piscina-2.webp",
+          "alt": "Mãos manuseiam touca e óculos de natação junto a uma bolsa cinza.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1209-piscina"
+      ],
+      "curatorialNote": "Veja se a boca abre o suficiente para esvaziar e secar. Retire as peças úmidas ao chegar.",
+      "wordCount": 1084
+    },
+    {
+      "id": "a-1209-a-barra-que-encontra-o-sapato",
+      "slug": "a-barra-que-encontra-o-sapato",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 9 de dezembro",
+      "date": "9 de dezembro de 2026",
+      "publishedAt": "2026-12-09",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A barra que encontra o sapato",
+      "subtitle": "Antes de encurtar uma calça, experimente com o par que você realmente usa. O caimento que importa aparece na caminhada, no degrau e na cadeira.",
+      "body": [
+        "No espelho do quarto, a calça parece ter o comprimento certo. Então você calça o sapato de sempre, aquele que ficou perto da porta, e a roupa muda. Uma dobra se forma sobre o peito do pé; atrás, o tecido chega perto do chão. Com outro par, sobra tornozelo. Nenhuma dessas imagens precisa ser a medida oficial da calça. A pergunta é em qual delas você reconhece o uso que vai fazer da peça. A resposta costuma vir menos da pose no espelho do que da próxima coisa que você faz, seja pegar uma bolsa no chão ou descer até a rua.",
+        "## Comece pelo trecho que você realmente percorre",
+        "Separe dois pares que você usa com frequência, em vez de abrir o armário inteiro. O primeiro é aquele que mais provavelmente sai com a calça numa semana comum. O segundo pode ter outro volume no peito do pé ou uma sola mais alta. Vista a roupa com a cintura na posição habitual, incluindo o cinto se ele fizer parte do conjunto. Se a calça for usada com meia mais aparente, experimente-a também. Esses detalhes mudam o encontro das duas peças, mesmo quando a diferença de altura entre os sapatos parece pequena. E vale observar a calça dos dois lados: a frente recebe o sapato, enquanto a parte de trás precisa lidar com o chão.",
+        "Com o primeiro par, olhe onde o tecido pousa sem puxar a perna da calça para baixo. Uma dobra discreta na frente pode combinar com um corte reto e um sapato mais volumoso. Uma abertura larga, por sua vez, pode cair quase inteira por cima do calçado. Se você gosta desse efeito, olhe de perfil e veja o que acontece atrás. A parte de trás não precisa desaparecer para a silhueta parecer comprida. E um pouco de meia aparecer na frente não estraga necessariamente a linha: às vezes é justamente o que a deixa mais leve. O espelho ajuda a notar essas relações, mas ainda falta ver como elas se comportam em movimento.",
+        "## A prova continua fora do espelho",
+        "Ande alguns passos pelo corredor como quem atravessa a sala para atender a porta. Preste atenção se o tecido entra sob o calcanhar, se prende na beirada do sapato ou se volta ao lugar depois de cada passo. Vale repetir o movimento com o segundo par. Uma barra que cobre o cabedal em pé pode chicotear a lateral do pé quando a perna avança; outra que parecia um pouco curta pode ganhar equilíbrio quando a calça se move. Em vez de tentar decidir se a peça está curta ou longa em absoluto, descreva para si mesmo o que ela faz.",
+        "Depois, sente-se numa cadeira que você realmente usa. Cruze e descruze as pernas, alcance o chão com os pés e levante sem ajeitar a roupa. A barra sobe quando o joelho dobra; a dúvida útil é quanto dessa mudança você quer ver e se o tecido volta a cair sozinho. Se tem um degrau seguro em casa, suba e desça uma vez. A quina do primeiro degrau costuma mostrar o que a fotografia de frente não registra. Não há necessidade de percorrer a casa toda: basta verificar duas ou três cenas em que a roupa terá de acompanhar o corpo sem que você fique olhando para baixo.",
+        "## Experimente a dobra antes de decidir pelo corte",
+        "Para comparar dois comprimentos, faça primeiro uma dobra para dentro, com a calça fora do corpo. Se ela não ficar no lugar, poucos pontos de alinhavo, sem apertar o tecido, permitem reproduzir o teste e desfazê-lo depois. Tecidos delicados ou que marcam facilmente merecem outra abordagem: nesse caso, vale apenas dobrar e fotografar, ou pedir uma prova no ateliê. Evite sair com alfinetes na roupa e deixe a tesoura onde está. A dobra de ensaio é para ver o efeito e conferir a altura, não para imitar perfeitamente o peso e o acabamento da bainha definitiva.",
+        "Aqui, uma fita métrica flexível faz mais sentido que medir a barra com a largura de um dedo. Meça e anote quanto dobrou em cada perna, usando a borda original como referência. Tire uma foto lateral com o sapato de uso mais frequente. Se o ajuste parecer diferente entre os lados, não force números iguais de imediato: roupa, postura e posição da cintura podem interferir na leitura. Repita a prova com a peça bem assentada. A fita entra na nossa curadoria por permitir que você guarde a medida de uma tentativa sem transformá-la, por pressa, na única solução possível.",
+        "## O que vale pedir no ateliê",
+        "Leve o calçado da prova e conte como pretende usar a calça. Dizer que o tecido prende no calcanhar ao andar ajuda mais do que pedir uma altura universal. Se gostou de uma queda um pouco mais longa na frente, mostre de lado o ponto em que o tecido deve pousar. Pergunte se dá para manter alguma margem interna sem engrossar demais o acabamento. Essa sobra pode preservar a opção de alongar a barra depois, mas nem todo tecido aceita volume extra, e nem todo corte tem tecido suficiente. Combine o que será preservado antes de qualquer corte.",
+        "Observe também o desenho da abertura. Numa perna que abre embaixo, encurtar pode deslocar o encontro com o sapato para uma parte mais estreita da calça; numa perna que afunila, pode acontecer o contrário. Uma dobra temporária permite notar essa diferença logo, especialmente de perfil. Se o resultado muda bastante entre os dois pares de sapatos, escolha o uso principal e aceite que o outro terá um caimento diferente. Nem toda peça precisa servir igualmente bem para todo o armário. É mais fácil decidir quando você consegue dizer com qual par já imagina usá-la na próxima vez.",
+        "Se a calça é nova, leia a etiqueta antes de acertar a bainha. Quando a lavagem doméstica faz parte do cuidado previsto, pode valer esperar a peça passar pela primeira lavagem conforme as instruções antes de marcar a altura. Para uma peça de limpeza a seco, conte ao ateliê que ela ainda não foi usada. E, na hora de buscar a roupa, faça a última prova com o mesmo sapato. Vale até dar alguns passos antes de dobrá-la para levar.",
+        "## Um bom ajuste aparece quando você esquece dele",
+        "A medida final talvez seja só um pouco diferente da primeira dobra. O que importa é sair pela porta com o sapato que escolheu, subir o degrau sem prender o tecido e se sentar sem ficar puxando a perna da calça. A barra que encontra o sapato faz isso sem anunciar o trabalho que deu. Quando o ajuste é bem pensado, você não precisa vigiar a roupa durante o trajeto. Pode reparar na dobra se tiver vontade, ou passar o dia inteiro sem lembrar dela. Em ambos os casos, a calça continua sua."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-09/a-barra-que-encontra-o-sapato-1.webp",
+          "alt": "Barra de uma calça escura vista junto a sapatos marrons.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-09/a-barra-que-encontra-o-sapato-2.webp",
+          "alt": "Mãos ajustam a barra de uma calça clara ao lado de um sapato preto.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1209-barra"
+      ],
+      "curatorialNote": "Meça da costura de referência até a marca e leve a calça com o sapato ao ateliê.",
+      "wordCount": 1100
+    },
+    {
+      "id": "a-1209-o-bolo-que-viaja-de-onibus",
+      "slug": "o-bolo-que-viaja-de-onibus",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 9 de dezembro",
+      "date": "9 de dezembro de 2026",
+      "publishedAt": "2026-12-09",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O bolo que viaja de ônibus",
+      "subtitle": "Da lata que cabe na sacola à última fatia na mesa, o caminho de um bolo simples até uma visita sem cerimônia.",
+      "body": [
+        "Há um intervalo entre pôr o bolo na lata e poder sair de casa. É quando se abre de novo a tampa para conferir se a borda encosta na massa, se a travessa escolhida por costume seria pesada demais, se a sacola tem fundo suficiente para que tudo fique plano. Enquanto isso, a chave está no bolso e o horário do ônibus já começou a importar. A visita ainda é uma intenção; o bolo, ao contrário, tem largura, altura e um peso que se faz notar quando se segura a sacola com uma mão só.",
+        "Um bolo simples, sem cobertura delicada e que pode ficar à temperatura ambiente, costuma combinar com esse trajeto. A escolha começa pelo que vai acontecer depois que ele sair da cozinha. Na casa de quem recebe talvez não haja uma travessa livre nem vontade de montar a mesa. Talvez o encontro seja só um café no fim da tarde. Um bolo que aceita ser cortado na própria lata, se ela for adequada para isso, ou passado para um prato comum cabe nesse tipo de visita sem mudar seus planos.",
+        "## O que se escolhe na cozinha",
+        "Dá vontade de levar a lata mais bonita, sobretudo quando ela combina com o que vai dentro. Vale antes olhar a altura: uma lata baixa pode deixar o bolo ao alcance da mão na hora de servir, desde que a tampa feche sem roçar no topo. Também convém comparar a largura do bolo com o fundo. Muito espaço livre deixa margem para ele correr de um lado para o outro; pouco espaço torna difícil retirá-lo sem apertar as bordas. A medida boa é aquela que funciona na mão, e não só na fotografia da mesa.",
+        "Se o bolo inteiro couber mal, levar metade é uma saída mais elegante do que forçá-lo no recipiente. A outra metade pode ficar em casa, e o que chega à visita ainda tem a forma de algo oferecido. Em um recipiente que se abre por cima, um pedaço de papel próprio para contato com alimentos pode fazer de alça: as pontas ficam acessíveis para erguer o bolo sem virar a lata. É um detalhe útil sobretudo quando não se sabe onde será possível apoiá-la ao chegar.",
+        "Também há a questão da volta. Uma lata emprestada ou herdada pode ter de voltar para a mesma casa antes do fim do dia. É melhor dizer isso naturalmente, ao abrir: “Se sobrar, a gente põe em outro prato? Essa lata volta comigo.” Assim, ninguém fica com a obrigação de adivinhar se o recipiente fazia parte do presente. Se for deixá-lo junto com o bolo, basta avisar. Os dois acordos são simples. O desconforto vem de fazer do objeto uma dívida que só aparece no próximo encontro.",
+        "## Uma mão para o corrimão",
+        "Na rua, a sacola que parecia acertada na cozinha passa por um teste banal: é possível segurá-la e alcançar o cartão sem inclinar tudo? Antes de sair, ajuda colocar o que se usa na catraca num bolso ou numa parte acessível da bolsa. Não é o momento de procurar entre chaves e papéis com o bolo suspenso e alguém à espera atrás. Se a lata é baixa e fica apoiada no fundo, a alça não precisa corrigir a posição do recipiente a cada passo.",
+        "Ao entrar no ônibus, é mais importante ter uma mão livre para se apoiar do que fazer o bolo chegar com a superfície intacta. Se não há assento, a sacola pode ficar junto ao corpo, sem disputar a passagem, e as duas mãos só precisam voltar a ela quando houver onde parar. Se houver lugar para sentar, o colo costuma ser mais útil do que empurrar o recipiente para debaixo do banco. Dá para sentir quando ele começa a escorregar, sem vigiar a lata durante o caminho inteiro.",
+        "Quem vai fazer baldeação talvez descubra que a parte mais trabalhosa é justamente a que não se desenha na rota. A escada termina num corredor estreito, o braço troca de lado, a outra bolsa escapa do ombro. Antes de trocar de ônibus, pode ser mais cômodo parar junto a uma parede por um instante e reorganizar as alças. Na visita ninguém vai saber se houve essa pausa. Vai saber apenas que o bolo chegou e que alguém pensou em levá-lo.",
+        "## Na mesa de quem recebe",
+        "Na porta, convém entregar a sacola sem exigir que a pessoa decida logo quando servir. “Trouxe um bolo, podemos abrir se der vontade.” Talvez já haja pão cortado. Talvez alguém esteja tirando as compras de cima da mesa. A lata fechada deixa o presente esperar enquanto a casa termina o que estava fazendo. Quando for aberta, vale ter por perto algo para recolher os farelos. Uma folha dobrada ou um prato já usado para o café resolve melhor que espalhar pratos individuais sem saber quantas pessoas querem uma fatia.",
+        "As fatias também podem sair desiguais. Quem está mais perto pode servir. Primeiro se corta a ponta para experimentar, depois alguém pede uma menor para acompanhar a segunda xícara. Um bolo levado de ônibus combina com essa liberdade. Nem toda pessoa presente tem que comer na hora, e ninguém precisa fazer um elogio antes de passar a faca. Em vez de perguntar se ficou bom a cada pedaço, talvez seja mais agradável contar por que se lembrou de trazer: havia tempo para pegar o ônibus mais cedo, o bolo estava pronto, o encontro tinha sido combinado sem muito alarde.",
+        "Quando sobra um pedaço, entram em cena os hábitos da casa. Quem recebeu pode querer guardá-lo para alguém que não chegou ou preferir devolver um pouco para a viagem de volta. É razoável perguntar antes de separar. A partilha fica mais gostosa quando a última fatia não precisa resolver quem foi mais generoso. Se o pedaço fica, o bolo ainda acompanha um momento do qual quem o levou nem vai participar. Se volta, não vale fazer a outra pessoa justificar a escolha.",
+        "## A lata quase vazia",
+        "Para a próxima visita, talvez seja essa a melhor pista para escolher uma lata: pensar na última fatia, quando o fundo já aparece e a mão consegue alcançá-la sem prender os dedos entre as bordas. Uma peça baixa, larga o bastante para o bolo habitual e com tampa fácil de abrir, pode ir da cozinha ao ônibus e do ônibus à mesa sem pedir outro recipiente no meio. Ela ainda precisa caber na sacola que já se tem. Quando volta quase vazia, pesa menos no colo; só se ouve, numa curva mais fechada, o papel dobrado deslizar lá dentro."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-09/o-bolo-que-viaja-de-onibus-1.webp",
+          "alt": "Pedaços de bolo dourado em uma lata baixa forrada de papel.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-09/o-bolo-que-viaja-de-onibus-2.webp",
+          "alt": "Mãos servem um pedaço de bolo à mesa, com duas xícaras ao fundo.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1209-bolo"
+      ],
+      "curatorialNote": "Confira se a lata é própria para alimentos, se a tampa fica firme e se a altura deixa o bolo intacto.",
+      "wordCount": 1073
+    },
+    {
+      "id": "a-1209-onde-o-papel-da-casa-fica",
+      "slug": "onde-o-papel-da-casa-fica",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 9 de dezembro",
+      "date": "9 de dezembro de 2026",
+      "publishedAt": "2026-12-09",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Onde o papel da casa fica",
+      "subtitle": "Uma pasta fina perto de onde os papéis chegam ajuda a separar o que ainda pede atenção daquilo que vale guardar.",
+      "body": [
+        "Uma casa recebe papel em formatos pouco amigos uns dos outros. O comprovante vem enrolado; as instruções do filtro são grandes demais para o envelope; a etiqueta da cortina tem o tamanho de um selo, mas explica justamente como lavar o tecido. No caminho da porta até a mesa, tudo parece ter importância parecida. Uns dias depois, o comprovante ficou debaixo de um livro e a etiqueta sumiu. O papel mais fácil de perder costuma ser aquele tão pequeno que nunca ganhou um lugar próprio.",
+        "O problema aparece de novo quando é preciso recuperar uma informação. Onde está a referência da peça que o encanador trocou? A devolução daquela compra já foi feita ou falta levar o pacote? Vale começar com essas duas perguntas, porque elas pedem coisas diferentes. Uma precisa de um arquivo que possa ser encontrado meses depois. A outra precisa de um lembrete que atravesse a semana. Pôr os dois papéis na mesma caixa resolve a aparência da mesa por uma tarde e só.",
+        "## Escolha o ponto em que você já para",
+        "A entrada dos papéis nem sempre é a entrada da casa. Há quem abra uma carta de pé, assim que tira os sapatos. Há quem leve tudo para perto da chaleira e só olhe o envelope quando a água começa a esquentar. Observe onde a correspondência é aberta e o que acontece com ela logo depois. Se o caminho até a pasta exigir que você vá ao quarto, abra duas portas e tire uma caixa da frente, o papel provavelmente continuará pousando na cozinha.",
+        "Uma pasta fina, acomodada numa gaveta rasa ou de pé numa prateleira acessível, pode servir aos papéis atuais. Pense no tamanho de uma folha inteira e deixe espaço para tirá-la sem ter de dobrá-la em três. Um fecho simples ajuda quando a pasta é transportada de um cômodo para outro. Se ela vive numa gaveta fechada, duas abas que abracem as folhas talvez resolvam melhor. O critério é conseguir guardar um papel com a outra mão ocupada, não ter um objeto bonito que só funciona sobre uma mesa vazia.",
+        "## Dê nome ao que falta fazer",
+        "É fácil dizer que um papel está pendente e difícil lembrar qual é a pendência. Um recibo pode estar ali porque precisa ser conferido, dividido com alguém ou anexado a uma conversa que já começou. Um bilhete solto na frente da pasta, com um verbo e um detalhe, poupa a releitura de tudo: ligar para a assistência e dizer a referência do filtro; conferir se entrou o estorno da luminária. Se existe uma data combinada, anote-a onde você costuma ver compromissos. A pasta guarda o papel, mas pode passar dias fechada.",
+        "Para os papéis que já nascem junto de uma tarefa física, experimente deixá-los perto do objeto. A autorização de uma devolução pode ficar dobrada dentro da caixa que vai sair com você; a etiqueta que explica a lavagem da cortina pode ir para o envelope onde estão anotadas as medidas. Se dois papéis dizem respeito à mesma coisa, encoste um no outro. Um clipe simples costuma bastar. O conjunto deve contar a história sem obrigar quem o abre a adivinhar por que aquelas folhas estavam juntas.",
+        "## Guarde pelo momento em que vai procurar",
+        "Algumas coisas vão para o acervo porque vão prestar serviço depois. A referência da torneira é útil quando ela começa a pingar; o manual do forno, quando muda alguma coisa no modo de usar; a cor da tinta, quando um pedaço da parede descasca. Guardar tudo sob o nome da loja facilita pouco se, no dia de procurar, você se lembra da torneira e não da loja. Uma indicação escrita a lápis no envelope, como cozinha ou sala, começa a busca pelo lugar onde o assunto reaparece.",
+        "Os papéis de um objeto também podem ficar menores do que o pacote em que vieram. É possível reunir a referência, a instrução que de fato se usa e o comprovante que ainda faz sentido manter, em vez de carregar todos os encartes até o fundo do armário. Antes de separar as folhas, confira se uma informação que parece repetida não é a única que identifica o modelo. Se o original tem valor ou se você ainda não sabe o que fazer com ele, deixe-o inteiro por enquanto.",
+        "Um envelope de papel mais firme pode receber as pequenas etiquetas que se perdem no fundo da pasta: o código da fechadura, quando não se trata de uma senha, ou a referência da borracha de vedação. Se o pedaço de papel já veio sem nome, escreva de que peça se trata. O código sozinho é preciso e, ao mesmo tempo, diz pouco para quem vai encontrá-lo daqui a alguns meses.",
+        "## Uma casa compartilhada também tem gavetas privadas",
+        "Uma pessoa pode pagar a manutenção da casa e outra acompanhar o serviço. Nesse caso, o que precisa circular é a informação que permite a ambas agir: o assunto, a referência útil e o próximo passo. Documentos pessoais, mensagens de banco e correspondência de outra pessoa merecem outro lugar. Uma pasta comum funciona melhor quando qualquer morador pode abri-la sem folhear a vida particular de quem mora junto. E, se o apartamento recebe gente com frequência, a prateleira mais à mão pode ser a de dentro de um armário, não a aberta ao lado do sofá.",
+        "Fotografar um papel ajuda quando o que interessa é um número que você precisa consultar fora de casa. Vale conferir se ele ficou legível e onde a imagem foi parar, sobretudo quando o telefone envia fotos para álbuns compartilhados. Se só é preciso levar a medida da janela à loja, anotar a medida pode servir melhor do que fotografar uma folha inteira com dados que a loja não precisa ver. E, quando um papel sem utilidade ainda traz dados pessoais, rasgue ou triture a área impressa antes de descartar.",
+        "## Esvazie a pasta quando a tarefa terminar",
+        "O fim mais natural de uma pendência é o dia em que ela se resolve. Depois da ligação, o número de protocolo pode acompanhar o comprovante; se ainda falta uma resposta, o bilhete muda de verbo. Quando a troca estiver encerrada e nada mais depender daquela folha, decida se ela vai para o acervo ou se pode sair. Esse gesto cabe no intervalo em que você fecha o e-mail ou guarda a caixa. Se uma pasta fina começou a estufar, pergunte primeiro quantas daquelas tarefas já terminaram.",
+        "No começo, a medida do arranjo pode ser bem modesta. Voltar da rua, tirar do bolso um comprovante que não quer perder e guardá-lo num lugar que ainda faça sentido no dia seguinte. Ou abrir a gaveta para olhar a referência de uma peça sem precisar puxar para fora todos os envelopes. Quando isso acontece, a mesa fica livre de novo, e o papel que sobrou ganha uma razão para continuar ali."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-09/onde-o-papel-da-casa-fica-1.webp",
+          "alt": "Pastas claras e uma bandeja azul sobre escrivaninha de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-09/onde-o-papel-da-casa-fica-2.webp",
+          "alt": "Mãos inserem papel branco em uma pasta cinza sobre a mesa.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1209-papel"
+      ],
+      "curatorialNote": "Escolha um formato que não dobre os papéis e guarde a pasta longe de vistas quando houver dados pessoais.",
+      "wordCount": 1106
+    },
+    {
       "id": "a-1208-o-primeiro-prato-da-casa",
       "slug": "o-primeiro-prato-da-casa",
       "pillar": "Casa",
@@ -3023,6 +3295,76 @@ window.LAVI_EDICOES = {
       "spec": "Use como apoio para organizar o móvel, sem depender dela para carregar o aparelho.",
       "img": "/edicoes/2026-12-08/quando-a-visita-precisa-de-uma-tomada-2.webp",
       "alt": "Celular de tela apagada pousado em uma bandeja de madeira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1209-puxador",
+      "slug": "p-1209-puxador",
+      "name": "Puxador de bordas arredondadas",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Armário",
+      "why": "Dá à mão onde se apoiar antes de abrir a porta.",
+      "spec": "Compare a distância entre os furos e a folga para os dedos. Verifique se a peça invade a abertura da porta vizinha.",
+      "img": "/edicoes/2026-12-09/o-puxador-que-a-mao-encontra-no-escuro-2.webp",
+      "alt": "Mão alcançando um puxador em uma porta de madeira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1209-piscina",
+      "slug": "p-1209-piscina",
+      "name": "Nécessaire impermeável para o trajeto",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Depois da piscina",
+      "why": "Mantém touca e peças úmidas separadas da roupa seca no caminho.",
+      "spec": "Veja se a boca abre o suficiente para esvaziar e secar. Retire as peças úmidas ao chegar.",
+      "img": "/edicoes/2026-12-09/o-corpo-na-volta-da-piscina-2.webp",
+      "alt": "Mãos manuseiam touca e óculos de natação junto a uma bolsa cinza.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1209-barra",
+      "slug": "p-1209-barra",
+      "name": "Fita métrica flexível",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Ajuste de roupa",
+      "why": "Ajuda a registrar a medida de cada perna com o sapato escolhido.",
+      "spec": "Meça da costura de referência até a marca e leve a calça com o sapato ao ateliê.",
+      "img": "/edicoes/2026-12-09/a-barra-que-encontra-o-sapato-2.webp",
+      "alt": "Mãos ajustam a barra de uma calça clara ao lado de um sapato preto.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1209-bolo",
+      "slug": "p-1209-bolo",
+      "name": "Lata baixa com tampa firme",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Levar e repartir",
+      "why": "Acomoda um bolo simples num recipiente que se abre à mesa.",
+      "spec": "Confira se a lata é própria para alimentos, se a tampa fica firme e se a altura deixa o bolo intacto.",
+      "img": "/edicoes/2026-12-09/o-bolo-que-viaja-de-onibus-2.webp",
+      "alt": "Mãos servem um pedaço de bolo à mesa, com duas xícaras ao fundo.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1209-papel",
+      "slug": "p-1209-papel",
+      "name": "Pasta fina para papéis da semana",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Papéis da casa",
+      "why": "Reúne o que ainda pede uma resposta sem misturar com o arquivo.",
+      "spec": "Escolha um formato que não dobre os papéis e guarde a pasta longe de vistas quando houver dados pessoais.",
+      "img": "/edicoes/2026-12-09/onde-o-papel-da-casa-fica-2.webp",
+      "alt": "Mãos inserem papel branco em uma pasta cinza sobre a mesa.",
       "imageWidth": 506,
       "imageHeight": 250
     }
