@@ -1,6 +1,272 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1210-o-som-que-a-cadeira-deixa-no-chao",
+      "slug": "o-som-que-a-cadeira-deixa-no-chao",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 10 de dezembro",
+      "date": "10 de dezembro de 2026",
+      "publishedAt": "2026-12-10",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O som que a cadeira deixa no chão",
+      "subtitle": "Antes de pôr feltro em todos os pés, descubra de onde vem o ruído e veja como uma cadeira se comporta com a proteção.",
+      "body": [
+        "O barulho costuma chegar no fim do jantar, quando a conversa baixa e alguém afasta a cadeira para recolher os pratos. Em algumas casas é um risco agudo no piso; em outras, uma batida curta que parece maior do que o movimento que a provocou. A pessoa se levanta e o som acaba. Do outro lado da laje, porém, alguém pode ouvir só a batida, sem o resto da cena que lhe dá sentido. Um pedaço de feltro sob cada pé pode mudar esse encontro com o chão, desde que seja mesmo dali que vem o ruído.",
+        "## Escute uma cadeira de cada vez",
+        "Em vez de virar todas de uma vez, puxe uma cadeira vazia pelo caminho que ela costuma fazer. Vá só até onde uma pessoa precisaria para sair da mesa. Observe se o ruído acompanha o arrasto inteiro ou aparece apenas num ponto. Um raspado que começa sempre na mesma emenda do piso sugere um contato diferente de um estalo que ocorre mesmo quando a cadeira está parada. Ao ouvir o segundo, vale conferir se algum encaixe se move. Para fazer essa observação, sente-se como de costume, sem se balançar nem forçar a peça.",
+        "Repare também se a cadeira encontra o rodapé ou toca outro móvel quando volta ao lugar. Uma perna que bate na mesa produz um som diferente do arrasto dos pés. Uma cadeira instável merece ter sua estrutura examinada antes de ganhar uma camada nas pontas. O feltro pode amortecer o contato com o piso; não substitui o conserto de um encaixe nem transforma uma cadeira manca numa cadeira firme. Se não der para distinguir os sons, peça a outra pessoa que mova a cadeira enquanto você escuta de perto. Muitas vezes basta trocar de posição para saber por onde começar.",
+        "## Veja o que toca o chão",
+        "Deite a cadeira com cuidado sobre uma superfície que não arranhe o encosto. Um pé que parece redondo visto de cima pode terminar numa base oval; uma perna inclinada talvez apoie só sobre parte da face inferior. Trace o contorno da base num papel e confira o trecho que realmente se encosta no piso quando a cadeira está em pé. Uma peça pequena demais deixa uma borda dura tocar o chão. Grande demais, ela pode sobrar nas laterais, acumular poeira ou fazer uma ponta começar a descolar a cada ida e volta.",
+        "A escolha da camada depende também do que já está ali. Em alguns móveis, a ponta original é uma sapata encaixada; em outros, o pé termina em madeira ou em metal. Se existe uma sapata gasta, procure saber se ela pode ser substituída por outra compatível antes de cobri-la. Para pisos lisos, vale experimentar uma proteção de feltro indicada para o acabamento que você tem. Numa superfície irregular, uma emenda pode agarrar nas bordas de um adesivo. Consulte a orientação do fabricante do piso e do móvel, em vez de supor que uma única proteção servirá para todas as cadeiras.",
+        "O tato decide alguns detalhes que a medida não mostra. Uma almofada espessa pode parecer mais convidativa na embalagem, mas só faz sentido se assentar por inteiro e se a cadeira continuar firme. Para uma base pequena, experimente um disco que não avance pelas beiradas. Se a base for retangular, use um formato apropriado; quando o fabricante permitir recortar a manta, arredondar os cantos evita deixar pontas expostas. Um conjunto da mesma espessura para os quatro pés ajuda a comparar o resultado sem introduzir uma diferença entre um lado e outro.",
+        "## Faça um teste curto",
+        "Comece com uma cadeira que a casa conheça bem, a que alguém usa todos os dias para tomar café ou a que sempre faz barulho perto da porta. Retire o feltro antigo, se houver, seguindo a indicação da peça ou do móvel. Prepare a base conforme a orientação do adesivo e deixe secar antes de aplicar. Se a superfície for delicada, não improvise removedor. Coloque a proteção no centro da área de contato, confira cada pé e respeite o tempo de espera indicado na embalagem.",
+        "Depois, aproxime a cadeira da mesa e afaste-a de novo pela mesma distância. Escute e observe o esforço do gesto. Se passou a deslizar sem controle quando alguém se senta ou se apoia para levantar, a mudança não serve àquele uso, mesmo que o som tenha diminuído. Repare também se a cadeira ficou firme e se a proteção permanece no lugar ao voltar sobre uma emenda. Um ensaio de poucos centímetros, feito do jeito habitual, diz mais sobre a rotina do que levar o móvel de um lado ao outro da sala.",
+        "Se a questão partiu de um vizinho, não é preciso transformar a casa num teste barulhento. Dá para combinar um único movimento curto num momento conveniente, se houver boa vontade de ambos. Pergunte primeiro em que horário o som costuma aparecer; talvez nem corresponda ao jantar. Conte o que você mudou sem antecipar um resultado. Quando o barulho chega por uma laje, nem sempre é fácil saber de onde saiu. A conversa pode esclarecer se diminuiu um arrasto recorrente, mas a proteção sob os pés não isola a sala nem resolve ruídos de outras origens.",
+        "## A peça também envelhece",
+        "O feltro debaixo de uma cadeira quase nunca aparece na faxina de frente. Procure-o quando o arrasto mudar de tom, quando a cadeira começar a prender num trecho que antes atravessava ou quando notar fibras saindo pela lateral de um pé. Vire o móvel e compare os quatro apoios. Uma das pontas pode ficar mais fina antes das outras, especialmente na cadeira que mais sai da mesa. Retire poeira superficial conforme a orientação do material. Se houver partículas presas que você não consegue remover, uma proteção nova pode ser mais sensata que continuar arrastando esses grãos sobre o piso.",
+        "Quando trocar a peça, confira novamente a base. Empilhar um disco novo sobre o antigo esconde o desgaste sem devolver uma superfície regular. Se uma proteção de reposição for de outra espessura, observe o conjunto antes de voltar a usar a cadeira; o apoio importa mais do que economizar os últimos discos da cartela. Guarde os que sobrarem perto de onde ficam as coisas de manutenção da casa, com o tamanho anotado. Da próxima vez, você não precisará lembrar de onde saiu aquela proteção nem medir de novo um pé que já conhece.",
+        "No fim, a mudança é pequena o bastante para desaparecer da conversa. A cadeira continua saindo da mesa para alguém buscar um prato, abrir caminho ou ficar mais cinco minutos perto de quem veio jantar. Talvez reste o som dos talheres quando a pessoa se levanta. O feltro não vai dar conta da vida que se ouve em um prédio, nem precisa dar. Se aquele arrasto específico cessou e a cadeira continua confortável de usar, a casa ganhou algo modesto: um movimento comum que já não interrompe o resto da cena."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-10/o-som-que-a-cadeira-deixa-no-chao-1.webp",
+          "alt": "Pé de cadeira com feltro junto ao piso de acabamento fosco.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-10/o-som-que-a-cadeira-deixa-no-chao-2.webp",
+          "alt": "Mesa redonda com duas cadeiras de madeira em uma sala iluminada pela janela.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1210-feltro"
+      ],
+      "curatorialNote": "Meça a área plana de apoio e escolha uma peça que cubra a ponta sem sobrar nas bordas.",
+      "wordCount": 1128
+    },
+    {
+      "id": "a-1210-os-oculos-a-primeira-luz",
+      "slug": "os-oculos-a-primeira-luz",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 10 de dezembro",
+      "date": "10 de dezembro de 2026",
+      "publishedAt": "2026-12-10",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Os óculos à primeira luz",
+      "subtitle": "Entre a última página da noite e o primeiro clarão da manhã, um lugar fixo e um pano limpo poupam os óculos de pequenos acidentes.",
+      "body": [
+        "Na última página da noite, os óculos costumam sair antes de o livro fechar. Uma mão segura o ponto da leitura, a outra procura um espaço na mesa de cabeceira. Se ali já estão o livro, o copo e o carregador, a armação acaba pousando onde couber: sobre a capa, na dobra da colcha ou bem na beirada. De manhã, quando a luz do corredor ainda é a única acesa, a mão repete o caminho sem necessariamente encontrar o que procura. Há objetos que pedem um lugar sobretudo porque, sem eles, procurar dá um pouco mais de trabalho.",
+        "O primeiro clarão do dia também mostra o que a luz baixa da noite disfarçou. A janela aparece na lente com uma digital no meio. É provável que ela tenha ficado ali na hora de recolher os óculos: quando a gente precisa pegar depressa um objeto tão pequeno, é fácil apoiar o polegar bem na superfície que depois vamos querer limpar. A história desse borrão começa antes de qualquer pano. Começa no gesto de tirar os óculos e no lugar onde as mãos conseguem deixá-los sem afastar outras coisas ou disputar espaço com o copo.",
+        "## O lugar que a mão encontra",
+        "Vale escolher o lugar pensando no movimento de quem já está deitado. O estojo no fundo da gaveta até parece arrumado, mas talvez seja mais prático deixá-lo na parte da mesa que se alcança sem se levantar. Se o tampo for estreito, uma prateleira ao lado da cama pode funcionar, desde que o estojo fique afastado da borda e que a mão não precise passar por cima de um copo cheio. Um bom lugar é fácil de reconhecer pelo tato: você encontra primeiro o relevo ou a tampa do estojo e só então pega a armação.",
+        "Nem toda noite termina no quarto. Às vezes o livro fica aberto no braço do sofá, ou os óculos saem enquanto passa o último episódio. Quando isso acontece com frequência, compensa notar de onde você realmente começa a procurá-los pela manhã. Talvez seu lugar seja junto à poltrona, e não junto à cama. Em uma casa compartilhada, ajuda combinar que aquele ponto fica livre. Deixar a decisão para a hora de apagar a luz quase sempre faz prevalecer a superfície mais próxima, que pode ser o assento que alguém vai usar primeiro no dia seguinte.",
+        "## Limpar antes de sair",
+        "Há uma diferença entre a marca que se vê contra a janela e um grão que se sente passar sob o pano. Se a lente estiver com pó, areia ou outra sujeira solta, evite esfregar. Consulte as orientações do fabricante para aquele conjunto de lentes e armação, inclusive sobre enxágue e produtos compatíveis, antes de remover a sujeira. Em dia de vento no litoral, pode ser mais simples guardar os óculos no estojo quando não estiverem em uso e esperar até poder limpá-los do jeito indicado, em vez de tentar resolver com a barra da camiseta na saída da praia.",
+        "Para as marcas do cotidiano, um pano de microfibra próprio para lentes, limpo e usado como indica o fabricante, é fácil de ter à mão. Papel, guardanapo e manga de camisa costumam aparecer na hora da pressa; vale deixar o pano no lugar que você alcança antes de recorrer a eles. Também é melhor não improvisar com limpa-vidros ou produtos domésticos. Se as instruções indicarem uma solução específica, siga o modo de aplicação recomendado. O pano que voltou da bolsa com migalhas ou poeira merece ser lavado conforme suas próprias instruções e guardado apenas depois de seco.",
+        "Se você tem o hábito de usar o mesmo pano para limpar o celular, pode deixá-lo em outro canto. A ideia é saber, sem olhar muito, qual pano foi reservado para as lentes e onde ele passou o resto do dia. Há casas em que isso se resolve com uma dobra diferente; em outras, com o próprio estojo, desde que haja espaço para o pano limpo sem apertá-lo contra a armação. A primeira luz da manhã já funciona como lembrete: dá para ver uma marca perto da janela, pegar o pano e devolvê-lo antes de sair.",
+        "## O estojo que vai e volta",
+        "Um estojo rígido merece lugar na curadoria quando acompanha os óculos de verdade: do quarto para a bolsa, da bolsa para a mesa, da mesa de volta para o quarto. Antes de escolher, experimente acomodar a armação dobrada. A tampa deve fechar sem pressionar a ponte nem forçar as hastes, e o forro deve poder ser mantido limpo. Teste também a abertura sobre a mesa. A mão que procura os óculos cedo agradece uma tampa fácil de levantar. Se houver mais de um par na casa, um relevo diferente ou uma cor reconhecível evita abrir o estojo errado.",
+        "No bolso da bolsa em que vão as chaves e as moedas, o estojo ajuda a manter os objetos separados. Se o seu for grande a ponto de sempre ficar em casa, vale repensar o tamanho do estojo ou o bolso que ele ocupa, sem sacrificar o encaixe da armação. Quem usa dois pares no mesmo dia pode se beneficiar de uma ordem simples: guardar o par que saiu do rosto antes de tirar o próximo. Assim, um almoço na rua, uma troca na sala de cinema ou um cochilo no ônibus deixam de depender de onde sobrou espaço.",
+        "## Fechar o dia com o estojo",
+        "Uma noite comum oferece uma boa medida para esse arranjo. Você lê um pouco, larga o livro e recolhe os óculos pelas hastes. A tampa fecha e o estojo fica no canto combinado. Se naquele dia houve um passeio e o estojo está na mochila, tirar de lá faz parte da volta, como pendurar a chave ou tirar a garrafa de água da bolsa. Às vezes basta encontrar um momento em que esses gestos já acontecem juntos. Isso vale mais do que inventar uma rotina separada para um objeto que você usa o tempo todo.",
+        "Na manhã seguinte, talvez ainda haja uma digital para limpar. A diferença é que os óculos estão onde a mão esperava, e o pano não precisa ser procurado na gaveta dos cabos nem na bolsa de ontem. A luz que bate de lado ajuda a ver quando vale a pena parar um instante antes de guardar o pano. Depois, o estojo pode ficar aberto na mesa até a noite ou seguir na bolsa, conforme o dia. E o livro que ficou pela metade pode continuar ali, no lugar onde a leitura parou, sem precisar servir de apoio para a armação. De manhã, os óculos têm seu lugar e a página ainda está marcada."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-10/os-oculos-a-primeira-luz-1.webp",
+          "alt": "Mãos seguram uma armação escura sobre uma pia.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-10/os-oculos-a-primeira-luz-2.webp",
+          "alt": "Estojo rígido aberto e pano de microfibra dobrado sobre tecido claro.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1210-oculos"
+      ],
+      "curatorialNote": "Confira se a armação cabe sem pressão e mantenha o pano seco e limpo.",
+      "wordCount": 1082
+    },
+    {
+      "id": "a-1210-a-camisa-de-verao-comeca-no-provador",
+      "slug": "a-camisa-de-verao-comeca-no-provador",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 10 de dezembro",
+      "date": "10 de dezembro de 2026",
+      "publishedAt": "2026-12-10",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A camisa de verão começa no provador",
+      "subtitle": "O toque ajuda a escolher o tecido. O espaço nas costas, a luz e a rotina de lavagem dizem se a camisa vai sair do cabide.",
+      "body": [
+        "Na rua, o ar está úmido e a alça da bolsa já marcou o ombro. No provador, o ar-condicionado bate na nuca e a camisa, recém-saída do cabide, parece mais fresca do que qualquer coisa que você vestiu naquela manhã. É fácil fazer a compra nesse intervalo. Difícil é lembrar que, dali a pouco, a peça vai acompanhar uma espera no ponto, um banco de ônibus ou uma caminhada depois do almoço. Para escolher tecido de camisa no verão, vale começar por essa diferença entre o que o provador oferece e o que a rua pede.",
+        "Antes de sair de casa, abra o armário e procure a camisa que você acaba vestindo quando a previsão anuncia abafamento. Vista a peça como costuma usar, com os botões fechados ou aberta sobre outra roupa. Repare onde sobra tecido, onde ele toca continuamente a pele e em quais trechos do dia você tem vontade de arregaçar a manga. Leia a composição só depois. Pode ser que o que você goste naquela camisa seja a abertura do colarinho ou a folga sob o braço, duas qualidades que não aparecem no nome da fibra.",
+        "## O que a mão consegue perceber",
+        "No provador, comece pela parte interna da manga e pela costura da lateral, regiões que passam horas perto da pele. A superfície do tecido na frente da camisa pode ser macia, mas uma margem rígida sob o braço muda a experiência ao longo da tarde. Amasse de leve uma ponta da barra na mão e solte. Algumas peças ficam com vincos fundos; outras guardam só uma marca passageira. Se você gosta da aparência de roupa usada, os amassados podem até compor o visual. Se sabe que vai evitar a camisa por causa deles, a etiqueta de composição pouco ajuda nessa decisão.",
+        "O toque inicial diz pouco sobre a sensação depois de suar. Em casa, com uma peça sua, dá para umedecer levemente um trecho com água, observando como o pano cai e se a cor muda. Faça isso só se a etiqueta permitir contato com água. Esse gesto não reproduz suor, temperatura nem tempo de secagem na rua. Serve para conhecer uma reação do tecido que costuma passar despercebida quando ele está seco. Melhor ainda é lembrar do que acontece depois de uma caminhada: há camisas que se soltam das costas assim que você tira a mochila e outras que continuam coladas.",
+        "## A camisa precisa sair do espelho",
+        "Para ver o caimento, abotoe a camisa até a altura que usaria para almoçar ou trabalhar. Estenda os braços para a frente, como quem segura o corrimão ou digita com os cotovelos apoiados. Se a peça puxa entre as omoplatas ou se os botões abrem pequenas frestas, veja se o problema está nas costas, na altura da cava ou no busto. Subir um tamanho pode resolver o aperto, mas também pode deixar o colarinho e os ombros sobrando. Nessa hora, experimente outro corte, mesmo que a primeira camisa tenha a cor que você procurava.",
+        "Sente-se com a camisa por dentro da calça, se for assim que pretende usá-la. Uma barra com muito volume pode formar um bolo sob o cós, e o excesso de tecido que parecia leve em pé vira mais uma camada justamente onde o corpo dobra. Veja também a transparência numa luz mais aberta do que a do provador, se a loja tiver esse espaço. Observe frente e costas com a roupa de baixo que costuma vestir. Uma trama leve continua sendo uma boa escolha se você gosta do efeito; se pede sempre uma segunda camada que você nunca vestiria no calor, a conta muda.",
+        "## Linho, algodão e viscose, peça por peça",
+        "O linho pode cair quase reto ou ter uma estrutura que afasta o tecido da pele. Isso depende do peso do pano, da construção e do corte. Uma camisa ampla de linho encorpado pode ser ótima aberta, enquanto a mesma espessura num modelo justo pode incomodar debaixo da mochila. No algodão, uma cambraia fina se comporta de modo diferente de uma sarja mais firme, embora as duas possam trazer a mesma fibra na etiqueta. Algodão leve também não é sempre algodão opaco, especialmente nas cores claras. A luz do provador vale mais do que uma regra decorada sobre a cor.",
+        "A viscose pode ter um movimento fluido que fica bonito quando se anda. Numa camisa solta, a manga acompanha o gesto de erguer o braço sem parecer rígida. Mas um tecido mais fluido também pode marcar o contorno do corpo quando está úmido, sobretudo numa peça justa. Duas camisas de viscose podem cair de maneiras bem distintas; compare quanto tecido se reúne na lateral quando você se senta e como a barra volta ao lugar quando se levanta. As misturas merecem a mesma atenção. A etiqueta ajuda a nomear o tecido, mas não substitui o que você acabou de ver.",
+        "## A roupa depois da primeira lavagem",
+        "Confira como a peça pede para ser lavada e seca. Se você costuma separar pouco tempo para lavar roupa, boa parte do valor da camisa está em caber nesse dia da semana sem virar uma tarefa à parte. A instrução de secar à sombra tem uma consequência concreta quando o único varal disponível pega sol a tarde inteira. Também vale olhar com cuidado para punhos, gola e vista dos botões. Há camisas cujo charme está nessas partes mais firmes; se você só gosta do resultado com tudo bem passado, inclua esse trabalho na escolha.",
+        "Na curadoria, faz sentido procurar uma camisa que deixe espaço entre as costas e o tecido, com abertura que possa ser regulada pelos botões e manga que não aperte na dobra do cotovelo. Esse é um ponto de partida, não um modelo que veste todo mundo. Quem pedala pode preferir uma barra menos solta. Quem carrega bolsa no ombro talvez valorize uma manga sem costura grossa naquele ponto. Antes de decidir, volte à camisa que já tem em casa: se basta vestir a peça de outro jeito ou escolher uma camada mais leve por baixo, aproveite o que já funciona.",
+        "A prova termina quando fica fácil imaginar a camisa fora da loja. Você sabe como ela reage quando levanta o braço, onde cai quando se senta e que luz atravessa a frente. Sabe ainda o que fazer com ela ao voltar para casa, depois de um dia abafado. Talvez o linho com vincos ganhe espaço no armário. Talvez a camisa que já estava lá ganhe mais uma temporada. O melhor sinal aparece na próxima manhã úmida, quando a mão vai direto à peça e os botões se fecham sem que você precise planejar o resto do dia em torno dela."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-10/a-camisa-de-verao-comeca-no-provador-1.webp",
+          "alt": "Três camisas de tons naturais penduradas em cabides de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-10/a-camisa-de-verao-comeca-no-provador-2.webp",
+          "alt": "Mãos examinam uma costura interna de uma camisa clara.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1210-tecido"
+      ],
+      "curatorialNote": "Prove com a roupa de baixo que costuma usar e confira transparência, costuras e etiqueta de lavagem.",
+      "wordCount": 1083
+    },
+    {
+      "id": "a-1210-a-farofa-que-a-mesa-pede",
+      "slug": "a-farofa-que-a-mesa-pede",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 10 de dezembro",
+      "date": "10 de dezembro de 2026",
+      "publishedAt": "2026-12-10",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A farofa que a mesa pede",
+      "subtitle": "Uma frigideira pequena ajuda a acertar a textura da farofa de dezembro, antes que ela passe de mão em mão na mesa.",
+      "body": [
+        "Na mesa de dezembro, a farofa costuma ficar no meio, perto de uma travessa que solta caldo. Alguém passa a colher a quem ainda está servindo o arroz; outra pessoa estende o prato para receber só um pouco, na beirada. Quando o último pedaço de assado sai da travessa, ainda tem quem procure os grãos dourados no fundo da tigela. Para um prato que quase sempre chega anunciado como acompanhamento, a farofa tem uma liberdade rara: cada pessoa decide de que lado do prato ela fica, quando entra na garfada e quanto do molho quer encontrar pelo caminho.",
+        "Quem fica encarregado de levar farofa para uma ceia pode se ver diante de um pedido vago: faz aquela que você sempre faz. Pode ser a de cebola bem dourada, a que tem cheiro de manteiga ou a bem solta que desaparece toda vez, sem que ninguém lembre de perguntar o que entrou na panela. Antes de recuperar de memória uma travessa inteira, vale preparar duas ou três colheradas numa frigideira pequena. Essa quantidade permite prestar atenção a uma coisa de cada vez, inclusive ao que você gosta nela quando a prova sozinha.",
+        "## O que se aprende com pouco",
+        "A farinha que você já tem em casa dá um bom ponto de partida. Com uma farinha de mandioca mais grossa, o grão aparece na mordida e deixa claro quando você encontrou o ponto de que gosta. Uma farinha fina se mistura depressa à gordura e pode ficar mais uniforme, um resultado ótimo quando o prato pede uma camada delicada. Uma colher de farinha ainda sem tostar, ao lado da frigideira, serve de comparação. Depois de mexer a primeira porção com um pouco de óleo ou manteiga, olhe para as duas à luz da cozinha. A mudança às vezes é menos evidente no conjunto da panela do que de perto.",
+        "Na frigideira pequena, a espátula de madeira atravessa o fundo inteiro em poucas passadas. Dá para sentir por onde a farinha está correndo livremente e onde ficou uma faixa mais escura. Se as bordas avançarem antes do meio, puxe os grãos para o centro e diminua o fogo. Prove um pouco depois que esfriar na colher. A diferença entre seca e soltinha aparece na boca: a primeira pode pedir um pouco mais de gordura; a segunda se espalha sem deixar de ter gosto. Se ficaram montinhos pesados, experimente soltar uma parte com mais farinha, em vez de corrigir tudo de uma vez.",
+        "Temperar essa primeira leva é também a ocasião de experimentar o sal junto com alguma coisa que lembre o resto do almoço. Uma colherada de arroz ou uma ponta de batata que sobrou do jantar já muda o julgamento. A farofa que parece discreta sozinha talvez esteja no ponto como acompanhamento; aquela que impressiona na primeira prova pode disputar espaço com um assado bem temperado. Quando chegar a vez da travessa maior, use a frigideira mais larga que tiver ou trabalhe em levas. Uma camada que você consegue virar com facilidade é mais parecida com a experiência da primeira prova do que uma panela cheia até a metade.",
+        "## A cebola e o verde",
+        "Para a farofa de cebola, reserve a ela o primeiro momento no fogo. Pedaços pequenos se distribuem pela farinha; fatias finas criam intervalos em que a cebola aparece com mais clareza. Deixe que amacie e comece a dourar antes de cobrir o fundo com a farinha. Quando a farinha já está lá, fica difícil voltar atrás para dar à cebola a cor que faltava sem mexer também no ponto dos grãos. É uma questão de ordem que resolve mais do que acrescentar um ingrediente novo a cada tentativa.",
+        "As ervas frescas podem chegar no fim. Um pouco de salsinha dá brilho à farofa de cebola; cebolinha, cortada fina, aparece de outro jeito no aroma e na mordida. Prove com uma delas antes de decidir pela segunda. Se o caminho até a casa for longo ou se o almoço ainda tiver muita coisa por fazer, você pode deixar o verde para a hora de montar a travessa, desde que a pessoa que recebe tenha concordado com esse pequeno passo na cozinha. Já levar tudo pronto, quando a bancada estará tomada de panelas, também é uma forma de colaborar.",
+        "## O que vai numa vasilha à parte",
+        "Na mesa em que já vai haver vinagrete, um molho de assado ou uma compota, cada um desses acompanhamentos pode viajar na própria vasilha. É uma decisão de textura: se o líquido encostar na farinha desde a saída, ele vai ocupar os espaços entre os grãos antes de o prato chegar à mesa. Isso muda até o ruído da colher: os grãos soltos deslizam com um leve raspado no fundo da tigela. Servidos lado a lado, eles deixam duas possibilidades abertas. Quem quer crocância pega uma colherada seca. Quem gosta da farofa molhada pode puxar um pouco de molho com o garfo, na hora em que for comer.",
+        "Pelo mesmo motivo, a colher da farofa merece ficar na tigela dela. Em mesas apertadas, um pires entre dois pratos resolve o descanso de uma colher de servir sem que ela desapareça dentro da travessa de carne. Se você preparou mais do que coube na tigela, deixe uma parte na vasilha de transporte para repor assim que a primeira rodada baixar. A travessa menor passa com mais facilidade entre copos e braços, e ninguém precisa inclinar a última farofa sobre a toalha para alcançar o que sobrou.",
+        "## Quando sobra uma colherada",
+        "No fim da refeição, a farofa que restou na tigela pode contar mais sobre o gosto da mesa do que a discussão que precedeu o almoço. Pode ser que a de cebola tenha dado certo porque aquela cebola apareceu em fios, em vez de sumir entre os grãos. Talvez o detalhe que alguém peça para repetir seja servir o verde separado. Vale guardar na memória essa observação concreta. Ela ajuda da próxima vez em que alguém disser para fazer aquela de sempre, e é mais fácil de recuperar do que o tamanho exato da colher que mediu a manteiga.",
+        "A espátula de madeira usada na primeira leva não precisa ser grande. Uma ponta reta que alcance o canto da frigideira e um cabo que fique firme na mão já fazem dela uma boa companheira para mexer devagar. A colher de servir pode ser outra, a que estiver livre na gaveta de quem recebe. Entre uma e outra, a farinha mudou de lugar e ganhou uma função que nenhuma frigideira decide sozinha. Alguém que já tinha dado o prato por terminado aceita mais um pouco, abre espaço ao lado do arroz e passa a tigela adiante."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-10/a-farofa-que-a-mesa-pede-1.webp",
+          "alt": "Duas tigelas de farofa dourada com ervas sobre a mesa.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-10/a-farofa-que-a-mesa-pede-2.webp",
+          "alt": "Espátula de madeira mexe a farofa em uma frigideira escura.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1210-farofa"
+      ],
+      "curatorialNote": "Prefira um cabo confortável, uma ponta lisa e tamanho adequado à frigideira que você usa.",
+      "wordCount": 1088
+    },
+    {
+      "id": "a-1210-duas-fronhas-na-mesma-cama",
+      "slug": "duas-fronhas-na-mesma-cama",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 10 de dezembro",
+      "date": "10 de dezembro de 2026",
+      "publishedAt": "2026-12-10",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Duas fronhas na mesma cama",
+      "subtitle": "Quando os travesseiros são diferentes, duas cores aproximam a cama, o armário e o dia de lavar.",
+      "body": [
+        "No dia de trocar o lençol, dois travesseiros de uma mesma cama podem parecer iguais até que se tente vestir o primeiro. A fronha entra bem por um lado, para na metade e deixa um canto dobrado para dentro. A outra, aparentemente idêntica, sobra tanto que a ponta de tecido pende sobre a cabeceira. De manhã, os dois voltam a ficar lado a lado, escondidos sob a colcha. Na próxima lavagem, começa a mesma procura. A questão é pequena, mas volta com frequência suficiente para merecer um arranjo feito para aquela cama, em vez de mais um jogo completo no armário.",
+        "Quem divide o quarto conhece alguma versão dessa diferença. Um travesseiro veio da casa anterior; o outro foi comprado quando a cama mudou de tamanho. Um tem bordas quase retas, o outro é tão alto que a boca da fronha precisa de espaço para passar pelos cantos. Mesmo quando as medidas nominais coincidem, o volume pode pedir uma confecção diferente. Antes de decidir o que fica à esquerda ou à direita na prateleira, vale entender quais peças já funcionam. A melhor referência costuma estar na própria cama, ainda que a fronha preferida tenha perdido a etiqueta.",
+        "## O tamanho que aparece na hora de vestir",
+        "Estenda a fronha que veste bem sobre a cama e meça de costura a costura, sem contar uma eventual aba decorativa. Em seguida, meça o travesseiro sem apertá-lo e anote comprimento, largura e, se ele for volumoso, altura aproximada. As duas anotações servem a propósitos diferentes. As medidas do travesseiro ajudam a ler indicações de tamanho; as da fronha que já deu certo mostram o espaço que de fato funcionou. Se a capa de proteção costuma ficar nele, faça a prova com ela. Retirá-la para fazer caber uma fronha altera justamente a condição que importa no dia a dia.",
+        "Para avaliar o caimento, feche a fronha e apoie o travesseiro como ele costuma ficar quando a cama está feita. Os cantos encontram o tecido sem precisar ser comprimidos? A abertura fica assentada ou volta a se abrir ao menor movimento? Uma pequena folga pode ser confortável de manusear, sobretudo quando a peça sai amassada do varal; muita sobra se acumula na ponta e transforma um gesto simples em mais uma dobra. Faça a mesma prova com o segundo travesseiro. Medir leva menos tempo do que continuar vestindo os dois por tentativa, toda vez que o cesto de roupa limpa volta ao quarto.",
+        "## O fecho também passa pelo varal",
+        "A fronha de envelope tem uma dobra interna que segura a ponta do travesseiro sem ferragem. Olhe quanto essa dobra cobre depois de vestir a peça: se mal alcançar o canto, é fácil perder a ponta ao arrumar a cama. A fronha aberta é rápida de tirar, mas ganha em acabamento quando a sobra de tecido cai naturalmente para dentro ou fica voltada para o centro. Já um zíper discreto contém as pontas; vale abri-lo por inteiro na prova. Há fronhas nas quais o corpo comporta o travesseiro e a abertura, costurada mais curta, é que dificulta a passagem.",
+        "Antes de fazer de um fecho o padrão da casa, passe com ele por uma lavagem comum, seguindo a etiqueta da peça. A comparação é mais útil depois que a fronha secou pelo método que a casa já usa. Um envelope que parece bem assentado quando alisado na loja talvez peça atenção à dobra depois do varal. Se a preferência for por zíper, repare se o puxador fica encoberto quando a fronha está fechada e onde ele fica na pilha. São detalhes que a foto de uma cama pronta não mostra, mas que aparecem nas mãos de quem tira, estende e guarda a roupa.",
+        "## Uma cor para cada tamanho",
+        "Um par de cores resolve a identificação em menos tempo do que uma etiqueta escondida. Se o travesseiro mais largo sempre leva fronha azul acinzentada, por exemplo, o menor pode ficar com uma de tom cru. A associação deve sobreviver à troca do lençol e à troca de lados na cama: a cor pertence ao travesseiro, não a uma posição. Para quem prefere pouco contraste, duas cores da mesma paleta podem funcionar, desde que ainda se distingam com a luz do corredor. Uma borda de tom diferente dá o mesmo sinal quando só uma faixa aparece na pilha.",
+        "Na curadoria, eu começaria com duas fronhas laváveis de cores diferentes, em medidas escolhidas separadamente e com instruções de cuidado que caibam na rotina da casa. Não precisam vir em par nem ter o mesmo fecho. Manter os tons relativamente próximos ajuda se a ideia é lavá-los juntos, mas a etiqueta e as orientações para as primeiras lavagens continuam valendo. Se já existe uma fronha que encaixa com folga suficiente e volta do varal sem trabalho extra, ela pode determinar uma das cores. A segunda compra, se necessária, passa a completar o que falta em vez de reiniciar a coleção.",
+        "## A próxima troca, na mesma prateleira",
+        "Vale guardar as duas fronhas limpas da próxima troca juntas, dobradas com a cor de cada uma à vista. Se são guardadas dentro do lençol, deixe a dobra colorida aparecer antes de fechar o pacote. Quem busca uma fronha avulsa pode pegá-la sem desmanchar o restante. E uma peça eventual, de um jogo antigo ou de um travesseiro de visita, pode ficar no fundo ou em outra pilha. Na frente, ficam as peças que efetivamente voltam para aquela cama. Isso também torna visível a falta: se a fronha azul não está na prateleira, alguém sabe o que procurar no varal.",
+        "O número de peças que merece esse lugar depende mais da semana de lavar do que do tamanho do armário. Se a cama é desmontada de manhã e a roupa sempre volta seca no mesmo dia, a casa talvez não precise de tantas reservas. Quando o varal fica cheio ou a roupa seca devagar em dias úmidos, um segundo par já separado evita montar a cama com fronhas escolhidas às pressas. Em vez de contar jogos inteiros, conte quantas vezes faltou a fronha que serve em cada travesseiro. É bem possível que só uma cor precise de uma unidade a mais.",
+        "Na próxima troca, deixe que a outra pessoa pegue as fronhas limpas sem explicações demoradas. Se ela entende a diferença ao ver a dobra azul ao lado da crua, o armário já faz parte do arranjo. Se precisa abrir as duas peças, a marca que pareceu evidente de manhã talvez não apareça à noite. Uma correção simples, como dobrar com a borda contrastante para fora, pode bastar. Na cama, os dois travesseiros continuam tendo seus próprios volumes. Na prateleira, as duas fronhas enfim se encontram sem que uma precise fingir que serve no lugar da outra."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-10/duas-fronhas-na-mesma-cama-1.webp",
+          "alt": "Dois travesseiros de alturas e cores diferentes encostados na cabeceira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-10/duas-fronhas-na-mesma-cama-2.webp",
+          "alt": "Mãos colocam uma fronha clara em um travesseiro.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1210-fronha"
+      ],
+      "curatorialNote": "Meça os travesseiros e confira o tipo de fechamento e os cuidados de lavagem indicados na etiqueta.",
+      "wordCount": 1097
+    },
+    {
       "id": "a-1209-o-puxador-que-a-mao-encontra-no-escuro",
       "slug": "o-puxador-que-a-mao-encontra-no-escuro",
       "pillar": "Casa",
@@ -3365,6 +3631,76 @@ window.LAVI_EDICOES = {
       "spec": "Escolha um formato que não dobre os papéis e guarde a pasta longe de vistas quando houver dados pessoais.",
       "img": "/edicoes/2026-12-09/onde-o-papel-da-casa-fica-2.webp",
       "alt": "Mãos inserem papel branco em uma pasta cinza sobre a mesa.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1210-feltro",
+      "slug": "p-1210-feltro",
+      "name": "Feltro para os pés da cadeira",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Cadeiras e piso",
+      "why": "Amortece o contato da cadeira com o piso quando o ruído vem do arrastar.",
+      "spec": "Meça a área plana de apoio e escolha uma peça que cubra a ponta sem sobrar nas bordas.",
+      "img": "/edicoes/2026-12-10/o-som-que-a-cadeira-deixa-no-chao-1.webp",
+      "alt": "Pé de cadeira com feltro junto ao piso de acabamento fosco.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1210-oculos",
+      "slug": "p-1210-oculos",
+      "name": "Estojo rígido e pano de microfibra",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "À primeira luz",
+      "why": "Guardam os óculos e separam o pano limpo das chaves e de outros objetos.",
+      "spec": "Confira se a armação cabe sem pressão e mantenha o pano seco e limpo.",
+      "img": "/edicoes/2026-12-10/os-oculos-a-primeira-luz-2.webp",
+      "alt": "Estojo rígido aberto e pano de microfibra dobrado sobre tecido claro.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1210-tecido",
+      "slug": "p-1210-tecido",
+      "name": "Camisa de verão com corte solto",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Roupa de calor",
+      "why": "A folga certa deixa a camisa se mover sem repuxar quando você se senta.",
+      "spec": "Prove com a roupa de baixo que costuma usar e confira transparência, costuras e etiqueta de lavagem.",
+      "img": "/edicoes/2026-12-10/a-camisa-de-verao-comeca-no-provador-1.webp",
+      "alt": "Três camisas de tons naturais penduradas em cabides de madeira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1210-farofa",
+      "slug": "p-1210-farofa",
+      "name": "Espátula de madeira para a frigideira",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Mesa compartilhada",
+      "why": "A ponta larga ajuda a virar a farinha e alcançar o fundo da panela.",
+      "spec": "Prefira um cabo confortável, uma ponta lisa e tamanho adequado à frigideira que você usa.",
+      "img": "/edicoes/2026-12-10/a-farofa-que-a-mesa-pede-2.webp",
+      "alt": "Espátula de madeira mexe a farofa em uma frigideira escura.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1210-fronha",
+      "slug": "p-1210-fronha",
+      "name": "Fronhas laváveis em duas cores",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Roupa de cama",
+      "why": "A cor ajuda a distinguir dois travesseiros sem abrir o armário inteiro.",
+      "spec": "Meça os travesseiros e confira o tipo de fechamento e os cuidados de lavagem indicados na etiqueta.",
+      "img": "/edicoes/2026-12-10/duas-fronhas-na-mesma-cama-1.webp",
+      "alt": "Dois travesseiros de alturas e cores diferentes encostados na cabeceira.",
       "imageWidth": 506,
       "imageHeight": 250
     }
