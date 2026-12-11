@@ -1,6 +1,270 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1211-um-pouco-de-espaco-embaixo-da-pia",
+      "slug": "um-pouco-de-espaco-embaixo-da-pia",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 11 de dezembro",
+      "date": "11 de dezembro de 2026",
+      "publishedAt": "2026-12-11",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Um pouco de espaço embaixo da pia",
+      "subtitle": "Uma bandeja rasa que sai inteira ajuda a manter à vista o fundo do gabinete e a passagem junto aos canos.",
+      "body": [
+        "A primeira coisa que aparece quando a gente se abaixa para abrir o armário da pia pode ser o cabo de uma escovinha. Depois vem o saco de panos, inclinado sobre uma caixa que ficou grande demais para o lugar. O cano só aparece quando alguma coisa precisa sair. Há dias em que o armário nem abre todo, porque o tapete da cozinha enrugou na frente da porta. É um espaço pequeno e pouco fotografado, mas nele se percebe com clareza de que modo uma casa vai juntando coisas: alguém precisa guardar uma escova agora, e a pergunta sobre o lugar dela fica para depois.",
+        "## Até onde vai a vista",
+        "Experimente olhar de onde você costuma alcançar o armário. O que é visível sem empurrar nada? Talvez dê para ver o piso do gabinete logo na entrada, mas atrás da primeira fileira de objetos tudo suma. Observe por um instante com as portas abertas. Repare no espaço desenhado pela curva do cano, no canto que fica atrás dela e no trecho livre que a porta deixa ao abrir. Um armário retangular no papel pode ter um interior cheio de recortes. A prateleira que parece funda quando vazia nem sempre aceita uma caixa funda que depois seja possível retirar.",
+        "Comece tirando aquilo que você retiraria se precisasse dar acesso ao gabinete. Um saco enorme, um estoque de esponjas, uma caixa com coisas ainda fechadas: vale reunir esses objetos do lado de fora antes de escolher o que volta. Olhe sobretudo a faixa entre a porta e a parte de baixo da pia. Deixar um pedaço dessa faixa livre permite notar mudanças e alcançar o que foi guardado sem passar o braço por cima da tubulação. Se encontrar um pano úmido esquecido ou uma marca antiga na madeira, deixe para decidir sobre a arrumação quando tiver observado a área com calma.",
+        "Nem todo vazio precisa estar na frente. Em algumas cozinhas, a mão costuma chegar pelo lado esquerdo porque a outra porta abre contra o fogão. Nesse caso, deixar a passagem livre desse lado serve mais do que buscar uma composição simétrica. Se quem divide a cozinha com você se abaixa menos ou alcança por outra direção, peça que experimente abrir o armário e tirar um objeto leve. Assim que se vê o movimento acontecer, fica mais fácil decidir se o espaço que parecia sobrando era justamente o que faltava para a mão passar.",
+        "## Uma bandeja que vem inteira",
+        "A bandeja rasa é útil aqui porque dá destino a um grupo pequeno de objetos que podem sair juntos: uma escova de uso doméstico já seca e panos limpos, por exemplo. Procure um modelo leve, lavável e fácil de segurar pela borda. Imagine a limpeza antes de escolher o acabamento. Caneluras estreitas e cantos muito fechados podem dar trabalho onde costuma cair poeira. Se já existe em casa uma bandeja que cumpre esse papel, comece com ela. Acomodar dois ou três objetos conhecidos dá uma ideia melhor do tamanho necessário do que tentar preencher toda a largura disponível.",
+        "Tire as medidas pelo caminho da entrada. Compare a abertura da porta, a profundidade livre e a altura sob a curva dos canos, descontando o espaço que a mão precisa para pegar a bandeja. Considere ainda a altura dos objetos que irão dentro dela. Uma bandeja vazia pode entrar reta e precisar sair inclinada quando cheia; aí as coisas tombam justamente na hora em que você quer liberar o acesso. Recorte um pedaço de papel no tamanho da base que está considerando. Passe-o pela abertura e simule a posição da mão antes de comprar ou mover qualquer coisa.",
+        "Depois de instalá-la, tire a bandeja inteira uma vez, com os objetos que pretende guardar. O teste é mais esclarecedor quando termina com a bandeja do lado de fora, sem bater na madeira nem encostar na tubulação. Se só funcionar quando você tira primeiro os panos, experimente reduzir a quantidade. Reserve algum chão descoberto ao lado ou atrás, conforme o desenho do gabinete. Esse trecho torna a limpeza mais simples e deixa visível a região que costuma desaparecer debaixo de caixas. Também ajuda a perceber se, com o passar das semanas, a bandeja começou a avançar para o espaço que você queria manter livre.",
+        "## O que precisa de outro endereço",
+        "Se houver água acumulada, umidade recorrente, cheiro persistente ou uma parte do móvel que começou a estufar, adie a arrumação. Tire do gabinete os objetos que podem ser removidos com segurança e mantenha o acesso à área, sem apoiar nada na tubulação. Uma fotografia e a hora em que você percebeu o problema podem ser úteis ao falar com quem cuida do imóvel ou com um profissional. A bandeja tem lugar no armário seco, como apoio removível. Deixá-la ali para recolher água acaba escondendo a frequência com que o problema aparece e atrasa uma observação mais cuidadosa.",
+        "Nas casas com crianças ou animais, faça a triagem antes de decidir o que fica nesse gabinete. Produtos de limpeza que ofereçam risco precisam permanecer fechados, nas embalagens originais, em local apropriado e fora de alcance. Um armário baixo acessível, ainda que fique fechado na maior parte do dia, merece outra função. Pense também nas visitas: o que está fora de alcance hoje pode ficar ao alcance de uma criança que venha no domingo. Mantenha panos molhados fora do armário até secarem, e leve caixas de papelão e outros estoques para um ponto seco da casa.",
+        "## Deixe o armário mudar devagar",
+        "Numa primeira semana, é normal que alguns objetos tentem voltar ao lugar de antes. A escovinha encontra o caminho de sempre porque alguém ainda não sabe onde ela fica; outra pessoa repõe um pacote inteiro onde bastava guardar um pano. Em vez de acrescentar um segundo organizador, repare no que tornou a devolução difícil. Uma pequena mudança de posição pode resolver. Se a bandeja for fácil de tirar, aproveite o momento em que já ia limpar a cozinha para retirá-la, lavá-la quando necessário e devolver tudo depois de seco. Nessa hora, vale olhar o trecho que ficou livre.",
+        "O melhor dia para conferir o arranjo talvez seja o mais comum da semana. Alguém derrubou um pouco de café e precisa do pano sem tirar os olhos da bancada. Abre a porta, pega o que procurava e consegue fechar sem acertar a escova. Por um instante, o fundo do gabinete ficou visível. Dá para ver onde a curva do cano termina e onde a madeira começa. As poucas coisas guardadas ali ainda são as que a casa usa. O restante do espaço está disponível para quando for preciso abrir as duas portas e olhar com um pouco mais de atenção."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-11/um-pouco-de-espaco-embaixo-da-pia-1.webp",
+          "alt": "Bandeja rasa com escova e pano ao lado dos canos sob uma pia de cozinha.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-11/um-pouco-de-espaco-embaixo-da-pia-2.webp",
+          "alt": "Mão retira uma bandeja rasa de um armário de madeira sob a pia.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1211-pia"
+      ],
+      "curatorialNote": "Meça o espaço útil abaixo da cuba, incluindo os canos e a abertura das portas.",
+      "wordCount": 1089
+    },
+    {
+      "id": "a-1211-os-primeiros-minutos-a-sombra",
+      "slug": "os-primeiros-minutos-a-sombra",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 11 de dezembro",
+      "date": "11 de dezembro de 2026",
+      "publishedAt": "2026-12-11",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Os primeiros minutos à sombra",
+      "subtitle": "Depois de atravessar a cidade a pé no calor, um copo, um pano limpo e um lugar para pousar a bolsa ajudam a marcar a chegada.",
+      "body": [
+        "Na última quadra antes de casa, a sombra muda de calçada. Quem vem com sacola na mão calcula se vale a pena atravessar outra vez ou se é melhor seguir pelo sol até o portão. Perto da padaria, a fila se encosta na marquise; no trecho seguinte, a árvore cobre a metade de um banco, mas deixa o assento quase todo exposto. A rua que de manhã era um caminho direto à tarde vira uma sequência de desvios. Quando a chave enfim entra na fechadura, ainda estamos andando por dentro: a mão fecha na alça da bolsa mesmo depois de a porta abrir.",
+        "Os primeiros minutos em casa têm uma luz própria. No corredor, que parecia escuro quando visto da rua, começa a aparecer o desenho dos ladrilhos. Da cozinha vem o barulho conhecido da geladeira, antes encoberto pelos motores no cruzamento. O corpo ainda carrega no ombro o peso da sacola, no pulso a marca do relógio, na nuca o cabelo preso para caminhar. Cada um desses detalhes leva seu tempo para virar assunto encerrado. Dá para abrir espaço para essa passagem sem montar um ritual inteiro. Em algumas casas, todo o arranjo cabe numa cadeira e na ponta seca da bancada.",
+        "## Onde pousar o que veio da rua",
+        "Se você sempre chega ocupando as duas mãos, repare no primeiro lugar que fica ao alcance. Uma cadeira junto à entrada pode receber a bolsa sem que você precise atravessar a sala. Em um corredor estreito, talvez o melhor seja um gancho que não pegue na roupa de quem passa. O ponto vale menos pela aparência do que pela facilidade de usar. Experimente com o que costuma trazer: a ecobag de feira, a bolsa do trabalho, o pacote que saiu do correio. Uma alça comprida pendurada no lugar errado pode continuar exigindo atenção mesmo depois que você já a soltou.",
+        "O mesmo vale para os sapatos. Uma pessoa prefere desamarrar o tênis sentada antes de ir para a cozinha; outra entra com as sandálias e só as tira depois de guardar a compra. A hora de chegar raramente é igual em todos os dias. Se há sorvete na sacola, ele vai primeiro para o congelador. Se a casa está vazia, talvez você queira ficar um pouco junto da porta antes de acender a luz. O arranjo serve justamente para tornar fácil o que você faria de qualquer forma, inclusive quando a única pausa possível é a que cabe entre duas tarefas.",
+        "## O copo e o pano",
+        "Na cozinha, um copo próprio pode morar na frente dos demais, num ponto que a mão alcance sem mover as xícaras. Deixe o copo limpo e vazio no lugar habitual, pronto para encher ao chegar. Se a casa é compartilhada, uma forma fácil de reconhecer resolve melhor que um aviso: um copo baixo e liso entre outros mais altos, ou aquele de vidro canelado que já pertence ao seu uso. Em dias de pressa, saber exatamente onde está cada coisa evita a pequena peregrinação por armário, louça limpa e escorredor enquanto a bolsa ainda pesa no braço.",
+        "Para enxugar o rosto e a nuca, vale separar um pano pequeno, pessoal e limpo, sem confundi-lo com o pano de prato que passou pela bancada. Pode ser um quadrado macio que num dia comum secaria no varal entre as outras peças. O importante é que tenha um lugar claro, protegido e seco antes do uso, e outro depois: um gancho onde possa ficar aberto até a hora de lavar. Quem entra direto pela cozinha pode guardá-lo numa gaveta ali perto; quem passa pelo banheiro talvez prefira deixá-lo dobrado na prateleira. Não faz sentido guardar o pano longe do percurso que você já faz.",
+        "Há gente que gosta de lavar o rosto assim que entra. Outra pessoa prefere primeiro desfazer o nó do cabelo, tirar os brincos ou dobrar a manga que grudou no braço. Em vez de testar a sequência mais bonita, procure a que não esbarra no resto da casa. Se o banheiro é disputado no fim da tarde, o copo na cozinha e o pano à mão já dão início à chegada enquanto o chuveiro está ocupado. Se você mora só, pode descobrir que gosta justamente do contrário: primeiro passa pelo banheiro, depois vai descalço até a cozinha, onde a claridade ainda demora a diminuir.",
+        "## A garrafa que volta com você",
+        "Para a curadoria, a peça mais útil é uma garrafa reutilizável de boca larga que seja realmente simples de lavar. Antes de pensar na cor ou no acabamento, olhe por dentro. Imagine alcançar o fundo com a escova que já cabe na pia e veja se a tampa abre e desmonta conforme as instruções do fabricante. Vale também perguntar onde a garrafa vai secar aberta. Num escorredor sempre cheio, um modelo muito alto pode acabar voltando úmido para a bolsa; um modelo baixo, com a tampa apoiada ao lado, talvez encontre um lugar que exista de verdade.",
+        "Quem anda com as mãos repartidas entre compras, chave e telefone pode preferir que a garrafa tenha um lugar próprio na bolsa. Experimente o encaixe: se ela só entra deitada entre o caderno e a carteira, a tampa merece atenção especial. Uma vez em casa, vale descarregar a garrafa junto com as coisas da rua, em vez de lembrá-la só na manhã seguinte. O copo continua cumprindo seu papel na cozinha. A garrafa fica livre para ser lavada e secar antes do próximo passeio, sem obrigar ninguém a reorganizar a bancada inteira.",
+        "## Quando a rua fica do outro lado",
+        "Num apartamento pequeno, a sombra pode ser a faixa junto à parede que o sol ainda não alcançou. Numa casa térrea, pode ser o banco perto da janela, onde passam as vozes da calçada sem passar a claridade inteira. Não é preciso reservar o melhor assento da sala. Basta um lugar livre de passagem onde você possa apoiar o copo e deixar os pés encontrarem o chão. Se alguém chega falando, melhor ainda quando dá para continuar a conversa sentado. A pausa pode conviver com o dia que segue na cozinha, a panela no fogo e a vizinha chamando do corredor.",
+        "Depois, a rua continua existindo no som de um ônibus que passa, na poeira acumulada na barra ou no cheiro da fruta que veio da feira. O que muda é a relação com essas coisas. O ônibus já não é o que você precisa alcançar, a sacola está pousada e a fruta pode esperar um instante antes de ser lavada. Talvez você tenha entrado com vontade de fazer tudo na ordem em que lembrou pelo caminho. À sombra, com o copo na mão, dá para escolher o que fazer primeiro. Às vezes a primeira coisa é só ouvir a casa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-11/os-primeiros-minutos-a-sombra-1.webp",
+          "alt": "Pessoa sentada à sombra segura um copo transparente de água.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-11/os-primeiros-minutos-a-sombra-2.webp",
+          "alt": "Copo, garrafa de aço e pano de algodão sobre mesa à sombra.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1211-calor"
+      ],
+      "curatorialNote": "Confira se dá para alcançar o interior na hora de lavar e se a tampa pode secar separada.",
+      "wordCount": 1099
+    },
+    {
+      "id": "a-1211-os-fiapos-que-a-roupa-escura-mostra",
+      "slug": "os-fiapos-que-a-roupa-escura-mostra",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 11 de dezembro",
+      "date": "11 de dezembro de 2026",
+      "publishedAt": "2026-12-11",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Os fiapos que a roupa escura mostra",
+      "subtitle": "Como distinguir um pelo solto de uma bolinha do próprio tecido e cuidar da peça antes de sair de casa.",
+      "body": [
+        "A calça preta parecia pronta quando você a tirou do cabide. Só perto da porta, onde a luz entra de lado, aparece uma faixa de pelos claros na altura da coxa. Talvez você tenha sentado no braço do sofá para amarrar o tênis. Talvez a calça tenha viajado no mesmo cesto que a toalha de banho. De perto, cada fio conta uma história pequena demais para tirar a peça de circulação. Há manhãs em que basta remover os mais visíveis, calçar o outro pé e sair. Antes de buscar a escova, contudo, vale saber se aquilo está sobre a roupa ou faz parte dela.",
+        "## O fio que veio de fora",
+        "Um pelo de gato costuma aparecer inteiro, fino e comprido, mesmo quando é da mesma cor da roupa. Já o fiapo de uma toalha clara pode se espalhar em pedacinhos, sobretudo em tecidos com alguma textura. Um indício é a distribuição: onde encostou no sofá, mudou da cadeira para o banco do carro ou apoiou uma manta no colo, os fios tendem a aparecer de um lado só. Com a peça apoiada, experimente levantar um desses fiapos com a ponta do dedo, sem beliscar o tecido. Se ele vem quase sem esforço, provavelmente é material que chegou de fora.",
+        "As bolinhas costumam se concentrar em áreas de atrito: debaixo do braço, na lateral onde a bolsa bate ou entre as pernas de uma calça. São fibras que se embaraçaram e continuam presas à peça. Quando você inclina o tecido, a bolinha acompanha o movimento e pode ter a mesma cor do fundo. Deixe de puxar assim que perceber resistência. Insistir com a unha ou com uma escova dura pode arrastar fios que estavam no lugar. Se forem poucas e a peça estiver bem, você pode deixá-las ali e cuidar delas com calma em outro dia.",
+        "## Uma passada onde ninguém vê",
+        "Olhe a etiqueta de cuidados e, se houver instruções do fabricante sobre escovação, siga essas indicações. Os símbolos de lavagem, sozinhos, não informam se a superfície aceita atrito. Uma calça de tecido firme e liso admite uma abordagem diferente de uma malha de ponto aberto ou de um veludo que muda de tom quando o pelo vira. Bordados, fios que fazem relevo e acabamentos escovados pedem especial cautela. Em uma peça delicada ou que você não quer arriscar, vale tirar à mão apenas o que estiver solto e deixar a escova guardada. Não é preciso transformar uma limpeza rápida num teste de resistência.",
+        "Se o tecido parecer adequado, escolha uma escova suave e limpa. Apoie a roupa seca numa mesa limpa ou numa superfície coberta com um pano liso que não solte fibras. Teste primeiro em uma parte discreta, do mesmo tecido e acabamento da área que quer limpar, como perto da barra ou sob uma lapela. Faça uma passada leve e compare com o trecho vizinho sob a mesma luz. Se a cor parecer diferente, se a área ganhar brilho ou se um fio começar a se levantar, pare. O teste serve para decidir se você pode continuar, não para descobrir quanta pressão o tecido aguenta.",
+        "Em tecido liso, um mau encontro com a escova às vezes aparece como uma faixa que só dá para ver de perfil. Por isso, examine o teste sem passar a palma por cima nem ajeitar a roupa entre uma olhada e outra. Se estiver na dúvida, leve a peça para perto da janela. Na luz difusa, fica mais fácil distinguir um fiapo claro de uma linha de brilho deixada pelo atrito.",
+        "## A parte que a bolsa cobre",
+        "Passou pelo teste? Comece por onde o acúmulo aparece de longe. Segure a peça sem esticar e faça movimentos curtos, de preferência no sentido em que a superfície já se acomoda. A cada trecho, retire da escova o que ficou preso para não devolver os fios ao tecido no movimento seguinte. Uma boa luz deixa visível o resultado antes que a mão repita o gesto por hábito. Olhe também a região do quadril que a bolsa costuma cobrir: é comum notar só a frente da roupa no espelho, embora a lateral tenha passado horas roçando na alça ou no corpo da bolsa.",
+        "No caso das bolinhas, a conversa é outra. Uma escova para pelos soltos pode passar por cima delas e deixar tudo como estava. Se a peça permite um tira-bolinhas apropriado, reserve a tarefa para quando puder abrir a roupa numa superfície e manter o tecido assentado, longe de costuras altas e dobras. Em malhas com fios salientes, vale pedir orientação a quem trabalha com reparo de roupas antes de tentar. Nem toda marca de uso precisa desaparecer: a lateral de um casaco querido pode mostrar um pouco do caminho que ele já fez sem que isso diminua a vontade de vesti-lo.",
+        "## Onde a escova fica entre uma saída e outra",
+        "Em uma casa compartilhada, o melhor lugar para esse objeto pode ser perto do espelho em que se confere a roupa, longe do cesto de roupa suja. A escova da sala, que recolhe os pelos da almofada, não precisa ser a mesma da camisa de trabalho. Um pote ou uma gaveta perto da entrada resolve, desde que as cerdas fiquem limpas e o objeto volte para lá. Quem tem cachorro pode preferir guardar a peça escura no quarto até a hora de sair. Quem divide a lavanderia pode combinar que toalhas felpudas e roupas escuras com tendência a juntar fiapos sigam em cargas separadas, conforme o cuidado de cada peça.",
+        "Para a Curadoria, a escolha é uma escova de roupa de cerdas macias, com uma empunhadura que deixe controlar a pressão sem apertar os dedos. Procure uma escova que possa ser limpa com facilidade, principalmente se há mais de uma pessoa usando. A indicação faz sentido para quem já precisa tirar pelos de tecidos compatíveis e quer repetir o gesto sem trazer um rolo descartável para dentro de casa. Se a sua escova atual já resolve, basta cuidar dela. Se o problema aparece só na malha mais delicada do armário, comprar outra escova talvez nem ajude.",
+        "Na próxima vez que a luz da entrada revelar uns pontos claros, experimente olhar a peça a uma distância de conversa antes de se debruçar de novo sobre a barra. Um pelo atravessado no colarinho chama mais atenção que três pontinhos junto ao bolso. Remover só o que aparece ajuda a preservar a superfície de uma roupa que ainda vai passar pelo encosto da cadeira, pela bolsa e por mais de um abraço. Pense na calça preta, limpa o bastante para sair, e na escova que volta para a gaveta sem atrasar ninguém."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-11/os-fiapos-que-a-roupa-escura-mostra-1.webp",
+          "alt": "Peças escuras penduradas e escova para fiapos na prateleira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-11/os-fiapos-que-a-roupa-escura-mostra-2.webp",
+          "alt": "Mão passa uma escova azul sobre a barra de uma peça escura.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1211-escova"
+      ],
+      "curatorialNote": "Leia a etiqueta e experimente num trecho escondido, sem insistir se a fibra arrepiar.",
+      "wordCount": 1079
+    },
+    {
+      "id": "a-1211-manga-para-dividir-limao-a-parte",
+      "slug": "manga-para-dividir-limao-a-parte",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 11 de dezembro",
+      "date": "11 de dezembro de 2026",
+      "publishedAt": "2026-12-11",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Manga para dividir, limão à parte",
+      "subtitle": "Um prato raso de manga fatiada encerra o almoço sem pressa e deixa o último toque para quem se serve.",
+      "body": [
+        "A sobremesa pode chegar enquanto ainda há copos pela metade e alguém termina uma história que começou antes do almoço. Recolhem-se as travessas maiores, abre-se um espaço no centro, e entra um prato de manga. De um lado, as fatias amarelas; do outro, num pires, alguns gomos pequenos de limão. Dá para continuar a conversa enquanto o prato circula. Quem já pegou o café pode querer só uma fatia, quem ainda tem apetite pode repetir. Basta deixar um garfo grande junto à manga e um prato pequeno ao alcance de quem já entregou o seu.",
+        "Servir manga inteira pediria uma faca para cada pessoa e um jeito de lidar com o caroço. Levar a fruta cortada muda a parte do almoço em que ela entra. A cozinha fica com a tarefa das cascas, e à mesa sobra a escolha que vale fazer sozinho: quero pura ou com limão? Esse arranjo também funciona quando há outra sobremesa. A manga pode dividir a mesa com o bolo que alguém trouxe, sem precisar virar acompanhamento dele. Uma pessoa pega os dois, outra espera alguns minutos e vai atrás do prato amarelo.",
+        "## Um corte que funcione com o garfo",
+        "Na tábua, imagine primeiro a sobremesa no prato de quem vai comê-la. Uma fatia fina o bastante para ceder à lateral do garfo pode ser mais confortável que um pedaço comprido que pede faca. Com uma manga maior, é fácil fazer fatias de tamanhos diferentes: vale cortar ao meio as que ficaram longas demais e deixar inteiras as menores. A medida que importa aparece na primeira prova. Se a fatia escapa inteira do garfo ou obriga a segurar o prato com a outra mão, um corte a mais resolve.",
+        "O caroço da manga é achatado. Apoie a fruta numa tábua firme e corte de cada lado dele seguindo o comprimento da fruta para separar as duas partes mais largas. Ponha cada uma com a face cortada para baixo, retire a casca com movimentos curtos e fatie sobre a tábua. A polpa que ficou nas laterais do caroço rende pedaços menores; eles podem entrar no mesmo prato, sem precisar reproduzir a forma das fatias maiores. Se a manga tiver fibras bem compridas, cortar os pedaços mais fibrosos atravessando os fios torna cada garfada mais fácil. A faca fica na tábua, onde há apoio, em vez de trabalhar no ar sobre o prato.",
+        "Cubos também funcionam, sobretudo quando os pratos pequenos da casa são mais parecidos com tigelas. Nesse caso, uma colher de servir é mais prática do que o garfo grande, que costuma apanhar um pedaço de cada vez. Para cortar fatias que fiquem visíveis em um prato compartilhado, comece por um lado e sobreponha só as pontas. Deixe um pouco de fundo entre as fileiras. Esse intervalo permite pegar a peça desejada sem levantar outras duas, um detalhe que faz diferença quando o prato chega a alguém que ainda está segurando o próprio copo.",
+        "## O limão fica no pires",
+        "Experimente uma fatia de manga sem tempero antes de cortar o limão. Em algumas garfadas, só o sabor da fruta já basta; em outras, dá vontade de perceber um pouco de acidez no final. Corte gomos pequenos, que caibam entre dois dedos e deem para espremer sobre uma ou duas fatias. Se uma semente estiver visível, retire com a ponta da faca ainda na tábua. Um pires pequeno dá lugar aos gomos frescos, e um pratinho vazio para os usados evita que as cascas espremidas voltem a se misturar às que ainda estão cheias. Deixe esse pires separado do prato principal, onde uma gota a mais cairia justamente nas fatias de quem ainda não se serviu.",
+        "Se alguém quiser saber quanto colocar, vale sugerir duas gotas na primeira fatia. Assim dá para provar o efeito antes de decidir se o restante do prato pede limão. Quem preferir a fruta pura continua encontrando todas as fatias como saíram da tábua. Às vezes é a própria pessoa que começa sem nada e, na segunda rodada, pede que lhe passem o pires. Colocar o limão à parte é um cuidado pequeno com essas diferenças. Também dá a quem preparou a sobremesa a chance de sentar junto: cada um termina seu prato do jeito que quiser.",
+        "## Um prato com espaço para servir",
+        "Um prato raso de cerâmica, com a borda levemente levantada e arredondada, tem espaço para distribuir as fatias e ajuda a conter o caldo que elas soltam no fundo. Antes de escolher a peça mais larga do armário, experimente segurá-la pela borda. Se fica difícil passar entre dois copos ou entregar a alguém que está sentado do outro lado, um prato menor serve melhor. Para quem estiver escolhendo uma peça para usar com frequência, vale olhar também a base: com o prato parado na mesa, o garfo deve pegar uma fatia da ponta sem que o outro lado levante.",
+        "Uma louça clara deixa o amarelo aparecer, mas a apresentação também funciona naquele prato de todo dia, com o desenho que só se vê quando alguém pega a primeira fatia. O principal é que as porções estejam à vista. Se a mesa recebe seis pessoas e você cortou várias mangas, comece com o que couber confortavelmente numa camada. Depois, coloque mais se for preciso. Essa segunda passagem pela mesa costuma vir quando já está claro quem quer repetir. E, se a mesa for comprida, duas peças menores poupam o pedido interrompido no meio de uma conversa: passa a manga até aqui?",
+        "O prato coletivo pode ir para o centro ou parar na ponta, perto de quem prefere servir os demais. De todo modo, experimente deixar as duas mãos livres de quem está oferecendo: apoie a travessa na mesa, aponte onde está o garfo e aproxime os pratos pequenos. Se alguém quiser só uma fatia, ela não precisa ganhar os mesmos acompanhamentos que as outras. Uma porção pequena pode ficar bonita deitada de lado, com a linha do corte à vista e espaço para um gomo no canto. É a mesma sobremesa em uma escala que respeita o apetite de quem pediu.",
+        "No fim, quando o prato volta com duas últimas fatias em lados opostos, fica mais fácil ver como as cores do prato mudaram desde a primeira rodada. O verde já estava no pires, numa porção que cada pessoa podia escolher. Da cozinha vieram a tábua e o trabalho breve do corte; o resto aconteceu entre os pratos. Alguém puxa para perto a fatia mais fina, alguém divide a outra com o garfo. O prato de cerâmica demora um pouco mais para ser recolhido, porque agora virou lugar de apoiar o garfo de servir enquanto a história finalmente chega ao fim."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-11/manga-para-dividir-limao-a-parte-1.webp",
+          "alt": "Manga fatiada em prato de cerâmica com limão ao lado.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-11/manga-para-dividir-limao-a-parte-2.webp",
+          "alt": "Mãos cortam uma manga sobre uma tábua de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1211-manga"
+      ],
+      "curatorialNote": "Escolha um prato estável, com espaço para as fatias em uma camada e borda suficiente para o suco.",
+      "wordCount": 1094
+    },
+    {
+      "id": "a-1211-onde-a-sacola-da-feira-espera",
+      "slug": "onde-a-sacola-da-feira-espera",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 11 de dezembro",
+      "date": "11 de dezembro de 2026",
+      "publishedAt": "2026-12-11",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Onde a sacola da feira espera",
+      "subtitle": "Um lugar para as sacolas de lona entre a banca, a bancada da cozinha e a próxima saída.",
+      "body": [
+        "No caminho de volta da feira, a sacola de lona tem uma função muito definida. O maço de cheiro-verde segue no alto, as laranjas se acomodam no fundo, e a alça muda de mão quando o peso começa a aparecer. Em casa, esse desenho se desfaz na bancada: cada compra segue para um canto, e a sacola vazia é empurrada para abrir espaço. Dali ela pode passar à cadeira, depois ao puxador de um armário e, por fim, a uma gaveta qualquer. A próxima compra começa com aquela breve busca que ninguém anotou na lista.",
+        "O lugar da sacola pode ser decidido no momento em que ela esvazia. Pegue uma que a casa use de verdade e acompanhe o caminho entre descarregar a feira e sair de novo. Se costuma ir junto de uma lista escrita na cozinha, talvez faça mais sentido ficar na ponta de uma prateleira ali mesmo. Se as compras acontecem na volta do trabalho, uma dobrada junto da bolsa que sai todo dia pode ser mais útil que três guardadas perto da bancada. Em uma casa com mais de uma pessoa fazendo compras, reserve um lugar comum que possa ser alcançado sem abrir o armário de ninguém.",
+        "## A largura que cabe na passagem",
+        "Antes de escolher um gancho ou uma gaveta, experimente a sacola em dois estados: aberta e dobrada. Uma de fundo largo, boa para levar uma bandeja de ovos apoiada, pode ocupar a frente de toda uma porta quando pendurada. No caminho entre o fogão e a mesa, uma alça solta costuma aparecer na altura do cotovelo; ao lado do carrinho de feira, a mesma peça pode ficar dobrada sem disputar passagem. O lugar ideal é aquele de onde se tira a sacola com uma mão e para onde ela volta sem mexer em uma pilha inteira.",
+        "Para dobrar, alise o fundo, acomode as sobras laterais pelas próprias costuras e traga as alças para dentro. Uma dobra ao meio talvez seja suficiente para uma prateleira rasa; uma segunda dobra ajuda na bolsa de uso diário, se a lona for maleável. Há tecidos firmes demais para resultar num pacotinho. Nesse caso, a tentativa de comprimir a peça faz apenas um volume que se abre de novo. Guarde-a plana, como uma toalha de mesa, ou mantenha-a de pé, encostada à lateral do armário, com a dobra aparente para não puxar outra por engano.",
+        "## O peso muda o que a sacola precisa fazer",
+        "A mesma bolsa que acomoda folhas e pão pode ficar desajeitada quando recebe melancia, batata e garrafas de uma vez. Fundo largo permite organizar volumes lado a lado, mas também convida a levar mais do que a mão quer carregar. Imagine o trecho mais apertado do trajeto: passar pela catraca, subir a escada ou abrir a porta de casa segurando as chaves. Nesse ponto, duas sacolas médias podem distribuir melhor a compra do que uma funda e cheia. Se você faz quase tudo a pé, experimente também se ela, carregada pela mão, passa longe do chão.",
+        "Na curadoria, procuraria uma sacola simples de lona, com alças largas e instruções claras de lavagem. Um forro lavável pode ser útil se for fácil abrir a boca da bolsa e alcançar os cantos; uma lona sem forro, que vire do avesso sem esforço, também resolve bem. Confira como as alças encontram o corpo da sacola: uma alça larga conforta pouco se estiver torcida, e uma abertura bonita perde a graça se pede duas mãos para receber cada item na banca. Se as sacolas que já existem passam nessas provas, reserve a melhor para o trajeto mais frequente antes de pensar em acrescentar outra.",
+        "## O que chegou limpo e o que precisa secar",
+        "Se há um carrinho para a feira grande, decida se a sacola viaja dentro dele ou segue separada. Uma lona que se sustenta aberta pode servir para reunir os itens leves no alto, evitando que o pão precise passar por baixo das garrafas na hora de descarregar. Nesse caso, faz sentido guardar o par no mesmo lugar. Mas se o carrinho sai só aos sábados e a sacola vai à padaria no meio da semana, dê a ela um lugar próprio. Senão, a organização de uma saída acaba escondendo o que se usa em todas as outras.",
+        "Ao descarregar as compras, vale olhar o fundo à luz antes de fechar a sacola. Uma folha que escapou do maço, um pouco de terra da batata ou umidade de uma embalagem molhada são fáceis de perceber enquanto a boca ainda está aberta. Sacuda fora os resíduos secos, conforme o que houver ali, e mande para lavar o que estiver sujo. Separe as peças sujas ou úmidas das que já podem voltar ao armário. Uma sacola manchada deixada dentro de outra pode passar despercebida até o próximo sábado, quando ambas voltam a ser abertas na frente da banca.",
+        "Quando a bolsa precisar de lavagem, siga as instruções do tecido e deixe que seque aberta antes de dobrar. Se houver forro, confira também o fundo e os cantos pelo avesso, quando o modelo permitir. A secagem faz parte do percurso da sacola e merece um ponto próprio. O varal da área de serviço, por exemplo, é um destino mais claro para uma bolsa úmida do que a beirada da bancada, que alguém vai precisar liberar antes do almoço. Enquanto ela seca, uma reserva limpa no lugar combinado permite que outro morador faça uma compra sem adivinhar onde foi parar.",
+        "## A volta para o mesmo lugar",
+        "Há casas em que as sacolas se espalham porque cada morador volta por uma porta ou descarrega as compras num momento diferente. Combinem um lugar para as peças prontas e outro para as que ainda precisam de cuidado. Podem ser a frente de uma prateleira e o cesto da lavanderia; nada exige dois organizadores novos. O que ajuda é terminar a tarefa onde a próxima pessoa vai procurar. Quem recolhe a sacola do varal, por exemplo, já pode dobrá-la e trazê-la de volta. Se o estoque é compartilhado, deixe pelo menos uma alça ou uma dobra à vista para ninguém precisar fazer inventário.",
+        "Na próxima ida à feira, observe qual sacola você pega sem pensar e qual continua dobrada, semana após semana. Talvez a lona grande seja ótima no dia de abastecer a casa, mas atrapalhe na compra de meia dúzia de frutas. A pequena pode ficar mais à frente, e a larga, atrás, sem que nenhuma precise ocupar o puxador da porta por precaução. O arranjo vale quando funciona na quarta-feira, com alguém saindo depressa para comprar dois tomates, tanto quanto no sábado de feira cheia. A sacola que esperava uma ocasião enfim ganha um endereço entre duas viagens."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-11/onde-a-sacola-da-feira-espera-1.webp",
+          "alt": "Sacola de algodão dobrada ao lado de chaves sobre um móvel de entrada.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-11/onde-a-sacola-da-feira-espera-2.webp",
+          "alt": "Sacola de lona pendurada num gancho ao lado da porta.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1211-feira"
+      ],
+      "curatorialNote": "Confira a etiqueta de cuidado, o tamanho dobrado e a largura das alças.",
+      "wordCount": 1086
+    },
+    {
       "id": "a-1210-o-som-que-a-cadeira-deixa-no-chao",
       "slug": "o-som-que-a-cadeira-deixa-no-chao",
       "pillar": "Casa",
@@ -3701,6 +3965,76 @@ window.LAVI_EDICOES = {
       "spec": "Meça os travesseiros e confira o tipo de fechamento e os cuidados de lavagem indicados na etiqueta.",
       "img": "/edicoes/2026-12-10/duas-fronhas-na-mesma-cama-1.webp",
       "alt": "Dois travesseiros de alturas e cores diferentes encostados na cabeceira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1211-pia",
+      "slug": "p-1211-pia",
+      "name": "Bandeja lavável para o armário da pia",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Armário de cozinha",
+      "why": "Reúne escova e pano sem esconder o encanamento nem ocupar todo o fundo do armário.",
+      "spec": "Meça o espaço útil abaixo da cuba, incluindo os canos e a abertura das portas.",
+      "img": "/edicoes/2026-12-11/um-pouco-de-espaco-embaixo-da-pia-2.webp",
+      "alt": "Mão retira uma bandeja rasa de um armário de madeira sob a pia.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1211-calor",
+      "slug": "p-1211-calor",
+      "name": "Garrafa reutilizável de boca larga",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Volta para casa",
+      "why": "A abertura larga facilita a lavagem e ajuda a garrafa a voltar limpa para o próximo trajeto.",
+      "spec": "Confira se dá para alcançar o interior na hora de lavar e se a tampa pode secar separada.",
+      "img": "/edicoes/2026-12-11/os-primeiros-minutos-a-sombra-2.webp",
+      "alt": "Copo, garrafa de aço e pano de algodão sobre mesa à sombra.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1211-escova",
+      "slug": "p-1211-escova",
+      "name": "Escova suave para tirar fiapos",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Cuidado da roupa",
+      "why": "Ajuda a retirar fiapos soltos quando a superfície do tecido aceita a escovação.",
+      "spec": "Leia a etiqueta e experimente num trecho escondido, sem insistir se a fibra arrepiar.",
+      "img": "/edicoes/2026-12-11/os-fiapos-que-a-roupa-escura-mostra-2.webp",
+      "alt": "Mão passa uma escova azul sobre a barra de uma peça escura.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1211-manga",
+      "slug": "p-1211-manga",
+      "name": "Prato raso de cerâmica para sobremesa",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Fruta à mesa",
+      "why": "A borda baixa enquadra a fruta e facilita servir as porções sem espalhar o caldo.",
+      "spec": "Escolha um prato estável, com espaço para as fatias em uma camada e borda suficiente para o suco.",
+      "img": "/edicoes/2026-12-11/manga-para-dividir-limao-a-parte-1.webp",
+      "alt": "Manga fatiada em prato de cerâmica com limão ao lado.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1211-feira",
+      "slug": "p-1211-feira",
+      "name": "Sacola de feira lavável de alças largas",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Feira e despensa",
+      "why": "Alças largas distribuem o contato com a mão e um material lavável simplifica o retorno para casa.",
+      "spec": "Confira a etiqueta de cuidado, o tamanho dobrado e a largura das alças.",
+      "img": "/edicoes/2026-12-11/onde-a-sacola-da-feira-espera-2.webp",
+      "alt": "Sacola de lona pendurada num gancho ao lado da porta.",
       "imageWidth": 506,
       "imageHeight": 250
     }
