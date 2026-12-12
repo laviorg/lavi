@@ -1,6 +1,275 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1212-a-profundidade-de-uma-estante-pequena",
+      "slug": "a-profundidade-de-uma-estante-pequena",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 12 de dezembro",
+      "date": "12 de dezembro de 2026",
+      "publishedAt": "2026-12-12",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A profundidade de uma estante pequena",
+      "subtitle": "Uma prateleira pequena rende mais quando os livros queridos ficam à vista e cada formato tem espaço para sair.",
+      "body": [
+        "Na prateleira da sala, o romance que alguém quer reler quase sempre está na altura da mão. Só que, entre ele e a mão, há um volume de fotografia deitado com a capa para a frente. Para tirar um, é preciso erguer o outro, e o marcador que ficou entre as duas páginas cai no chão. Esse pequeno contratempo mostra o que uma estante costuma esconder bem: livros de formatos diferentes pedem apoios diferentes. Quando todos ocupam o mesmo plano, é fácil esquecer que alguém ainda precisa conseguir tirá-los dali.",
+        "## A profundidade que você usa",
+        "Comece pela prateleira mais usada, sem mover o móvel. Meça da borda da frente até o fundo, pois um painel interno pode tomar parte da profundidade que se percebe do lado de fora. Num móvel aberto, veja onde termina a superfície de apoio. Faça a mesma medida em outra altura se notar alguma diferença na construção. É essa dimensão útil que importa quando se trata de decidir se um álbum cabe deitado ou se um livro de receitas fica de pé sem avançar além da borda.",
+        "Nos volumes que mais sobressaem, meça da lombada até a frente da capa. Em seguida, compare essa dimensão com a profundidade da prateleira. Um livro de arte que se projeta para fora talvez encontre lugar deitado em outra parte do móvel, desde que a capa fique inteiramente apoiada. Experimente retirá-lo sem tocar no que está ao lado. Se for necessário inclinar muito o livro para passar sob a prateleira de cima, vale dar a ele outro lugar, onde a retirada não raspe a capa.",
+        "Os livros pequenos apresentam um problema diferente. Quando capas de tamanhos variados encostam no fundo, um livro de bolso fino pode ficar recuado entre dois volumes largos. Traga os menores alguns centímetros para a frente e veja se ainda há apoio suficiente para a base inteira. Não é preciso alinhar todas as lombadas pela régua. Basta que os títulos dos volumes mais consultados sejam visíveis e que os dedos encontrem espaço para segurá-los pelas laterais. De pé, na posição de quem escolhe a leitura, essas diferenças aparecem melhor.",
+        "## O que a mão procura",
+        "Escolha quatro ou cinco livros que costumam voltar para a mesa, a poltrona ou a cabeceira. A escolha é pelo uso: o dicionário que resolve uma dúvida, a coletânea que se abre antes de dormir, a edição que alguém consulta para lembrar o nome de uma planta. Ponha esse grupo na parte da estante que se alcança com conforto. Se duas pessoas dividem o móvel, deixe que cada uma indique ao menos um título. É possível haver duas pequenas fileiras úteis sem que elas precisem disputar o mesmo canto.",
+        "Reserve espaço para o gesto de devolver. Tire um livro do meio da fileira e ponha-o de volta sem ajeitar os vizinhos. Se eles caem ou se já não há margem para encaixar a capa, diminua a fileira em um exemplar. Também ajuda observar por onde a mão entra. Uma parede lateral pode impedir que os dedos alcancem o livro da ponta; uma planta diante das lombadas obriga a contornar o vaso. Ao tirar um obstáculo desses, a estante muda pouco de aparência, mas fica mais simples de usar.",
+        "Há títulos de que se gosta e que raramente saem. É o caso do livro que guarda uma dedicatória ou daquele que alguém traz de uma viagem e só relê alguns anos depois. Eles não precisam disputar a mesma faixa dos favoritos em uso. Reúna os exemplares de consulta ocasional num trecho onde as lombadas continuem reconhecíveis, mesmo quando se olha de longe. Ao guardar um livro delicado, observe se ele fica apoiado de maneira regular, sem ficar torcido ou comprimido por capas maiores. Assim, a escolha de lugar considera tanto a importância quanto o manuseio.",
+        "## Uma peça fina no fim da fileira",
+        "Um aparador de livros com base fina pode segurar um grupo pequeno sem consumir a largura de mais um volume. Procure uma peça com bordas lisas e base que assente por inteiro na prateleira. Compare a profundidade dessa base com a do livro que vai ficar por cima dela. Se a peça exige que os livros fiquem quase na beirada do móvel ou escorrega quando se retira um exemplar, o formato não serve bem àquela fileira. Ver o aparador isolado é diferente de perceber como ele fica com dois ou três livros em uso.",
+        "Para uma fileira curta, comece com a lateral do próprio móvel de um lado, se houver, e o aparador do outro. Encoste a peça sem apertar o grupo e deixe os livros de pé, sem inclinar os mais altos sobre os menores. Experimente a retirada a partir do meio, que é quando o apoio mostra se continua útil. Se o peso de um catálogo grosso empurra o aparador, dê ao catálogo um lugar próprio em vez de forçar a peça. Uma pilha muito alta, por sua vez, recria o problema de tirar o exemplar de baixo.",
+        "## A folga que aparece no uso",
+        "Depois de arrumar uma prateleira, deixe o restante como está e espere alguns dias. O primeiro livro a ficar fora de lugar merece atenção. Talvez ninguém o devolva porque está sendo lido, o que não pede solução alguma. Se ele volta sempre ao tampo da estante depois da leitura, repare onde deveria entrar. A abertura ficou estreita? A lombada se confunde com a de uma edição parecida? Às vezes deixar os dois livros em partes diferentes da prateleira é mais útil do que insistir numa ordem que faz sentido apenas no papel.",
+        "Uma estante pequena pode ter uma ponta vazia. Essa folga ajuda a retirar volumes de lombada mais grossa sem empurrar toda a fileira de lado. Se preferir organizar o resto por autor ou por tema, mantenha esse critério; basta dar aos formatos maiores uma exceção que você consiga lembrar. Quem junta os livros de cozinha, por exemplo, pode deixar o volume largo deitado na prateleira imediatamente abaixo. A proximidade ajuda a encontrá-lo, mesmo que não esteja na mesma fileira dos outros. Quando alguém trouxer outro título de tamanho parecido, já haverá uma vizinhança que indica onde ele pode entrar.",
+        "No fim, experimente pegar um livro à noite, com a luz que costuma estar acesa naquele canto. A lombada ainda aparece? A capa sai sem esbarrar no móvel? Depois, devolva-o com a mesma luz. O uso de todos os dias dá uma medida que a fita métrica não alcança. Se for possível achar, retirar e guardar o livro sem interromper o que você pretendia fazer, a estante ganhou uma qualidade discreta: aqueles poucos centímetros entre a capa e a borda agora servem à leitura."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-12/a-profundidade-de-uma-estante-pequena-1.webp",
+          "alt": "Estante baixa de madeira com livros de alturas e profundidades diferentes.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-12/a-profundidade-de-uma-estante-pequena-2.webp",
+          "alt": "Aparador fino de metal junto a uma fileira curta de livros.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1212-estante"
+      ],
+      "curatorialNote": "Prefira bordas lisas e uma base que caiba por inteiro na prateleira.",
+      "wordCount": 1087
+    },
+    {
+      "id": "a-1212-o-elastico-antes-de-sair-de-casa",
+      "slug": "o-elastico-antes-de-sair-de-casa",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 12 de dezembro",
+      "date": "12 de dezembro de 2026",
+      "publishedAt": "2026-12-12",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O elástico antes de sair de casa",
+      "subtitle": "No calor, prender o cabelo de passagem fica mais fácil quando o elástico certo já tem um lugar na bolsa.",
+      "body": [
+        "Na fila da padaria, com uma sacola de pão num braço e a carteira na outra mão, dá para perceber exatamente o que ficou em cima da cômoda. O cabelo tocou a nuca durante todo o caminho, e agora o vento que entra pela porta põe uma mecha diante dos olhos. Você até tem um elástico, talvez vários. O problema é que nenhum deles veio junto. Quando isso acontece mais de uma vez, a solução costuma aparecer no caixa de uma farmácia: um pacote com doze peças que vão se espalhar pelos mesmos lugares.",
+        "Vale começar por uma pergunta mais simples que a da quantidade: em que momento você costuma prender o cabelo? Quem sai cedo com ele solto talvez só sinta falta do elástico depois de caminhar duas quadras no sol. Para outra pessoa, o tempo de espera é o do almoço: basta sentar perto de um ventilador para querer tirar as mechas do rosto. Esse momento dá uma pista sobre o que vai funcionar. O elástico para usar de pé, longe de um espelho, tem de ser familiar à mão.",
+        "## A volta que cabe no gesto",
+        "Se houver mais de um elástico em casa, junte os que você costuma usar e compare sem pressa. Prenda o cabelo do jeito habitual, na altura em que ele costuma ficar. Alguns modelos só assentam na última volta, quando já é preciso puxar demais para passar a ponta do cabelo. Outros completam a volta com facilidade, mas descem assim que você vira a cabeça. Entre um e outro, procure aquele que você consegue colocar e tirar sem ter de refazer o movimento.",
+        "Faça essa comparação com o penteado que realmente usa. Um elástico pode servir para juntar o cabelo todo e ficar grande se a ideia é segurar só a parte da frente. Um mais estreito faz uma volta discreta; outro, mais encorpado, é fácil de localizar com a ponta dos dedos no bolso. Não dá para adivinhar pelo diâmetro sozinho. A espessura da peça, quanto ela cede e o volume de cabelo que passa pelo aro contam no mesmo gesto.",
+        "Repare também no lugar onde o cabelo fica preso quando você se apoia. No ônibus, um rabo alto pode bater no encosto; num trajeto a pé, uma amarração baixa talvez esteja justamente sobre a gola que você queria desimpedir. Antes de buscar outro elástico, experimente mudar a altura. Se a ideia é só deixar a nuca livre enquanto atravessa a parte mais quente do caminho, você pode juntar o cabelo de um jeito ao sair e soltar quando chegar.",
+        "## A costura também faz parte",
+        "Numa peça pequena, o acabamento ocupa uma parte surpreendentemente grande da experiência. Passe o polegar pela emenda. Há modelos em que ela mal aparece e outros em que a costura forma um relevo fácil de achar, como a costura de uma meia junto aos dedos. Abra o aro só um pouco, o bastante para enxergar se o tecido acompanha o movimento ou se a junção fica exposta. Numa compra pela internet, uma foto ampliada da emenda ajuda mais do que uma fileira inteira de cores.",
+        "Um elástico revestido de tecido macio, sem fecho metálico, é um bom ponto de partida para quem procura uma peça simples. Observe se a superfície é uniforme e se a junção fica discreta mesmo quando o aro se abre. Se você já tem um parecido e gosta de usá-lo, observe o que nele dá certo: talvez seja estreito o suficiente para duas voltas, talvez o revestimento permita soltar sem pescar os fios com a outra mão. Essa lembrança vale mais do que escolher pelo número de unidades.",
+        "Há bons motivos para escolher a cor, mas nem todos têm a ver com o cabelo. Um elástico bege pode desaparecer no forro de uma bolsa clara. Um azul escuro, discreto quando usado, fica fácil de distinguir num bolso de tecido cru. Se a peça costuma ir parar numa carteira preta, vale inverter o raciocínio e escolher uma cor que apareça ali. O contraste que interessa talvez seja o de dois tons que só você vê, por dois segundos, procurando uma coisa no fundo da bolsa.",
+        "## Um lugar para achar e outro para devolver",
+        "Escolha um lugar para a peça que sai com você. Um bolso interno pequeno funciona se você alcança a abertura sem pôr a bolsa inteira no balcão. Deixe o elástico separado das chaves e de fechos que possam enroscar no tecido. Se você alterna entre uma mochila durante a semana e uma bolsa pequena no sábado, pode ter um em cada, desde que haja duas peças que você realmente use. Também funciona levar o mesmo de uma bolsa para outra junto com a carteira.",
+        "Em casa, vale separar o que voltou da rua do que ainda vai sair. Isso pode significar só deixar a peça usada sobre a cômoda enquanto troca de roupa. Se ficou úmida, deixe secar antes de guardá-la no bolso fechado. Se o aro ficou largo e anda escorregando, tire-o da bolsa em vez de deixá-lo ali como reserva. Quando um objeto pequeno para de cumprir a função, é fácil carregá-lo durante semanas só porque nunca chegou a pesar.",
+        "O pulso pode ser um lugar de passagem entre o espelho e a bolsa, especialmente quando você já saiu do quarto e vai pegar as chaves. Mas um elástico só faz sentido ali se puder ficar folgado o suficiente para não distraí-lo no caminho. Se a mão vive ocupada ou se você costuma tirá-lo para lavar a louça e esquecer na pia, experimente outro ponto de devolução. Um pires que já recebe os brincos à noite serve tão bem quanto uma caixa comprada para isso.",
+        "## O tamanho da reserva",
+        "Antes de comprar um conjunto maior, veja quantos lugares você quer abastecer. Talvez seja um elástico para cada bolsa e um em casa para substituir o que se perde. Talvez baste deixar o mesmo junto da chave de casa, visível toda vez que você sai. Depois de alguns dias, a falta fica mais fácil de localizar: pode ser que nunca tenha faltado elástico na bolsa da semana e que a única compra necessária seja para a bolsa que vai à feira.",
+        "No próximo dia quente, perceba onde a mão procura primeiro. Se ela segue para um bolso que você consegue abrir sem parar no meio da calçada, o lugar fez sentido. Se continua pousando na nuca sem achar o que precisa, ajuste o endereço da peça antes de aumentar a reserva. Um elástico desses não precisa virar parte de um conjunto: basta sair de casa com você e aparecer a tempo de receber o cabelo."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-12/o-elastico-antes-de-sair-de-casa-1.webp",
+          "alt": "Cabelo escuro preso baixo na nuca num corredor iluminado.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-12/o-elastico-antes-de-sair-de-casa-2.webp",
+          "alt": "Elásticos de cabelo revestidos de tecido sobre uma pequena bolsa de algodão.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1212-corpo"
+      ],
+      "curatorialNote": "Confira a costura e a firmeza da volta com o penteado que você usa.",
+      "wordCount": 1082
+    },
+    {
+      "id": "a-1212-o-lugar-de-um-broche-pequeno",
+      "slug": "o-lugar-de-um-broche-pequeno",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 12 de dezembro",
+      "date": "12 de dezembro de 2026",
+      "publishedAt": "2026-12-12",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O lugar de um broche pequeno",
+      "subtitle": "Na camisa de verão ou na bolsa de lona, o tecido e o caminho da alça ajudam a decidir onde prender um broche.",
+      "body": [
+        "Uma camisa branca, uma calça leve e a bolsa de sempre bastam para sair numa manhã quente. Antes de fechar a porta, dá tempo de abrir a gaveta e encontrar um broche que quase nunca vê a rua. Ele pode ser uma peça de metal fosco, uma forma oval sem desenho ou um botão antigo montado sobre um fecho. A dúvida costuma surgir diante do espelho: onde prender esse pequeno peso no tecido? A melhor resposta talvez apareça um minuto depois, quando você coloca a bolsa no ombro e percebe que a alça passa justamente por cima do ponto que tinha escolhido.",
+        "## Comece pelo avesso",
+        "No verão, muita roupa tem pouca estrutura. Uma camisa de tecido fino ganha volume com o ar, se move quando o braço levanta e volta a encostar no corpo quando a pessoa se senta. Para um broche, vale procurar um trecho que preserve um pouco da forma durante esses movimentos. Uma vista de botão bem construída ou a lapela de uma sobrecamisa de algodão firme pode oferecer mais apoio do que o meio de uma frente fluida. O nome da fibra, sozinho, não resolve: dois tecidos de algodão podem reagir de maneiras bem diferentes ao mesmo fecho.",
+        "Antes de vestir a camisa, deite a peça e observe o lugar pelo avesso. Há uma camada a mais ali, ou só a espessura do pano que se vê pela frente? Uma área levemente reforçada ajuda a distribuir o peso, desde que não seja tão grossa a ponto de exigir força para atravessar. Não use a própria linha da costura como caminho para o alfinete: ela pode ser puxada sem que se perceba. Se o tecido oferecer resistência ou a ponta arrastar fios, pare. A roupa pode ficar marcada mesmo quando o broche é minúsculo.",
+        "Há peças em que é melhor nem experimentar. Seda delicada, malha aberta, tecido brilhante que evidencia cada perfuração e fibras que já começam a se soltar pedem outro suporte. Um furo discreto no instante em que se retira o fecho pode aparecer na luz da janela; um fio puxado pode mudar o caimento em volta. Testar num trecho escondido, quando o tecido é firme e a área comporta isso, ajuda a decidir. Se a roupa é emprestada ou tem um acabamento que você não quer arriscar, a bolsa de tecido faz a vez da camisa.",
+        "## O ponto muda quando a roupa se mexe",
+        "Coloque a camisa e veja onde a alça da bolsa fica quando você caminha, não apenas quando posa. Quem carrega a bolsa de um lado e a troca de ombro no meio do caminho pode preferir a parte mais central da roupa, desde que haja apoio. Uma lapela perto da clavícula costuma ser convidativa no espelho, mas perde a graça se a bolsa bate no metal a cada passo. Também vale prestar atenção ao cinto de segurança e a qualquer faixa que atravesse o peito. Se começam a disputar o espaço, experimente levar o detalhe para outro lugar.",
+        "Na frente da camisa, um broche pequeno pode ficar próximo da linha dos botões sem imitar mais um botão. Ao lado de um bolso firme, a peça pode acompanhar a altura da abertura, sem prender o bolso à camisa. Se a ideia é usar a lapela, escolha um ponto em que ela continue dobrando sem que o metal a faça tombar. Abra os braços, sente-se e veja a camisa de lado. Um tecido que se inclina um pouco na frente do espelho pode acabar formando uma dobra que cresce conforme os movimentos do dia.",
+        "Faça a marcação com a roupa no corpo, mas prenda o broche com a peça fora dele. Passe o alfinete sem enfiá-lo até o forro ou pegar outra parte da camisa por descuido. Feche-o por inteiro e confira o lado de dentro antes de vestir. Agora dê uma volta curta com a bolsa e repare se a peça roda, desce ou pede um ajuste a cada minuto. Se ela exige que você a endireite sempre que passa pelo espelho, troque de tecido ou de broche antes de sair.",
+        "## Quando o metal vai para a bolsa",
+        "Uma bolsa de lona firme pode levar o detalhe sem pôr em risco a camisa mais fina. Procure uma região plana, longe da alça, perto da parte superior de um bolso externo ou num painel que não dobre toda vez que você abre a bolsa. A ponta não deve atravessar até onde a mão procura o telefone ou a carteira. Uma maneira de visualizar o efeito é sustentar o broche fechado com os dedos no lugar escolhido, em vez de furar vários pontos até achar um que funcione. Evite zonas em que a bolsa encosta sempre no braço ou na roupa.",
+        "Se a lona for encerada ou tiver revestimento, considere que o furo pode ficar aparente e comprometer o acabamento. Um porta-objetos de tecido firme que acompanha a bolsa, ou uma sobrecamisa que já estava no cabide, pode ser uma escolha melhor. O broche também pode ficar em casa se o dia inclui um deslocamento lotado ou uma ida à praia. Em vez de guardar às pressas no bolso depois de tirar, feche a ponta e reserve uma bolsinha para ele. Assim o metal não fica solto junto a um lenço ou no fundo cheio de chaves.",
+        "Se a bolsa é de uso diário, pense no lugar em que ela descansa quando você chega. Uma peça presa muito perto da base costuma tocar a mesa antes da lona. Subir o broche alguns centímetros deixa que a bolsa continue sendo pousada como sempre, sem obrigar você a lembrar do enfeite a cada vez que tira o peso do ombro.",
+        "## Uma peça para voltar à gaveta",
+        "Na curadoria desta edição, a escolha é um broche pequeno e leve, de contorno arredondado, com fecho que cubra bem a ponta. Antes de comprar, observe o verso com a mesma atenção que dá à frente. Repare se as bordas são lisas e se o fecho tem espaço para segurar o pano sem apertá-lo demais. Uma forma simples, em tom de metal fosco, pode se misturar à textura da roupa ou aparecer na lona sem pedir que os demais acessórios acompanhem a cor. Se houver um parecido na gaveta, comece por ele.",
+        "Tire o broche antes de lavar, passar ou guardar a roupa do dia. Se houver umidade no metal, seque de acordo com o acabamento e só guarde depois, com o fecho travado, separado das peças que podem riscar. A manutenção é pequena o suficiente para caber no gesto de esvaziar os bolsos ao chegar. No próximo dia quente, talvez a mesma peça volte para a camisa, ou fique na bolsa porque você já sabe onde a alça passa. A graça de um detalhe assim é conseguir mudar de lugar sem pedir que o resto da roupa mude junto."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-12/o-lugar-de-um-broche-pequeno-1.webp",
+          "alt": "Broche discreto de metal fosco preso numa camisa clara.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-12/o-lugar-de-um-broche-pequeno-2.webp",
+          "alt": "Broche pequeno preso ao tecido encorpado de uma bolsa de lona.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1212-estilo"
+      ],
+      "curatorialNote": "Confira o acabamento, a firmeza do fecho e se a ponta fica coberta.",
+      "wordCount": 1117
+    },
+    {
+      "id": "a-1212-cafe-frio-gelo-a-parte",
+      "slug": "cafe-frio-gelo-a-parte",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 12 de dezembro",
+      "date": "12 de dezembro de 2026",
+      "publishedAt": "2026-12-12",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Café frio, gelo à parte",
+      "subtitle": "Com a jarra fria e o gelo à parte, cada pessoa encontra a medida do seu café sem apressar o fim da mesa.",
+      "body": [
+        "Quando os pratos do almoço já foram para a pia e o bolo ainda está pela metade, aparece aquela pergunta de quem vai levantar: alguém quer café? Em dezembro, às vezes a resposta chega com outra pergunta: tem gelado? Dá para trazer à mesa o mesmo café coado de sempre, só que frio, numa jarra pequena. Ao lado, uma tigela de gelo e alguns copos deixam a última parte do preparo com quem se serve. Quem gosta de sentir o café logo no primeiro gole põe pouco gelo. Quem ainda está com calor pode colocar mais cubos e ouvir o gelo bater no vidro.",
+        "## Coe como num dia comum",
+        "O café da jarra pode sair do coador que você já usa. O cheiro conhecido na cozinha e a familiaridade da medida ajudam mais do que começar por uma receita que pede outra moagem e três utensílios. Se você nunca provou gelado o café que toma quente, experimente primeiro uma xícara pequena depois de fria. Será mais fácil perceber se o gosto da bebida ainda aparece do jeito que você espera. Prove um gole sem gelo e outro depois de pôr um cubo. A diferença entre os dois ajuda a decidir se na próxima vez vale ajustar a proporção do pó para a água.",
+        "Para servir frio, vale planejar a primeira coada enquanto a mesa ainda está sendo posta. Passe o café para um recipiente limpo e adequado à temperatura e, quando amornar, leve à geladeira, tampado. Se a jarra que vai à mesa é de vidro comum, transfira a bebida quando ela já estiver fria. Assim, quando alguém oferece café, você pode procurar os copos em vez de despejar café recém-coado sobre o gelo. Manter a jarra fria também permite que uma pessoa se sirva sem cubo nenhum, se for assim que ela prefere.",
+        "## O gelo tem sua própria travessa",
+        "Quem se acostumou a colocar gelo na jarra talvez perceba a diferença no segundo copo. É nesse intervalo que fica mais claro quanto gelo entrou na bebida de todo mundo, inclusive no café de quem ainda não se serviu. Na tigela ao lado, os cubos podem derreter sem mudar a jarra. Ponha poucos de cada vez e traga mais quando fizer falta. Uma colher que consiga colher um cubo sem bater nas bordas resolve a maior parte do serviço. O pires sob a tigela recolhe as gotas antes que elas alcancem a toalha.",
+        "Para descobrir a medida de um copo, experimente começar por um cubo e servir uma porção curta de café, deixando espaço para acrescentar mais. Se a bebida estiver fria o bastante, fica fácil parar aí. Se ainda quiser mais frio, coloque outro cubo. No dia em que só houver gelo miúdo, vale servir menos dele no começo: os pedaços pequenos costumam derreter depressa. Num copo com um cubo grande, o café pode mudar aos poucos enquanto a conversa segue. A medida serve àquele momento, não precisa virar uma regra para a casa.",
+        "Quem põe leite frio pode deixar uma folga maior no copo. Um pouco de café e um pouco de leite já dão uma boa ideia de quanto a bebida aguenta antes de perder o gosto do coado. Se houver açúcar, uma colher pequena só para ele evita molhar o açucareiro. Há quem prefira adoçar o próprio café ainda morno, antes de resfriar. Para uma mesa compartilhada, deixe a jarra sem adoçar e reserve essa escolha para cada pessoa. Água à parte é sempre bem-vinda, inclusive para quem veio mais pelo bolo do que pelo café.",
+        "## Abra espaço perto de quem serve",
+        "Na mesa de quatro lugares, a jarra costuma caber perto do prato do bolo. Na mesa cheia, pode ser melhor usar uma ponta do balcão ou o canto que ficou livre depois de recolher a travessa. A posição mais cômoda é aquela em que dá para pousar o copo antes de pegar a jarra. Se for preciso equilibrar o vidro numa mão enquanto a outra alcança o gelo por cima de alguém, troque a ordem das coisas. Copos, gelo e jarra costumam funcionar melhor nessa sequência, com guardanapos no final para apanhar uma gota que desce pelo lado de fora. Se a mesa for pequena e o balcão estiver ocupado, uma bandeja basta para reunir a jarra e os copos. O gelo chega depois, quando alguém de fato quiser se servir.",
+        "Evite preparar todos os copos antes de chamar as pessoas. Alguém pode estar terminando uma história na varanda; outra pessoa talvez prefira esperar até a fruta. Com tudo separado, ninguém precisa escolher entre tomar depressa ou aceitar o café já aguado. Deixe a jarra maior na geladeira se a conversa for longa e leve à mesa só o que cabe numa primeira rodada. Uma jarra menor, que dá para levantar sem esforço, facilita inclusive o gesto de oferecer mais a alguém do outro lado da mesa.",
+        "## Um copo em que a medida aparece",
+        "Para essa mesa, a Curadoria recomenda um copo baixo transparente, de base firme. O vidro deixa ver quanto café ainda cabe depois de pôr o primeiro cubo, e a boca precisa ter espaço para o gelo que você já faz em casa. Antes de procurar outro jogo de copos, pegue um do armário e observe se ele é fácil de segurar com a lateral molhada. Veja também se fica bem apoiado onde você costuma servir. Uma base larga ajuda nesse gesto, desde que o peso continue confortável mesmo com o copo cheio.",
+        "O copo não precisa combinar com os demais. Faz mais diferença separar aqueles que não balançam no pires e que deixam a colher chegar ao fundo sem prender. Quem serve o café num copo curto pode voltar para uma segunda rodada, o que evita deixar uma bebida grande demais esperando pelo último gole. Se houver gente de idades diferentes na mesa, ofereça também um copo leve e fácil de pegar. O jeito de servir fica mais claro quando todos conseguem se servir sem fazer força ou pedir que alguém alcance a jarra.",
+        "No fim, talvez ainda sobre um pouco de café frio para quem volta à cozinha quando a casa esvazia. O gelo da tigela já perdeu o formato, há um círculo de água no pires e o prato do bolo tem uma fatia fina, quase toda casca. Dá para buscar um cubo novo, mas talvez nem seja preciso. A jarra volta para a geladeira entre um copo e outro, e o último gole pode ter o mesmo gosto do primeiro. É uma pequena vantagem de deixar que cada pessoa termine no próprio copo o café que começou no mesmo coador."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-12/cafe-frio-gelo-a-parte-1.webp",
+          "alt": "Café frio com gelo em copo baixo sobre uma mesa de tecido claro.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-12/cafe-frio-gelo-a-parte-2.webp",
+          "alt": "Jarra de café e uma tigela de gelo servidos separadamente na mesa.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1212-ritual"
+      ],
+      "curatorialNote": "Confira a estabilidade da base e deixe espaço para o gelo acima do café.",
+      "wordCount": 1079
+    },
+    {
+      "id": "a-1212-onde-o-controle-fica-quando-nao-ha-mesa-de-centro",
+      "slug": "onde-o-controle-fica-quando-nao-ha-mesa-de-centro",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 12 de dezembro",
+      "date": "12 de dezembro de 2026",
+      "publishedAt": "2026-12-12",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Onde o controle fica quando não há mesa de centro",
+      "subtitle": "Numa sala sem mesa de centro, o melhor lugar para o controle é aquele que a mão encontra e a casa combina.",
+      "body": [
+        "Na hora de diminuir o volume, pode acontecer de todo mundo saber onde está a televisão e ninguém saber onde ficou o controle. Alguém levanta a manta. Outra pessoa apalpa a fresta entre as almofadas. Quem estava sentado no canto jura que o deixou perto do copo, mas o copo já foi para a cozinha. Numa sala pequena, tirar a mesa de centro costuma devolver passagem e facilitar a vida de quem circula. O controle, por sua vez, perde a superfície onde pousava por hábito. Vale escolher um lugar para ele sem devolver à sala o móvel que estava no caminho.",
+        "## Comece de onde você assiste",
+        "Sente-se como costuma ficar à noite, sem endireitar a postura para experimentar. Onde sua mão alcança sem inclinar o tronco? Talvez o braço do sofá fique à distância certa, mas seja arredondado demais para servir de apoio. Uma prateleira lateral pode parecer próxima em pé e exigir uma torção incômoda quando se está sentado. Faça o gesto de guardar e de pegar. Os dois movimentos importam: um lugar fácil de alcançar na hora de ligar a TV pode ser esquecido quando você se levanta e já está com o celular e o copo nas mãos.",
+        "Repita a observação do outro lado do sofá. Quem vê televisão do lado oposto talvez tenha de atravessar duas almofadas para chegar ao ponto que você escolheu. Isso não elimina a opção, mas ajuda a entender se ela vai funcionar na rotina. Quando o sofá é compartilhado, um lugar ao qual todos chegam de pé pode valer mais do que um ponto que só uma pessoa alcança sentada. Considere também a luz da sala. Um móvel escuro ao lado de uma cortina espessa pode esconder um aparelho preto, embora seja perfeito de manhã.",
+        "Em seguida, caminhe da entrada até o sofá com as mãos ocupadas, como ao chegar com uma xícara ou uma pilha de roupa seca. Qual superfície você contorna? Algum canto obriga a virar o corpo? Se a mesa de centro saiu para abrir passagem, procure preservar essa faixa livre. O controle cabe numa área menor do que a palma de uma mão e não precisa justificar um móvel novo. Às vezes uma ponta desocupada da estante, do lado de onde todos se levantam, resolve melhor do que um apoio bem perto da almofada.",
+        "## Experimente antes de escolher um acessório",
+        "Use o que já está na sala para marcar um lugar provisório. Um pires de borda suave numa prateleira estável serve, desde que o aparelho caiba sem ficar equilibrado ou arranhar a superfície. Se preferir a lateral do sofá, veja se já existe uma parte plana que não é usada para apoiar os braços. Evite tratar a fresta entre o assento e o encosto como depósito. Além de desaparecer entre as almofadas, o controle pode ficar prensado quando alguém senta. Numa chaise ou poltrona reclinável, mantenha-o longe de junções e de partes que se movem. Se o lugar estiver sempre ocupado por uma bolsa ou uma almofada, observe para onde esses objetos vão antes de dar a ele mais uma tarefa.",
+        "Por dois ou três dias, use o lugar como se fosse definitivo. Quem desligar a TV por último devolve o controle ali. Repare nas ocasiões em que ele não voltou: quando alguém saiu para atender a porta, quando uma visita pegou o aparelho ou quando foi preciso procurar os óculos junto com ele. Essas ocorrências ajudam a ajustar a escolha. Se o controle sempre reaparece numa prateleira diferente, verifique se aquela superfície já fica no trajeto normal entre o sofá e o interruptor. Pode ser mais fácil aproveitar esse caminho que pedir a todos um desvio.",
+        "Se há criança pequena ou animal que alcança o sofá, pense na altura antes de se decidir. Um bolso pendurado pode virar algo para puxar, e um controle derrubado ou mordido pode deixar as pilhas acessíveis. Prefira um apoio estável fora do alcance e mantenha a tampa do compartimento bem fechada. Observe também onde vai o copo. Mesmo quando a única superfície livre é pequena, vale deixar o controle de um lado e reservar outra posição para bebidas, em vez de empilhá-los ou obrigar alguém a contornar um copo cheio para alcançar o volume.",
+        "## Quando um bolso de tecido funciona",
+        "Um organizador de braço de sofá em tecido pode fazer sentido quando a lateral é firme, fica livre de mecanismos e não encosta na parede. Escolha o compartimento pelo tamanho do controle, não pela quantidade de coisas que o anúncio mostra. Meça a largura, a espessura e o comprimento do aparelho. A abertura precisa sobrar o suficiente para a mão entrar sem apertar os botões, e o fundo deve deixar uma parte do controle à vista para que seja simples pegá-lo. Se houver dois aparelhos, um bolso para cada um evita a busca às cegas.",
+        "Meça também o braço do sofá, de dentro para fora, e veja quanto espaço livre sobra na lateral. Antes de comprar, dobre um pano nas dimensões indicadas para simular a posição do tecido e ver por onde a mão chegaria. O pano não diz se o modelo ficará firme, mas pode mostrar que a abertura cai perto demais do chão ou vira para o lado errado. Confira o sistema de fixação indicado. Num sofá delicado ou que não aceita uma aba sob a almofada, prefira a prateleira a prender um acessório com adesivos ou improvisar um peso.",
+        "Na curadoria, vale procurar um bolso de tecido leve, com costura macia e uma boca fácil de distinguir na penumbra. Cores próximas da tapeçaria deixam a lateral discreta; uma borda ligeiramente mais clara ajuda a localizar a abertura. Se o tecido exige lavagem delicada ou tem ferragens no contato com o estofado, considere como seria limpar a peça e recolocá-la. Depois de instalar, faça o gesto de guardar o controle com uma mão. Se o bolso virar junto, apertar o braço ou arrastar no piso, a solução pede outro encaixe ou outro lugar.",
+        "## Um endereço que todo mundo usa",
+        "Depois de escolher, diga o lugar em palavras que façam sentido para quem não arrumou a sala: na ponta baixa da estante, no bolso do lado da janela, no pires junto à luminária. Uma indicação assim também ajuda quem visita e quer baixar o volume sem interromper a conversa. Ao fim da noite, o controle volta para esse endereço, não importa quem deu o último comando. Quando essa devolução cabe num gesto que a casa já faz, ninguém precisa lembrar onde o aparelho esteve antes de começar a procurar. A sala fica com a passagem livre que motivou a mudança, e quem senta conserva o direito de ficar sentado."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-12/onde-o-controle-fica-quando-nao-ha-mesa-de-centro-1.webp",
+          "alt": "Controle remoto numa mesa lateral ao alcance de quem se senta no sofá.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-12/onde-o-controle-fica-quando-nao-ha-mesa-de-centro-2.webp",
+          "alt": "Controle remoto guardado num bolso de tecido no braço do sofá.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1212-controle"
+      ],
+      "curatorialNote": "Meça a largura do braço e confira se o tecido assenta sem deslizar.",
+      "wordCount": 1087
+    },
+    {
       "id": "a-1211-um-pouco-de-espaco-embaixo-da-pia",
       "slug": "um-pouco-de-espaco-embaixo-da-pia",
       "pillar": "Casa",
@@ -4035,6 +4304,76 @@ window.LAVI_EDICOES = {
       "spec": "Confira a etiqueta de cuidado, o tamanho dobrado e a largura das alças.",
       "img": "/edicoes/2026-12-11/onde-a-sacola-da-feira-espera-2.webp",
       "alt": "Sacola de lona pendurada num gancho ao lado da porta.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1212-estante",
+      "slug": "p-1212-estante",
+      "name": "Aparador de livros de base fina",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Livros e estantes",
+      "why": "A base fina aproveita o espaço de uma fileira curta sem apertar os livros.",
+      "spec": "Prefira bordas lisas e uma base que caiba por inteiro na prateleira.",
+      "img": "/edicoes/2026-12-12/a-profundidade-de-uma-estante-pequena-2.webp",
+      "alt": "Aparador fino de metal junto a uma fileira curta de livros.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1212-corpo",
+      "slug": "p-1212-corpo",
+      "name": "Elástico macio de cabelo sem metal",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Cabelo e bolsa",
+      "why": "O revestimento de tecido evita uma emenda metálica e facilita guardar uma peça de reserva.",
+      "spec": "Confira a costura e a firmeza da volta com o penteado que você usa.",
+      "img": "/edicoes/2026-12-12/o-elastico-antes-de-sair-de-casa-2.webp",
+      "alt": "Elásticos de cabelo revestidos de tecido sobre uma pequena bolsa de algodão.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1212-estilo",
+      "slug": "p-1212-estilo",
+      "name": "Broche pequeno de metal fosco",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Detalhes de vestir",
+      "why": "Um broche leve funciona em tecido com estrutura sem dominar a roupa.",
+      "spec": "Confira o acabamento, a firmeza do fecho e se a ponta fica coberta.",
+      "img": "/edicoes/2026-12-12/o-lugar-de-um-broche-pequeno-2.webp",
+      "alt": "Broche pequeno preso ao tecido encorpado de uma bolsa de lona.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1212-ritual",
+      "slug": "p-1212-ritual",
+      "name": "Copo baixo transparente de base firme",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Café e mesa",
+      "why": "O copo baixo deixa visível a medida de café e gelo enquanto cada pessoa se serve.",
+      "spec": "Confira a estabilidade da base e deixe espaço para o gelo acima do café.",
+      "img": "/edicoes/2026-12-12/cafe-frio-gelo-a-parte-2.webp",
+      "alt": "Jarra de café e uma tigela de gelo servidos separadamente na mesa.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1212-controle",
+      "slug": "p-1212-controle",
+      "name": "Bolso de tecido para braço de sofá",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Sala sem mesa de centro",
+      "why": "Um bolso raso mantém o controle à mão sem ocupar a passagem.",
+      "spec": "Meça a largura do braço e confira se o tecido assenta sem deslizar.",
+      "img": "/edicoes/2026-12-12/onde-o-controle-fica-quando-nao-ha-mesa-de-centro-2.webp",
+      "alt": "Controle remoto guardado num bolso de tecido no braço do sofá.",
       "imageWidth": 506,
       "imageHeight": 250
     }
