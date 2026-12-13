@@ -1,6 +1,271 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1213-quando-a-louca-escorre-sobre-a-propria-pia",
+      "slug": "quando-a-louca-escorre-sobre-a-propria-pia",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 13 de dezembro",
+      "date": "13 de dezembro de 2026",
+      "publishedAt": "2026-12-13",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Quando a louça escorre sobre a própria pia",
+      "subtitle": "Antes de comprar um escorredor enrolável, observe onde a água cai, como a torneira se move e de quanto espaço você precisa para lavar.",
+      "body": [
+        "Uma pia pequena pode dar conta do jantar até chegar a hora de secar a louça. A panela fica na cuba, os pratos esperam no único trecho livre da bancada e a primeira xícara lavada precisa de um lugar onde a água possa cair. Se o escorredor convencional ocupa a superfície que você gostaria de usar para cortar o pão, uma esteira de hastes que se abre sobre a cuba pode resolver parte da disputa. O ganho depende de uma pergunta bem concreta: ainda sobra pia para lavar o que vem depois?",
+        "## Veja de que lado a água cai",
+        "Comece observando uma lavagem comum, sem mudar a ordem de nada. Repare de que lado a louça limpa costuma sair, onde ficam a esponja e o detergente e para onde a torneira aponta quando se enxágua uma panela. Se a cuba recebe primeiro os utensílios sujos, deixe essa parte acessível no momento de abrir o escorredor. Em muitas cozinhas, basta cobrir uma faixa lateral e reservar a outra para as mãos. Uma esteira aberta por inteiro sobre a pia parece generosa até alguém precisar passar um prato grande por baixo dela.",
+        "Também importa a altura do que está secando. Uma caneca baixa deixa a torneira girar normalmente; um prato erguido na mesma posição pode barrar o movimento. Caso a saída de água seja baixa ou o bico quase encoste na borda da cuba, vale pensar no escorredor como um apoio que entra depois do enxágue, quando a torneira já não precisa atravessar aquele trecho. Experimente simular a posição das peças secas com a pia vazia. Assim você descobre se precisa de um apoio menor, de uma ordem diferente ou só de espaço para um pano onde a bancada já é suficiente.",
+        "## Tire duas medidas, não uma",
+        "Meça o vão que as hastes precisam atravessar, de uma borda à outra, e depois a distância entre os pontos realmente planos onde as pontas vão repousar. Essas medidas não são necessariamente iguais. Cubas arredondadas, bordas inclinadas e relevos na bancada podem tirar apoio de uma esteira que parecia adequada pelo tamanho anunciado. Confira o encaixe nas duas extremidades da faixa que pretende ocupar, sobretudo se a cuba mudar de largura perto dos cantos. A peça deve ficar estável, com as pontas assentadas e sem a necessidade de apoiar uma delas na torneira ou em algo que possa se mover.",
+        "A segunda dimensão é a largura da área útil, da primeira à última haste que ficará aberta. Um pedaço de papel do tamanho do modelo, apoiado com a pia seca, ajuda a visualizar quanto espaço se perde e a perceber se o escorredor cobriria o acesso que você realmente usa. Retire o papel antes de lavar. Na hora de escolher, compare as dimensões abertas, o material das pontas e o limite de peso indicado pelo fabricante. Se o anúncio mostra apenas a peça enrolada ou não informa como ela se apoia, procure as especificações antes de decidir.",
+        "## Lave em pequenos grupos",
+        "Quando a superfície de secagem é curta, organizar a sequência ajuda tanto quanto escolher o tamanho da esteira. Se a panela toma a cuba inteira, por exemplo, tire dela o que puder antes de começar. Lave em grupos modestos e deixe o trecho sob o escorredor livre de água suja acumulada. Xícaras e tigelas pequenas podem entrar primeiro, inclinadas ou viradas de modo que a água saia sem que uma peça se apoie sobre a outra. Um apoio plano costuma ser mais útil para peças leves e estáveis do que para uma fileira de pratos tentando ficar de pé sem divisórias.",
+        "Talheres finos merecem atenção, porque podem atravessar o vão entre as hastes. Um suporte separado e lavável, se você já tiver um, pode ser mais conveniente; outra opção é secá-los logo com pano limpo e guardá-los. Panelas grandes e peças pesadas são candidatas a secar em outro lugar, respeitando o limite do escorredor e a firmeza da bancada. Não conte com a esteira para receber uma panela quente, a não ser que o fabricante preveja esse uso. A medida boa para a rotina é a que libera espaço para terminar, em vez de criar pilhas que precisam ser desmontadas no próximo enxágue.",
+        "## A água não precisa ficar na esteira",
+        "Depois de guardar a louça, tire a esteira da pia. Se ficaram resíduos de comida ou espuma, lave conforme a orientação do fabricante e deixe secar aberta, inclusive nas pontas onde as hastes encontram o revestimento. É ali que gotas podem ficar escondidas quando a peça é enrolada ainda molhada. Passe um pano na borda da cuba e no ponto da bancada que recebeu as pontas. São dois trechos pequenos, mas percebê-los no fim da lavagem ajuda a separar a superfície que acabou de ser usada daquela em que você vai preparar a refeição seguinte.",
+        "Só enrole quando as superfícies estiverem secas. Veja se há um lugar ventilado na cozinha para guardar a peça sem amontoá-la ao lado de panos úmidos. Faça a primeira arrumação com o que já existe: um canto livre no armário pode bastar. Se perceber pontas soltas, ferrugem ou dificuldade de lavar onde um material encontra o outro, consulte as instruções do produto e suspenda o uso se o apoio já não estiver firme. Uma peça que abre e fecha várias vezes na semana precisa continuar fácil de limpar e simples de examinar.",
+        "## O que procurar na curadoria",
+        "Um escorredor enrolável com dimensões informadas e pontas que assentem bem nas suas bordas é uma escolha sensata para quem lava pequenas porções de louça. Vale procurar um modelo cujas hastes e junções possam ser limpas sem dificuldade, cuja carga admitida faça sentido para os utensílios que você pretende apoiar e que não consuma todo o vão disponível. Antes de procurar o maior modelo, conte o que costuma esperar para secar depois do café, do almoço ou do jantar. Duas canecas e uma tigela pedem muito menos superfície que a louça inteira de uma mesa posta.",
+        "Depois de escolher, experimente a rotina num dia comum, com poucas peças e sem pressa. Veja se consegue alcançar a torneira, pegar o pano e enxaguar a próxima tigela sem mover a louça que já está limpa. Se ainda precisa fazer malabarismo, mude primeiro a posição da esteira ou o momento de abri-la. Na casa de quem cozinha em dupla, faça a mesma experiência com as duas pessoas, pois o lado livre da cuba pode servir a gestos diferentes. Se o único encaixe possível atravanca a cuba, um apoio pequeno na bancada, usado só enquanto a louça seca, pode servir melhor. O sinal de que a peça encontrou seu lugar vem depois de guardá-la: você recupera a bancada e não precisa procurar onde começar a próxima tarefa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-13/quando-a-louca-escorre-sobre-a-propria-pia-1.webp",
+          "alt": "Escorredor estreito apoiado sobre uma pia de aço com louça clara.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-13/quando-a-louca-escorre-sobre-a-propria-pia-2.webp",
+          "alt": "Escorredor enrolado ao lado da cuba numa bancada de madeira.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1213-pia"
+      ],
+      "curatorialNote": "Meça a distância entre os apoios planos e confira a carga indicada.",
+      "wordCount": 1093
+    },
+    {
+      "id": "a-1213-a-alca-no-meio-do-caminho",
+      "slug": "a-alca-no-meio-do-caminho",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 13 de dezembro",
+      "date": "13 de dezembro de 2026",
+      "publishedAt": "2026-12-13",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A alça no meio do caminho",
+      "subtitle": "Entre a calçada, o ônibus e a chegada ao trabalho, a altura da bolsa e o que vai dentro dela mudam a maneira de carregar o dia.",
+      "body": [
+        "No começo da manhã, a bolsa parece bem assentada no ombro. A garrafa está cheia, o caderno entrou de pé e o celular ficou no bolso de fora, onde a mão o encontra sem abrir tudo. Na primeira esquina, a alça escorrega. Você a recoloca enquanto espera o sinal; dois quarteirões adiante, já segura a bolsa pela base para ela não bater na perna. É nesse intervalo, antes de chegar ao ponto, que o problema aparece com mais clareza do que diante do espelho. O jeito de carregar uma bolsa depende tanto do caminho que ela percorre quanto da quantidade de coisas que leva.",
+        "## O que viaja toda manhã",
+        "Antes de mexer na alça, tire o conteúdo da bolsa e coloque sobre uma superfície livre. Pode haver uma chave que perdeu a fechadura, um estojo que não abre há semanas ou um livro que só faria sentido no dia em que a espera é longa. O exercício vale mais se for feito numa noite comum: tire apenas o que já não serve ao dia seguinte e preserve o que precisa estar à mão. Se o almoço, o computador e uma troca de roupa realmente têm de viajar juntos, reconheça essa necessidade. Não há motivo para transformar o caminho até o trabalho numa competição para ver quem sai de casa com menos.",
+        "Quando a bolsa voltar a receber os objetos, experimente pôr os mais densos perto do lado que encosta no corpo. Um estojo rígido muito próximo da borda externa tende a puxar a bolsa para fora; uma garrafa solta pode rolar para um canto e alterar o jeito como ela cai a cada passo. Se houver um bolso interno que a acomode sem pressionar o computador, use-o. Se não houver, basta aproveitar um espaço em que ela fique de pé, de preferência longe dos papéis. Deixe no bolso mais fácil de abrir o que você vai tirar de fato no caminho. A boa arrumação aparece quando não é preciso apoiar a bolsa no chão para alcançar o cartão.",
+        "Há dias em que o incômodo só aparece na volta. Na ida a bolsa estava organizada, mas no fim do dia ganhou uma caixa do correio, uma compra pequena e a blusa que foi retirada à tarde. Antes de subir no ônibus, vale parar num ponto tranquilo e mudar de lugar o que virou um volume único no canto. Quando a compra já tem uma sacola própria e o trajeto permite levá-la na mão, separar parte dela pode ser mais cômodo do que dependurar tudo no mesmo ombro. Em trechos nos quais você precisa de uma mão livre, a decisão pode ser outra.",
+        "## A altura se decide andando",
+        "Ajuste a alça com a bolsa carregada e a roupa de um dia comum. Comece numa altura em que consiga alcançar o fecho sem erguer muito o braço. Ande um pouco, vire uma esquina e passe por uma porta: nesses movimentos dá para perceber se a bolsa acompanha o passo ou se você precisa segurá-la o tempo todo. Quando fica muito baixa, ela pode tocar a coxa a cada passada. Quando sobe demais, pode ficar apertada sob o braço ou dificultar abrir o zíper. Mude um pouco de cada vez e repita o mesmo trecho para comparar.",
+        "No ônibus, surge outra medida. Uma bolsa que vai confortável a tiracolo durante a caminhada pode ocupar um espaço inconveniente quando você se senta. Teste se consegue trazê-la para o colo sem passar o braço por um vão apertado. Se você costuma usar a alça atravessada, veja se é possível puxar a bolsa para a frente sem prender o tecido da camisa ou bater no assento. Num dia de casaco, faça esse ensaio de novo: a mesma regulagem pode deixar de funcionar quando a roupa tem outra espessura ou quando a superfície é mais lisa.",
+        "Se a fivela tem duas faces diferentes, observe qual delas fica voltada para o corpo. Às vezes é só uma quina contra o osso ou uma costura grossa sobre a costura da camisa que faz você mudar a alça de lado. Desloque o regulador para fora da região de contato, quando o modelo permitir. Se isso muda a altura, vale observar a nova posição durante alguns minutos antes de encurtar tudo de novo. Pode ser que uma diferença pequena seja suficiente para que o bolso volte a ficar ao alcance sem incomodar na caminhada.",
+        "## Uma peça que pode trocar de bolsa",
+        "Para quem já tem uma bolsa boa com uma alça estreita ou escorregadia, a substituição pode valer mais do que comprar outra bolsa. Na Curadoria, a escolha é uma alça removível, larga e ajustável, com tecido de toque regular e mosquetões proporcionais às argolas. A largura oferece uma superfície maior de contato; ainda assim, uma faixa rígida demais pode sobrar no ombro e dobrar na borda. Passe os dedos pelo avesso, veja onde terminam as costuras e confira se o acabamento se mantém plano ao ajustar. Escolha pensando na camiseta fina que você de fato usa, não só no casaco de tecido grosso da vitrine.",
+        "Meça a alça antiga de uma ponta à outra na posição que funciona melhor. Compare essa medida com a faixa de ajuste da nova e confirme se a abertura do mosquetão é compatível com a espessura da argola. Um fecho maior que o necessário pode ficar batendo no corpo da bolsa; um fecho apertado pode não fechar direito. Olhe também as costuras que prendem as argolas à bolsa. Trocar a alça não resolve um ponto de fixação desgastado. Se tudo estiver inteiro, encaixe a peça e experimente primeiro com a carga de sempre, em vez de aproveitar a novidade para carregar mais.",
+        "## O resto da semana",
+        "Quando o caminho combina calçada estreita, catraca e um trecho em pé, a posição mais conveniente pode mudar entre um lugar e outro. Deixe o regulador acessível e observe se vale trocar de lado ou levar a bolsa na mão por alguns metros, sem insistir numa única maneira de carregar. No sábado, em que talvez saiam apenas as chaves e uma carteira, a alça pode voltar para a posição mais curta. Na segunda, a garrafa cheia muda a forma como a bolsa fica assentada. Vale lembrar qual ajuste funcionou com a carga habitual, inclusive para restaurá-lo depois de emprestar a alça a outra bolsa.",
+        "Ao chegar em casa, repare no que aconteceu com a mão que tantas vezes sobe para recolocar a bolsa no ombro. Se ela pôde ficar livre para fechar o portão, segurar o corrimão ou buscar as chaves sem que a bolsa virasse, a mudança serviu. Se não, comece amanhã por um detalhe só: retire o objeto que andou solto, mude a fivela de lugar ou refaça a altura. O trajeto oferece uma resposta mais útil que um ajuste perfeito na sala."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-13/a-alca-no-meio-do-caminho-1.webp",
+          "alt": "Pessoa na rua com uma bolsa de tecido verde e alça larga a tiracolo.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-13/a-alca-no-meio-do-caminho-2.webp",
+          "alt": "Detalhe da alça de lona e de seus encaixes ao lado da bolsa.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1213-corpo"
+      ],
+      "curatorialNote": "Confira a largura da tira, a suavidade das bordas e o encaixe dos mosquetões.",
+      "wordCount": 1114
+    },
+    {
+      "id": "a-1213-o-cinto-de-tecido-depois-de-um-dia-quente",
+      "slug": "o-cinto-de-tecido-depois-de-um-dia-quente",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 13 de dezembro",
+      "date": "13 de dezembro de 2026",
+      "publishedAt": "2026-12-13",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O cinto de tecido depois de um dia quente",
+      "subtitle": "Antes de enrolar a tira, dê ar ao avesso e veja o que a trama e a fivela realmente pedem.",
+      "body": [
+        "Depois de um dia de calor, a camisa vai para o cesto e a calça encontra o encosto da cadeira. O cinto às vezes fica nela, ainda fechado, com a fivela escondida na dobra. No dia seguinte o tecido pode estar seco por fora, mas úmido no trecho que passou horas junto ao cós. A rotina de um cinto tramado começa aí, no instante em que ele sai da roupa. Retirar a peça, abrir a fivela e olhar o avesso leva poucos segundos. Essas pequenas decisões ajudam a distinguir um cinto que só precisa de ar de outro que pede a limpeza indicada pelo fabricante.",
+        "## Abra a fivela antes de guardar",
+        "Solte o cinto da calça quando tirar a roupa. Se o cós estiver úmido, deixe as duas peças separadas. O trecho perto da fivela tem dobras e camadas mais espessas; a presilha também pode esconder a porção da tira que ficou mais perto do corpo. Abra a peça em toda a extensão e toque nesses pontos. Em vez de colocar o cinto sobre a roupa molhada ou já enrolá-lo para a gaveta, escolha uma superfície plana, limpa e seca, num lugar ventilado. Vire a tira quando um dos lados ainda estiver úmido. A área perto da ponta merece a mesma atenção que a do fecho.",
+        "Um cabide junto a uma janela fechada pode parecer um bom lugar porque tira a peça do caminho, mas encostar o tecido no vidro quente ou deixá-lo sob sol forte por horas é desnecessário. Prefira sombra e circulação de ar. Se o cinto for longo e o espaço curto, acomode a tira em uma curva larga, sem vincar nem pôr a fivela em cima da parte molhada. Deixe livre a região mais espessa. Uma cadeira limpa num cômodo arejado é mais prática do que improvisar uma secagem rápida sobre uma fonte de calor. Volte mais tarde e confira o avesso com a mão.",
+        "## Tecido, metal e acabamento",
+        "Antes de pensar em lavar, procure a etiqueta ou as instruções do fabricante. Cor parecida não quer dizer composição igual: uma tira aparentemente toda de algodão pode ter uma ponta de couro ou outro acabamento que pede cuidado diferente. A fivela também pode ter revestimento sensível ao produto empregado na parte têxtil. Quando a instrução não está na peça, vale procurar pelo modelo ou consultar a marca. Sem essa informação, evite pôr de molho, esfregar ou aplicar removedor. Guardar o cinto secando à sombra enquanto você esclarece a limpeza é mais simples do que tentar desfazer uma alteração na trama.",
+        "Quando há uma marca localizada, veja primeiro se ela é de fato sujeira. Compare o trecho com a parte que ficava por dentro do passante, sob a mesma luz. Uma fibra um pouco eriçada pode parecer mais clara num ângulo; à luz de outra janela, o contraste desaparece. Se a orientação permitir limpeza pontual, siga o procedimento indicado e seque por completo antes de guardar. Não amplie a intervenção sem necessidade. A marca no avesso pode incomodar menos do que uma mancha maior no lado que aparece. Em peças com materiais diferentes, cuide para que o que foi indicado para uma parte não alcance a outra.",
+        "Na fivela, observe os pontos em que metal e tecido se encontram. Poeira superficial e marcas dos dedos podem sair com um pano macio e seco, se o acabamento permitir. Uma região descascada ou áspera pede atenção por outra razão: pode prender os fios da própria tira a cada abertura. Passe o olhar pela borda e verifique se a presilha continua firme. Se o fecho estiver solto, torto ou agarrando, pare de usá-lo até decidir se é possível consertar. Isso evita insistir num movimento que já se tornou difícil. Não é preciso devolver o brilho original a cada fim de tarde.",
+        "## Na gaveta e na mala",
+        "Com a tira completamente seca, pense no próximo uso. Numa gaveta estreita, enrole a partir da ponta, sem apertar as voltas, deixando a fivela por fora. Se a peça fica deitada, reserve comprimento suficiente para evitar a mesma dobra todo dia. Um compartimento raso ajuda quando há outras coisas por perto: a fivela não fica batendo numa presilha de cabelo, e a trama não se agarra num fecho aberto. O lugar mais fácil de manter costuma ser aquele onde a mão consegue pegar o cinto sem empurrar uma pilha para o lado. Não há vantagem em fechar um saco sobre uma tira que ainda está úmida.",
+        "Para levar na mala, use o espaço perto de tecidos firmes e secos, longe do nécessaire que possa vazar. Ponha o cinto enrolado de modo folgado numa bolsinha de pano ou acomode a tira em curva ao longo de uma lateral. Proteja a fivela do contato direto com peças delicadas, sobretudo se houver uma ponta ou aresta exposta. Ao voltar, vale desfazer o rolo junto com o restante da bagagem, principalmente se a peça foi usada no último dia. Tirar tudo do saco devolve a possibilidade de enxergar o que precisa de ar e o que já pode ir para a gaveta.",
+        "## Curadoria Lavi: cinto de trama fechada",
+        "Se a peça que você já usa seca por inteiro e a fivela abre sem beliscar o tecido, comece por ela. Para quem precisa substituir uma tira gasta, vale procurar um cinto neutro de tecido tramado, com ponta arrematada, fivela de superfície lisa e instrução de cuidado legível. Observe as costuras perto do fecho: se o avesso pode ser aberto e visto com facilidade, fica mais simples perceber onde ainda há umidade. Um acabamento sem reentrâncias profundas também facilita examinar a peça à luz do dia. A cor entra por último; escolha uma das que já aparecem nas roupas que você usa no verão.",
+        "Há noites em que a peça pede só o espaço de uma toalha seca sobre uma cômoda. Em outras, é a ponta desfiada que diz que chegou a hora de levar o cinto para um conserto. Trata-se de olhar para a mesma tira em momentos diferentes, tendo em vista o próximo dia quente, e não de criar uma lista de cuidados que ninguém vai repetir. Quando a gaveta volta a se fechar, o cinto já pode ficar por ali sem deixar umidade na roupa vizinha nem formar um vinco junto à fivela. De manhã ele sai de novo, com o fecho aberto e sem que a pressa revele o que ficou por fazer na véspera."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-13/o-cinto-de-tecido-depois-de-um-dia-quente-1.webp",
+          "alt": "Cinto fino de tecido marrom nos passantes de uma calça clara.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-13/o-cinto-de-tecido-depois-de-um-dia-quente-2.webp",
+          "alt": "Cinto fino de trama marrom ao lado de uma calça de verão dobrada.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1213-estilo"
+      ],
+      "curatorialNote": "Antes de molhar a peça, confira como o fabricante orienta limpar a trama e a fivela.",
+      "wordCount": 1047
+    },
+    {
+      "id": "a-1213-tomate-para-a-ultima-torrada",
+      "slug": "tomate-para-a-ultima-torrada",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 13 de dezembro",
+      "date": "13 de dezembro de 2026",
+      "publishedAt": "2026-12-13",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Tomate para a última torrada",
+      "subtitle": "No domingo, uma tigela rasa de tomate maduro e algumas fatias tostadas permitem que cada pessoa monte a sua enquanto a mesa acontece.",
+      "body": [
+        "Quando o primeiro pão sai da frigideira, a mesa ainda não está pronta. Há um copo sem água, uma cadeira virada de lado e alguém que veio à cozinha só para perguntar se pode ajudar. É uma boa hora para colocar os tomates picados numa tigela e levar duas ou três torradas para a mesa. O resto do pão espera sua vez. Quem quiser começar pega uma fatia e põe tomate por cima. A primeira mordida chega com o pão ainda áspero por fora e o tomate soltando um pouco de suco. Essa diferença é mais fácil de manter quando cada coisa chega no seu prato.",
+        "## O tomate que vale picar",
+        "Na feira, repare mais no tomate que você quer comer do que no que seria bonito de levar inteiro à mesa. Um fruto maduro, ainda firme o bastante para ser cortado, funciona bem porque os pedaços chegam reconhecíveis à colher. Os mais doces e os mais ácidos podem dividir a mesma tigela. Em vez de temperar pelo aspecto, corte um pedacinho e prove. Se já tem gosto suficiente para comer sozinho, azeite, sal e talvez uma erva resolvem. Se está aguado, misturá-lo com um tomate mais saboroso costuma ser mais útil do que pôr vinagre de saída.",
+        "Lave e seque os frutos antes de cortar. Comece numa tábua que não deslize e corte em bocados que caibam junto na colher. Um tomate-cereja cortado em quartos e um tomate grande em cubos podem dar certo na mesma mistura. A diferença de tamanho importa mais na hora de servir do que na fotografia: uma tira comprida tende a escorregar da fatia; cubos muito pequenos viram quase molho. Pique uns poucos pedaços primeiro e experimente com uma fatia, mesmo antes de torrar o pão. Se sobra espaço para segurar a borda sem sujar os dedos, o corte já está no caminho.",
+        "## O que fazer com o suco",
+        "Ao cortar, você vai notar quanto líquido cada tomate entrega. Um pouco tem lugar na tigela, onde leva o tempero aos pedaços de baixo. Se a tábua ficou inundada, transfira os pedaços primeiro e acrescente o líquido aos poucos. Vale ainda guardar parte dele numa xícara e decidir depois, quando provar um pedaço com o pão. O ponto bom para uma colherada é aquele em que ela chega úmida, mas não precisa ser carregada até o prato como uma colher de sopa. Quem quiser um pão mais molhado pode buscar o fundo da tigela.",
+        "Se o pão ainda vai demorar ou a conversa na sala se estendeu, deixe o tomate cortado na geladeira, coberto, e tempere perto da hora de servir. O sal aos poucos ajuda a ajustar o gosto depois da primeira mistura, sem que tudo fique mais forte antes de chegar à mesa. Acrescente um fio de azeite e prove de novo. Folhas rasgadas cabem nessa hora: manjericão para um perfume mais marcado, salsinha para um verde que passe um pouco mais despercebido. Como vale usar o que já está na cozinha, nenhuma delas precisa entrar para que o prato fique completo.",
+        "Alho é um caso em que a mesa pode decidir. Se todo mundo gosta, passe de leve um dente cortado na face tostada de algumas fatias. Nas outras, deixe só o gosto do pão. Dá para separar as fatias num canto da cesta ou servir o alho à parte, sem precisar retemperar o tomate todo. Com pimenta acontece o mesmo. Na tigela ficam pedaços de tomate e o tempero que todos aceitariam repetir; os sabores mais incisivos ocupam uma beirada da mesa. Assim alguém pode começar pelo bocado mais simples e mudar de ideia quando pegar o segundo.",
+        "## Um pão que ainda faz barulho",
+        "Pão francês do dia anterior, uma fatia de fermentação natural ou o último pedaço de uma baguete servem, desde que a fatia aguente a colherada. Corte na espessura que você gosta de morder. Se for fina demais e quebrar quando recebe os pedaços, corte as seguintes mais largas; se a casca exige tanta força que o recheio cai, corte em pedaços menores para comer em uma ou duas mordidas. Uma frigideira seca funciona para poucas fatias. Para uma mesa maior, use o forno e vire as que estiverem dourando de um lado só.",
+        "Assim que saírem da frigideira, deixe as primeiras fatias respirarem sem empilhá-las ainda quentes. Numa travessa pequena, apoie umas nas outras só depois de perderem o vapor inicial. Prepare menos pão de uma vez se o ritmo da mesa estiver lento. Enquanto alguém pede mais uma fatia, você ainda tem um pedaço inteiro que pode torrar sem interromper o que está acontecendo. Antes de repor, olhe a tigela e veja se o tomate pede uma mexida breve. Esse intervalo entre uma leva e outra costuma dizer melhor quanto a mesa quer comer do que a contagem inicial de convidados.",
+        "## Uma tigela baixa e uma colher",
+        "Uma tigela de servir rasa deixa os pedaços visíveis e dá à colher espaço para entrar sem ficar vertical. Prefira uma com base firme e uma borda fácil de segurar, especialmente se a mesa é pequena e o prato vai passar de mão em mão. Para escolher o tamanho, pense em quanto tomate você serviria numa primeira rodada. Se a porção mal cobre o fundo de um modelo muito largo, a colher vai perseguir o tempero pelo prato. Se o tomate esbarra na borda a cada vez que alguém se serve, vale trocar por uma tigela um pouco mais funda.",
+        "Use uma colher que carregue alguns pedaços e deixe o cabo para fora da borda, ao alcance de quem está do outro lado. A tigela pode ficar perto do cesto de pão, mas longe o bastante para o azeite não pingar nas fatias ao recolher a colher. Um pratinho embaixo dela evita a marca de tomate na toalha, se houver. E, se os lugares estiverem apertados, alguém pode oferecer a tigela de um lado enquanto o pão circula pelo outro. Com menos coisas no centro, dá para empurrar a cadeira para perto e continuar comendo sem equilibrar o copo na beirada.",
+        "Talvez a última fatia receba mais suco que tomate. Uma pessoa raspa o fundo com a colher; outra prefere levar o pão direto à tigela, se a mesa já terminou. Mantenha refrigerada a porção de tomate que não chegou a ser servida. O pão que não saiu continua inteiro para outro momento. A mesa de domingo ganhou sua pequena ordem sem que ninguém precisasse esperar para sentar: o tomate ficou de um lado, o pão ficou do outro, e cada um escolheu a hora de juntar os dois."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-13/tomate-para-a-ultima-torrada-1.webp",
+          "alt": "Tomates cortados com ervas numa tigela rasa, com torradas em outro prato.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-13/tomate-para-a-ultima-torrada-2.webp",
+          "alt": "Colher de servir numa tigela de tomates picados ao lado do pão.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1213-ritual"
+      ],
+      "curatorialNote": "Prefira uma base estável e uma borda fácil de segurar ao passar a tigela.",
+      "wordCount": 1077
+    },
+    {
+      "id": "a-1213-as-tampas-na-gaveta-de-baixo",
+      "slug": "as-tampas-na-gaveta-de-baixo",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 13 de dezembro",
+      "date": "13 de dezembro de 2026",
+      "publishedAt": "2026-12-13",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "As tampas na gaveta de baixo",
+      "subtitle": "Antes de comprar um divisório, descubra quais tampas cabem em pé, quais pedem outro lugar e quanto espaço a sua mão precisa para guardar cada uma.",
+      "body": [
+        "Na hora de pôr o arroz no fogo, encontrar a panela costuma ser a parte fácil. Ela tem cabo, peso e um lugar reconhecível no fundo da gaveta. A tampa aparece depois de algum barulho. Uma está deitada sobre a outra, o pegador entrou no vão de uma terceira, e a menor só se revela quando a pilha inteira sai para cima da bancada. Em cozinhas onde a gaveta é baixa e o armário tem pouco espaço, guardar algumas tampas em pé pode abreviar essa procura. Para saber quais, vale começar com a trena e com as duas panelas que mais passam pelo fogão.",
+        "## A altura que a gaveta realmente tem",
+        "Abra a gaveta e meça do fundo até o ponto mais baixo por onde a peça terá de passar quando ela fechar. Olhe também para dentro do móvel, na abertura. Às vezes o painel de cima ou a travessa da estrutura fica abaixo da altura que a primeira olhada prometia. Meça na frente e no trecho onde o suporte vai ficar. Se houver um forro solto, alise-o antes de tirar a medida. E se a gaveta não sair toda, repare em quanto dela permanece sob a bancada: é possível que você consiga encaixar algo lá atrás, mas não consiga pegar de volta com a mesma facilidade.",
+        "Pegue a tampa que você pretende guardar na vertical e meça a maior dimensão do aro. Depois, olhe o perfil: a altura do pegador, a curva do vidro e uma aba lateral podem ocupar mais largura do que o aro sugere. O próprio divisório também rouba um pouco de altura, se a base mantém a tampa acima do fundo. Imagine uma abertura livre de vinte centímetros e uma tampa de dezenove centímetros, apoiada sobre uma base de um centímetro. No papel, a soma fecha. Na gaveta, não sobra espaço para a peça oscilar um pouco ao fechar. Passe para uma tampa menor em vez de contar com o móvel no limite.",
+        "## Uma fileira curta é mais fácil de usar",
+        "Tire tudo e comece pelas tampas que tiveram trabalho nesta semana. A da panela de arroz e a da frigideira, se forem de tamanhos próximos, ganham posições vizinhas. Quando duas parecem iguais, encaixe cada uma na panela fria para saber qual pertence a qual. Tente colocar as duas na ordem em que você costuma procurar por elas. Deixar a que se usa primeiro perto da frente facilita o gesto, principalmente se a bandeja de talheres de cima avança sobre a abertura. Tampas menores que se confundem entre as grandes podem ocupar a ponta da fileira, onde o aro fica visível.",
+        "Mesmo entre tampas do mesmo tamanho, os pegadores nem sempre aceitam a mesma distância. Um botão redondo e baixo costuma permitir um vão mais curto. Uma alça alta talvez precise da posição seguinte ou de ficar voltada para o outro lado, desde que continue acessível. O que interessa é conseguir pôr dois dedos no pegador e tirar uma peça sem que a vizinha se incline junto. Faça o movimento com a gaveta aberta como ela costuma ficar enquanto você cozinha. Depois devolva a tampa com uma mão. Se a outra tiver de segurar toda a fileira, afaste os empecilhos antes de acomodar mais peças.",
+        "## Quando o vidro pede outro lugar",
+        "Uma tampa de vidro alta, pesada ou muito curva merece ser medida e guardada à parte se não assentar com estabilidade. Não comprima o vidro entre tampas de metal para fazê-lo caber, nem deixe uma borda sobre um pegador que a empurre a cada abertura. Se a tampa alta tem um par claro e os dois são pouco usados, uma opção é deixá-la na própria panela, num armário baixo e de fácil alcance, com folga até a prateleira de cima. A tampa deve ficar apoiada como foi feita para ficar, sem forçá-la a encaixar pelo avesso. Reserve longe dela as panelas que saem todo dia, para que ninguém precise remexer o vidro só para fazer um café ou esquentar água.",
+        "As tampas sem par também podem sair da gaveta por uma semana. Guarde-as num lugar separado e observe se alguma volta a fazer falta. Uma tampa que não veio com determinada panela às vezes resolve o uso daquela que perdeu a original, desde que se ajuste com firmeza na panela fria e seja adequada ao que vai ao fogo. Se tiver dúvida sobre o encaixe, mantenha o par certo. E se sobrar uma tampa íntegra de medida conhecida, anotar o diâmetro ajuda a decidir mais tarde se ela pode ser repassada ou reaproveitada.",
+        "## O divisório só entra depois",
+        "Na Curadoria, o divisório estreito e ajustável serve à fileira que coube nas suas medidas. Ao escolher, compare a altura que a base acrescenta, a largura total que ela toma do fundo e a distância entre duas hastes já montadas. Veja se as hastes assentam sem folga e se os pés encostam todos na gaveta. Uma peça larga pode guardar mais tampas e ainda assim roubar a área de que sua mão precisava para chegar à panela do lado. Se você usa quatro tampas, vale procurar primeiro um modelo que acomode bem essas quatro. As outras já podem ter um lugar melhor no armário.",
+        "Ao montar, ponha uma tampa de cada vez. Abra e feche a gaveta devagar, sem empurrá-la até o fim se ouvir alguma peça raspar. Teste tanto a retirada quanto a devolução e repare se o divisório anda para trás ao pegar a tampa da frente. Confirme que as peças estão secas antes de guardar. Quando limpar o móvel, tire o suporte inteiro se for possível e passe um pano no trecho sob a base. Um organizador simples de levantar é mais fácil de manter do que uma sequência de hastes muito próximas que precisa ser desmontada a cada migalha.",
+        "Se a gaveta também guarda frigideiras, experimente deixar os cabos todos voltados para o mesmo lado, sem ultrapassar a linha do divisório. Assim fica mais fácil saber se o problema ao fechar vem de uma tampa alta ou de um cabo atravessado.",
+        "Dê alguns almoços para a arrumação aparecer no uso. A tampa que continua na bancada depois de seca talvez seja a que perdeu o espaço para voltar. Pode ser também que você tenha colocado a maior onde a gaveta abre menos. Trocar duas posições resolve mais do que refazer tudo por diâmetro. Numa cozinha compartilhada, mostre onde ficaram as tampas de uso mais frequente e onde está a de vidro grande. Na próxima vez que alguém for fazer o arroz, a gaveta vai dizer se o arranjo ficou bom: a panela sai, a tampa sai em seguida e as demais permanecem no lugar."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-13/as-tampas-na-gaveta-de-baixo-1.webp",
+          "alt": "Tampas de panela guardadas em pé numa gaveta de cozinha.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-13/as-tampas-na-gaveta-de-baixo-2.webp",
+          "alt": "Divisórias de um suporte estreito separando tampas de panela.",
+          "caption": "Imagem ilustrativa.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1213-tampa"
+      ],
+      "curatorialNote": "Compare a altura das tampas e dos puxadores com a folga real da gaveta.",
+      "wordCount": 1086
+    },
+    {
       "id": "a-1212-a-profundidade-de-uma-estante-pequena",
       "slug": "a-profundidade-de-uma-estante-pequena",
       "pillar": "Casa",
@@ -4374,6 +4639,76 @@ window.LAVI_EDICOES = {
       "spec": "Meça a largura do braço e confira se o tecido assenta sem deslizar.",
       "img": "/edicoes/2026-12-12/onde-o-controle-fica-quando-nao-ha-mesa-de-centro-2.webp",
       "alt": "Controle remoto guardado num bolso de tecido no braço do sofá.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1213-pia",
+      "slug": "p-1213-pia",
+      "name": "Escorredor enrolável para apoiar sobre a pia",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Louça e bancada",
+      "why": "Pode deixar a bancada livre quando há poucos pratos para escorrer.",
+      "spec": "Meça a distância entre os apoios planos e confira a carga indicada.",
+      "img": "/edicoes/2026-12-13/quando-a-louca-escorre-sobre-a-propria-pia-2.webp",
+      "alt": "Escorredor enrolado ao lado da cuba numa bancada de madeira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1213-corpo",
+      "slug": "p-1213-corpo",
+      "name": "Alça de bolsa larga, ajustável e removível",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Trajeto e acessórios",
+      "why": "Uma alça compatível permite mudar a altura da bolsa sem trocar a peça inteira.",
+      "spec": "Confira a largura da tira, a suavidade das bordas e o encaixe dos mosquetões.",
+      "img": "/edicoes/2026-12-13/a-alca-no-meio-do-caminho-2.webp",
+      "alt": "Detalhe da alça de lona e de seus encaixes ao lado da bolsa.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1213-estilo",
+      "slug": "p-1213-estilo",
+      "name": "Cinto fino de tecido tramado",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Cinto e cuidado",
+      "why": "Um cinto de tecido que acompanha a roupa de verão e pede poucos cuidados.",
+      "spec": "Antes de molhar a peça, confira como o fabricante orienta limpar a trama e a fivela.",
+      "img": "/edicoes/2026-12-13/o-cinto-de-tecido-depois-de-um-dia-quente-2.webp",
+      "alt": "Cinto fino de trama marrom ao lado de uma calça de verão dobrada.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1213-ritual",
+      "slug": "p-1213-ritual",
+      "name": "Tigela rasa de servir, com base firme",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Domingo à mesa",
+      "why": "A abertura larga dá à colher espaço para recolher o tomate e o tempero.",
+      "spec": "Prefira uma base estável e uma borda fácil de segurar ao passar a tigela.",
+      "img": "/edicoes/2026-12-13/tomate-para-a-ultima-torrada-2.webp",
+      "alt": "Colher de servir numa tigela de tomates picados ao lado do pão.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1213-tampa",
+      "slug": "p-1213-tampa",
+      "name": "Divisor estreito e ajustável para tampas",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Panelas e gavetas",
+      "why": "As divisórias deixam cada tampa acessível sem levantar as demais.",
+      "spec": "Compare a altura das tampas e dos puxadores com a folga real da gaveta.",
+      "img": "/edicoes/2026-12-13/as-tampas-na-gaveta-de-baixo-2.webp",
+      "alt": "Divisórias de um suporte estreito separando tampas de panela.",
       "imageWidth": 506,
       "imageHeight": 250
     }
