@@ -1,6 +1,271 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1214-a-planta-que-precisa-caber-na-janela",
+      "slug": "a-planta-que-precisa-caber-na-janela",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 14 de dezembro",
+      "date": "14 de dezembro de 2026",
+      "publishedAt": "2026-12-14",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A planta que precisa caber na janela",
+      "subtitle": "Antes de escolher onde pôr o vaso, descubra quanto espaço a janela, a cortina e a sua mão precisam para se mover.",
+      "body": [
+        "Uma janela bonita quando está fechada nem sempre funciona bem aberta. O vaso que completa a composição na foto pede duas mãos para sair do caminho toda vez que alguém vai ventilar a sala. Há dias em que ele acaba no chão, outros em que a janela fica fechada por pura preguiça de mudar tudo de lugar. Na hora de arrumar esse canto, vale começar pelo movimento que se repete: abrir, fechar, alcançar o fecho. A planta pode continuar perto da luz, mas não precisa morar na passagem da mão.",
+        "## Abra a janela do jeito de sempre",
+        "Olhe primeiro para a abertura, com o parapeito livre. Uma folha de correr não ocupa o mesmo espaço de uma que gira para dentro; uma basculante pode passar longe do vaso e bem perto das pontas das folhas. Não basta olhar a posição final da janela aberta. A quina do vidro descreve um caminho para chegar até lá, e é nesse percurso que ela pode encontrar um ramo. Abra devagar, observe de lado e veja por onde sua mão passa para acionar o fecho.",
+        "Repita o gesto de onde você normalmente fica. Se for preciso alcançar o puxador por cima do braço do sofá, o espaço que parecia sobrar quando você estava de pé pode desaparecer. Deixe livre também o trecho que os dedos usam para voltar, principalmente se o fecho for pequeno e pedir que a mão gire um pouco. O melhor lugar para o vaso é aquele em que ninguém precisa mudar a maneira de usar a janela.",
+        "## Meça as folhas, não só o vaso",
+        "Uma fita métrica sobre o peitoril diz quanto espaço há para a base, mas não quanto a planta vai tomar da janela. Observe o contorno da copa de cima e de lado. Um vaso estreito pode carregar folhas que avançam bastante; uma muda que coube na loja pode pedir outro lugar depois de crescer. Em vez de aparar a planta só para salvar a arrumação, deixe uma folga entre a janela e a folha mais próxima. Se essa folga não existe hoje, dificilmente o lugar será cômodo daqui a algumas semanas.",
+        "Dá para ensaiar o encaixe antes de mexer na planta. Use um papel recortado no formato da base do vaso e, se ele tiver prato, faça o contorno pela peça maior. Coloque o papel em um canto por vez e veja se o círculo inteiro cabe, sem nenhuma ponta para fora. Depois segure no ar um pedaço de papelão na altura aproximada das folhas, longe do vidro e sem deixar nada solto sobre a janela. Esse ensaio simples mostra a diferença entre o espaço que aparece na planta baixa e o que de fato fica livre quando você abre o vidro.",
+        "## A luz pode chegar um pouco mais para dentro",
+        "Se o único ponto que acomoda o vaso bloqueia a abertura, teste uma mesa lateral firme ou um móvel baixo que já esteja na sala. O parapeito devolve a passagem à mão e a planta pode continuar no mesmo canto da casa. Não é preciso comprar um suporte para experimentar. Um lugar que recebe luz pela manhã talvez já fique na sombra antes do almoço; uma cortina que permanece fechada durante o trabalho em casa muda a luz disponível do outro lado do tecido. Observe o canto em mais de um horário e confira as necessidades da espécie antes de decidir.",
+        "Olhe também para a ventilação de verdade, não só para a claridade. A folha que repousa ao lado do vidro quando tudo está fechado pode se mover quando passa uma corrente de ar. A cortina também se move, sobretudo nas pontas, e pode puxar um ramo delicado ao ser aberta. Deixe o tecido percorrer o trilho inteiro durante o teste. Se as duas coisas brigam pelo mesmo espaço, afastar o vaso alguns centímetros costuma ser mais prático do que prender a cortina numa posição que você nunca usaria.",
+        "## Pense na água fora do vaso",
+        "Um prato discreto sob a planta ajuda a separar o vaso da pedra ou da madeira, mas é preciso poder retirá-lo sem bater no vidro. Antes de encaixar a planta, simule a volta da rega: imagine a mão por baixo da base, o caminho até a pia e o lugar onde o prato será limpo. Para um vaso pesado ou difícil de levantar, um peitoril estreito pode não ser o apoio certo. Escolha uma superfície estável que sustente o peso do conjunto quando o substrato estiver úmido, e mantenha tudo dentro dos limites do móvel.",
+        "Quando regar na pia for mais simples, espere a água escorrer antes de devolver o vaso ao lugar. Se regar ali mesmo, verifique o prato depois e retire o excesso em vez de deixá-lo acumular. Um prato cheio esconde a água justamente onde fica mais difícil enxergá-la. A luz de lado, no começo do dia, costuma revelar aquelas pequenas marcas que o vidro e a pedra disfarçam à noite. Se o apoio for de madeira, conferir de vez em quando se há umidade sob o prato evita que uma gota passe dias sem ser notada.",
+        "## Curadoria: um prato baixo e impermeável",
+        "Para este canto, vale procurar um prato de vaso baixo, de base plana e material impermeável, como cerâmica esmaltada sem trincas. Comece pelo diâmetro externo da peça e não só pela medida anunciada para o vaso. A borda precisa caber inteira na superfície, e o fundo interno deve receber a base do vaso sem que ele se apoie inclinado nas laterais. Prefira uma peça que você consiga segurar com a mão e limpar por dentro sem entrar em vincos. O prato de terracota sem esmalte pode combinar com o vaso, mas não conte com ele como barreira impermeável para um móvel sensível à umidade.",
+        "Não tenha pressa de escolher o prato pela cor. Ponha o que já tem no lugar por alguns dias e repare em como limpa o peitoril, de que lado pega o vaso e se a borda raspa na parede quando volta da pia. Escolha outro só se houver um problema para resolver. Às vezes a mudança que libera a janela é deixar o vaso em um ponto mais baixo, onde as folhas aparecem ao lado do sofá e a sombra delas cai no chão. Você abre para ouvir a rua ou deixar o ar entrar, e a planta fica exatamente onde está. Esse é um bom sinal de que o canto encontrou seu lugar na rotina."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-14/a-planta-que-precisa-caber-na-janela-1.webp",
+          "alt": "Planta de folhas verdes em vaso num peitoril junto a uma janela entreaberta.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-14/a-planta-que-precisa-caber-na-janela-2.webp",
+          "alt": "Prato baixo sob um vaso de terracota apoiado num peitoril de pedra.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1214-casa"
+      ],
+      "curatorialNote": "Meça vaso, prato e peitoril com a janela aberta.",
+      "wordCount": 1041
+    },
+    {
+      "id": "a-1214-o-primeiro-passo-sem-o-tenis",
+      "slug": "o-primeiro-passo-sem-o-tenis",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 14 de dezembro",
+      "date": "14 de dezembro de 2026",
+      "publishedAt": "2026-12-14",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O primeiro passo sem o tênis",
+      "subtitle": "Na volta para casa em um dia de calor, um assento firme e um par fácil de limpar podem tornar mais tranquila a troca do calçado da rua.",
+      "body": [
+        "O tênis ainda traz no cadarço aquele nó que você apertou no ponto de ônibus, de pé, com a bolsa escorregando do ombro. Agora a porta está fechada e não há mais motivo para conservar a pressa. Mesmo assim, você dá dois passos pelo corredor, volta para largar a chave, tira um tênis com a ponta do outro e deixa as meias onde consegue. Na tarde seguinte, há um cadarço no caminho e a sola que foi dobrada à força está com a borda marcada. Uma troca pequena pode ficar mais agradável quando acontece no lugar certo, antes de o corpo começar a cumprir as tarefas da casa.",
+        "## Sente onde você já para",
+        "Observe a primeira coisa que as mãos fazem quando você entra. Se a sacola vai direto para a bancada, talvez o melhor lugar seja uma cadeira na cozinha, não um banco junto à porta. Se você pousa a bolsa no aparador e só depois acende a luz do corredor, pode valer experimentar um assento nessa faixa da casa. Preste atenção à sequência que já existe. O ponto de troca deve poupar uma volta, não exigir que você atravesse a sala procurando um par limpo enquanto ainda carrega duas compras.",
+        "Use uma cadeira firme que já tenha e veja se, ao sentar, consegue apoiar os dois pés no chão e alcançar os cadarços sem esbarrar na parede. Veja também se é possível afastar o tênis com a mão sem ter de se levantar. Uma pessoa alta talvez prefira um assento um pouco mais alto; alguém que usa um calçador pode precisar de mais espaço à frente. Se a entrada é estreita, um banco permanente pode transformar cada entrega numa manobra. A cadeira de jantar pode funcionar tão bem quanto ele, desde que a troca não obrigue ninguém a passar por cima dos sapatos.",
+        "Às vezes o ponto mais prático muda de acordo com a hora. Quem chega enquanto alguém cozinha não precisa disputar a mesma cadeira que serve de apoio para as compras. Vale combinar de deixar livre outro assento perto dali. Se há crianças ou animais circulando, dê aos calçados um lugar fora da linha entre a porta e a sala. Não é preciso desenhar uma fronteira entre o que vem de fora e o que pertence à casa. Basta saber onde o par espera, sem roubar de ninguém o espaço de caminhar.",
+        "## Do cadarço à primeira volta pela casa",
+        "Sente e afrouxe o cadarço o suficiente para o pé sair sem arrastar o calcanhar contra o contraforte, aquela parte que dá forma ao fundo do tênis. Você poupa o sapato de ser amassado e consegue perceber se quer tirar a meia logo ou se prefere ficar com ela até a hora do banho. Quem usa bota no trabalho pode precisar de um gesto a mais; quem calça tênis de elástico talvez resolva tudo em segundos. A diferença não está no tempo gasto, mas em conseguir fazer a troca sem se equilibrar num pé só ou empurrar o calçado pelo corredor.",
+        "Se a volta foi debaixo de chuva, separe o par molhado do que está pronto para usar. Não feche o tênis úmido dentro da sapateira por conveniência: deixe-o secar conforme as instruções do fabricante, num ponto ventilado onde não atrapalhe a passagem. A meia usada pode seguir para o cesto quando você atravessar a casa, sem ficar enrolada dentro do tênis até a manhã seguinte. Se precisar usar o mesmo par cedo, deixe os cadarços soltos e a abertura pronta. É uma pequena gentileza com quem, amanhã, vai buscar as chaves já pensando na hora do ônibus.",
+        "O primeiro percurso sem o tênis conta se a troca está valendo a pena. Vá até a pia, vire no corredor e veja como se sente no piso que usa todo dia. Se você volta para buscar outra meia por causa do frio do ladrilho, deixar um par leve perto da cadeira pode resolver. Se prefere ficar descalço quando o chão está seco, talvez o calçado de dentro sirva apenas nos dias em que vai circular mais. Chegar não precisa significar fazer a mesma coisa toda noite.",
+        "## O par que aguenta a vida de dentro",
+        "Na Curadoria, a escolha é uma sandália interna lavável, fosca, com tira simples e sola com textura, sem fivelas que compliquem a limpeza. Comece pelo que já está em casa: aquele par de que você gosta, mas que hoje circula entre a calçada e o banheiro, pode ganhar um uso definido se ainda estiver inteiro e puder ser limpo de acordo com as instruções do fabricante. Se for comprar, confira se a indicação de lavagem vale para a peça inteira; uma palmilha removível que pode ser lavada não significa que a sandália toda possa ir para a água.",
+        "Experimente com o pé do jeito que costuma estar ao chegar: se usa meia fina em casa, calce com ela; se vai usar sem meia, observe se alguma borda raspa ao virar o pé. Compare também os dois lados. A tira pode ficar firme num pé e frouxa no outro. Caminhe o suficiente para notar se os dedos precisam segurar a sandália a cada passo. E, se a casa tem escada, não escolha automaticamente o modelo aberto só porque é mais rápido de calçar: um par que fica melhor preso ao pé pode combinar mais com o seu caminho.",
+        "Textura na sola ajuda a distinguir um modelo de acabamento inteiramente liso, mas não é garantia de aderência, sobretudo em piso molhado. Faça a primeira volta no chão seco. Depois de lavar o par, deixe-o secar seguindo a orientação do fabricante antes de devolvê-lo ao lado da cadeira. Não vale trocar um costume simples por um objeto que pede cuidados demais. Se a limpeza exige desmontar três partes toda vez que a sola encosta no chão da cozinha, a peça talvez não acompanhe a sua rotina, por mais bonita que seja.",
+        "## Amanhã, no mesmo lugar",
+        "Na primeira semana, deixe a sandália onde seus pés realmente procuram por ela, não no canto mais bonito da entrada. Se acabar sempre junto à cadeira da cozinha, esse é um dado melhor que qualquer fotografia de um hall bem arrumado. O mesmo vale para quem divide a casa: o seu par não precisa ocupar o lugar em que outra pessoa já costuma pousar a bolsa. À noite, quando o barulho da rua ainda parece acompanhar a cabeça, pode bastar encontrar o banco livre, desfazer o nó e ouvir o tecido do tênis ceder. A próxima tarefa continua lá. Agora, ao menos, você vai até ela no passo de dentro."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-14/o-primeiro-passo-sem-o-tenis-1.webp",
+          "alt": "Tênis de rua e sandálias junto a um banco de madeira na entrada.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-14/o-primeiro-passo-sem-o-tenis-2.webp",
+          "alt": "Sandálias foscas de tira larga no piso junto ao pé de um banco.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1214-corpo"
+      ],
+      "curatorialNote": "Experimente andar alguns passos sem precisar apertar os dedos para segurar a sandália.",
+      "wordCount": 1074
+    },
+    {
+      "id": "a-1214-um-pouco-de-cor-junto-a-gola",
+      "slug": "um-pouco-de-cor-junto-a-gola",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 14 de dezembro",
+      "date": "14 de dezembro de 2026",
+      "publishedAt": "2026-12-14",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Um pouco de cor junto à gola",
+      "subtitle": "Uma faixa fina, um nó baixo e duas maneiras de redescobrir a camisa que você já usa.",
+      "body": [
+        "Há dias em que a camisa clara e a calça de sempre já resolvem quase tudo. Antes de sair, olhando de perto, talvez falte apenas uma cor que se veja quando alguém chega à mesa ou quando a camisa aparece na altura dos ombros numa chamada. Um lenço dobrado pode fazer esse trabalho. Não é preciso que se veja o desenho inteiro, nem que o nó anuncie uma ocasião especial. Um trecho de verde oliva junto ao marfim, por exemplo, muda a leitura da gola sem obrigar a repensar os sapatos, a bolsa ou o resto da roupa.",
+        "Comece com uma peça que já esteja no armário e que você conheça em movimento. Uma camisa que fica bonita abotoada até o peito pode perder justamente a abertura de que você gosta se o lenço entrar grosso demais. Estenda o tecido e vire o desenho algumas vezes antes de amarrar. Se há uma borda mais escura, experimente deixá-la voltada para fora; se o centro é estampado e as bordas são lisas, faça o contrário. O que define a combinação é só a pequena superfície que vai aparecer, e ela pode ter uma cor bem diferente da que domina o lenço aberto.",
+        "## Dobre antes de amarrar",
+        "Para um quadrado leve, vale começar pela diagonal. Junte duas pontas opostas para formar um triângulo. Com o triângulo sobre a mesa, dobre a ponta voltada para você em direção ao lado mais comprido e continue dobrando até obter uma faixa. A largura não precisa ser exata: duas faixas com um dedo de diferença dão resultados bastante distintos perto da gola. A mais estreita deixa as pontas da camisa respirarem; a mais larga mostra um pouco mais do desenho. Se a faixa começar a parecer um cordão rígido de tantas voltas, volte uma dobra em vez de apertar o tecido na mão.",
+        "Passe a faixa por trás do pescoço e deixe as pontas caírem à frente. Cruze uma sobre a outra, passe uma ponta por baixo do cruzamento e puxe só o suficiente para assentar. Se o tecido escorrega, arremate com um segundo cruzamento simples, sem apertar. A posição pode ficar um pouco de lado, longe do primeiro botão, para que o lenço não pareça disputar com ele. Vire o rosto e abaixe a cabeça como faria lendo uma mensagem. Se precisar ajeitar a peça a cada movimento, experimente descer o nó ou deixar as pontas soltas para dentro da gola.",
+        "## Encontre o espaço que a gola deixa",
+        "Na camisa de colarinho aberto, manter um pouco de pele ou de tecido claro entre o lenço e o primeiro botão costuma dar nitidez ao conjunto. Teste a faixa sob a gola, deixando à vista só o nó e uma ponta, depois coloque tudo por fora. A primeira opção diminui a área de cor; a segunda pode ser boa quando a gola é pequena e o pano tem interesse no avesso. Se o colarinho se erguer, verifique se a faixa está grossa na nuca. Às vezes o problema se resolve deslocando o nó, sem mexer no colarinho.",
+        "A camiseta de gola redonda pede outro olhar. A linha da malha já contorna a base do pescoço, então uma faixa larga e muito rente repete exatamente esse contorno. Pode ficar bonito se a intenção for marcar a gola, mas não é a única saída. Um nó um pouco mais baixo, deslocado para um lado, deixa o desenho quase de passagem. Com um decote em V, tente deixar a ponta curta próxima a uma das linhas do decote, sem exigir simetria. Compare olhando de longe no espelho. O detalhe deve continuar legível sem depender da visão de muito perto.",
+        "## Uma cor que você já usaria",
+        "Escolher uma cor não precisa começar por uma lista de tons que supostamente combinam com você. Comece pela roupa que vai sair de casa. Sobre branco quebrado, um verde de folha seca cria uma diferença visível sem o contraste de um preto. Numa camiseta cinza, um tecido azul ligeiramente mais vivo pode trazer cor sem pedir outro acessório azul. Se a roupa já tem riscas, experimente inverter o lenço e mostrar mais do avesso, quando o acabamento permitir. Não faz mal se a cor não aparecer em mais nenhum lugar da roupa. Ela pode funcionar precisamente porque aparece uma vez só.",
+        "Em dezembro, um bom detalhe também precisa saber sair de cena. Numa caminhada ao sol ou num ônibus cheio, pode ser mais agradável guardar o lenço e colocá-lo depois, já à sombra. Se ele só funciona esticado, fechado ou posto de um jeito que dificulta tirar, talvez não sirva para aquele dia. Aproveite o intervalo entre duas saídas para observar se o tecido adere à nuca, se o nó esbarra na alça da bolsa e se a ponta pede a sua atenção quando você se inclina. Nenhum desses incômodos precisa ser aceito para manter a aparência de uma roupa.",
+        "## O que vale procurar na curadoria",
+        "Na Curadoria, eu começaria por um quadrado pequeno de tecido leve, com bordas discretas e algum interesse na diagonal: uma margem colorida, uma faixa irregular ou uma estampa com áreas menos carregadas. Não é uma recomendação de marca nem uma razão para comprar se você já tem algo parecido. Se estiver comparando peças, dobre uma em quatro e aperte de leve entre os dedos antes de escolher. Um acabamento alto em todas as bordas é bonito quando o pano está aberto, mas pode acumular volume exatamente no ponto onde as duas pontas se encontram.",
+        "Um lenço que passa a tarde junto à pele não precisa voltar direto para dentro de uma caixa fechada. Se estiver úmido, deixe-o aberto até secar e consulte a etiqueta antes de lavar ou passar. Para voltar a usá-lo durante a semana, dobre sem marcar a mesma linha com força todas as vezes. Guarde com uma borda à vista em vez de empilhar sob acessórios pesados. Assim fica mais fácil lembrar do lado que funcionou bem com a camisa, e a própria dobra já indica o que vale experimentar de outra maneira.",
+        "Antes de adotar o lenço como uma fórmula, vista a mesma camisa com e sem ele em dois dias parecidos. Repare se você sente vontade de dar o nó de novo quando já não tem a novidade de experimentar. Se a gola aberta era o melhor detalhe, deixe-a assim. Se a faixa fina derrubou a ideia de que era preciso trocar de roupa para um jantar depois do trabalho, guarde a combinação. É nesse intervalo entre o hábito e uma pequena descoberta que um quadrado de tecido encontra lugar."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-14/um-pouco-de-cor-junto-a-gola-1.webp",
+          "alt": "Camisa marfim de gola aberta com lenço estreito verde-oliva amarrado no pescoço.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-14/um-pouco-de-cor-junto-a-gola-2.webp",
+          "alt": "Dobras de um lenço verde-oliva sobre algodão cru.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1214-estilo"
+      ],
+      "curatorialNote": "Teste o nó com a camisa que você mais usa antes de escolher a cor.",
+      "wordCount": 1072
+    },
+    {
+      "id": "a-1214-a-primeira-agua-da-mesa",
+      "slug": "a-primeira-agua-da-mesa",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 14 de dezembro",
+      "date": "14 de dezembro de 2026",
+      "publishedAt": "2026-12-14",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A primeira água da mesa",
+      "subtitle": "Antes de ouvir a campainha, vale deixar a água ao alcance de quem chega. Uma bandeja baixa ajuda a levar os copos para a mesa sem tirar espaço da conversa.",
+      "body": [
+        "A campainha divide a cozinha em dois tempos. Antes dela, ainda dá para procurar um copo que não ficou na prateleira de sempre. Depois, a mesma busca acontece com a porta aberta, alguém perguntando onde deixar a bolsa e outra pessoa contando, do corredor, como foi o caminho. Numa tarde de dezembro, a primeira oferta da casa pode simplesmente estar pronta: água fria, um copo e espaço para sentar. Nada disso depende de louça especial. Depende mais de decidir por onde os copos vão passar e onde podem esperar sem ficar no meio de tudo.",
+        "## O que dá para preparar cedo",
+        "Arrume os copos limpos e secos na bandeja enquanto a mesa ainda está livre. Para que cheguem frescos, deixe a água fechada na geladeira e sirva perto do horário combinado. Se a chegada atrasar, basta esperar para encher. Não é preciso deixar os copos prontos e tentar adivinhar quanto tempo cada pessoa vai levar. Em casa sem muita superfície livre, vale reunir os copos num canto firme da bancada e usar a bandeja apenas quando for levá-los. Assim o preparo não ocupa a mesa durante toda a tarde.",
+        "Copos baixos com o fundo plano funcionam bem porque são fáceis de pousar e de pegar com uma mão. Se você tem um conjunto misturado, separe pelo tamanho da base, não pelo desenho. Dois copos de alturas diferentes podem conviver sem problema quando nenhum balança sobre a superfície. Para a primeira rodada, encha só até onde a água ainda deixa uma folga larga. É mais fácil completar depois do que atravessar a sala desviando de uma cadeira com um copo cheio até a borda. Se quiser oferecer gelo, leve depois, sem aumentar o peso da primeira viagem.",
+        "## De dois a seis",
+        "Para duas pessoas, a bandeja pode levar os dois copos lado a lado e, se houver espaço, um guardanapo dobrado. A garrafa fica onde for mais fácil alcançar: numa ponta da mesa, se couber, ou na bancada próxima. Na mesa estreita, coloque um copo em cada lugar assim que pousar a bandeja. Você recupera espaço para mais tarde trazer um prato ou simplesmente apoiar o cotovelo. É uma escolha pequena, mas muda a conversa: ninguém precisa desviar o rosto de um arranjo alto para perguntar como foi a semana.",
+        "Com seis, duas viagens de três copos costumam ser mais cômodas do que uma única muito carregada. O número exato depende da bandeja, do peso dos copos e, principalmente, do caminho. Se há uma quina, um desnível ou uma porta que precisa ser aberta durante o percurso, convém deixar a passagem livre antes de encher qualquer copo. Distribua o peso para que os dois lados fiquem parecidos e deixe espaço entre os vidros. Eles não precisam se encostar para caber. Se a casa tem um apoio firme perto da mesa, você pode reunir tudo ali e passar os copos um de cada vez.",
+        "Não é necessário montar seis lugares se as pessoas vão chegando aos poucos. Três copos frios podem ir primeiro, com os restantes limpos numa superfície livre. Quando chegar outra pessoa, encha o dela na hora. Já para quem prefere que todo mundo se sirva, o melhor ponto é um canto que se alcança sem ficar por trás de uma cadeira. A referência é simples: veja se quem chega consegue pegar um copo e colocar água sem pedir que ninguém levante. Essa pequena liberdade é mais útil do que fazer todos usarem a mesma taça.",
+        "## Entre a cozinha e a mesa",
+        "Se você costuma levar copos equilibrando a bandeja em uma mão, experimente fazer o trajeto com as duas, segurando nas laterais. Antes de servir, passe uma vez com a bandeja vazia: veja onde seu corpo precisa virar, se o móvel deixa a mão passar e se a chegada tem área livre para pousar tudo sem inclinar. Depois, teste com dois copos, com pouca água. É uma maneira de encontrar a distância que cada vidro precisa do outro sem descobrir isso com a bandeja cheia. Se os copos deslizam com facilidade mesmo em superfície seca, use outro apoio ou faça viagens menores.",
+        "O vidro frio pode deixar água por fora, sobretudo quando a sala está quente. Tenha um pano à mão para secar o fundo dos copos antes do transporte ou use um porta-copos firme quando os distribuir. O guardanapo de algodão pode ficar ao lado para quem quiser enxugar uma gota. Embaixo dos copos, um tecido alto ou enrugado pode deixar a base menos firme. Evite também pousar a bandeja numa dobra da toalha ou num canto inclinado do sofá. Quando o único lugar livre está na beirada da mesa, retire um objeto antes de trazer os copos.",
+        "## A bandeja que vale guardar",
+        "Para esta cena, a Curadoria recomenda uma bandeja de servir fina, de borda baixa e com superfície que dê aderência aos copos. Pense primeiro na que já está em casa. A borda precisa deixar os dedos segurarem com firmeza sem raspar na mesa, e o fundo deve ficar plano quando você encosta a bandeja na bancada. Um acabamento lavável ajuda a remover as marcas de água. Na hora de escolher, vale medir o espaço de guarda e desenhar a base dos seus copos num pedaço de papel recortado no tamanho da bandeja. Se já falta espaço no papel, comprar um modelo que promete caber seis não resolve.",
+        "Escolha pela dimensão interna, porque uma borda grossa pode roubar vários centímetros numa bandeja que de fora parece larga. Se há alças, confira se os dedos entram sem tocar a base quente ou úmida dos objetos e se você ainda consegue apoiar toda a bandeja na área que reservou. Madeira clara, acabamento fosco ou apenas uma cor discreta podem combinar com muitos copos, mas a aparência não compensa um fundo que cede. Uma peça leve o bastante para você carregar vazia não explica como ela se comporta cheia; em casa, comece com pouca carga e veja se consegue pousá-la com controle.",
+        "Depois que todo mundo beber o primeiro gole, a bandeja pode voltar para a cozinha. Quase sempre essa é a parte que dá mais espaço: ficam os copos, a conversa e, se for a hora, alguma coisa para comer. Quem quiser mais água já sabe onde está a garrafa. Você tira a bandeja da mesa sem tirar o que ela trouxe."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-14/a-primeira-agua-da-mesa-1.webp",
+          "alt": "Quatro copos com água em uma bandeja redonda de madeira.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-14/a-primeira-agua-da-mesa-2.webp",
+          "alt": "Mão segura a borda baixa de uma bandeja com copos de água.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1214-ritual"
+      ],
+      "curatorialNote": "Experimente o caminho com a bandeja vazia; depois leve poucos copos de cada vez.",
+      "wordCount": 1033
+    },
+    {
+      "id": "a-1214-a-luz-que-muda-de-lado",
+      "slug": "a-luz-que-muda-de-lado",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 14 de dezembro",
+      "date": "14 de dezembro de 2026",
+      "publishedAt": "2026-12-14",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A luz que muda de lado",
+      "subtitle": "Quando duas pessoas usam a mesma mesa em horários diferentes, vale descobrir onde cada mão faz sombra e até onde a luz precisa chegar antes de comprar uma luminária.",
+      "body": [
+        "De manhã, a mesa pequena é lugar de anotar o que falta comprar. O caderno abre para a esquerda, a caneca fica no canto e quase tudo acontece antes de acender a luz. À noite, a mesma mesa recebe um notebook, um copo de água e alguém que escreve com a outra mão. O que funcionava perto da janela já não resolve: a mão escurece a linha que acaba de começar, e a luminária, virada um pouco para cima, aparece refletida no canto da tela. Em vez de procurar uma luz mais forte, vale mudar de cadeira e observar como cada pessoa usa os mesmos centímetros.",
+        "## Veja onde a sombra cai",
+        "Ponha sobre a mesa o caderno que você costuma usar e escreva duas linhas, sem tentar corrigir a postura nem endireitar a folha para o teste. Sua mão pode entrar por baixo da página, passar quase por cima da linha ou apoiar-se bastante para fora do papel. A sombra que importa não é a mais escura que se vê de pé. É a que aparece entre a ponta da caneta e o trecho que você está tentando ler. Desloque a luz para o lado oposto à mão que escreve e faça mais duas linhas. Se a caneta ficar nítida, mas a sombra da cabeça entrar na página, traga a luminária um pouco para a frente.",
+        "Quem escreve com a mão direita costuma ter um bom ponto de partida com a luz à esquerda; quem escreve com a esquerda pode fazer primeiro o teste à direita. Mas o caderno não precisa ficar paralelo ao tampo, e a posição do corpo altera o resultado. Um bloco estreito talvez só precise ser girado para liberar a linha. Um caderno grande, aberto no meio, muda de formato à medida que as páginas passam de um lado para o outro. Teste onde você costuma escrever mais, e não só na primeira folha. Faça o mesmo numa noite em que a cortina já esteja fechada, quando fica mais fácil distinguir a luz da janela da que vem da luminária.",
+        "## O caderno e a tela não pedem o mesmo foco",
+        "Deixe a tela na inclinação em que você realmente trabalha. Com um documento claro aberto, veja se o foco ilumina o tampo no lugar que interessa. Depois, abra uma janela escura e olhe da cadeira: se surgir na tela um ponto claro ou o desenho da própria luz, gire o cabeçote na direção do caderno ou mova a base alguns centímetros para o lado. Às vezes basta mudar a direção da luz sem mudar o lugar do notebook. Teste de novo depois de abrir a tela até a altura normal. A posição perfeita com a tampa quase fechada não vale para a hora de usar.",
+        "Numa mesa que serve para ler uma receita no papel, responder mensagens e conferir uma conta, a luz não precisa cair no centro. Experimente separar um canto só para a folha. Quem alterna entre caderno e tela talvez ache mais fácil deixar o caderno na diagonal e orientar a luz para esse trecho. Se a mesa for muito rasa, um suporte de caderno que você já tenha pode liberar espaço para a caneca, desde que a página não fique com brilho de frente. Convém ver também o que acontece na sala: a luz que descansa no papel de quem escreve não precisa alcançar o rosto de quem está no sofá.",
+        "## Dois lugares possíveis para a mesma luminária",
+        "Trate o primeiro arranjo como provisório. Antes de mudar o restante da mesa, anote onde a base ficou boa para cada pessoa: atrás da pilha de cadernos, junto à borda esquerda ou na ponta ao lado da tomada. Se o braço alcança os dois lados, talvez a base nem precise mudar de lugar. Deixe o cabo com folga suficiente para o movimento e fora da passagem da cadeira; se o fio fica tenso ou atravessa uma área de circulação, escolha outra posição para a base em vez de depender desse arranjo.",
+        "É comum que o segundo turno chegue antes de a mesa estar pronta. Há um fone largado, um livro aberto e coisas que ainda precisam ficar à mão. Combine uma área curta que possa ficar livre quando cada pessoa terminar, grande o bastante para a luminária ir de uma posição à outra. Não é necessário arrumar toda a casa ao fim do expediente. Basta recolher o que ocupa o lugar do próximo gesto. Uma bandeja pequena para cabos e canetas pode servir se já houver uma sobrando, mas vale experimentar o canto livre por alguns dias antes de decidir se falta algum objeto.",
+        "## A peça que entra na Curadoria",
+        "Se a luminária atual não alcança a folha sem mirar na tela, a Curadoria propõe uma luminária compacta com cabeçote articulado e foco voltado para baixo. Compare o espaço da base com a porção de tampo que pode ceder e procure saber até onde o braço chega quando está dobrado, não só esticado. Um desenho baixo é discreto de dia; à noite, pode ficar curto se o caderno estiver do outro lado de um notebook. Também ajuda ver se a articulação guarda a posição, se a cúpula protege a lâmpada da visão direta de quem se senta e se o interruptor continua fácil de encontrar quando a base muda de lado.",
+        "Um modelo com grampo deixa o tampo livre, mas só faz sentido se a borda do móvel aceitar a fixação indicada pelo fabricante e se houver folga atrás para ajustar o braço. Numa mesa encostada na parede, a base de apoio pode acabar sendo mais prática: sai do caminho quando o tampo vira mesa de jantar e não depende de uma borda acessível. Quem encontra uma boa posição com a luminária que já tem pode encerrar a busca aí. A medida mais útil não é o tamanho da peça no catálogo, e sim a distância entre a pontinha da caneta e o lugar de onde a luz vem.",
+        "Na última noite do teste, escreva do jeito de sempre e deixe que a outra pessoa monte a mesa sem instruções. A luz foi fácil de virar? O cabo continuou fora da cadeira? Sobrou um canto para o copo sem colocá-lo entre a mão e a folha? Se uma dessas respostas for não, reveja esse ponto, sem desfazer o que já funciona. O melhor acerto aparece quando a segunda pessoa se senta, aponta a luz para o caderno e começa a escrever antes de pensar em como a mesa foi arrumada."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-14/a-luz-que-muda-de-lado-1.webp",
+          "alt": "Luminária compacta ilumina um caderno aberto ao lado de um notebook.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-14/a-luz-que-muda-de-lado-2.webp",
+          "alt": "Detalhe da cúpula verde-oliva de uma luminária articulada.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1214-casa2"
+      ],
+      "curatorialNote": "Antes de comprar, simule os dois pontos de apoio e veja onde a sombra da mão cai.",
+      "wordCount": 1058
+    },
+    {
       "id": "a-1213-quando-a-louca-escorre-sobre-a-propria-pia",
       "slug": "quando-a-louca-escorre-sobre-a-propria-pia",
       "pillar": "Casa",
@@ -4709,6 +4974,76 @@ window.LAVI_EDICOES = {
       "spec": "Compare a altura das tampas e dos puxadores com a folga real da gaveta.",
       "img": "/edicoes/2026-12-13/as-tampas-na-gaveta-de-baixo-2.webp",
       "alt": "Divisórias de um suporte estreito separando tampas de panela.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1214-casa",
+      "slug": "p-1214-casa",
+      "name": "Prato baixo impermeável para vaso",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Plantas",
+      "why": "Contém gotas sem pedir mais espaço que o vaso.",
+      "spec": "Compare o diâmetro da base do vaso com o espaço plano disponível. Prefira base estável e confira se o material não deixa a água passar.",
+      "img": "/edicoes/2026-12-14/a-planta-que-precisa-caber-na-janela-2.webp",
+      "alt": "Prato baixo sob um vaso de terracota apoiado num peitoril de pedra.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1214-corpo",
+      "slug": "p-1214-corpo",
+      "name": "Sandália interna lavável de tira simples",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Rotina",
+      "why": "Deixa um par pronto para usar depois do calçado de rua.",
+      "spec": "Confira o ajuste no pé, a textura da sola e as instruções de lavagem do material.",
+      "img": "/edicoes/2026-12-14/o-primeiro-passo-sem-o-tenis-2.webp",
+      "alt": "Sandálias foscas de tira larga no piso junto ao pé de um banco.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1214-estilo",
+      "slug": "p-1214-estilo",
+      "name": "Lenço quadrado leve de borda discreta",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Acessórios",
+      "why": "Uma dobra fina acrescenta cor às golas que você já usa.",
+      "spec": "Dobre antes de escolher: procure tecido flexível, acabamento macio e pontas que não disputem espaço com os botões.",
+      "img": "/edicoes/2026-12-14/um-pouco-de-cor-junto-a-gola-2.webp",
+      "alt": "Dobras de um lenço verde-oliva sobre algodão cru.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1214-ritual",
+      "slug": "p-1214-ritual",
+      "name": "Bandeja fina de borda baixa",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Mesa",
+      "why": "Reúne os copos num apoio que vai da cozinha à mesa.",
+      "spec": "Prefira superfície que firme os copos, bordas fáceis de segurar e base que assente por inteiro na mesa.",
+      "img": "/edicoes/2026-12-14/a-primeira-agua-da-mesa-2.webp",
+      "alt": "Mão segura a borda baixa de uma bandeja com copos de água.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1214-casa2",
+      "slug": "p-1214-casa2",
+      "name": "Luminária compacta de cabeçote articulado",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Luz",
+      "why": "Permite redirecionar a luz quando muda a mão que escreve.",
+      "spec": "Confira o espaço ocupado pela base e se o cabeçote consegue mirar o papel sem jogar luz na tela.",
+      "img": "/edicoes/2026-12-14/a-luz-que-muda-de-lado-2.webp",
+      "alt": "Detalhe da cúpula verde-oliva de uma luminária articulada.",
       "imageWidth": 506,
       "imageHeight": 250
     }
