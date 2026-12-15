@@ -1,6 +1,275 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1215-os-quadros-antes-da-parede",
+      "slug": "os-quadros-antes-da-parede",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 15 de dezembro",
+      "date": "15 de dezembro de 2026",
+      "publishedAt": "2026-12-15",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Os quadros antes da parede",
+      "subtitle": "Com papel e fita de baixa aderência, experimente a altura, os intervalos e a ordem das molduras antes de decidir o que vai na parede.",
+      "body": [
+        "Às vezes a parede fica vazia por uma razão bastante concreta: há três quadros no armário e nenhuma vontade de decidir por eles de uma vez. Um é estreito e comprido, o outro guarda uma fotografia de família, o terceiro parece pequeno demais até encontrar boa companhia. Encostados no rodapé, eles dizem pouco sobre como se comportariam acima do aparador. É aí que uma tarde com papel e fita rende mais do que outra volta pela loja. Antes de pensar em pendurar, você pode descobrir se as três formas realmente querem ficar juntas e até se aquela é a parede certa.",
+        "## Comece pela moldura, não pela imagem",
+        "Escolha os quadros que você tem vontade de ver naquele cômodo, mesmo que sejam de famílias diferentes. Apoie cada um numa superfície estável e anote a largura e a altura externas. Passe essas duas medidas para folhas reaproveitadas, unindo mais de uma quando for preciso. Preserve a orientação da peça: um retrato de pé tem outro peso numa composição se for representado por um papel deitado. Escreva no centro uma indicação simples, como «foto escura» ou «linha fina». Vista de longe, essa anotação lembra que retângulos iguais podem guardar imagens de intensidade muito diferente.",
+        "Se a moldura de um deles for larga ou escura, desenhe só a margem aproximada no molde. Não precisa reproduzir a imagem, muito menos imprimir uma cópia em tamanho real. O papel serve para guardar o lugar que o quadro ocuparia, e essa marca evita tomar como leve uma peça cuja borda pesa mais que o desenho. Se houver um quarto quadro em dúvida, faça o molde sem compromisso. Experimentar um lugar com papel também é uma maneira de decidir que ele fica melhor noutro cômodo.",
+        "## Veja o que o móvel já organiza",
+        "O aparador oferece uma referência melhor do que a largura total da parede. Observe primeiro o trecho sobre o móvel e o que permanece no tampo: talvez uma luminária alta de um lado e, do outro, a bandeja que recebe as chaves. Arrume o tampo como costuma estar, sem preparar uma versão ideal para a experiência. Coloque os moldes na área disponível, tomando o quadro maior como ponto de partida. Ele não precisa ficar no meio; tente aproximá-lo da área que está mais livre e veja se o conjunto continua parecendo ligado ao móvel.",
+        "Experimente primeiro uma relação que se possa enxergar sem chegar perto: duas bordas de cima na mesma linha, ou dois papéis menores um sobre o outro ao lado do maior. Não faça tudo coincidir. Se as bordas externas têm alturas diferentes, por exemplo, um intervalo parecido entre as peças já ajuda a reunir o grupo. Um retalho dobrado pode servir de espaçador provisório, mas não existe distância obrigatória. O intervalo bom é aquele que permite perceber cada quadro sem que o grupo se desmanche quando visto do outro lado da sala.",
+        "## Olhe do lugar onde você realmente passa",
+        "Saia da frente da parede. Observe da porta, do meio do corredor e de onde costuma sentar. A altura que parece ótima quando você está de pé, a um palmo do papel, pode deixar o conjunto distante de quem vê da poltrona. Se o móvel é baixo e a parede alta, experimente trazer os moldes um pouco para perto do tampo. Depois observe se eles ainda respiram acima da luminária ou dos objetos que ficam ali. O objetivo não é preencher o pano de parede até o teto, mas fazer os quadros participarem daquele canto.",
+        "Tire uma foto da primeira composição e outra depois de mover apenas uma peça. Fotografar do mesmo lugar ajuda a comparar o que mudou, sem depender da lembrança. Para não confundir perspectiva com desalinhamento, faça também uma foto de frente. Se ainda houver duas opções boas, deixe os papéis no lugar pelo tempo permitido pelo fabricante da fita e volte a olhar com outra luz. A lâmpada que à noite ilumina o aparador pode deixar mais evidente uma distância que de manhã passava despercebida.",
+        "Se você divide a casa, deixe a outra pessoa fazer essa volta sem explicar de saída qual posição prefere. Pergunte qual quadro ela percebe primeiro e em que ponto da sala. A diferença entre os dois percursos ajuda a entender se o conjunto funciona para além do seu ângulo favorito.",
+        "## Deixe uma peça de fora, pelo menos uma vez",
+        "Retire o molde do menor quadro e olhe sem ele. Em algumas salas, a ausência abre espaço para a sombra da luminária ou deixa um trecho de parede mais calmo perto da porta. Em outras, o conjunto perde justamente a diferença de escala que o tornava interessante. Faça também o teste inverso: mantenha as duas peças pequenas e retire a grande. Se o grupo finalmente parece pertencer àquele móvel, talvez o quadro mais comprido possa ficar sozinho, onde não precise dividir a atenção com os demais.",
+        "Vale trazer os quadros reais novamente para perto antes de decidir, mantendo-os apoiados com segurança, longe da passagem. Compare os papéis com as peças sob a luz do cômodo. Uma foto quase toda clara pode pedir um vizinho menos intenso do que você imaginava; duas molduras de madeira muito parecidas talvez funcionem melhor quando o conteúdo de uma delas é mais gráfico. O papel ajuda a decidir a distribuição, mas é o encontro das peças de verdade que diz se vale manter aquela combinação. Se esse encontro não convence, volte um passo. O ensaio foi feito justamente para custar pouco.",
+        "## Curadoria: fita para o papel, não para o quadro",
+        "Para esse uso, procure uma fita de pintura de baixa aderência cuja embalagem indique compatibilidade com o seu acabamento e oriente o tempo de permanência. Mesmo assim, faça um teste breve em um ponto discreto e retire conforme as instruções. Em tinta recente, descascando ou num revestimento delicado, prefira montar os moldes sobre uma superfície onde você não precise colar nada, como um painel apoiado com segurança ou o próprio chão. A fita serve apenas para sustentar folhas leves durante o ensaio. Não use a mesma fita para prender molduras, objetos ou ganchos à parede.",
+        "Quando o arranjo estiver decidido, fotografe a parede de frente e anote a altura de uma das bordas do conjunto em relação ao tampo. Guarde junto uma foto dos quadros reais na mesma ordem. São referências suficientes para recuperar a composição sem refazer o ensaio inteiro. Retire os papéis e volte a olhar para a parede vazia mais uma vez. Agora ela já não é um espaço a preencher: você sabe onde o grupo começa, onde acaba e, principalmente, por que deixou o resto livre."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-15/os-quadros-antes-da-parede-1.webp",
+          "alt": "Moldes retangulares de papel acima de um aparador baixo.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-15/os-quadros-antes-da-parede-2.webp",
+          "alt": "Mão prende à parede a ponta de um molde de papel com fita de pintura.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1215-casa"
+      ],
+      "curatorialNote": "Faça a composição no papel antes de decidir onde fixar as molduras.",
+      "wordCount": 1061
+    },
+    {
+      "id": "a-1215-o-leque-que-cabe-na-espera",
+      "slug": "o-leque-que-cabe-na-espera",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 15 de dezembro",
+      "date": "15 de dezembro de 2026",
+      "publishedAt": "2026-12-15",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O leque que cabe na espera",
+      "subtitle": "Um leque pequeno faz sentido quando cabe na bolsa, abre sem estalo e deixa espaço para quem espera ao seu lado.",
+      "body": [
+        "A fila da padaria avança até o trecho da calçada que ainda tem sombra. Você troca a sacola de mão, confere se chegou alguma mensagem e repara que a pessoa à frente parece estar fazendo a mesma conta: falta muito ou já dá para entrar? Um leque pequeno costuma fazer sentido nessas esperas, quando não há onde apoiar muita coisa e o calor é apenas mais um dos incômodos do caminho. Fechado, ele pode ocupar o lugar de uma caneta grossa. Aberto, precisa caber numa área que muda conforme chegam mais pessoas.",
+        "## Veja quanto espaço sobra para a mão",
+        "No banco de uma estação quase vazia, é fácil descobrir um jeito de se abanar. O cotovelo fica perto da cintura, a mão sobe um pouco e as varetas passam à frente do peito. Já em pé, com uma bolsa no ombro e alguém quase encostado dos dois lados, o mesmo gesto talvez precise ficar menor. Abra o leque na sua frente, devagar, sem estender o braço. Se só dá para movimentá-lo levantando o cotovelo ou atravessando o espaço de quem chegou depois, aquela espera provavelmente não é a melhor hora para usá-lo.",
+        "A posição muda também o que está em volta. Na fila de um caixa, a mão que abana pode passar perto de produtos apoiados na bancada. Sentado num café, dá para perceber o guardanapo se mexendo mesmo sem que ninguém diga nada. Com o leque mais perto do corpo e movimentos curtos, é mais fácil notar a direção do ar e ajustar o gesto. Se a mesa for pequena ou alguém estiver terminando de ler um papel ao lado, vale dobrar a peça e deixá-la quieta por um instante. Nem toda pausa no percurso pede a mesma solução.",
+        "## Escute antes de escolher",
+        "Há leques que fazem um pequeno estalo quando abrem e outros que deixam ouvir um roçar durante o uso. Um som curto pode nem se destacar na rua, mas ganha presença numa sala de espera, num elevador ou no banco de um ônibus parado. Ao conhecer uma peça, experimente abri-la apoiando dois dedos nas varetas externas, sem fazer aquele movimento brusco de pulso que abre tudo de uma vez. Depois, mova a mão como faria de verdade durante alguns instantes. O som que se repete a cada passada costuma ser mais fácil de avaliar assim do que numa única abertura.",
+        "A largura também se sente na mão. Um leque comprido pode parecer leve fechado, mas exigir que você segure o cabo com mais firmeza quando todas as varetas se abrem. Experimente apoiá-lo entre o polegar e dois dedos, sem apertar, para perceber se a peça fica firme com a sua pegada habitual. A medida escrita na embalagem não mostra essa diferença.",
+        "Preste atenção também no jeito de fechar. É possível recolher as varetas com a mão que já segura o leque, ou você sempre precisa apoiar a bolsa para liberar a outra? Nenhuma das duas opções é errada, mas essa diferença aparece muitas vezes no mesmo dia: quando o ônibus chega, quando chamam sua senha, quando alguém pede passagem. Uma peça que fecha facilmente costuma voltar para o bolso sem precisar ser empurrada por entre as outras coisas. Se uma faixa muito larga exige que você mude de posição sempre que a usa, vale comparar com um modelo menor antes de escolher.",
+        "## Guarde no lugar em que vai procurar",
+        "Na bolsa de todo dia, experimente um bolso que não receba também moedas, chaves ou o puxador metálico de um nécessaire. Esses objetos podem prender nas dobras do tecido ou fazer pressão sobre as varetas quando a bolsa aperta contra a catraca. Um estojo estreito de pano já existente é suficiente se ele permitir guardar o leque sem forçar. Se o bolso for fundo, talvez seja melhor escolher outra divisão: pescar um objeto comprido num canto cheio de coisas costuma dar mais trabalho do que lembrar de sair com ele.",
+        "Quando voltar para casa, tire o leque da bolsa se ele tiver pegado umidade. Se o fabricante permitir, deixe-o aberto sobre uma superfície limpa para secar antes de dobrar. Para marcas leves, siga a orientação de limpeza do material: alguns tecidos aceitam apenas um pano seco ou levemente umedecido, enquanto o acabamento das varetas pode pedir outro cuidado. Evite mergulhar a peça ou esfregar a junção entre tecido e varetas sem indicação. É ali que o material dobra sempre que a mão recolhe o leque. Se ele passar a prender ao fechar, não torça: abra com calma e veja se alguma dobra saiu do lugar.",
+        "## Da Curadoria: leque dobrável de tecido",
+        "Um leque dobrável de tecido com varetas lisas, pontas bem acabadas e largura moderada aberto é o tipo de peça que conversa com esse uso. Confira as dimensões tanto fechado, para saber se cabe onde você pretende guardar, quanto aberto, para entender o espaço que pede. Se tiver a peça à mão, abra e feche sem impulso. Repare em como as varetas correm e se o tecido forma dobras regulares sem você ter de guiá-las uma a uma. Para carregar com frequência, também conta se as pontas do leque fechado não engancham no forro do bolso quando você o tira.",
+        "Para descobrir o tamanho, compare primeiro com o que já leva. Uma caneta serve de referência para o bolso, enquanto um papel dobrado em leque ajuda a visualizar a largura que a peça vai ocupar perto do corpo. Não é necessário reproduzir em papel a resistência de um leque de tecido; o teste serve para perceber se você quer passar um tempo com a mão naquela posição. A curadoria favorece um modelo que se abra suavemente, que caiba na bolsa habitual e cujo motivo ou cor você goste de ver de perto. Um tecido escuro sobre madeira escura, por exemplo, combina com uma bolsa clara sem precisar fazer conjunto.",
+        "Se você já tem um leque guardado numa gaveta, comece por ele num trajeto conhecido. É mais fácil perceber o que incomoda quando sua atenção não está toda em encontrar uma saída ou em descobrir de que lado passa a linha do ônibus. Veja se o bolso escolhido permite recolher a peça sem interromper o que você está fazendo e se a mão fica livre a tempo de segurar a sacola. Talvez o achado seja que você prefere usá-lo só sentado no banco da praça, antes de voltar para casa. É um uso suficiente. Na bolsa, ele continua à mão para a próxima espera em que houver um pouco de espaço."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-15/o-leque-que-cabe-na-espera-1.webp",
+          "alt": "Leque de tecido fechado junto a uma bolsa de lona em um banco à sombra.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-15/o-leque-que-cabe-na-espera-2.webp",
+          "alt": "Leque aberto com hastes de madeira e tecido escuro.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1215-corpo"
+      ],
+      "curatorialNote": "Abra o leque junto ao corpo para não ocupar o espaço de quem espera ao lado.",
+      "wordCount": 1060
+    },
+    {
+      "id": "a-1215-a-bermuda-depois-de-sentar",
+      "slug": "a-bermuda-depois-de-sentar",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 15 de dezembro",
+      "date": "15 de dezembro de 2026",
+      "publishedAt": "2026-12-15",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A bermuda depois de sentar",
+      "subtitle": "A barra, os bolsos e a opacidade mudam em movimento. Antes de escolher uma bermuda de verão, experimente-a fora da pose do provador.",
+      "body": [
+        "Uma bermuda que parecia impecável de pé no provador pode contar outra história na primeira cadeira de café. A barra sobe, o bolso da frente abre e o celular encosta na perna toda vez que você se inclina. São detalhes que o espelho em pé não mostra. No verão da cidade, quando a mesma roupa precisa servir para caminhar, pegar o ônibus e sentar para almoçar, vale escolher o corte pelo que acontece entre esses gestos. A aparência alinhada vem em parte daí: a peça fica no lugar sem pedir que você a acerte a cada esquina.",
+        "## Onde a barra encontra o joelho",
+        "A barra não precisa seguir uma altura universal. Faça duas experiências com uma bermuda que você já tem, mesmo que seja de outro tecido. Primeiro, ande alguns passos e suba um degrau. Depois, sente-se numa cadeira da altura que costuma usar para trabalhar ou almoçar fora. Repare se a barra acompanha a perna ou se cruza bem a dobra do joelho e incomoda quando você o flexiona. Em algumas pessoas, um comprimento um pouco acima dessa dobra deixa o movimento mais livre. Em outras, a diferença vem da abertura da perna da bermuda, não de encurtar a peça.",
+        "Observe também a largura da barra de frente e de lado. Uma abertura estreita pode ficar certinha parada e prender na coxa quando você senta. Uma abertura muito ampla pode deixar a perna do short subir para onde você não quer ao cruzar as pernas. Nenhuma dessas medidas é ruim por si só: a diferença aparece no modo como você usa a roupa. Se pretende passar o dia alternando mesa e rua, a melhor observação é simples. Sente, levante e veja se a bermuda cai de novo sozinha ou se precisa ser puxada de volta.",
+        "## Leve os bolsos a sério",
+        "No provador, ponha no bolso da frente aquilo que você carrega de verdade, em vez de apenas enfiar a mão para ver até onde ela vai. Um cartão e uma chave fina se acomodam de um jeito; um celular comprido, de outro. Confira se a abertura fica rente ao quadril quando você está de pé e se não repuxa a lateral quando você dobra a perna. Experimente tirar o telefone com uma mão, sentado. Pode ser o gesto que mais se repete num dia comum e que menos se imagina diante do cabide.",
+        "Olhe também para onde termina o forro do bolso. Em uma bermuda de cor clara, ele pode desenhar na frente um retângulo que você só nota depois de sair do provador. Em um tecido mais encorpado, uma costura grossa nessa área pode ficar marcada quando você usa a peça por algumas horas. Se costuma andar de bolsa, talvez o bolso sirva melhor para uma chave do que para o aparelho; nesse caso, não faz sentido escolher o corte todo em função de caber o telefone. O importante é que o bolso atenda ao que você de fato quer guardar.",
+        "## Veja o tecido perto de uma janela",
+        "O algodão aparece em bermudas bem diferentes umas das outras. Uma sarja leve conserva um pouco do desenho reto da perna, mas a espessura, o acabamento e a cor interferem em como cada peça cai e em quanto ela deixa aparecer. Para uma bermuda clara, procure luz natural indireta. Ainda no provador, estique de leve a frente da peça sobre a coxa, como ela fica ao sentar, e confira se o contraste da roupa de baixo ou a linha do bolso fica mais evidente. Faça o mesmo com o tecido solto. A lâmpada direta do provador pode fazer uma das posições parecer bem diferente da outra.",
+        "Se a bermuda tiver forro, observe onde ele termina e se a borda aparece por fora quando a perna dobra. Uma peça mais opaca já pode resolver sem a camada extra, mas não descarte um forro curto só pelo material: experimente a bermuda inteira e veja se as duas camadas se movem juntas. Também vale ler a etiqueta antes de decidir. Uma peça que você pretende usar toda semana precisa caber na rotina de lavagem e secagem que existe em casa, não depender de um cuidado que só daria para cumprir em ocasiões raras.",
+        "## Monte a roupa pelo que você já veste",
+        "Uma camisa de algodão cru combina com uma bermuda oliva desde que as duas peças deem espaço aos gestos. Se a camisa for longa, coloque só a frente dentro do cós e sente-se para ver se a sobra incomoda. Se puxar quando você levanta o braço, deixe-a solta ou experimente outra já no armário. Com uma camiseta de malha mais firme, a cintura e a barra aparecem sem que seja preciso arrumar a camisa antes de cada saída. Um tênis de lona ou uma sandália com tira simples completa as duas opções; a escolha pode partir do caminho que você fará, não da ideia de que a bermuda exige um certo sapato.",
+        "Para aproveitar uma peça só em dias diferentes, pense em duas roupas reais antes de comprar: a de um dia de rua, com bolsa e sol, e a de um dia mais longo à mesa, com ar-condicionado ou chuva na volta. A diferença pode ser uma camisa aberta sobre a camiseta, que você já carrega por hábito. Pense também nos lugares em que se sente à vontade de bermuda. Se o trabalho pede calça, ela ainda pode fazer sentido para o fim de semana. Uma boa compra não precisa justificar a própria existência em todos os compromissos.",
+        "## O ponto de partida da curadoria",
+        "Na Curadoria, a peça é uma bermuda de corte reto em sarja leve de algodão, com cós que assente sem apertar quando você se senta e bolsos que não abram sozinhos. O verde-oliva é uma possibilidade, especialmente se você já usa cru, cinza ou azul-marinho, mas não é um requisito. Se for comparar peças pela internet, meça o entrepernas e a largura da barra de uma bermuda que você usa sem pensar. Compare essas medidas com a tabela da peça, observando se ela informa medidas da roupa ou do corpo. A diferença importa mais do que a letra da etiqueta.",
+        "Antes de decidir, volte à cadeira. Uma barra que libera o joelho, um bolso que recebe sua chave sem abrir e um tecido que continua opaco contra a luz são três observações úteis. Se uma bermuda sua já passa nessas três, talvez baste trazê-la para a frente da gaveta no próximo dia quente."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-15/a-bermuda-depois-de-sentar-1.webp",
+          "alt": "Bermuda verde-oliva de corte reto usada com camisa clara.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-15/a-bermuda-depois-de-sentar-2.webp",
+          "alt": "Detalhe do bolso e da barra costurada de uma bermuda de algodão.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1215-estilo"
+      ],
+      "curatorialNote": "Prove com o sapato que você usaria na rua e sente antes de decidir.",
+      "wordCount": 1044
+    },
+    {
+      "id": "a-1215-o-pao-que-chega-inteiro-a-mesa",
+      "slug": "o-pao-que-chega-inteiro-a-mesa",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 15 de dezembro",
+      "date": "15 de dezembro de 2026",
+      "publishedAt": "2026-12-15",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O pão que chega inteiro à mesa",
+      "subtitle": "Algumas fatias prontas dão início ao café. O restante do pão pode ficar na tábua, para cortar à medida que a mesa pede.",
+      "body": [
+        "O café da manhã de sábado costuma acontecer em etapas. Alguém já encontrou a manteiga, outra pessoa ainda vem da rua, e a primeira xícara termina antes que todas as cadeiras sejam ocupadas. Nessas horas, gosto da ideia de pôr o pão na mesa ainda quase inteiro. As primeiras fatias dizem que já se pode comer; o restante fica ali para quando alguém quiser mais. Não é uma montagem que precise chegar pronta. A mesa se completa conforme as pessoas se sentam, e o pão acompanha essa diferença de ritmo sem cobrar que todos comecem ao mesmo tempo.",
+        "## Corte só o começo",
+        "Para duas pessoas, duas ou três fatias formam um começo confortável. Numa mesa de quatro, uma por pessoa já dá acesso a quem se senta primeiro; não é preciso calcular de véspera quantas cada um vai querer. Prefiro deixar as primeiras fatias ao lado do pão, em vez de escondê-las debaixo dele ou abri-las num leque que tome a tábua inteira. Assim, quem quer só um pedaço o encontra sem precisar erguer o pão, e quem quer uma fatia mais grossa ainda pode pedir. Se há crianças à mesa, um adulto pode cortar na bancada e trazer a próxima rodada já pronta.",
+        "A primeira fatia tampouco precisa definir as demais. A ponta mais firme tem quem goste dela justamente por isso, enquanto o miolo de uma fatia fina cabe melhor no pequeno prato de alguém que ainda vai almoçar cedo. Quando o pão tem formato irregular, vale partir a fatia mais larga em duas, se for o caso, em vez de obrigar todo mundo a lidar com uma porção do mesmo tamanho. É um gesto simples que funciona melhor quando você corta em resposta a um pedido real. Se a mesa ficar quieta por um tempo, o pão que ainda não foi fatiado pode simplesmente esperar.",
+        "## A tábua não precisa passar de mão em mão",
+        "A tábua da mesa funciona melhor quando tem endereço. Em uma mesa pequena, escolha um ponto onde ela fique inteiramente apoiada, sem invadir o espaço de uma xícara ou de um prato. Num grupo maior, deixe a tábua perto de quem vai cortar, sem esperar que cada pessoa atravesse a mesa para alcançá-la. As fatias viajam num prato leve, que você pode pousar diante de quem pediu. Essa diferença importa: o prato circula com facilidade, mas fazer um pão inteiro, uma tábua e uma faca darem a volta numa mesa cheia é criar um pequeno problema para resolver a cada pedido.",
+        "Se a mesa balança, está muito ocupada ou tem um tecido que desliza, corte na bancada e use a tábua só para servir. Nem todo café precisa ter o corte à vista. Em alguns dias, o melhor lugar para cortar é onde já existe espaço para os cotovelos, e o pão fatiado pode voltar no mesmo prato que trouxe a primeira rodada. Na sala, reconheço que o arranjo funciona quando consigo entregar a fatia sem pedir que alguém recolha o copo da frente, empurre a manteiga para o lado ou segure uma tábua que ficou maior do que a ocasião.",
+        "## Migalhas num lugar só",
+        "Há pães que soltam umas poucas migalhas e há os que deixam pequenas lascas de casca por onde passam. Se a casca é quebradiça, cortar sobre uma tábua maior faz diferença porque sobra superfície dos dois lados. Separe no prato as fatias prontas antes de voltar a cortar; assim você não precisa buscar um lugar entre as que já estão à espera. O guardanapo de linho ou algodão pode ficar dobrado ao lado para quem está comendo. Debaixo da tábua, além de recolher migalhas que talvez sejam difíceis de sacudir mais tarde, um tecido pode atrapalhar se a superfície ficar instável.",
+        "No fim, volte com a tábua para a cozinha e recolha as migalhas ali, com espaço para trabalhar. Um sulco raso na borda pode segurar algumas lascas que escorregam, mas não faz o trabalho inteiro. Se já existe em casa uma tábua lisa com área suficiente, experimente primeiro com ela. Reserve uma faixa para apoiar o pão e outra para as próximas fatias. Depois de um café normal, observe onde as migalhas foram parar e se você precisou mudar alguma coisa de lugar para terminar de cortar. É uma forma de descobrir se falta borda ou se bastava um pouco mais de espaço livre.",
+        "## O que volta da mesa",
+        "Nem sempre vale antecipar o destino das sobras. Às vezes, o pedaço que voltou será o melhor começo para o sanduíche do dia seguinte; em outros casos, as duas últimas fatias já têm lugar no café da tarde. Em vez de cortar o restante por hábito, guarde-o na forma que favorece o próximo uso e siga as orientações de conservação do rótulo quando houver. Se a embalagem é grande ou já está difícil de fechar, vale lembrar como você costuma guardar aquele tipo de pão antes de decidir o que fazer. O objetivo é evitar que as fatias que ninguém pediu se tornem uma tarefa.",
+        "## Da Curadoria: uma tábua larga de borda discreta",
+        "Para quem serve pão com frequência, a peça que eu procuraria é uma tábua de corte e serviço ampla, com uma base firme e um sulco raso que seja fácil alcançar na limpeza. Antes de escolher, meça o trecho livre de uma mesa posta de verdade, com os pratos e as xícaras que vocês usam. Confira também se a peça cabe na pia e no lugar em que vai secar e ser guardada. Uma tábua pode parecer perfeitamente proporcionada no balcão vazio de uma loja e ser grande demais no único trecho da sua mesa que não recebe pratos ou talheres.",
+        "Vale olhar para a largura útil, dentro da borda, e testar com um pedaço de papel do mesmo tamanho sobre a mesa. Se ali cabem o pão mais comprido que você costuma trazer para casa e duas fatias ao lado, há uma boa chance de o arranjo já atender ao seu café. Olhe ainda se a borda permite pegar a tábua com as duas mãos, sem raspar nas xícaras. Se a maioria das refeições acontece com duas pessoas, talvez a tábua de sempre seja suficiente e um prato pequeno resolva a circulação. O gesto que faz o café ganhar tempo não está na peça nova: está em cortar o começo e deixar o restante disponível para a próxima pessoa que, de fato, quiser pão."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-15/o-pao-que-chega-inteiro-a-mesa-1.webp",
+          "alt": "Pão parcialmente fatiado sobre tábua de madeira à mesa.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-15/o-pao-que-chega-inteiro-a-mesa-2.webp",
+          "alt": "Fatias de pão e migalhas sobre uma tábua de madeira, junto a um guardanapo.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1215-ritual"
+      ],
+      "curatorialNote": "Corte só as primeiras fatias e deixe o restante do pão na tábua.",
+      "wordCount": 1040
+    },
+    {
+      "id": "a-1215-o-que-o-espelho-mostra-da-porta",
+      "slug": "o-que-o-espelho-mostra-da-porta",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 15 de dezembro",
+      "date": "15 de dezembro de 2026",
+      "publishedAt": "2026-12-15",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O que o espelho mostra da porta",
+      "subtitle": "Um reflexo pode abrir a sala para a luz ou revelar o que fica depois do corredor. Faça o teste de quem chega, de quem atende e de quem já está sentado à mesa.",
+      "body": [
+        "A campainha toca no fim do dia. Você abre a porta só o suficiente para receber um pacote, mas percebe que o espelho mostra, do outro lado da entrada, a porta do quarto entreaberta. A mesma peça que à tarde trazia o brilho da janela para a parede acaba de fazer outra coisa: expôs um trecho da casa que a porta, sozinha, deixaria fora de vista. Não é preciso desmontar a entrada inteira por causa disso. Vale descobrir em que ponto a imagem aparece, para quem e em qual momento. O espelho recolhe uma cena diferente a cada passo, e é possível escolher uma cena melhor.",
+        "O critério aqui é a privacidade, não o tamanho da entrada. A preocupação pode ser com o quarto, com quem está sentado à mesa de pijama ou com a mesa de trabalho que continua em uso perto da hora do jantar. Identifique o trecho que você realmente prefere resguardar. Uma planta, uma janela de vidro difuso ou um pedaço de parede clara podem aparecer sem constrangimento. Saber o que você aceita mostrar evita resolver a questão apagando as luzes, fechando sempre a mesma porta ou pedindo a alguém que saia de um lugar onde costuma ficar.",
+        "## Faça o caminho de quem entra",
+        "Abra a porta como abriria ao chegar com uma encomenda. Pare no ponto onde costuma liberar a passagem, sem procurar o melhor ângulo para uma foto. Imagine ali o centro do espelho. Se quiser comparar duas paredes, peça a alguém que segure com firmeza um espelho pequeno que vocês já tenham, perto de cada posição e paralelo à parede. Não é preciso erguê-lo além de uma altura confortável nem deixá-lo apoiado de forma improvisada. A amostra serve para revelar parte da cena, não para simular com exatidão os limites de uma peça maior.",
+        "Depois, faça o percurso ao contrário. Saia da sala em direção à porta e veja se há um ponto onde você pode parar sem impedir a passagem. Se o espelho for para conferir a roupa, observe o que dá para ver dali, com os pés no lugar que você de fato usaria. Uma peça curta não precisa mostrar o corpo todo se o hábito é só ajeitar a gola. E, quando alguém só consegue se ver recuando até o batente, o problema talvez esteja no lugar escolhido, não no tamanho do vidro.",
+        "## Veja a casa de outras alturas",
+        "Olhe para a parede escolhida de onde se toma café ou se conversa com uma visita. Sentado à mesa, talvez você veja no espelho uma abertura para o corredor dos quartos que passaria despercebida em pé. Um espelho maior pode incluir ainda a bancada onde ficam correspondências e objetos pessoais. Se a entrada dá para um hall compartilhado, verifique também o que aparece do lado de fora quando a porta fica entreaberta. Às vezes o incômodo está num único ângulo, mas é o mesmo ângulo em que você atende a campainha.",
+        "Para transformar a impressão em uma escolha, compare o reflexo em três situações: porta só frestada para ouvir quem chama, abertura suficiente para receber uma sacola e passagem livre para uma visita entrar. Peça a alguém que fique do lado de dentro durante o teste e diga, sem fotografar, se aparece o objeto que vocês gostariam de preservar. Não basta olhar o espelho exatamente de frente. Ao se deslocar para liberar a passagem, uma pessoa pode encontrar por alguns segundos uma vista que ninguém tinha percebido. É nesse instante, e não na posição da foto, que o espelho realmente participa da entrada.",
+        "Em casa compartilhada, peça que as pessoas de alturas diferentes experimentem o ponto de parada. Uma pessoa que usa o espelho sentada vai perceber reflexos e obstáculos que não aparecem para alguém em pé. Vale perguntar o que cada uma precisa ver, em vez de buscar uma medida média que agrade apenas no desenho. Pode surgir uma divisão simples: aquele espelho fica para a entrada, onde o reflexo de luz é bem-vindo, e a conferência de corpo inteiro continua em outro lugar que já atende melhor.",
+        "## Espere a noite antes de decidir",
+        "Um espelho pode trazer para o campo de visão uma parte clara da sala, mas não substitui a luz de que você precisa para achar a fechadura ou reconhecer um degrau. Em vez de buscar o ponto mais luminoso a qualquer custo, note se a claridade refletida é confortável. Uma cortina clara iluminada de lado pode ser uma vista mais suave que o sol no vidro. Se a luz direta só aparece em certo período, compare nessa hora também. Uma parede que funciona no começo da manhã pode ser menos agradável quando o sol muda de lado.",
+        "Depois de escurecer, acenda apenas as luzes que a casa costuma deixar acesas. Veja se a lâmpada exposta do corredor, o foco de um abajur ou a televisão aparece no trecho que chamou sua atenção durante o dia. Se o brilho vem de uma única fonte, experimente mudar de parede ou sair um pouco da linha de visão dela antes de pensar em trocar a luminária. Quando a única posição possível devolve luz forte diretamente nos olhos, deixar aquele pano de parede vazio pode ser a decisão mais bonita.",
+        "## Escolha a moldura depois do reflexo",
+        "Para a Curadoria, a peça que faz sentido nesse recorte é um espelho pequeno de parede, estreito, com contorno arredondado e moldura fina. O contorno ajuda a não disputar com as linhas retas do batente, enquanto a largura menor pode evitar que o reflexo inclua partes indesejadas da sala. Compare as dimensões externas com a área efetiva de vidro. Uma borda muito larga pode consumir uma parte importante da superfície num modelo compacto. Se gostar do aspecto da madeira, olhe a espessura de perfil, não só a cor anunciada na foto de frente.",
+        "Reserve espaço entre o espelho e o curso da porta. O vidro, a moldura e o suporte acrescentam profundidade, e esse volume conta mesmo se o desenho couber no papel. Antes de escolher, confira o peso da peça, o sistema de fixação indicado pelo fabricante e se ele é compatível com o local. Se houver dúvidas sobre o suporte ou a parede, procure orientação profissional. Um espelho destinado à parede não deve ficar solto sobre um móvel estreito enquanto espera a instalação. Para decidir o contorno visual, papel ou cartão cumprem bem esse papel provisório.",
+        "Se duas posições parecerem equivalentes, dê preferência à que funciona com menos ajustes: sem fechar uma porta para esconder o corredor, sem mudar uma cadeira de lugar, sem acender outra luz só para se ver. Repare, por fim, no que acontece quando você passa sem nenhuma intenção de olhar. Talvez apareça um trecho de parede mais clara, a dobra da cortina ou um brilho suave no fim da tarde. A entrada continua do mesmo tamanho e conserva a discrição. O espelho encontrou um lugar quando sua presença não pede que a casa mude de hábito para acomodá-lo."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-15/o-que-o-espelho-mostra-da-porta-1.webp",
+          "alt": "Espelho de moldura fina em um corredor de entrada, refletindo luz de uma janela.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-15/o-que-o-espelho-mostra-da-porta-2.webp",
+          "alt": "Detalhe da moldura curva de madeira e da janela refletida no vidro.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1215-casa2"
+      ],
+      "curatorialNote": "Veja o reflexo com a porta aberta e fechada antes de escolher a posição.",
+      "wordCount": 1137
+    },
+    {
       "id": "a-1214-a-planta-que-precisa-caber-na-janela",
       "slug": "a-planta-que-precisa-caber-na-janela",
       "pillar": "Casa",
@@ -5044,6 +5313,76 @@ window.LAVI_EDICOES = {
       "spec": "Confira o espaço ocupado pela base e se o cabeçote consegue mirar o papel sem jogar luz na tela.",
       "img": "/edicoes/2026-12-14/a-luz-que-muda-de-lado-2.webp",
       "alt": "Detalhe da cúpula verde-oliva de uma luminária articulada.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1215-casa",
+      "slug": "p-1215-casa",
+      "name": "Fita de pintura de baixa aderência",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Parede",
+      "why": "Segura os moldes de papel durante o ensaio de composição.",
+      "spec": "Confira se a fita é indicada para o acabamento, teste num ponto discreto e retire conforme o fabricante. Use só nos papéis, não nos quadros.",
+      "img": "/edicoes/2026-12-15/os-quadros-antes-da-parede-2.webp",
+      "alt": "Mão prende à parede a ponta de um molde de papel com fita de pintura.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1215-corpo",
+      "slug": "p-1215-corpo",
+      "name": "Leque dobrável de tecido",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Cotidiano",
+      "why": "Abre quando a espera se alonga e cabe fechado num bolso da bolsa.",
+      "spec": "Confira se abre com pouco esforço e sem estalo alto. Prefira hastes lisas, tecido leve e acabamento fácil de cuidar.",
+      "img": "/edicoes/2026-12-15/o-leque-que-cabe-na-espera-2.webp",
+      "alt": "Leque aberto com hastes de madeira e tecido escuro.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1215-estilo",
+      "slug": "p-1215-estilo",
+      "name": "Bermuda de sarja leve de algodão",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Vestuário",
+      "why": "Tem estrutura suficiente para combinar com a camisa que você já usa.",
+      "spec": "Prove em pé e sentado. Confira transparência contra a luz, onde a barra encontra o joelho e se os bolsos acomodam o que você leva.",
+      "img": "/edicoes/2026-12-15/a-bermuda-depois-de-sentar-2.webp",
+      "alt": "Detalhe do bolso e da barra costurada de uma bermuda de algodão.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1215-ritual",
+      "slug": "p-1215-ritual",
+      "name": "Tábua larga com canaleta rasa",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Mesa",
+      "why": "Serve de apoio para fatiar e levar o pão inteiro à mesa.",
+      "spec": "Compare o tamanho da tábua com o do pão e com a largura livre da mesa. A base precisa assentar firme e a canaleta deve ser fácil de limpar.",
+      "img": "/edicoes/2026-12-15/o-pao-que-chega-inteiro-a-mesa-2.webp",
+      "alt": "Fatias de pão e migalhas sobre uma tábua de madeira, junto a um guardanapo.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1215-casa2",
+      "slug": "p-1215-casa2",
+      "name": "Espelho estreito de bordas arredondadas",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Entrada",
+      "why": "Dá um ponto de consulta na saída sem dominar a parede.",
+      "spec": "Procure tamanho que funcione de onde você costuma se olhar e confira o suporte e as instruções de instalação do fabricante.",
+      "img": "/edicoes/2026-12-15/o-que-o-espelho-mostra-da-porta-2.webp",
+      "alt": "Detalhe da moldura curva de madeira e da janela refletida no vidro.",
       "imageWidth": 506,
       "imageHeight": 250
     }
