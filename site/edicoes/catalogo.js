@@ -1,6 +1,279 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1216-o-descanso-que-espera-a-panela",
+      "slug": "o-descanso-que-espera-a-panela",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 16 de dezembro",
+      "date": "16 de dezembro de 2026",
+      "publishedAt": "2026-12-16",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O descanso que espera a panela",
+      "subtitle": "Numa mesa pequena, o lugar de servir precisa existir antes de a panela sair da cozinha.",
+      "body": [
+        "A panela ainda está no fogão quando alguém leva os pratos para a mesa. Vão também os copos, os talheres e a tigela de salada. Parece que coube tudo. Só no momento de trazer o jantar aparece a pergunta que ninguém fez antes: onde a panela vai ficar? Uma pessoa puxa o copo para junto do prato. Outra levanta a salada. Quem está de pé espera com as duas mãos ocupadas enquanto a mesa tenta abrir espaço.",
+        "Em muitas casas, essa pequena negociação se repete porque a mesa é posta para quem vai comer, mas não para o que vai chegar. Marcar de saída o lugar da panela muda a ordem dos gestos. Em vez de preencher toda a superfície e depois tirar coisas às pressas, você começa pelo objeto que não convém ter de desviar no último minuto. O descanso de panela tem essa função na arrumação: mesmo vazio, diz que uma parte da mesa já está ocupada.",
+        "## A mesa enquanto a panela ainda está no fogão",
+        "Escolha o lugar com a panela fria e vazia. Coloque-a sobre o descanso, no ponto em que imagina servir, e sente-se nas cadeiras que serão usadas. Da cadeira mais próxima, veja se a alça fica no caminho do braço quando você pega o copo. Pense em quem serve e de que lado vai se aproximar. A mesa parece maior vista de cima do que quando há duas pessoas sentadas, e o espaço ao lado de um prato pode ser exatamente onde alguém apoia o antebraço.",
+        "Vale testar com a concha ou a colher que de fato vai à mesa. Para se servir, é preciso ter espaço para retirar a colher e girar em direção ao prato, não só para alcançar a panela. Às vezes o centro parece a escolha mais óbvia, mas deixa todo mundo inclinado sobre os copos. Pode ser mais cômodo reservar uma das pontas, se ela estiver livre, longe da borda e ao alcance de quem vai servir. Gire a peça vazia para ver onde ficam os cabos. Eles não precisam ficar virados para a passagem nem disputar lugar com o prato ao lado.",
+        "Imagine agora a chegada pela cozinha. A pessoa que traz a panela precisa conseguir pousá-la sem pedir que alguém levante uma cadeira ou abra espaço entre duas taças. Uma mesa encostada na parede pode acomodar bem dois pratos e ainda assim não oferecer um ponto fácil de alcançar com as duas mãos. Se a panela só cabe atrás de outros objetos, aquele lugar serve para guardar algo durante a refeição, mas não é um bom ponto de chegada.",
+        "## Quando a mesa não precisa receber tudo",
+        "Servir a panela no centro funciona bem num jantar de dois quando a peça é pequena e a passagem está livre. Em outro dia, a mesma mesa pode receber quatro pessoas, com os pratos quase se tocando. Não é preciso insistir na mesma composição. Os pratos podem sair servidos da cozinha, e quem quiser repetir encontra a panela onde ela já estava. Você pode levar à mesa só a salada e deixar os copos onde cada pessoa os alcança.",
+        "Uma bancada ou um aparador firme também pode ser o lugar de servir, desde que o acabamento e o apoio sejam adequados, a peça fique longe da borda e ninguém precise cruzar uma passagem apertada com a panela. Veja de onde vêm a colher e os pratos. Se o aparador é onde todo mundo deixa chave e correspondência, retire essas coisas antes. Ele não precisa parecer uma estação de serviço: basta que a panela tenha lugar e que sobre uma faixa livre para apoiar um prato de cada vez.",
+        "Nem tudo o que não coube precisa ir para o aparador. Água pode ficar à mesa e a bebida que só uma pessoa toma pode ficar na cozinha. O saleiro, se ninguém costuma usá-lo, não precisa ocupá-la por convenção. Escolher o que fica perto é mais útil do que procurar peças cada vez menores para enfileirar sobre o tampo. A disposição deve acompanhar o jantar como ele é, não a imagem de uma mesa pronta que ainda não recebeu ninguém.",
+        "## O tampo também entra na escolha",
+        "Um descanso bonito não corrige um apoio instável. Com a panela fria, confira se a base assenta sem balançar e se o descanso fica plano no tampo. Uma peça larga e inteiriça pode ser mais fácil de posicionar do que várias pequenas. Evite improvisar uma altura com potes, tábuas ou camadas de tecido. Uma toalha ou um jogo americano que funciona bem sob o prato não substitui um apoio indicado para receber uma panela quente.",
+        "Confira a orientação de quem fez tanto o descanso quanto o tampo. Na mesma casa, um aparador folheado pode exigir cuidados diferentes dos de uma bancada. Cortiça, cerâmica e madeira não são intercambiáveis só porque aparecem na mesma prateleira da loja. Nem uma peça grossa, por si só, garante que um acabamento fique livre de marcas. Se a compatibilidade não estiver clara, prefira servir num ponto adequado na cozinha em vez de fazer o primeiro teste com o jantar quente.",
+        "Quando a refeição acaba, é fácil esquecer que o descanso fez parte dela. Espere a panela e o apoio esfriarem conforme a orientação do fabricante antes de guardar ou limpar. Se a base perdeu a forma, ficou quebradiça ou já não assenta bem, deixe de usá-la com a panela. Seque e guarde apenas do modo indicado para o material. Uma peça que fica junto aos itens usados para pôr a mesa tem mais chance de chegar a tempo do que uma que mora atrás das assadeiras.",
+        "## Uma peça para procurar na Curadoria",
+        "Eu começaria por um descanso largo de cortiça, inteiriço e com bordas planas, desde que o fabricante indique o uso pretendido e a compatibilidade com o tampo. Mais que escolher pela aparência, meça a base da panela que você de fato gosta de pôr à mesa. Compare essa medida com a área útil do descanso, não com a largura total de uma peça com aro ou abertura. Se já há em casa um apoio adequado que assenta bem, não há motivo para comprar outro. Talvez só falte pô-lo à mesa antes dos copos.",
+        "No jantar seguinte, experimente começar por ali. Deixe o descanso vazio, ponha os pratos ao redor e repare no que o espaço reservado impede de acrescentar. Pode ser uma jarra grande que ficaria melhor na bancada. Pode ser nada: os copos só precisam ir um pouco mais para perto dos pratos. Quando a panela chega, ninguém precisa descobrir o que tirar. A primeira colherada ainda solta vapor, mas a mesa já estava pronta para recebê-la."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-16/o-descanso-que-espera-a-panela-1.webp",
+          "alt": "Descanso redondo de cortiça sobre mesa de madeira posta para uma refeição.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-16/o-descanso-que-espera-a-panela-2.webp",
+          "alt": "Panela escura apoiada sobre um descanso de cortiça, junto a um prato claro.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1216-casa"
+      ],
+      "curatorialNote": "Reserve o lugar da panela antes de pôr os pratos.",
+      "wordCount": 1081
+    },
+    {
+      "id": "a-1216-o-cabelo-depois-do-capacete",
+      "slug": "o-cabelo-depois-do-capacete",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 16 de dezembro",
+      "date": "16 de dezembro de 2026",
+      "publishedAt": "2026-12-16",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O cabelo depois do capacete",
+      "subtitle": "Na chegada de bicicleta ou moto, um minuto longe do espelho já muda a maneira de retomar o dia.",
+      "body": [
+        "O caminho termina na garagem, mas o calor do trajeto ainda vem junto no elevador. Quando o capacete sai, o cabelo guarda a forma em que passou os últimos vinte minutos: a franja deitada para um lado, uma dobra acima da orelha, a raiz um pouco úmida na nuca. O braço já vai na direção do espelho, como se fosse possível resolver tudo entre um andar e outro. Talvez seja cedo. Antes de tentar corrigir a forma, vale dar ao cabelo um instante sem nada por cima.",
+        "Chegar é uma parte da viagem que raramente entra na conta. Calculamos o semáforo que demora, onde cabe estacionar e quanto tempo leva para guardar a bicicleta. Não contamos a passagem da rua para a mesa do trabalho, nem o pequeno constrangimento de aparecer na porta de alguém ainda com o fôlego do caminho. Mas esse intervalo, que pode durar só o tempo de encher um copo de água, é o que separa a urgência de se recompor da possibilidade de fazer isso com alguma calma.",
+        "## Primeiro, um lugar para pousar as coisas",
+        "Numa manhã comum, o problema nem sempre é o cabelo. É tentar mexer nele segurando chaves, bolsa e capacete ao mesmo tempo. Em casa, o primeiro gesto pode ser largar as chaves no lugar de sempre e guardar o equipamento antes de ir ao banheiro. No trabalho, pode ser passar pela mesa ou pelo armário antes de procurar um espelho. O endereço não importa tanto quanto ter as mãos livres. A pausa serve também para perceber se há algo a fazer ou se foi apenas a primeira olhada que assustou.",
+        "Não é preciso cuidar do cabelo diante de quem acabou de chegar. Em certos escritórios, o único espelho grande fica num corredor de passagem. Num café, o banheiro pode estar ocupado justamente na hora em que se tem menos vontade de ficar circulando. Um pano pequeno, dobrado no bolso acessível da mochila, permite absorver a umidade mais evidente sem montar uma nécessaire na pia. O acabamento, se ainda fizer falta, espera até que haja um lugar em que não se sinta observado.",
+        "## O pano encosta, não arrasta",
+        "A parte que parece fora do lugar costuma convidar a esfregar. Por trás da orelha, porém, pode bastar encostar um canto seco do pano e mudar de canto na próxima vez. Na nuca, onde o calor se demora, dá para fazer o mesmo com a mão espalmada, sem puxar o comprimento. O objetivo não é secar o cabelo inteiro. É só tirar aquela primeira umidade que faz a raiz aderir de novo à pele, mesmo depois de ser afastada com os dedos.",
+        "Texturas diferentes pedem gestos diferentes. Numa franja lisa, talvez se queira tirar o excesso e ver onde ela cai antes de passá-la para o lado. Num cabelo ondulado, apertar de leve uma mecha entre as dobras do tecido pode ser mais útil do que tentar alinhá-la desde a testa. Para quem tem cachos ou tranças, faz sentido olhar a área junto ao rosto primeiro. Muitas vezes é a única que incomoda. Nada exige que o restante acompanhe o movimento.",
+        "A água da torneira é uma opção, não uma etapa. Um dedo úmido pode devolver movimento à ponta dobrada, mas passar a mão molhada na cabeça toda cria outro problema se ainda for preciso entrar numa sala fria ou sair de novo. Vale começar justamente na parte em que a marca se vê mais. Um espelho comum, de frente, basta. A luz dura de cima e o zoom da câmera costumam puxar a atenção para detalhes que não aparecem numa conversa.",
+        "## Uma rotina que não precisa parecer um ritual",
+        "Quem chega em casa para trabalhar pode deixar a toalha perto do espelho em que já se olha. Quem sai de bicicleta cedo e volta só à noite pode guardá-la limpa e seca num compartimento separado da mochila. Se a usou na ida e ela ficou úmida, vale tirar da bolsa ao chegar e pôr para secar onde isso seja possível. Quando não houver lugar, melhor mantê-la separada dos papéis e da roupa limpa até poder abrir a bolsa em casa.",
+        "A rotina também cabe no dia em que não há uma toalha. Um canto seco de um lenço limpo, se estiver à mão, pode cumprir a mesma tarefa. E, quando nem isso está disponível, não fazer nada durante um minuto é uma opção de verdade. Você guarda o capacete, toma água, vê se a marca já se acomodou e só então decide se quer ajeitar de novo. A utilidade da sequência é justamente não depender de um objeto especial.",
+        "Tentar resolver a chegada ainda no trajeto é inverter a ordem. Não vale afrouxar o capacete, mudar o encaixe nem acrescentar tecido por dentro para preservar o penteado. Se você precisa pedalar ou pilotar de novo logo depois, talvez nem compense recompor tudo na primeira parada. Tirar a umidade mais incômoda e deixar a franja para o destino final costuma ser suficiente para atravessar essa parte do dia.",
+        "## Na curadoria, uma toalha pequena",
+        "Eu escolheria uma toalha de algodão macio, lisa, sem bordado grosso nem acabamento rígido nas bordas. Uma que, dobrada duas vezes, caiba na palma e ainda ofereça uma face seca quando a primeira já encostou na nuca. Se houver uma boa toalha de rosto em casa, comece por ela. A diferença entre algo que vai sempre na bolsa e algo que fica na prateleira costuma ser o espaço que sobra depois de guardar tudo mais, não a promessa escrita na embalagem.",
+        "A cor merece pouca atenção, mas há um motivo para preferir uma diferente da toalha de academia ou do pano que anda com ferramentas da bicicleta: encontrar a sua sem abrir tudo. Em casa, uma argola pequena de tecido ajuda se o lugar de secar for um gancho. No escritório, onde talvez não haja um gancho livre, uma peça fina e sem volume é mais fácil de levar de volta para lavar. O destino do pano depois do uso tem tanto peso quanto a sensação boa do primeiro toque.",
+        "No fim, o cabelo não precisa voltar ao estado em que saiu de casa. A risca pode mudar de lado e a franja pode não obedecer inteiramente. A pequena diferença é que, quando você finalmente olha no espelho, já não está tentando tirar a rua de si às pressas. A bicicleta ficou guardada, o capacete também, e há tempo para escolher o que merece mais um gesto e o que pode ficar como está."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-16/o-cabelo-depois-do-capacete-1.webp",
+          "alt": "Ciclista chega em casa e pousa o capacete junto à bicicleta.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-16/o-cabelo-depois-do-capacete-2.webp",
+          "alt": "Toalha clara junto ao capacete, em um móvel de madeira.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1216-corpo"
+      ],
+      "curatorialNote": "Experimente primeiro com uma toalha de rosto que já tenha.",
+      "wordCount": 1059
+    },
+    {
+      "id": "a-1216-a-saia-que-acompanha-o-vento",
+      "slug": "a-saia-que-acompanha-o-vento",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 16 de dezembro",
+      "date": "16 de dezembro de 2026",
+      "publishedAt": "2026-12-16",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A saia que acompanha o vento",
+      "subtitle": "Do ponto de ônibus à sala com ar-condicionado, o movimento diz mais sobre a roupa do que o espelho do provador.",
+      "body": [
+        "O vento chega de lado na esquina. Na rua anterior, entre prédios baixos, a saia quase não se mexia; agora, na passagem aberta entre duas torres, a barra faz uma curva e encosta na perna. A mão vai até o tecido antes mesmo de a gente pensar. Logo adiante há uma padaria fresca, um banco de madeira e uma bolsa para equilibrar no colo. É um percurso comum de verão. Também é um teste bastante melhor para uma saia do que os poucos passos entre o espelho e a cortina do provador.",
+        "Não se trata de impedir que a roupa se mexa. Parte da graça está justamente em perceber o tecido ganhar desenho quando o corpo anda. O que muda a experiência é descobrir se o movimento pede atenção o tempo inteiro. Ninguém precisa passar a tarde com uma mão ocupada segurando a barra por causa de uma peça que parecia fácil de vestir. Mas uma rajada ocasional não torna a saia impraticável. O melhor ponto de partida é pensar onde ela vai circular e em que momento você gostaria de esquecer que está usando aquela roupa.",
+        "## O tecido fora do cabide",
+        "Segure uma ponta da barra e solte. Alguns tecidos caem de volta quase no mesmo lugar; outros abrem antes de descer. Dê dois passos e pare de repente. O tecido continua avançando? Volta encostado às pernas? Não há resposta certa. Uma saia de trama fechada e fina pode cair com mais firmeza do que outra aparentemente mais grossa. A composição ajuda a entender como lavar a peça, mas não substitui ver o que a combinação de tecido e corte faz em movimento.",
+        "Compare, se puder, duas peças de comprimentos semelhantes. Uma reta, com fenda, concentra a abertura num ponto; uma em evasê distribui o movimento pela circunferência. Pregas podem ficar quietas até a passada abrir espaço. Numa saia transpassada, vale observar quanto um painel cobre o outro ao sentar, e não só quando os dois estão alinhados diante do espelho. A mesma fenda discreta, parada, pode abrir bastante ao subir um degrau. Isso pode ser exatamente o que permite um passo confortável, ou um detalhe que você vai preferir em outro trajeto.",
+        "Observe também a luz. A lâmpada do provador nem sempre revela o contraste que aparece quando a roupa passa diante de uma vitrine iluminada ou de uma janela ao sol. Se a transparência importa para você, segure o tecido diante de uma claridade difusa, sem esticá-lo, e confira a peça vestida com roupa íntima semelhante à que costuma usar. É uma escolha de uso, não uma regra sobre o que pode aparecer. Às vezes, um tecido que parece delicado na loja só pede uma combinação diferente para servir ao que você tem em mente.",
+        "## O que acontece por baixo",
+        "Um forro não serve apenas para diminuir a transparência. Ele fica em contato com o corpo e pode alterar o jeito como a camada externa escorrega, assenta ou é puxada durante a caminhada. Passe a mão por dentro da peça, confira onde o forro termina e procure costuras que possam marcar ou incomodar ao sentar. Se o forro for muito mais estreito que a saia, o tecido de fora talvez prometa um passo que o de dentro não deixa dar. Abra uma passada normal, como se estivesse contornando uma poça.",
+        "Também não convém supor que toda saia forrada esquente demais ou que toda saia sem forro seja fresca. Duas camadas próximas e rígidas podem ser desconfortáveis num dia abafado; um forro solto e leve pode ser agradável quando você sai da calçada quente e entra num lugar frio. Sente por um minuto. Veja se o tecido interno sobe ou enrola, se a cintura pede ajuste e se as duas camadas voltam ao lugar sozinhas quando você se levanta. Esse minuto conta mais que uma foto.",
+        "Se o problema é de uma saia que você já tem, experimente o que há em casa antes de decidir pela troca. Uma combinação fina que não se enrole pode resolver uma transparência que só aparece contra a luz. Um ajuste feito por costureira pode dar mais espaço à passada, se as costuras e a construção permitirem. Colocar peso na barra, por outro lado, muda o caimento e pode deixar o acabamento visível; não é a primeira coisa que eu faria. Começaria por usar a peça num passeio curto e anotar o ponto exato em que ela passou a incomodar.",
+        "## Uma roupa para o trajeto inteiro",
+        "No verão brasileiro, o mesmo dia pode ter a calçada exposta, o trem cheio e uma mesa quase embaixo da saída do ar-condicionado. Pense no trecho em que você quer mais liberdade. Se você leva sacolas e precisa abrir uma porta pesada, talvez prefira uma barra que volte depressa ao lugar. Se costuma andar bastante, pode dar prioridade à passada, desde que o tecido não se prenda no calçado ou no que você carrega. Quem vai ficar sentada boa parte da tarde tem outro teste: cruzar e descruzar as pernas sem precisar desembaraçar o forro.",
+        "Experimente com o sapato e a bolsa mais prováveis, não com os que deixam o conjunto mais bonito no espelho. Uma bolsa usada de lado pode levantar o tecido alguns centímetros. Um calçado que faz você encurtar a passada mascara um forro apertado. A blusa usada por dentro também muda o espaço na cintura. Todos esses detalhes são mais fáceis de distinguir quando se altera uma coisa de cada vez. Se a saia funcionava até você colocar a bolsa, talvez a combinação, e não a roupa, seja o ponto a rever.",
+        "## Curadoria: uma midi leve, com forro",
+        "Se depois desses testes faltar uma peça, faz sentido procurar uma saia midi de tecido leve, com forro liso e folga para caminhar. Observe a abertura das duas camadas, a altura da barra em relação ao seu sapato habitual e a forma de lavagem indicada na etiqueta. Prefira experimentar a saia com o bolso ocupado, se houver bolso e você pretender usá-lo. Um celular já é suficiente para mostrar se a lateral vai repuxar. Ao comprar sem provar, medidas da cintura, do comprimento e da largura do forro ajudam mais do que a palavra “fluida” na descrição.",
+        "A saia que vale guardar é aquela que deixa você fazer sua vida. Ela pode se abrir um pouco na esquina, cair de novo no ponto de ônibus e dobrar naturalmente quando você se acomoda à mesa. Talvez nem seja a peça cujo tecido mais impressiona pendurado. Mas, quando sobram as duas mãos para pegar o café e abrir a porta, é bem provável que você a escolha outra vez."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-16/a-saia-que-acompanha-o-vento-1.webp",
+          "alt": "Mulher caminha por uma calçada arborizada com uma saia midi em tom de terracota.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-16/a-saia-que-acompanha-o-vento-2.webp",
+          "alt": "Detalhe do forro de uma saia terracota, aberto sobre tecido claro.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1216-estilo"
+      ],
+      "curatorialNote": "Observe como a saia responde ao vento e ao passo antes de escolher.",
+      "wordCount": 1081
+    },
+    {
+      "id": "a-1216-a-travessa-que-cabe-na-geladeira",
+      "slug": "a-travessa-que-cabe-na-geladeira",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 16 de dezembro",
+      "date": "16 de dezembro de 2026",
+      "publishedAt": "2026-12-16",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A travessa que cabe na geladeira",
+      "subtitle": "Uma sobremesa gelada começa na prateleira e termina à mesa. O caminho entre as duas ajuda a escolher em que servi-la.",
+      "body": [
+        "No sábado, antes de alguém perguntar pela sobremesa, já existe uma discussão muda na geladeira. A jarra de água está no lugar mais alto, a panela do almoço ocupa o fundo e um pote que ninguém lembra de abrir toma a melhor parte da frente. A travessa de creme ainda está na bancada. A receita saiu como devia, mas faltou decidir onde ela passaria a tarde. É nesse ponto, depois de mexer a última colherada, que uma travessa bonita pode se revelar pouco prática.",
+        "Uma sobremesa gelada pede espaço duas vezes. Primeiro, o espaço onde ela espera, protegida e nivelada. Depois, aquele onde passa de mão em mão ou recebe a primeira colher. Entre os dois há uma porta, talvez um corredor e, quase sempre, alguém perguntando se precisa tirar alguma coisa da mesa. Pensar nesse caminho antes de preparar o doce muda pouco o trabalho e muito a maneira de servir.",
+        "## A medida da porta aberta",
+        "A largura da prateleira é só o começo. Com a porta aberta no ângulo que a cozinha permite, observe o vão por onde o recipiente realmente vai passar. Numa cozinha estreita, o puxador encontra a parede ou uma cadeira impede a abertura inteira. As bandejas presas à porta avançam para dentro quando ela fecha. O que coube numa medição de frente pode pedir uma manobra que não dá para fazer com uma travessa cheia.",
+        "Vale ensaiar com o recipiente vazio, já tampado. Deslize até a posição em que ele ficaria e feche a porta devagar, sem forçar. Veja se há espaço para as mãos dos dois lados, se a tampa fica acessível e se a travessa repousa inteira na prateleira. Uma altura aparentemente sobrando pode desaparecer sob a saliência de uma tampa com puxador. E uma borda fina na travessa faz diferença se a mão precisa entrar de lado para pegá-la.",
+        "Não é preciso desocupar a geladeira inteira para receber uma sobremesa. Às vezes basta passar a jarra para o lugar que ficará livre quando a água for servida, ou planejar o doce em dois recipientes que já se acomodam bem. Se só uma travessa cabe sem que seja necessário tirar três coisas e sustentá-las no braço, é aquela que vale usar. O espaço medido inclui esse pequeno direito de retirar o doce sem desmontar o resto.",
+        "## A sobremesa já na peça de servir",
+        "Creme de coco com calda de ameixa, mousse de maracujá, pavê de limão: o que chega frio à mesa muitas vezes não precisa trocar de recipiente. Se a receita permite, monte na peça em que vai servir. Dá para distribuir as camadas olhando de cima, limpar a borda antes de tampar e evitar aquele esforço de transferir tudo depois, quando o doce já tomou forma. A primeira colherada não precisa encontrar uma superfície intocada. Precisa encontrar uma colher apropriada e espaço para passar.",
+        "O vidro transparente conta um pouco do que vai ser servido. Num pavê, aparecem as camadas junto aos cantos; num creme uniforme, a cobertura já basta para indicar o sabor. Não é uma obrigação caprichar até o último milímetro. O ganho mais simples está em reconhecer o que há no recipiente sem levantar a tampa e em perceber quanto restou antes de escolher onde guardá-lo de novo.",
+        "Se a finalização for crocante ou se a calda interessar só a parte da mesa, reserve-a à parte. Farofa doce, raspas de chocolate ou uma calda mais ácida podem ficar em um pequeno recipiente ao lado. Assim, não é necessário abrir a sobremesa várias vezes para decidir o ponto de montagem, e cada pessoa pode dosar o que acompanha sua porção. A tampa não precisa ser alta para abrigar um adorno que pode entrar por último.",
+        "## Da prateleira à primeira colher",
+        "Antes de buscar a travessa, abra um lugar na mesa perto de quem vai servir. É frequente haver espaço em teoria e nenhum na prática: uma colher de arroz ainda atravessa o prato principal, os copos vieram para o centro e o descanso de panela não saiu do lugar. Não é necessário recolher tudo. Basta limpar uma superfície firme, deixar a colher de servir à mão e decidir onde a tampa será apoiada sem molhar a toalha ou ocupar o prato de alguém.",
+        "Se o vidro for pesado, retire a travessa com as duas mãos, sem contar com a tampa como pega. Um caminho curto pode ficar complicado quando é preciso fechar a porta da geladeira, contornar uma criança ou alcançar o outro lado da mesa. Peça que alguém abra passagem, ou use primeiro um apoio limpo na bancada. Essa breve parada funciona melhor do que tentar fazer tudo de uma vez com a sobremesa nas mãos.",
+        "Em uma mesa comprida, considere servir as primeiras porções de um ponto fixo e distribuir os pratos. Em uma mesa pequena, a travessa pode ficar no centro, se não diminuir o espaço de quem está à volta. Não é a ocasião que determina o gesto, mas a possibilidade de cortar ou colher sem procurar equilíbrio. Se a ideia for guardar o restante, volte a cobrir e refrigerar conforme a orientação da receita, sem deixá-lo na mesa só porque o almoço virou conversa.",
+        "## Na Curadoria: uma travessa baixa, com tampa",
+        "Eu olharia primeiro as dimensões externas, com tampa, e só depois a capacidade informada. A medida útil para uma sobremesa é a que deixa uma folga entre a última camada e a cobertura. Para a geladeira, valem a largura com bordas e presilhas e a altura com o puxador, se houver. Uma travessa baixa, de vidro transparente, com tampa removível e bordas fáceis de segurar, costuma ser uma boa candidata para quem quer usar a mesma peça para montar, guardar e servir. O tamanho certo, porém, é o que funciona na sua prateleira e na sua mesa.",
+        "Na loja, avalie como a tampa sai e entra; em casa, teste esse gesto com a travessa vazia na prateleira. Se a tampa precisaria ser erguida muito, ou se as travas só abrem com espaço dos lados, talvez não sirva para o seu arranjo. Confira também as instruções da peça antes de levá-la ao calor, ao congelador ou à lava-louças. Se o que você já tem passa no ensaio, não há motivo para trocar. Uma tampa adequada ou a decisão de fazer duas porções menores pode resolver melhor do que comprar outra travessa.",
+        "Na hora do doce, ninguém vai reparar que você mediu o vão da porta. Vão reparar, talvez, que havia onde apoiar a colher e que o creme chegou sem uma pausa para reorganizar o almoço. A parte mais bonita de uma travessa bem escolhida é essa facilidade quase invisível. Ela não governa a mesa. Cabe nela."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-16/a-travessa-que-cabe-na-geladeira-1.webp",
+          "alt": "Travessa baixa de vidro com sobremesa em uma prateleira da geladeira.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-16/a-travessa-que-cabe-na-geladeira-2.webp",
+          "alt": "Sobremesa em uma travessa de vidro sobre mesa com toalha clara.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1216-ritual"
+      ],
+      "curatorialNote": "Antes de montar a sobremesa, teste se a travessa cabe com tampa e pode sair sem inclinar.",
+      "wordCount": 1090
+    },
+    {
+      "id": "a-1216-o-lugar-do-balde-entre-duas-faxinas",
+      "slug": "o-lugar-do-balde-entre-duas-faxinas",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 16 de dezembro",
+      "date": "16 de dezembro de 2026",
+      "publishedAt": "2026-12-16",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O lugar do balde entre duas faxinas",
+      "subtitle": "No tanque, no chão ou dentro do armário: o jeito de guardar começa no fim da faxina, quando o balde ainda está molhado.",
+      "body": [
+        "O balde costuma desaparecer da nossa atenção antes de sair do caminho. A faxina acaba, fecha-se a torneira e ele fica ali, atravessado entre o tanque e a máquina. Na primeira vez, é só por alguns minutos. Na terceira, alguém já aprendeu a passar de lado com a roupa nos braços. Uma área de serviço pequena às vezes ganha espaço ao resolver esse único gesto: tirar o balde do meio sem guardá-lo molhado nem dificultar a próxima vez em que ele for necessário.",
+        "Vale olhar para as últimas duas vezes em que você pegou o balde. Talvez numa delas tenha limpado a varanda; na outra, socorrido uma planta grande antes de uma viagem. Quem usa o mesmo recipiente para tarefas diferentes precisa de um lugar que faça sentido nos dias comuns, não apenas no sábado de faxina. E, se o balde divide a área com mais gente, a melhor altura é a que permite a quem vai usá-lo pegar pela alça de frente, sem retirar um segundo objeto para alcançá-la.",
+        "## O momento em que ele deixa de pingar",
+        "Esvazie o balde assim que terminar. Na hora de virar a água no tanque ou no ralo adequado, incline aos poucos: a borda alta de um balde redondo pode derramar para os lados antes de formar um fio firme. Se houve produto de limpeza, siga o rótulo quanto ao descarte e ao enxágue. O recipiente não é lugar para deixar sobras de um dia para o outro. Uma vez vazio e enxaguado, sacuda as últimas gotas sobre o tanque, sem bater a borda na louça.",
+        "Um balde totalmente invertido sobre uma superfície lisa pode ficar com a boca rente ao chão, prendendo umidade. Se o tanque comportar, deixe-o inclinado por algum tempo dentro da cuba vazia, em posição firme, com uma abertura por onde o ar passe. Uma grade de escorrer que você já usa exclusivamente na área de serviço também serve, desde que o conjunto não balance. A vantagem de secar no tanque é que a água cai onde deve cair. Se o tanque ainda vai receber roupa ou louça de animais, faça a secagem em outro ponto reservado, sem atravancar a circulação.",
+        "A alça pede uma olhada antes de fechar o armário. Um pouco de água pode se acumular nos encaixes mesmo que as paredes pareçam secas. Mude a posição da alça e passe um pano reservado para esse fim onde ficou uma gota. Tirar o balde do tanque já seco é mais fácil se houver um gesto da casa que lembre a hora, como recolher o pano da área de serviço. Onde circulam crianças pequenas ou animais, não deixe balde com água sem supervisão, nem recipientes com resíduos ao alcance deles.",
+        "## A vaga que o balde ocupa de verdade",
+        "Um canto pode parecer livre porque a gente o observa com todas as portas fechadas. Abra a da máquina até o ponto em que você costuma tirar roupa. Abra o armário do tanque e experimente andar os dois passos que faz com o cesto cheio. Ponha o balde vazio no canto imaginado e repita esses movimentos. Se alguém precisa contornar a alça ou arrastar o balde para abrir uma porta, a vaga que parecia suficiente no desenho da área de serviço cobra espaço toda vez que alguém passa.",
+        "Dentro de um armário seco, é bom que o balde entre e saia com uma mão, sem precisar incliná-lo por cima de outras coisas. Deixe a alça virada para onde a mão chega, num jeito que não esbarre na porta. Um armário baixo e fechado pode ser prático se for de acesso controlado quando há crianças ou animais. Se o único lugar livre é uma prateleira alta, verifique como você traz o objeto para baixo. Ter que puxar algo acima da cabeça sem enxergar se há outra coisa dentro costuma transformar uma limpeza pequena em uma demora desnecessária.",
+        "Dois baldes empilhados ocupam menos piso, mas só compensa encaixar um no outro quando ambos estiverem secos e se separarem sem esforço. Em casa de uso compartilhado, ajuda reservar um deles para tarefas específicas, em vez de depender de quem o usou por último para saber o que havia ali. Um rótulo simples no lado de fora serve, se necessário. Evite aproveitar o interior do balde guardado para amontoar frascos, panos úmidos ou escovas. Na hora de um imprevisto, é bom poder tirá-lo do armário e ir direto para a torneira.",
+        "## Antes de trocar o redondo pelo retangular",
+        "A curadoria aqui é de um balde compacto e retangular, com alça firme, para uma área de serviço em que cada centímetro da base faz diferença. O formato pode encostar melhor numa lateral reta e deixar o canto menos atravancado. Em compensação, um balde retangular comprido pode passar pelo vão do armário e ainda assim não caber no tanque. Pegue uma fita métrica e compare a abertura da cuba, a sua profundidade útil e a altura da bica. O balde tem de entrar vazio, receber água no ponto em que será enchido e sair sem raspar na torneira.",
+        "Na dúvida entre dois tamanhos, reproduza o contorno de cada fundo com um pedaço de papelão. Ponha primeiro um molde na vaga e depois o outro, sem deixar o papel no chão depois da experiência. Uma diferença pequena no anúncio pode ser justamente o que separa o balde que se puxa pela alça daquele que só sai depois de virar de lado.",
+        "O volume anunciado também conta menos do que a quantidade de água que você leva de uma vez. Antes de escolher, olhe a medida externa mais larga, incluindo eventuais saliências nos encaixes. Procure uma borda que se possa apoiar com a outra mão na hora de despejar e uma alça que não belisque os dedos ao baixar. Um recipiente menor pode ser suficiente para limpar um piso e mais cômodo no caminho estreito até a varanda. Já para lavar à mão uma peça grande, faz sentido abrir espaço para um balde mais largo, se essa for uma tarefa que a casa realmente pede.",
+        "Se o seu balde atual atende bem no tanque, experimente mudar só o lugar de guardar. Deixe-o na nova vaga por alguns dias e repare em quem precisou mover o quê. Numa casa em que o balde sai toda manhã, talvez ele mereça um ponto de acesso mais fácil do que o aspirador usado uma vez por semana. A ordem muda conforme os hábitos mudam. A boa medida aparece numa cena quase sem assunto: alguém esvazia o balde, espera que seque e o guarda, e a próxima pessoa que chega consegue abrir a máquina e seguir com o que ia fazer."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-16/o-lugar-do-balde-entre-duas-faxinas-1.webp",
+          "alt": "Balde retangular verde junto a um tanque em uma área de serviço.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-16/o-lugar-do-balde-entre-duas-faxinas-2.webp",
+          "alt": "Mão ergue o balde pela alça ao lado de uma prateleira na área de serviço.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1216-casa2"
+      ],
+      "curatorialNote": "Escolha onde o balde vai secar antes de decidir onde guardá-lo.",
+      "wordCount": 1085
+    },
+    {
       "id": "a-1215-os-quadros-antes-da-parede",
       "slug": "os-quadros-antes-da-parede",
       "pillar": "Casa",
@@ -5383,6 +5656,76 @@ window.LAVI_EDICOES = {
       "spec": "Procure tamanho que funcione de onde você costuma se olhar e confira o suporte e as instruções de instalação do fabricante.",
       "img": "/edicoes/2026-12-15/o-que-o-espelho-mostra-da-porta-2.webp",
       "alt": "Detalhe da moldura curva de madeira e da janela refletida no vidro.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1216-casa",
+      "slug": "p-1216-casa",
+      "name": "Descanso largo de cortiça",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Mesa",
+      "why": "Reserva um lugar para apoiar a panela sem reorganizar a mesa no último instante.",
+      "spec": "Confira a base da panela e se o fabricante indica o descanso para esse tipo de uso e para o acabamento da mesa.",
+      "img": "/edicoes/2026-12-16/o-descanso-que-espera-a-panela-2.webp",
+      "alt": "Panela escura apoiada sobre um descanso de cortiça, junto a um prato claro.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1216-corpo",
+      "slug": "p-1216-corpo",
+      "name": "Toalha pequena de algodão macio",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Chegada",
+      "why": "Ocupa pouco espaço na bolsa e permite retirar a umidade mais evidente na chegada.",
+      "spec": "Procure tecido macio, borda plana e tamanho que caiba dobrado no compartimento que você já usa.",
+      "img": "/edicoes/2026-12-16/o-cabelo-depois-do-capacete-2.webp",
+      "alt": "Toalha clara junto ao capacete, em um móvel de madeira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1216-estilo",
+      "slug": "p-1216-estilo",
+      "name": "Saia midi leve com forro",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Verão",
+      "why": "O forro pode dar privacidade e mudar o modo como a saia acompanha o corpo em movimento.",
+      "spec": "Compare a saia em movimento, na luz natural e sentada; confira se forro e tecido externo se movem juntos.",
+      "img": "/edicoes/2026-12-16/a-saia-que-acompanha-o-vento-2.webp",
+      "alt": "Detalhe do forro de uma saia terracota, aberto sobre tecido claro.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1216-ritual",
+      "slug": "p-1216-ritual",
+      "name": "Travessa baixa de vidro com tampa",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "À mesa",
+      "why": "Permite planejar o espaço na geladeira usando a mesma peça que vai à mesa.",
+      "spec": "Meça largura, altura com tampa e profundidade; verifique as indicações de uso e conservação do fabricante.",
+      "img": "/edicoes/2026-12-16/a-travessa-que-cabe-na-geladeira-2.webp",
+      "alt": "Sobremesa em uma travessa de vidro sobre mesa com toalha clara.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1216-casa2",
+      "slug": "p-1216-casa2",
+      "name": "Balde retangular compacto",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Área de serviço",
+      "why": "Uma base compacta pode aproveitar um vão sem ocupar a passagem.",
+      "spec": "Confira a medida interna do tanque e o espaço do balde seco com a alça baixada.",
+      "img": "/edicoes/2026-12-16/o-lugar-do-balde-entre-duas-faxinas-2.webp",
+      "alt": "Mão ergue o balde pela alça ao lado de uma prateleira na área de serviço.",
       "imageWidth": 506,
       "imageHeight": 250
     }
