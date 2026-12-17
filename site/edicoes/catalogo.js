@@ -1,6 +1,281 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1217-o-canto-que-a-cadeira-dobravel-libera",
+      "slug": "o-canto-que-a-cadeira-dobravel-libera",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 17 de dezembro",
+      "date": "17 de dezembro de 2026",
+      "publishedAt": "2026-12-17",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O canto que a cadeira dobrável libera",
+      "subtitle": "A cadeira de visita não precisa ficar à vista o ano inteiro. Mas o lugar de guardá-la deve funcionar na hora em que chega mais alguém.",
+      "body": [
+        "A mesa está posta para quatro, mas chega uma quinta pessoa, dessas que sempre cabem no jantar. Alguém lembra da cadeira dobrável e vai buscá-la no quarto. Para tirar a cadeira, primeiro precisa puxar a mala, tirar um cabide do lugar e pedir licença a quem ficou na porta. Quando volta, já mudaram os pratos de posição. A cadeira resolve a falta de um assento, mas o caminho entre estar guardada e estar pronta para uso ainda não foi pensado.",
+        "É esse caminho que vale medir num apartamento pequeno. O móvel passa muito mais tempo fechado do que aberto, porém é quando há gente na sala que ele precisa atravessar a casa. Guardá-lo bem é poder dizer «tem mais uma cadeira» e voltar com ela sem interromper a conversa. Depois que todos vão embora, o retorno ao armário deve ser igualmente simples. Se for preciso adiar a tarefa para a manhã seguinte, a cadeira acaba ficando justamente no canto que deveria liberar.",
+        "## O caminho antes da vaga",
+        "Comece com a cadeira que você já tem, fechada do jeito que o fabricante indica. Leve-a do ponto onde ficaria guardada até o lugar em que costuma receber. Experimente atravessar a porta de frente, não de lado com os braços esticados, e veja se o móvel passa sem encostar no batente ou pedir que alguém saia do corredor. Faça a volta com a mesa posta como num dia comum, embora ainda sem copos cheios. A quina de um aparador que parece distante com a sala vazia pode ficar bem perto quando as outras cadeiras estão ocupadas.",
+        "Reserve também um trecho de chão para abrir e fechar o assento sem esbarrar nos outros móveis. No aperto, é tentador abrir a cadeira já embaixo da mesa, mas ali fica difícil ver as articulações, firmar os pés e confirmar se a trava engatou conforme as instruções. Pode ser mais confortável fazer isso ao lado do aparador e só depois levar a cadeira aberta para o lugar. Se necessário, alguém aproxima o prato enquanto você cuida do móvel. É um ajuste pequeno na ordem dos gestos, não uma exigência de ter mais sala.",
+        "Faça esse trajeto tanto sozinho quanto num horário em que a casa está em movimento. Uma porta de despensa aberta, um cesto de roupa perto da lavanderia ou uma pessoa parada para servir água mudam o que parecia um caminho suficiente. A melhor vaga raramente é a que sobra no dia em que tudo está no lugar. É a que continua acessível quando a casa está sendo usada de verdade.",
+        "## O lugar em que ela pode esperar",
+        "Num armário, confira a largura útil da abertura, além da altura e da profundidade internas. O puxador da cadeira, as dobradiças e os pés dobrados nem sempre cabem no retângulo prometido pela ficha. Se quiser marcar o tamanho antes de mover outros objetos, desenhe o contorno de lado num papelão e segure o molde na abertura. Depois experimente com o próprio móvel. Um volume que entra atravessado pode sair com dificuldade quando o outro lado do armário estiver cheio.",
+        "Procure um ponto seco onde a cadeira permaneça estável na posição de armazenamento indicada pelo fabricante. Não conte com a porta do armário para segurá-la nem apoie o móvel num vão de onde possa tombar ao ser puxado. Também não vale ganhar alguns centímetros ocupando a entrada, bloqueando uma porta ou deixando os pés da cadeira na passagem. Se a posição correta não couber no lugar imaginado, descarte a vaga. Não há vantagem em ter um assento extra se é preciso contorná-lo todos os dias. Em casas compartilhadas, vale combinar que aquele espaço fica livre, sem caixas empilhadas na frente nem sacolas penduradas na estrutura.",
+        "Às vezes o melhor lugar está no armário da própria sala, onde um espaço estreito pode atender melhor à cadeira do que a uma caixa usada de vez em quando. Noutras casas é o quarto, desde que não se precise alcançar a parte mais alta do armário ou arrastar a cama. Pergunte também a quem mais costuma receber. Uma vaga fácil para quem organizou tudo pode ser difícil de encontrar ou alcançar para outra pessoa. Deixar a parte por onde se pega voltada para a abertura evita que a primeira tentativa seja puxar por uma articulação.",
+        "Depois do uso, confira se o assento está limpo e seco antes de fechar e guardar. Se aparecer uma mancha, siga as indicações de limpeza do material e deixe secar fora da passagem. Uma cadeira com folga, dano ou trava que não funciona como deveria não deve voltar para a mesa só porque a visita já chegou. Nessa hora, às vezes vale trocar a disposição da sala e aproveitar outro assento que esteja em boas condições.",
+        "## Na Curadoria, um assento extra que cabe na rotina",
+        "A indicação editorial é uma cadeira dobrável com trava de abertura indicada pelo fabricante e pés que apoiem por inteiro numa superfície plana. Antes da compra, confira as medidas aberta e fechada, o peso do móvel, a capacidade de carga informada e o modo de abrir e destravar. A afirmação de que um modelo é compacto não diz se você consegue levá-lo sem esforço ou encaixá-lo no seu armário. Se puder examinar a peça em pessoa, observe onde a mão apoia para transportar e em que ponto precisa parar para fechar. A recomendação parte dessas características, não de um teste de produto.",
+        "Considere também a altura do assento em relação à mesa que você já usa. Não é necessário que todas as cadeiras combinem. É mais importante que a pessoa consiga se aproximar do prato sem ficar com as pernas presas sob o tampo ou longe demais dos talheres. Para quem recebe sempre a mesma pessoa, talvez faça sentido reservar para ela um dos assentos fixos e deixar a dobrável para quem se sente bem nela. Assim, a função do móvel muda conforme a mesa se compõe, em vez de impor um lugar menos confortável a quem chegou por último.",
+        "Antes de comprar uma segunda unidade, repita o teste na próxima visita com a primeira. Note quem foi buscá-la, onde a abriu e se foi fácil devolver ao lugar depois que a mesa foi desfeita. Uma cadeira a mais pode valer o espaço que pede. Duas, se quase nunca se abrem juntas, talvez guardem apenas a lembrança de um almoço que não precisa se repetir toda semana. Num dia comum, o resultado passa sem anúncio: a cadeira some no lugar dela, e quem atravessa a sala leva a bandeja com as duas mãos."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-17/o-canto-que-a-cadeira-dobravel-libera-1.webp",
+          "alt": "Cadeira dobrável de madeira clara junto a uma mesa posta.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-17/o-canto-que-a-cadeira-dobravel-libera-2.webp",
+          "alt": "Cadeira dobrada ao lado das roupas em um armário aberto.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1217-casa"
+      ],
+      "curatorialNote": "Antes de comprar, experimente o caminho entre a vaga e a mesa com a cadeira que você já tem.",
+      "wordCount": 1070
+    },
+    {
+      "id": "a-1217-a-marca-do-relogio-no-fim-do-dia",
+      "slug": "a-marca-do-relogio-no-fim-do-dia",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 17 de dezembro",
+      "date": "17 de dezembro de 2026",
+      "publishedAt": "2026-12-17",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A marca do relógio no fim do dia",
+      "subtitle": "O que o pulso, a manga e o tampo da mesa contam sobre a pulseira que você usa desde cedo.",
+      "body": [
+        "Na última tarefa do dia, o relógio faz um ruído pequeno contra a borda da mesa. Você afasta a mão, responde à mensagem que faltava e continua digitando. Só quando fecha o computador e abre o fecho é que repara na faixa mais clara que a pulseira deixou no pulso, com um desenho miúdo perto da fivela. A impressão mais imediata talvez seja a vontade de girar a mão sem ouvir metal contra madeira. O relógio vai para a mesa, e o corpo fica por um instante com a lembrança de um objeto que usou desde cedo.",
+        "Talvez o fecho tenha ficado no mesmo furo de sempre. O dia, no entanto, não foi igual ao de ontem. Hoje você segurou o corrimão no ônibus, escreveu à mão por meia hora, apoiou o antebraço para ler uma coisa comprida na tela. Também pode ter feito tudo de manga comprida e passado a tarde puxando o punho da camisa para ver as horas. A marca é só um detalhe visível desse convívio. Para saber se o relógio incomodou de fato, é mais útil lembrar em que momento você quis tirá-lo.",
+        "## O que encosta primeiro",
+        "Comece pela cena que se repete. Se o incômodo aparece na escrivaninha, repouse as duas mãos como costuma fazer e veja o que toca o tampo: a fivela, o elo mais alto ou a beirada rígida da pulseira. Às vezes o relógio está confortável no pulso e é o barulho na madeira que distrai. Se isso só acontece quando você estica o braço para pegar o mouse, aproximar o mouse e repetir o gesto pode esclarecer o que vale mudar. Não é preciso transformar a mesa numa estação de ajustes.",
+        "Num dia de mangas, a situação é outra. Uma fivela pequena pode agarrar justamente na costura mais grossa do punho. O relógio pode passar fácil pela camisa que você usou no provador e ficar preso no tricô que veste toda semana. Experimente com a peça que já estava no cabide para amanhã. Puxe a manga para ler as horas, deixe o tecido cair sozinho e repita o gesto de sentar com o braço apoiado. Essa sequência diz mais sobre o volume do conjunto do que a medida da pulseira isolada.",
+        "## Uma pausa que já cabe no fim do dia",
+        "Tirar o relógio quando o trabalho termina é uma opção, não uma ordem para o resto da casa. Quem gosta de consultar as horas fazendo o jantar pode preferir guardá-lo só depois. O gesto funciona melhor sentado no lugar em que você já para para largar alguma coisa, como as chaves ou os óculos. Um pires seco, longe da borda e do copo de água, pode dar ao relógio um endereço. Vale virar o mostrador para cima e abrir a pulseira só o suficiente para apoiá-la sem dobrar à força.",
+        "Antes de guardar, veja se a pulseira ficou úmida ou se acumulou poeira junto aos encaixes. O manual do fabricante é a referência para saber o que pode ser limpo, como separar a pulseira do relógio e se o material pode molhar. Resistência à água do relógio não é a mesma coisa que permissão para lavar a pulseira, e uma pulseira lavável não torna a caixa lavável. Se der para lavar a peça separadamente, siga o modo de secagem indicado e só guarde ou volte a usar quando estiver seca.",
+        "Em dias de pressa, pode ser suficiente deixar a pulseira aberta no lugar habitual e cuidar dela mais tarde, quando der para consultar as instruções sem improvisar com o que houver na pia. No dia seguinte, antes de fechar no furo de sempre, teste o encaixe conforme a recomendação do relógio, sobretudo se for um modelo com sensor. Algumas pulseiras oferecem ajustes próximos entre si; outras têm furos espaçados. Em vez de forçar uma posição que não serve, observe se a que você já tem funciona melhor para o uso em que passa mais tempo.",
+        "## Quando o tecido faz sentido",
+        "Uma trama macia pode interessar a quem passa horas com o pulso perto do teclado e prefere diminuir o contato de peças rígidas com o tampo. Mas o tecido não resolve tudo sozinho. Uma costura grossa na ponta ou uma dobra de tecido sob o fecho pode ocupar tanto espaço quanto a fivela que você queria trocar. E se o relógio costuma acompanhar você em tarefas em que se molha, vale pensar em quanto tempo a pulseira leva para secar segundo as orientações de cuidado e se você pode deixá-la fora de uso nesse intervalo.",
+        "A pulseira que você tem pode combinar melhor com esses dias. Uma de material liso, se o fabricante permitir a limpeza depois do contato com água, talvez seja mais simples de manter na rotina de quem alterna a cozinha com o computador. A de metal que incomoda na escrivaninha pode não atrapalhar em nada no fim de semana. Quando já há uma segunda pulseira em casa, vale usá-la durante um dia comum, em vez de decidir pelo que pareceu mais agradável nos primeiros dois minutos.",
+        "## Na Curadoria, a medida vem antes da cor",
+        "A escolha editorial é uma pulseira de trama macia e lavável, com borda regular e fecho que permita pequenos ajustes. Confira o modelo exato do relógio: o encaixe pode usar pinos e uma largura específica ou um conector próprio de determinada linha. A largura, sozinha, não confirma a compatibilidade. Procure essa informação na ficha do fabricante e confira também o comprimento na posição em que você costuma fechar. Uma ponta longa demais pode ficar sobrando junto ao teclado; uma curta pode deixar a escolha restrita a um único ponto de ajuste.",
+        "Na hora de comparar, olhe a espessura com a pulseira fechada, onde o tecido se sobrepõe. Veja como a borda termina e se o contato com o pulso fica numa costura ou num trecho liso. A cor pode entrar depois: uma trama escura chama menos atenção perto da caixa escura; uma clara pode funcionar melhor com o relógio que você já usa com mangas claras. Nenhuma dessas combinações vale mais do que deixar a mão onde ela naturalmente pousa, sem precisar lembrar de ajeitar o relógio a cada pausa.",
+        "No fim de outro dia, talvez você encontre o mesmo desenho miúdo no pulso. A diferença é saber se quer continuar usando o relógio do jeito que já usa ou se há um gesto que pode ficar mais simples. Se bastar pousá-lo no pires ao fechar o computador, não há nada a comprar. A casa ganhou um lugar para o relógio, e a mão pode voltar à mesa sem ele."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-17/a-marca-do-relogio-no-fim-do-dia-1.webp",
+          "alt": "Pessoa desabotoa a pulseira de tecido de um relógio sobre a mesa.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-17/a-marca-do-relogio-no-fim-do-dia-2.webp",
+          "alt": "Relógio de pulseira verde descansando próximo a um livro.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1217-corpo"
+      ],
+      "curatorialNote": "Se for trocar a pulseira, trate compatibilidade e ajuste como critérios, não como detalhe.",
+      "wordCount": 1073
+    },
+    {
+      "id": "a-1217-a-estampa-que-conversa-com-o-que-ja-existe",
+      "slug": "a-estampa-que-conversa-com-o-que-ja-existe",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 17 de dezembro",
+      "date": "17 de dezembro de 2026",
+      "publishedAt": "2026-12-17",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A estampa que conversa com o que já existe",
+      "subtitle": "Antes de escolher outra roupa para combinar, experimente a estampa com as cores e as formas que você veste de verdade.",
+      "body": [
+        "A camisa tem raminhos azulados sobre um fundo de barro claro. Na loja, estava perto de uma calça creme. Em casa, vai parar ao lado de uma calça vinho que já perdeu a conta dos almoços de domingo. Alguém pergunta da porta: “Você vai com as duas?” A pergunta não é descabida. No cabide, os raminhos pareciam pedir uma companhia mais discreta. No corpo, com a calça vinho e o sapato de sempre, a camisa finalmente parece menos arrumada para uma ocasião imaginária.",
+        "Para descobrir se uma estampa cabe no armário, é mais útil começar por uma roupa que saiu de casa na semana passada do que por uma combinação ideal. Escolha a calça que você usou para pegar o ônibus, a saia com que já sabe subir uma escada ou a camisa que deixa aberta por cima de uma regata quando o calor arrefece. São peças que carregam informações que o cabide não mostra: onde a roupa aperta quando você se senta, que cor você gosta de ver junto ao rosto, quanto tempo está disposto a passar ajeitando uma manga.",
+        "## O que se vê a dois passos",
+        "Espalhe a peça sobre a cama e olhe primeiro de perto. Numa estampa miúda, você talvez veja quatro cores, um contorno e um espaço entre os desenhos. A dois passos do espelho, alguns desses detalhes somem. O verde vira quase cinza, um risco amarelo deixa de chamar atenção e o fundo aparece mais. Se você estava procurando uma calça que repetisse o amarelo exato, talvez estivesse resolvendo uma combinação que só existia à distância de ler a etiqueta.",
+        "O tamanho de um desenho, por si só, também engana. Um grupo de folhas pequenas, bem próximas e em cores fortes, pode chamar mais atenção do que duas folhas grandes, separadas por áreas de tecido liso. Vale observar o que acontece quando a roupa muda de forma. Na camisa aberta, por exemplo, você vê duas faixas estreitas; fechada, a superfície que a estampa ocupa é outra. Uma das versões pode servir para o trabalho e a outra para o fim de semana, sem precisar trocar tudo ao redor.",
+        "Se puder, faça a última olhada perto da janela. O tom que parece preto sob a luz do quarto às vezes se revela azul, e a diferença pode explicar por que a calça de algodão marinho, esquecida na primeira tentativa, funciona melhor ali do que a preta. É uma descoberta de cor, não de certo ou errado. Se a luz da rua só fizer você gostar ainda mais de um contraste que parecia forte em casa, isso também conta.",
+        "## Cor é uma coisa, superfície é outra",
+        "Não é preciso buscar uma peça bege para dar descanso ao olho. Uma saia lisa verde-garrafa não repete nenhuma das cores de uma camisa clara com flores cor de vinho, mas oferece uma área contínua, sem outro desenho disputar espaço. Essa diferença de superfície resolve a combinação antes que você precise decidir se verde e vinho formam um par canônico. E, para quem veste verde toda semana, a saia pode parecer mais natural do que a peça neutra comprada só para tirar a camisa estampada do armário.",
+        "Duas estampas também podem dividir o mesmo dia. Pense numa camisa com riscos bem finos e numa saia de figuras geométricas mais espaçadas. De perto, os dois desenhos aparecem; de longe, os riscos talvez se juntem numa cor só. O jeito mais simples de saber é vestir as peças e ver se ainda gosta delas em movimento. Se os dois desenhos chamarem atenção ao mesmo tempo, você não precisa tratar isso como defeito. Só vale distinguir se o conjunto agrada mesmo ou se, naquele dia, você preferia um pouco menos de informação.",
+        "Se estiver em dúvida entre duas partes de baixo, troque apenas uma por vez. Deixar o mesmo sapato no lugar ajuda a perceber o que mudou, sem transformar a prova numa troca completa.",
+        "Também não é necessário distribuir a cor escolhida pelo restante da roupa. Um sapato pode ter outra cor porque é macio e deixa você atravessar a cidade a pé. A bolsa pode ser a que comporta seus papéis sem dobrar. Quando um conjunto só parece acabado com um sapato que machuca ou com uma bolsa que não leva o necessário, a dificuldade não está resolvida. Está apenas fora do enquadramento do espelho.",
+        "## Uma prova que começa no armário",
+        "Em vez de tentar cinco combinações numa tarde, faça duas que você teria motivo para usar. Para o próximo almoço, experimente a camisa com a saia lisa que já vestiria. Para bater perna no centro, abra a camisa sobre uma regata e use a calça que aguenta o dia. Deixe cada conjunto no corpo o tempo de sentar, pôr as chaves no bolso e vestir a bolsa. A estampa pode ser justamente o detalhe de que você gosta; a gola, em compensação, não pode exigir atenção em cada curva do trajeto.",
+        "Se uma das duas combinações servir, não force a segunda. Há roupas de que gostamos justamente porque fazem bem uma coisa. Talvez a camisa seja ótima com a calça vinho e só saia para almoçar de vez em quando. Já vale saber disso antes de comprar uma saia “para combinar”. Se nenhuma funcionar, separe a peça das que estão sempre à mão por alguns dias. Na próxima vez que for se vestir para uma ocasião parecida, veja se sente falta dela. Essa resposta costuma valer mais do que outra sessão de espelho.",
+        "## Na Curadoria, uma camisa leve",
+        "Se houver espaço para mais uma peça, eu escolheria uma camisa leve de estampa pequena, com fundo discreto de uma cor que já apareça nas roupas que você usa. Discreto pode ser um bordô gasto ou um azul médio, não apenas creme ou cinza. Observe se a camisa fica confortável aberta e fechada, se o tecido tem a transparência que você aceita na claridade e se a etiqueta pede um cuidado que cabe na sua rotina. Antes de procurar outra, experimente com a camisa que já tem, mesmo que a estampa dela seja um pouco maior ou mais viva.",
+        "Às vezes a escolha mais proveitosa é anotar uma combinação que fez sentido, em vez de sair em busca de outra peça. Lembre da camisa de raminhos e da calça vinho. Elas não se pareciam sobre a cama, mas na rua uma deixava a outra mais interessante. E quando a pessoa voltou de almoço e pendurou as duas no armário, não ficou faltando nada para a próxima vez. Nenhuma calça creme, nenhum sapato da cor dos ramos. Só precisava lembrar de vesti-las juntas de novo."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-17/a-estampa-que-conversa-com-o-que-ja-existe-1.webp",
+          "alt": "Pessoa veste uma camisa azul-clara estampada diante do armário.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-17/a-estampa-que-conversa-com-o-que-ja-existe-2.webp",
+          "alt": "Detalhe de camisa azul-clara com motivos pequenos ao lado de uma calça bege.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1217-estilo"
+      ],
+      "curatorialNote": "Comece por duas combinações com peças que você já veste.",
+      "wordCount": 1077
+    },
+    {
+      "id": "a-1217-o-jogo-de-cartas-depois-do-jantar",
+      "slug": "o-jogo-de-cartas-depois-do-jantar",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 17 de dezembro",
+      "date": "17 de dezembro de 2026",
+      "publishedAt": "2026-12-17",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O jogo de cartas depois do jantar",
+      "subtitle": "Uma mesa que muda de uso, uma rodada para aprender e a liberdade de ficar só pela conversa.",
+      "body": [
+        "A louça do jantar nem sempre precisa desaparecer de uma vez. Há noites em que basta levar a travessa para a cozinha, empilhar os pratos que já perderam a função e passar um pano no centro da mesa. Os copos ficam nas bordas. Alguém ainda está terminando uma história. É nessa transição, quando ninguém precisa levantar e o assunto também não precisa mudar, que um baralho pode entrar. Não como a próxima atração da noite, mas como uma coisa a mais que se pode fazer ali.",
+        "O melhor jeito de sugerir é perguntar de um lugar em que a resposta possa ser não. “Alguém topa uma rodada?” funciona melhor do que começar a distribuir cartas enquanto as pessoas ainda conversam. Também não é preciso esperar que todos queiram jogar. Quem prefere ficar por perto com a xícara na mão tem um lugar à mesa. Se só duas pessoas tiverem vontade, dá para escolher um jogo para dois e deixar o resto da noite seguir em volta.",
+        "## Abra espaço sem desmontar a mesa",
+        "Antes de embaralhar, olhe o que precisa mesmo sair. O prato de sobremesa pode dar lugar a um pires com duas bolachas. A jarra alta talvez fique melhor no aparador, sobretudo quando quem está de um lado precisa enxergar o outro. Se a mesa for pequena, o monte de compra e o descarte podem ficar numa ponta que todos alcancem, em vez de competir pelo centro com os copos. Não vale exigir que alguém se estique toda vez que for jogar.",
+        "A iluminação boa para o jantar nem sempre é a mesma para distinguir um oito de um nove. Vale acender a luz que cai sobre o tampo e experimentar uma carta no lugar de cada pessoa, em vez de avaliar tudo da própria cadeira. Uma luminária baixa pode criar sombra exatamente onde alguém precisa ler. Deixar as cadeiras um pouco mais afastadas, por outro lado, ajuda tanto quem segura muitas cartas quanto quem só procura um lugar para apoiar os cotovelos.",
+        "Se a mesa ainda estiver úmida, espere secar ou use outra superfície. Uma toalha fina que escorrega quando alguém recolhe as cartas costuma dar mais trabalho do que o tampo livre. Já numa mesa de vidro, um tecido liso, bem estendido e que não fuja sob a mão pode facilitar o primeiro movimento de pegar uma carta. Experimente com o que já há em casa. O bom arranjo é aquele em que se usa a mesa sem ter de pensar nela.",
+        "## Ensine com uma mão aberta",
+        "Explicar o jogo todo antes da primeira carta dá ao mais familiarizado tempo de sobra para corrigir detalhes e a quem nunca jogou pouco em que se apoiar. Comece pelo que se tenta fazer e pelo que acontece quando chega a sua vez. Se o objetivo é ficar sem cartas na mão, diga isso. Mostre uma jogada possível, outra que não pode ser feita e o que fazer quando faltar uma opção. O resto pode aparecer em ordem, à medida que a mesa precisar dele.",
+        "Uma rodada de ensaio, com as cartas abertas e sem contar resultado, é mais clara do que pedir que alguém confirme se entendeu tudo. Dá para interromper no primeiro descarte e perguntar quem vem depois. Se houver uma regra rara, espere que ela realmente entre em cena. É comum descobrir que duas pessoas conhecem versões diferentes do mesmo jogo. Escolham uma para aquela noite e sigam sem decidir qual família sempre jogou certo.",
+        "Quem não quiser segurar cartas pode apoiá-las num suporte, montar a mão sobre um livro inclinado na própria direção ou compartilhar a vez com outra pessoa, se estiver à vontade. Para distinguir os naipes, vale nomear o símbolo junto com a carta ao pô-la na mesa, sem depender só da diferença entre vermelho e preto. Combine antes se pode falar o que está visível. Não é necessário adivinhar de que ajuda alguém precisa, nem transformar a solução num anúncio para a sala.",
+        "Deixe também um intervalo entre o descarte e a jogada seguinte. A pessoa que está aprendendo pode ainda estar ligando a carta ao que acabou de ouvir. Quem já conhece a sequência acelera sem notar. Se alguém se antecipar, recue a própria carta e espere, sem fazer da espera um gesto de impaciência. A cadência vai mudando sozinha quando todos encontram o lugar da vez.",
+        "## Uma segunda rodada não é automática",
+        "Depois da primeira partida, deixe o baralho descansar no tampo. A pergunta agora é se alguém quer jogar de novo, não quem vai dar as cartas. Às vezes o jogo abriu espaço para uma conversa que não cabia enquanto o jantar era servido. Não faz sentido interrompê-la só porque o monte já está pronto. Também dá para continuar depois de um copo d’água, com menos gente ou com duplas diferentes.",
+        "Há um bom momento para encerrar: alguém ainda gostaria de mais uma, mas já está satisfeito com a que terminou. Melhor aceitar esse ponto do que alongar a noite até que o entusiasmo vire educação. Se o relógio importa, combine antes uma última rodada curta. Quando ela acabar, não acrescente um desempate só para corrigir o placar. O assunto que ficou no meio pode voltar enquanto se recolhem os copos.",
+        "Não guarde o baralho às pressas dentro da caixa se uma carta foi parar perto de uma cadeira. Conte ou confira com calma, especialmente se for um conjunto emprestado. Um baralho completo e pronto para a próxima vez é mais útil do que três jogos diferentes guardados com peças faltando.",
+        "## A escolha da Curadoria",
+        "Para quem já tem um baralho legível e em bom estado, ele basta. Se for preciso escolher outro, um acabamento fosco e índices grandes nos cantos são um ponto de partida. O fosco tende a refletir menos a luz direta da mesa. Os índices são as letras, os números e os naipes que aparecem quando as cartas estão abertas em leque na mão. Observe se os símbolos continuam claros quando se enxerga só aquele pedaço do canto. Uma carta com desenho grande no centro pode permanecer difícil de consultar se a mão encobre quase tudo.",
+        "Vale olhar também o tamanho total da carta, porque um índice maior não precisa vir numa carta mais larga. Para quem gosta de organizar a mão em leque, a largura muda o quanto se consegue abrir sem apertar os dedos. Confira se o conjunto tem os naipes e a quantidade de cartas do jogo que vocês costumam escolher. Não há vantagem em comprar um baralho que serve bem à fotografia, mas fica na gaveta na hora de jogar.",
+        "No fim, o que fica na memória talvez nem seja quem ganhou. Pode ser a facilidade com que alguém entrou na segunda volta, ou o jeito como a mesa ficou livre o suficiente para abrir espaço a mais uma pessoa. O baralho ajuda quando não exige muito da noite. Para isso, convém que ele seja fácil de ler, fácil de guardar e fácil de deixar de lado."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-17/o-jogo-de-cartas-depois-do-jantar-1.webp",
+          "alt": "Três pessoas jogam cartas em volta de uma mesa ao anoitecer.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-17/o-jogo-de-cartas-depois-do-jantar-2.webp",
+          "alt": "Mãos seguram cartas abertas próximo ao baralho sobre a mesa.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1217-ritual"
+      ],
+      "curatorialNote": "Se todo mundo enxerga e consegue manusear o baralho de casa, comece por ele.",
+      "wordCount": 1144
+    },
+    {
+      "id": "a-1217-o-trilho-da-janela-depois-da-poeira",
+      "slug": "o-trilho-da-janela-depois-da-poeira",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 17 de dezembro",
+      "date": "17 de dezembro de 2026",
+      "publishedAt": "2026-12-17",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O trilho da janela depois da poeira",
+      "subtitle": "Uma escova macia, um pouco de luz e um jeito de perceber quando o que atrapalha o movimento já não é sujeira.",
+      "body": [
+        "Você puxa a janela para o lado e ouve um grão correr lá embaixo. A folha abre, mas o barulho fica na cabeça. Com a luz da manhã, dá para ver por quê: um fiapo escuro no canto, uma linha de pó junto à borda e um resto de papel que ninguém sabe de onde veio. De frente, o vidro parece limpo. É preciso olhar de perto para notar aquele pedaço estreito da janela onde vai parar parte da poeira que a casa levanta ao longo da semana.",
+        "Limpar o trilho não precisa virar um capítulo da faxina. É mais fácil quando se trata só desse pedaço, sem aproveitar o embalo para lavar o vidro inteiro ou tentar fazer a janela correr melhor a qualquer custo. A ideia é tirar o que está solto e perceber o que mudou. Uma folha que ainda esbarra no mesmo ponto depois da limpeza já está contando outra história. Convém ouvir antes de repetir o gesto com mais força.",
+        "## Comece pelo trecho que está à vista",
+        "Escolha uma hora em que a luz alcance a parte baixa da janela. Num dia nublado, uma lanterna apontada de lado ajuda a distinguir uma sombra da sujeira acumulada. Trabalhe apenas na parte interna ao alcance das mãos, com os pés no chão. Se para ver o fundo for preciso subir num móvel, se projetar para fora ou tirar a folha do lugar, esse trecho fica para outra ocasião, com alguém que possa cuidar dele adequadamente.",
+        "Na primeira olhada, procure o que se move sem esforço: farelos, pó, um inseto seco, pelos reunidos em linha. Um fio de tecido que ficou preso merece outro cuidado. Se sai com um toque leve, tudo bem. Se está agarrado a uma vedação ou desaparece por baixo da folha, não compensa puxar para descobrir onde termina. A parte da janela que não se enxerga não precisa participar dessa limpeza.",
+        "Também não vale passar a escova correndo pelo vão de ponta a ponta, como se fosse preciso varrer a sujeira para longe. Se houver uma abertura no perfil, deixe-a livre e evite empurrar resíduos para dentro. É mais fácil conduzir a poeira para uma área visível do trilho onde seja possível recolhê-la. A direção do movimento importa mais do que a velocidade, sobretudo nos cantos, onde a escova tem pouco espaço para virar.",
+        "## Um gesto para soltar, outro para recolher",
+        "Se as orientações da janela permitirem, use uma escova seca de cerdas macias. Comece por um trecho curto, com a mão leve, observando como as cerdas passam pelo acabamento. Gire o cabo para que as pontas alcancem o cantinho sem que a lateral dura da escova raspe no perfil. Quando houver uma tira flexível ou uma faixa de vedação, trabalhe ao lado dela, sem insistir nas fibras ou tentar levantá-la para limpar por baixo.",
+        "Para recolher o que se soltou, um aspirador com bocal estreito pode ajudar se o fabricante orientar que ele seja usado ali. Aproxime o bocal sem arrastá-lo pela superfície ou encostá-lo nas vedações. Se o aspirador estiver do outro lado da casa e o trabalho couber na palma da mão, recolha os farelos com um pano macio e seco onde for possível apoiar os dedos sem colocá-los no caminho da folha. Não há vantagem em montar mais aparato do que o serviço pede.",
+        "A sujeira que fica depois dessa passagem pode ser apenas uma marca no acabamento. Em vez de raspar com uma chave, esfregar com uma escova dura ou aplicar algum produto por conta própria, confira a orientação de limpeza da janela. Se não souber qual é o material ou notar que a superfície está descascando, deixe a marca como está. Um trilho sem o pó que estava solto já é um resultado, mesmo que não pareça novo quando o sol bate de lado.",
+        "## O que a janela diz depois",
+        "Afaste a escova e o pano antes de mover a folha pelo puxador. Se ela já se movia normalmente, repita uma abertura que você faria no dia a dia, sem ganhar impulso nem empurrar além da resistência. Às vezes o ruído de areia simplesmente some. Em outras, o pó saiu e a folha segue prendendo no mesmo lugar. A diferença é útil: não diagnostica o problema, mas já evita que a limpeza vire uma tentativa de ajuste.",
+        "Se a folha inclina, está frouxa ou precisa de força para abrir, interrompa o teste. Não é o caso de desmontar o conjunto ou improvisar com óleo. Vale anotar se o problema aparece perto do fechamento ou logo no começo do movimento e passar a observação a quem cuida da manutenção. Dizer que a janela raspa nos últimos centímetros, mesmo depois de recolher o pó visível, ajuda mais do que dizer apenas que ela ficou dura.",
+        "Nem todo trilho precisa do mesmo intervalo de limpeza. Numa janela voltada para uma rua movimentada, a linha de pó pode reaparecer antes da próxima faxina. Na do quarto que quase não abre, talvez o único sinal seja um tufo de fiapos junto à borda. Em vez de colocar mais uma data no calendário, aproveite quando o pó estiver visível e fácil de tirar. Deixar a ferramenta num lugar conhecido encurta o caminho entre notar e fazer.",
+        "## Uma escova que chega sem apertar",
+        "Antes de escolher a largura, repare também na forma do cabo. Numa janela funda, um cabo que permite manter os dedos do lado de fora do vão facilita o controle da pressão. Já se o trilho está logo à frente, um modelo compacto pode ser mais cômodo do que um comprido que esbarre no vidro toda vez que você muda de direção.",
+        "Na Curadoria, faz sentido uma escova estreita de cerdas macias, com cabo que dê firmeza à mão. O que interessa é a largura da parte que entra no trilho, inclusive a peça rígida que segura as cerdas. Se ela tiver de passar raspando, a escova é larga demais para aquele trecho. Se você já tem uma escova delicada, limpa e reservada para esse tipo de uso, vale experimentá-la primeiro, de acordo com as instruções do acabamento.",
+        "Depois, retire o pó das cerdas conforme o cuidado indicado para a própria escova. Guarde-a seca. Ela pode ficar perto do pano de tirar pó, sem disputar lugar com as escovas que usam água e produtos de limpeza. Na próxima manhã em que um grão anunciar a própria presença, você já sabe por onde começar. Talvez a janela deslize sem ruído. Talvez seja hora de pedir manutenção. Em ambos os casos, o pequeno trabalho cumpriu seu papel: tirar a poeira da frente para perceber o que a janela faz quando ninguém a força."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-17/o-trilho-da-janela-depois-da-poeira-1.webp",
+          "alt": "Trilho interno de uma janela de correr de alumínio na luz da manhã.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-17/o-trilho-da-janela-depois-da-poeira-2.webp",
+          "alt": "Mão passa um pincel estreito no trilho inferior da janela.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1217-casa2"
+      ],
+      "curatorialNote": "Retire primeiro a poeira solta, sem desmontar a janela nem forçar a folha.",
+      "wordCount": 1083
+    },
+    {
       "id": "a-1216-o-descanso-que-espera-a-panela",
       "slug": "o-descanso-que-espera-a-panela",
       "pillar": "Casa",
@@ -5726,6 +6001,76 @@ window.LAVI_EDICOES = {
       "spec": "Confira a medida interna do tanque e o espaço do balde seco com a alça baixada.",
       "img": "/edicoes/2026-12-16/o-lugar-do-balde-entre-duas-faxinas-2.webp",
       "alt": "Mão ergue o balde pela alça ao lado de uma prateleira na área de serviço.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1217-casa",
+      "slug": "p-1217-casa",
+      "name": "Cadeira dobrável com trava de abertura",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Visitas",
+      "why": "Abre um lugar à mesa quando chega mais alguém, sem precisar ficar montada todos os dias.",
+      "spec": "Confira medidas aberta e fechada, sistema de trava, apoios e instruções do fabricante.",
+      "img": "/edicoes/2026-12-17/o-canto-que-a-cadeira-dobravel-libera-2.webp",
+      "alt": "Cadeira dobrada ao lado das roupas em um armário aberto.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1217-corpo",
+      "slug": "p-1217-corpo",
+      "name": "Pulseira de relógio de trama macia",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Rotina",
+      "why": "Uma opção de toque mais suave para quem quer variar a pulseira que já usa.",
+      "spec": "Confira o encaixe do seu modelo, o ajuste e as instruções de lavagem e secagem do fabricante.",
+      "img": "/edicoes/2026-12-17/a-marca-do-relogio-no-fim-do-dia-2.webp",
+      "alt": "Relógio de pulseira verde descansando próximo a um livro.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1217-estilo",
+      "slug": "p-1217-estilo",
+      "name": "Camisa leve de estampa pequena",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Guarda-roupa",
+      "why": "O motivo pequeno permite experimentar combinações com roupas que já estão em uso.",
+      "spec": "Veja a estampa inteira de longe, compare as cores à luz natural e confira caimento e etiqueta.",
+      "img": "/edicoes/2026-12-17/a-estampa-que-conversa-com-o-que-ja-existe-2.webp",
+      "alt": "Detalhe de camisa azul-clara com motivos pequenos ao lado de uma calça bege.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1217-ritual",
+      "slug": "p-1217-ritual",
+      "name": "Baralho fosco com índices grandes",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Depois do jantar",
+      "why": "Cartas de leitura clara ajudam a acompanhar uma rodada à distância de uma mesa pequena.",
+      "spec": "Observe tamanho dos índices, contraste, acabamento fosco e conforto ao segurar.",
+      "img": "/edicoes/2026-12-17/o-jogo-de-cartas-depois-do-jantar-2.webp",
+      "alt": "Mãos seguram cartas abertas próximo ao baralho sobre a mesa.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1217-casa2",
+      "slug": "p-1217-casa2",
+      "name": "Pincel estreito de cerdas macias",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Janela",
+      "why": "Ajuda a reunir a poeira solta do trilho sem empurrá-la para o canto mais fundo.",
+      "spec": "Escolha cerdas macias e largura menor que a passagem interna. Siga a orientação da esquadria.",
+      "img": "/edicoes/2026-12-17/o-trilho-da-janela-depois-da-poeira-2.webp",
+      "alt": "Mão passa um pincel estreito no trilho inferior da janela.",
       "imageWidth": 506,
       "imageHeight": 250
     }
