@@ -1,6 +1,269 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1218-o-banco-que-espera-a-visita",
+      "slug": "o-banco-que-espera-a-visita",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 18 de dezembro",
+      "date": "18 de dezembro de 2026",
+      "publishedAt": "2026-12-18",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O banco que espera a visita",
+      "subtitle": "Quando não há hall, um banco na sala pode receber a bolsa e o casaco de quem chega, sem tomar o lugar de quem quer sentar.",
+      "body": [
+        "Uma amiga chega com um casaco que não acabou usando, a bolsa no ombro e uma caixa da padaria nas mãos. Você pega a caixa e diz para ela ficar à vontade. Ela olha em volta e não sabe muito bem onde deixar as outras duas coisas. O sofá tem almofadas e gente; as cadeiras vão para a mesa daqui a pouco. A bolsa acaba no colo na primeira parte da conversa. Num apartamento sem hall, receber melhor às vezes começa com um gesto pequeno: mostrar um lugar livre e ao alcance para pousar o que veio da rua.",
+        "## Um lugar que não precise ser descoberto",
+        "Escolha esse ponto pensando em quem acabou de entrar, não em quem já conhece a casa. A visita não sabe qual cadeira pode usar, se a manta do sofá é de enfeite ou se o quarto está aberto para convidados. Um banco baixo no canto da sala pode resolver tudo sem desviar a pessoa para outro cômodo. A ideia não é expor bolsas como numa vitrine, nem organizar a chegada de todo mundo. É ter uma resposta concreta quando alguém pergunta onde pode deixar as coisas: ali, perto da estante, tem espaço para você.",
+        "Antes de mudar qualquer móvel de lugar, faça o caminho da visita com uma bolsa na mão. Entre, pare para cumprimentar alguém, ande até o banco e depois até o sofá. Se for preciso passar de lado entre a poltrona e a mesa, ou circular por trás de quem já está sentado, experimente liberar outro ponto. Veja também por onde vão passar as pessoas levando copos e pratos. O lugar ideal não é necessariamente o primeiro que se vê da porta. É aquele em que apoiar uma bolsa não significa ficar parado no meio da passagem para abrir o zíper ou tirar o casaco.",
+        "Deixe a superfície livre de verdade. Um banco com revistas, livros que vão ser devolvidos e um vaso sem água ainda pede que alguém descubra o que pode mexer. Em vez de empilhar tudo na outra ponta, retire os objetos antes que as pessoas cheguem. Se puder, reserve espaço ao lado da bolsa, não embaixo dela, para uma peça dobrada. Assim, quem precisa buscar a carteira ou o celular não arrasta também a roupa de outra pessoa. Enquanto há um lugar simples e disponível, ninguém precisa adivinhar se o tecido do sofá admite o fundo de uma bolsa que veio no ônibus.",
+        "## O casaco e a bolsa não pedem a mesma coisa",
+        "Uma bolsa costuma ficar melhor com a base toda apoiada e a alça recolhida, sobretudo se houver gente passando perto. Já um casaco leve pode ficar dobrado, desde que o assento permita pousá-lo sem prensá-lo. Se ele for longo ou estiver molhado de chuva, pergunte à pessoa se prefere pendurar. Dá para usar um cabide que já existe na casa, num suporte próprio ao alcance, ou oferecer um lugar adequado para a roupa úmida secar à parte. Não é preciso improvisar em trinco, encosto solto ou puxador. O casaco fica mais fácil de encontrar se a pessoa souber onde ele está.",
+        "Não se apresse em pegar a bolsa de quem acabou de chegar. Muita gente prefere manter os pertences por perto ou precisa tirar os óculos antes de pousá-los. Em vez de recolher tudo, mostre o lugar e deixe a escolha com a visita. Se alguém usa bengala, carrega uma criança ou está com as mãos cheias, ofereça ajuda sem obrigar a pessoa a se abaixar. A altura boa para guardar algo não é igual para todo mundo. Uma superfície firme mais alta, igualmente livre, pode funcionar melhor do que o banco para quem tem dificuldade de alcançar perto do chão.",
+        "Em dias de casa cheia, esse ponto não precisa virar um guarda-volumes. Se só duas bolsas cabem sem empilhar, não force seis. Pode ser mais cômodo separar um segundo apoio do que ficar abrindo espaço cada vez que chega alguém. Também não é necessário reservar nada para o pequeno grupo que prefere ficar com o que trouxe. O banco continua útil quando a visita decide usá-lo só no fim da tarde, já com o casaco nas mãos, enquanto se despede e confere se guardou o celular.",
+        "## Antes de comprar, veja o que já serve",
+        "Teste o banco do pé da cama, o assento de madeira que só vai à mesa quando falta cadeira ou uma peça firme que já está na sala. Vale ficar com o que existe se o móvel aguenta o uso previsto, não balança e recebe os objetos sem que eles escorreguem. Se o banco também for servir de assento, confirme que foi feito para isso; um suporte de bagagem não é necessariamente um lugar de sentar. Em casas com crianças pequenas ou animais curiosos, não deixe alças penduradas na passagem e combine outro apoio para o que precisa ficar fora de alcance.",
+        "Para a Curadoria, eu escolheria um banco baixo e estável, com tampo liso, cantos suaves e espaço livre embaixo. Ele pode voltar a servir de assento depois da visita e deixa a área do piso acessível para limpar. Meça o móvel junto com o que vai sobre ele. Uma bolsa larga apoiada numa borda pode ocupar mais passagem do que o próprio banco. Confira também se o pano indicado para limpar o acabamento é um que você tem em casa. Na rotina, uma superfície fácil de limpar costuma fazer mais sentido do que um material delicado que dá receio de usar.",
+        "Se o único apoio disponível for uma cadeira, tudo bem. Só escolha uma que não fará falta no jantar ou perto de quem precisa sentar, e não deixe o casaco arrastar com as pernas da cadeira quando alguém a puxar. Se uma estante baixa já tiver uma ponta livre e firme, talvez ela dispense até esse rearranjo. O teste é o mesmo em todos os casos: a pessoa precisa conseguir pousar, pegar de volta e continuar a conversa, sem que você interrompa o que está fazendo para mover alguma coisa.",
+        "No fim da visita, quando a caixa da padaria já estiver vazia, a bolsa pode ser a última coisa que sua amiga pega. Ela sabe onde deixou, não precisa perguntar, nem pedir que alguém se levante. Você abre espaço no sofá para a próxima pessoa ou volta com o banco para o canto de sempre. O que ficou pronto para amanhã não foi uma entrada nova. Foi um pedaço de sala que pode mudar de função por algumas horas e depois voltar ao seu uso comum."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-18/o-banco-que-espera-a-visita-1.webp",
+          "alt": "Uma visita pousa a bolsa de lona num banco baixo ao lado da poltrona.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-18/o-banco-que-espera-a-visita-2.webp",
+          "alt": "Casaco dobrado na ponta de um banco de madeira.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1218-casa"
+      ],
+      "curatorialNote": "Dá um lugar à bolsa e à roupa da visita sem levar tudo para outro cômodo.",
+      "wordCount": 1065
+    },
+    {
+      "id": "a-1218-o-minuto-depois-dos-fones",
+      "slug": "o-minuto-depois-dos-fones",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 18 de dezembro",
+      "date": "18 de dezembro de 2026",
+      "publishedAt": "2026-12-18",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O minuto depois dos fones",
+      "subtitle": "Entre tirar os fones e guardar a bolsa, há espaço para ouvir a casa e cuidar do que acompanhou você pela rua.",
+      "body": [
+        "No elevador, a música já acabou, mas você deixa os fones na cabeça até encontrar a chave. Com a porta aberta e a bolsa ainda no ombro, enfim afasta as duas conchas. O primeiro som que chega é banal: o tecido da mochila passando pela manga, a geladeira funcionando ou alguém puxando uma cadeira no outro cômodo. Nem sempre é silêncio o que se encontra. Às vezes é só o som de um lugar que você conhece voltando ao primeiro plano. Dá para deixar a próxima faixa para depois e ficar ali o tempo de tirar os sapatos.",
+        "Os fones acompanham trajetos bem diferentes. Há quem os use para ouvir um podcast no ônibus, quem atravesse o dia em chamadas e quem reserve um álbum inteiro para a volta de metrô. Ao chegar, o gesto costuma ser o mesmo: tirar e pousar no primeiro lugar disponível. Nesse lugar podem estar a chave, o copo que ficou de manhã e uma pilha de correspondência. Num dia corrido, eles vão direto para o fundo da bolsa. Não é preciso adotar um ritual comprido para mudar esse final. Começa por conseguir terminar o trajeto sem já procurar o que vai ouvir em seguida.",
+        "## Tirar sem ter de correr",
+        "Quem chega conversando pelo fone talvez prefira encerrar a chamada antes de atravessar a porta, quando isso for conveniente. Quem divide a casa e precisa entrar sem interromper ninguém pode se sentar num canto e tirar os fones só depois de deixar a mochila no chão. O importante não é chegar de uma forma correta, mas reparar em que ponto a música ou a conversa já cumpriu seu papel. Trocar logo para um vídeo na sala é uma possibilidade, não uma etapa obrigatória. Se você estiver sozinho, experimente ouvir por um instante o que já está acontecendo ao redor, sem tentar transformar aquele minuto em exercício.",
+        "Em dias de calor, retirar um fone grande também muda a sensação junto ao rosto de um jeito muito concreto. O cabelo que estava preso sob a haste cai em outro lugar; as conchas que cobriam as orelhas deixam o ar passar de novo. Dá para ajeitar o cabelo com as mãos, tomar água se estiver com vontade e decidir se vai voltar a usar os fones mais tarde. Em manhãs que começam cedo, o mesmo gesto pode acontecer ainda na rua, depois de descer do ônibus e antes de entrar no prédio. Não é uma técnica para render mais nem uma promessa de descanso. É a possibilidade de notar que um pedaço do dia terminou.",
+        "## Onde pousar enquanto você chega",
+        "Escolha uma superfície que já fique no caminho entre a porta e o lugar de tirar a bolsa. Pode ser a parte desocupada de uma mesa, uma bandeja rasa que você já tenha ou a prateleira onde deixa o material de trabalho. O ponto é pousar o fone de modo que outro objeto não precise passar por cima dele depois. Na ponta da mesa, perto do fio pendurado ou do copo que alguém vai buscar, ele continua no meio do caminho. Há casas em que o melhor lugar fica no quarto, especialmente se o fone volta para a bolsa ali na manhã seguinte.",
+        "Há diferença entre pousar por um instante e guardar para o dia seguinte. Se as almofadas estiverem úmidas de suor ou se o aparelho tiver pegado chuva no caminho, confira as instruções de secagem do fabricante antes de fechar a bolsa ou colocar para carregar. Mesmo quando não há umidade visível, respeite a posição que a haste e as conchas assumem sem esforço. Nem todo fone que gira para deitar é dobrável. Se houver cabo, desconecte apenas quando for removível pelo projeto e evite prendê-lo entre a haste e a concha. A ideia é guardar o equipamento como ele é, não fazê-lo caber à força.",
+        "## Cuidar só do que estiver pedindo cuidado",
+        "À luz da mesa, dá para ver onde ficaram marcas de dedo, poeira ou um pouco de maquiagem. Não há motivo para desmontar o fone ao chegar da rua. Antes de passar qualquer produto, consulte as orientações do fabricante para a haste, as conchas e as almofadas, porque o que serve para uma parte pode não servir para outra. Se o manual indicar pano seco e macio, use esse pano sem esfregar com força. Se recomendar algum método diferente, siga a instrução específica do modelo. Evite jogar líquido direto no aparelho, introduzir objetos nas aberturas ou improvisar solventes.",
+        "Talvez você descubra que precisa limpar os fones menos vezes do que imaginava, mas que tem colocado a peça sempre no mesmo bolso que junta fiapo. Um bolso reservado ou um estojo que já veio com o aparelho pode resolver melhor do que um produto novo. Se usa o mesmo fone em casa e na rua, deixe o lugar de guardar fácil de alcançar também de manhã. Caso o modelo precise recarregar com frequência, mantenha o cabo por perto, não necessariamente plugado o tempo todo ou espremido numa fresta. Teste o caminho de guardar e retirar num dia comum, quando a saída não está sendo ensaiada.",
+        "## Uma bolsa que acompanha o formato",
+        "Para quem não tem estojo e quer separar o fone de chaves e outros itens soltos na bolsa, a curadoria sugere uma bolsa de tecido lavável, sem costura áspera no interior e com abertura suficiente para a peça entrar de uma vez. Meça a largura, a altura e a parte mais funda do fone na posição em que ele pode ser guardado segundo o fabricante. Compare com as medidas internas, se estiverem disponíveis, e considere o espaço de que precisa para tirar o aparelho com a mão sem puxar por uma só concha. Dobre apenas modelos projetados para dobrar.",
+        "Uma bolsa de tecido não faz o trabalho de um estojo rígido. Ela separa e organiza, mas não é o que se escolhe quando o fone precisa dividir espaço apertado com um computador pesado ou viajar sob outras malas. Se optar pelo tecido lavável, tire o aparelho antes de lavar e deixe a bolsa secar por completo. Quem já tem um estojo em bom estado pode dispensar a compra. No fim, o objeto que mais ajuda é o que você consegue abrir e fechar sem precisar mexer no resto da bolsa. Quando os fones encontram esse lugar, a casa volta a ter som próprio e você fica livre para escolher quando quer colocar música de novo."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-18/o-minuto-depois-dos-fones-1.webp",
+          "alt": "Pessoa retira os fones de ouvido perto de uma janela.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-18/o-minuto-depois-dos-fones-2.webp",
+          "alt": "Fones de ouvido sobre uma mesa ao lado de um saquinho claro de tecido.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1218-corpo"
+      ],
+      "curatorialNote": "Separa os fones dos outros objetos da bolsa e dá a eles um lugar na volta para casa.",
+      "wordCount": 1049
+    },
+    {
+      "id": "a-1218-onde-termina-o-colar",
+      "slug": "onde-termina-o-colar",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 18 de dezembro",
+      "date": "18 de dezembro de 2026",
+      "publishedAt": "2026-12-18",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Onde termina o colar",
+      "subtitle": "O mesmo fio pode sumir sob um botão ou encontrar espaço entre as pontas da gola. Antes de trocar de peça, experimente mudar a distância.",
+      "body": [
+        "De manhã, diante do espelho, o colar parece no lugar. Só no ônibus, ao baixar a cabeça para ler uma mensagem, o pingente prende no primeiro botão da camisa. É um incômodo pequeno, desses que a mão resolve sem que a gente perceba. Na terceira vez, porém, vale reparar: talvez o colar não seja curto nem comprido demais. Talvez termine justamente onde a roupa dobra quando você se mexe. Bastam poucos centímetros para que as duas peças deixem de disputar o mesmo ponto. E, às vezes, nem é preciso mexer no colar: basta fechar um botão a mais.",
+        "Comece com a roupa que de fato vai usar. Uma camiseta de gola redonda, uma camisa aberta e uma blusa com decote em V podem ter a mesma altura no centro do peito e, ainda assim, deixar espaços muito diferentes. A camiseta desenha uma curva quase contínua. A camisa abre uma faixa de pele que se alarga ou estreita conforme os ombros se mexem. O V leva o olhar a uma ponta. Observe onde a corrente cai em cada uma, sem tentar encaixá-la num desenho perfeito. O que importa é se a combinação continua fazendo sentido quando você para de posar.",
+        "## Acima ou abaixo da linha",
+        "Na camiseta de gola redonda, experimente deixar o colar inteiro acima da costura. Se houver um pingente, ele pode repousar na pele sem bater na borda a cada passo. Se a gola for alta e não sobrar espaço, experimente o contrário: o colar sobre o tecido, com o pingente abaixo do acabamento. Um fio fino pode aparecer pouco numa malha mesclada; nessa situação, pouse a camiseta perto da janela e veja se o contraste agrada. Não é obrigação fazer a joia aparecer. Mas, se a ideia é enxergá-la, uma camiseta lisa que você já tem pode ajudar mais do que um colar maior.",
+        "No decote em V, um pingente pode repetir a direção do corte sem chegar até a ponta. Deixar um intervalo entre os dois costuma separar bem a roupa da joia. Experimente também um fio delicado sem pingente. Ele desenha uma curva por dentro do V e muda a composição sem acrescentar volume. O mesmo raciocínio funciona em um decote quadrado: a corrente não precisa imitar os ângulos da peça. Só evite julgar o resultado de perto demais. À distância de uma conversa, a diferença entre curva e ângulo pode aparecer com mais clareza do que aquele centímetro que chamou a atenção no espelho.",
+        "## A mesma camisa, dois jeitos",
+        "Com a camisa aberta, escolha primeiro quantos botões você quer deixar soltos. O colar pode ficar dentro da abertura, sem desaparecer por baixo de uma ponta da gola. Uma corrente curta e sem pingente é um começo simples, sobretudo se o tecido já tem riscas ou textura. Se preferir um fio mais longo, deixe que ele apareça de propósito sobre a camiseta de baixo, caso use uma. O que costuma incomodar não é a mistura de metal com tecido, mas a peça que ora cai sobre a superfície, ora entra na abertura. Vale escolher um lado dessa linha para o pingente descansar.",
+        "Abotoada até mais alto, a camisa oferece outro lugar para o mesmo colar: por fora, com a corrente por baixo das pontas da gola, desde que não fique presa nelas. Antes de decidir, veja se o fecho se acomoda na nuca e se o pingente pousa livre entre ou abaixo dos primeiros botões. Um botão de madrepérola e uma corrente clara podem ter brilhos parecidos, mas não precisam se encontrar. Se o pingente bate no botão quando você caminha, aumente ou diminua um pouco o comprimento. Se a camisa for bem estruturada, deixar só o colar aparecer por dentro, quando você abre o primeiro botão, também pode ser suficiente.",
+        "## O espelho sentado",
+        "O provador de pé deixa o tecido liso. Uma cadeira mostra o resto. Sente como você se sentaria para almoçar, incline a cabeça para olhar o celular e estenda a mão como se fosse pegar um copo. O decote pode se abrir, o tecido pode subir um pouco e o colar passa a cair em outro ponto. Se ele se ajeita sozinho quando você volta à posição normal, ótimo. Se precisa ser solto do botão, puxado para fora da gola ou virado de tempos em tempos, ajuste a distância. Faça esse movimento também com a alça da bolsa no ombro, se ela costuma passar perto da corrente. Se ficar em dúvida entre duas argolas, experimente cada uma no mesmo decote e guarde a medida que resolveu aquele encontro específico.",
+        "Uma forma de descobrir o comprimento que falta é medir um fio de algodão sobre a roupa, segurando as pontas com a mão. Faça uma curva parecida com a da corrente e marque onde ela se encontraria na nuca. Depois, compare o comprimento com o do colar aberto sobre a mesa. O fio não tem o peso do pingente nem se move igual, então a medida é só uma referência. Se a corrente já tem argolas de ajuste, use-as primeiro. Em colares mais leves, trocar a argola em que se prende o fecho pode mudar o ponto de queda o bastante para deixar a gola livre.",
+        "## Quando vale acrescentar um elo",
+        "Se o colar funciona com quase tudo, mas em determinada camisa só precisa cair um pouco mais, um extensor removível pode poupar a compra de outra corrente. Compare o tamanho das argolas e o tipo de fecho com a peça que você já usa. Um fecho pequeno tem de passar pela argola sem ficar forçado, e o fecho do extensor precisa fechar por completo. Para um fio muito fino, prefira um extensor leve, que não puxe a corrente para trás. Escolha um acabamento que faça sentido também na nuca, sobretudo se costuma prender o cabelo. Teste o conjunto sobre uma mesa antes de colocar, sem abrir elos nem improvisar com alfinetes.",
+        "Nem todo colar precisa de ajuste. Se o fecho for integrado à peça ou se o próprio cordão repartir o peso de um jeito particular, mantenha a montagem e escolha outra gola. Isso também vale quando a camisa bonita tem justamente nos botões o detalhe que você quer mostrar. Tire o colar por um momento e veja o que mudou. Em outro dia, comece pela joia: pegue aquele pingente que fica esquecido por prender sempre na roupa e experimente com uma camiseta de borda mais alta ou com a camisa um botão mais aberta. A melhor distância é aquela em que você volta para casa sem ter passado o dia levando a mão ao pescoço."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-18/onde-termina-o-colar-1.webp",
+          "alt": "Colar fino de prata visto na abertura de uma camisa azul-escura.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-18/onde-termina-o-colar-2.webp",
+          "alt": "Corrente fina e extensor discreto com argolas e fecho sobre tecido claro.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1218-estilo"
+      ],
+      "curatorialNote": "Permite experimentar outro comprimento com o colar que você já usa.",
+      "wordCount": 1077
+    },
+    {
+      "id": "a-1218-o-guardanapo-de-pano-numa-sexta-qualquer",
+      "slug": "o-guardanapo-de-pano-numa-sexta-qualquer",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 18 de dezembro",
+      "date": "18 de dezembro de 2026",
+      "publishedAt": "2026-12-18",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O guardanapo de pano numa sexta qualquer",
+      "subtitle": "Uma dobra simples, quatro lugares possíveis e um pano que não precisa esperar a visita para sair da gaveta.",
+      "body": [
+        "Às vezes, o almoço de sexta é só o que sobrou de quinta. O arroz volta à mesa numa tigela menor, o feijão ganha um pouco de caldo e alguém corta um tomate enquanto outra pessoa procura os talheres. Não há prato combinado nem razão para pôr a toalha boa. É justamente nessa mesa que um guardanapo de pano pode encontrar lugar. Não para dar ao almoço ares de domingo, mas para ficar ao alcance da mão quando a colher pinga ou quando o tomate deixa um fio de azeite no canto da boca.",
+        "Há uma diferença pequena entre separar um pano para ocasião especial e tê-lo à disposição. No primeiro caso, a gaveta só se abre quando já se resolveu caprichar. No segundo, tirar o guardanapo é quase como pegar um garfo. A diferença se faz no lugar onde ele mora, na facilidade da dobra e na liberdade de usá-lo sem se incomodar com cada marca. O tecido pode até ser bonito. Só não precisa continuar impecável depois de cumprir sua função.",
+        "## A dobra que cabe no intervalo",
+        "Comece por separar um guardanapo antes de levar o prato à mesa. Se o quadrado estiver aberto, dobre ao meio duas vezes e deixe como um quadrado menor. Se a mesa for estreita, faça a segunda dobra em três partes, formando uma faixa comprida. Não é necessário acertar as pontas. A dobra serve para não ocupar o espaço da travessa e, quando se abre num gesto só, já fez tudo o que precisava fazer. Na pressa, até dobrar uma única vez funciona, principalmente se o pano for pequeno.",
+        "Ao lado do prato, veja onde a mão passa de verdade. Na mesa que encosta na parede, pode valer pôr o tecido do lado livre, em vez de seguir a regra de uma mesa formal. Se um prato já vai montado e o outro ainda espera comida, o guardanapo pode ficar sobre o prato vazio e passar para a lateral quando a pessoa se sentar. Evite o lugar bem embaixo da base do copo: o tecido pega as gotas de condensação e ainda obriga a levantar a bebida toda vez que se precisa dele.",
+        "Para um almoço a sós, a melhor posição pode ser simplesmente a que permite pegar o guardanapo sem esbarrar no livro ou no celular. Para duas pessoas, um em cada lugar poupa a dúvida de qual está limpo. Quando chega mais alguém, não é preciso abrir outra pilha nem montar um jogo completo de louça. Puxar um terceiro pano, mesmo de outra cor, resolve. A mesa comum tem dessas assimetrias, e elas dizem mais sobre quem sentou do que sobre quem arrumou. Mesmo sem toalha, um pano dobrado ao lado de cada prato ajuda a marcar o espaço de quem ainda vai chegar.",
+        "## O tecido que não exige cuidado demais",
+        "Antes de comprar, experimente o guardanapo de pano que já ficou esquecido em casa. Abra no colo e apoie ao lado de um prato de uso diário. Um tecido espesso pode ser gostoso na mão, mas criar um volume desnecessário numa mesa pequena. Um quadrado muito grande, se escorrega quando se vira para alcançar a água, talvez funcione melhor dobrado ao meio no colo. Um pano mais leve, com textura discreta e uma bainha flexível, costuma ser mais fácil de dobrar sem fazer um pacote duro.",
+        "Para escolher um conjunto que rode durante a semana, faz sentido olhar quatro guardanapos de algodão lavável, de toque macio e trama perceptível sem relevo áspero. Quatro é um ponto de partida, não uma conta universal. Para quem almoça em dupla, são dois para hoje e dois para outra refeição enquanto os primeiros secam. Para uma casa de quatro, é a mesa toda de uma vez, e vale pensar em quantas lavagens de fato acontecem na semana antes de montar uma reserva.",
+        "Observe a etiqueta de cuidados antes de decidir. Se a peça só fica do jeito que você gosta depois de ser passada, talvez exija mais do que você quer fazer numa sexta. Uma cor intermediária, como um cinza azulado, um tom de aveia ou um verde fechado, não precisa combinar com todas as peças: veja se fica agradável perto do prato mais usado. Também não descarte o branco só por medo de mancha. Mais importante do que a cor é escolher um tecido cujo aspecto depois de lavado você aceite sem sentir que estragou algo.",
+        "## O lugar do pano depois da mesa",
+        "Na hora de tirar a louça, separe o guardanapo do pano de prato. Aquele que recebeu molho não precisa voltar dobrado à gaveta nem ficar esquecido sobre a cadeira. Se houver uma marca, retire o excesso sem espalhar e siga as instruções de lavagem do tecido. Um pano úmido não é bom candidato para ficar amassado no fundo do cesto: deixe-o secar em local ventilado quando não for possível lavar logo. Esse caminho curto entre a mesa e a lavagem ajuda mais a manter o hábito do que aumentar o número de peças.",
+        "Quando os guardanapos estiverem secos, dobre do jeito que costuma pôr na mesa. A dobra feita nesse momento já deixa a peça pronta para a próxima refeição. Guarde os quatro juntos perto dos talheres ou dos jogos americanos, se ali houver um lugar limpo e seco, sem gastar tempo empilhando por cor. Um jeito de perceber se a escolha foi boa é reparar onde a mão procura o tecido na hora de fazer a mesa. Se a gaveta abre toda vez para pegar garfo e faca, pode ser ali mesmo.",
+        "Há dias em que o guardanapo de papel vai servir melhor. Um almoço levado para fora, uma mesa sem lugar para largar o pano molhado ou uma semana sem tempo de cuidar da roupa podem mudar a escolha. Não é preciso transformar o tecido em regra nem fazer uma lavagem à parte para sustentar o gesto. O guardanapo funciona quando entra no ritmo das outras coisas que já são lavadas e guardadas, não quando cria uma tarefa que ninguém na casa quer assumir.",
+        "Na sexta seguinte, talvez a comida seja outra. O pão pode ficar no próprio saco, o prato pode ser aquele com a beirada gasta, e as duas pessoas podem almoçar em horários diferentes. Ainda assim, existe uma pequena vantagem em saber onde está o pano limpo: quem chega depois também consegue pôr o próprio lugar sem procurar. Se ele acabar dobrado de qualquer jeito ao lado do prato, não houve falha de etiqueta. Houve almoço. O cuidado estava em deixar à mão o que alguém poderia precisar, inclusive se esse alguém fosse você."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-18/o-guardanapo-de-pano-numa-sexta-qualquer-1.webp",
+          "alt": "Duas pessoas almoçam juntas junto à janela, diante de pratos e copos.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-18/o-guardanapo-de-pano-numa-sexta-qualquer-2.webp",
+          "alt": "Mãos dobram um guardanapo enquanto outros panos descansam na mesa.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1218-ritual"
+      ],
+      "curatorialNote": "Uma pequena pilha à mão facilita usar pano também num almoço comum.",
+      "wordCount": 1080
+    },
+    {
+      "id": "a-1218-onde-o-cabo-espera-a-proxima-carga",
+      "slug": "onde-o-cabo-espera-a-proxima-carga",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 18 de dezembro",
+      "date": "18 de dezembro de 2026",
+      "publishedAt": "2026-12-18",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Onde o cabo espera a próxima carga",
+      "subtitle": "Uma bandeja aberta, poucos fios e um pequeno acordo ajudam a dividir a tomada sem fazer da sala uma extensão da mesa de trabalho.",
+      "body": [
+        "Às sete da noite, a tomada mais disputada da casa raramente é a mais escondida. É a que fica perto da cadeira onde alguém se senta para tirar os sapatos, ou do aparador em que se deixa o celular antes de buscar um copo d’água. Um telefone chega quase sem carga, um fone precisa estar pronto para amanhã e o cabo que deveria estar ali foi levado para outro cômodo. Quando enfim aparece um fio, sua ponta escorrega atrás do móvel. É uma inconveniência pequena, mas que volta justamente na hora em que ninguém quer procurar mais nada.",
+        "Há quem tente resolver a cena comprando uma caixa que esconda tudo. Antes de esconder, vale perguntar quais aparelhos de fato param ali e o que precisa permanecer ao alcance. Em uma casa compartilhada, o objetivo não é ter um aparador sem vestígio de tecnologia. É que qualquer pessoa consiga reconhecer um cabo compatível, ligar o próprio aparelho e liberar o lugar quando terminar. Uma bandeja aberta e um clipe que segure a ponta podem fazer mais por essa rotina do que uma coleção de acessórios.",
+        "## O ponto de recarga começa no trajeto",
+        "Observe por dois ou três dias onde as coisas já são deixadas. Se o telefone sempre vai para a ponta da mesa de jantar, mas a tomada fica do outro lado da passagem, o hábito não basta para justificar a escolha daquele ponto. O fio não deve atravessar o caminho nem ficar prensado entre o móvel e a parede. Um canto de estante aberta, seco, sem sol direto e fora da rota de bolsas e copos pode servir melhor. Pense também no gesto de retirar o aparelho: dá para pegar o telefone sem ter de puxar o carregador pela posição do fio?",
+        "Para começar, separe só o que tem uso frequente naquele lugar. Talvez sejam dois cabos, embora a gaveta tenha sete. O carregador do computador, que costuma ficar na escrivaninha, não precisa morar no aparador. O cabo de viagem pode voltar para o estojo. Não descarte os demais por parecerem iguais: separe-os primeiro por aparelho e finalidade. Um conector que encaixa nem sempre é indicação suficiente de que aquele conjunto serve para a recarga prevista. Preserve cabos e adaptadores adequados às recomendações dos fabricantes.",
+        "Antes de mexer na organização, retire os aparelhos e olhe o tampo de frente e de lado. Se uma gaveta abre sobre os fios, um assento encosta neles ou o móvel balança quando alguém puxa um conector, procure outra posição. Em casa com criança pequena ou animal que morde fios, prefira um local fora do alcance. Se houver plugue frouxo, fio danificado ou marcas de aquecimento, não tente resolver com organização ou fita: deixe de usar o componente e trate o problema separadamente.",
+        "## A bandeja é uma margem, não uma tampa",
+        "A bandeja ajuda a dizer onde a estação começa e termina. Uma peça baixa, aberta, de base firme, com espaço sobrando em volta do aparelho, evita que ele vá parar embaixo das chaves ou de uma correspondência. Quanto à recarga, siga as orientações do fabricante sobre superfície e ventilação. Se o aparelho precisa de uma base rígida e descoberta, reserve a bandeja para os cabos soltos e deixe o aparelho no tampo livre ao lado. Nada de fechar adaptadores, fontes, réguas ou aparelhos em caixas, cobri-los com tecido ou acomodá-los entre papéis.",
+        "Uma forma de descobrir o tamanho sem comprar nada é demarcar a área com dois objetos que já estão na sala, sem encostá-los no equipamento. Um celular deitado e um estojo de fones não ocupam apenas a área das suas bases: sobra lugar para o plugue sair sem dobra apertada? A mão entra sem esbarrar? Se duas pessoas usam o ponto na mesma hora, cada uma consegue tirar seu aparelho sem levantar o do outro? Quando a resposta é não, talvez o arranjo precise de mais tampo, não de divisórias menores.",
+        "Uma estação também não precisa parecer duplicada só porque serve a duas pessoas. Em vez de colocar um conjunto completo para cada morador, reserve o que já dá conta do uso sem sobrecarregar tomadas ou empilhar adaptadores. Se os dispositivos são diferentes, uma etiqueta discreta perto da ponta livre pode dizer “fone” ou “leitor”. Quando são compatíveis e realmente intercambiáveis, não há motivo para escrever nomes. A marcação funciona melhor quando responde à dúvida que acontece na prática, não quando tenta documentar todos os fios que entraram na casa.",
+        "## A ponta precisa ficar onde a mão procura",
+        "É nesse detalhe que o clipe organizador entra. Preso à borda do tampo ou da bandeja, ele retém a ponta do cabo já desconectada para que não caia atrás do móvel. Prefira um encaixe removível, sem cola permanente, que seja indicado para a espessura da borda e para o diâmetro do fio. Deixe folga para conectar e desconectar sem tensão e verifique se o clipe segura sem marcar ou apertar o revestimento. Em madeira delicada, confira se a superfície admite esse tipo de presilha e se o modelo tem proteção no ponto de contato.",
+        "Monte primeiro com um único fio. Faça o gesto comum, não o gesto cuidadoso de quem acabou de organizar: pegue o cabo olhando para o aparelho, devolva depois sem precisar se abaixar. Se a presilha exigir as duas mãos ou obrigar o conector a virar num ângulo ruim, mude a posição. Não é preciso esconder o fio inteiro. O trecho que permanece à vista pode acompanhar a borda com uma curva larga, sem ficar pendurado pela ponta nem esticado contra a tomada. O cabo sai do clipe quando precisar viajar; no retorno, encontra lugar.",
+        "## Um acordo que não precisa virar regra da casa",
+        "O ponto de recarga vai funcionar melhor se todo mundo souber duas coisas: quais fios ficam ali e para onde vão os aparelhos depois. Pode ser tão simples quanto deixar o cabo no encaixe e retirar o telefone ao sair para tomar café. Isso evita que a bandeja vire estacionamento de aparelhos que nem estão carregando. Se alguém prefere ter um cabo próprio em outro cômodo, deixe essa exceção existir. Uma estação compartilhada foi feita para reduzir encontros infelizes com uma tomada, não para padronizar a maneira como todos usam o celular.",
+        "Na primeira semana, observe o que sobra. Se só um clipe é usado, guarde os outros. Se o fone sempre escorrega da bandeja porque a mão alcança melhor a prateleira de baixo, talvez seja ali que seu lugar deva ficar, desde que a recarga permaneça segura e descoberta. Passe um pano na bandeja vazia, com os aparelhos afastados, e devolva apenas o necessário. Na próxima vez em que alguém chegar com o telefone quase apagado, a melhor parte do arranjo será pequena demais para chamar atenção: a ponta do cabo ainda estará à altura da mão."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-18/onde-o-cabo-espera-a-proxima-carga-1.webp",
+          "alt": "Dois celulares sobre superfície de madeira com cabos separados e espaço ao redor.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-18/onde-o-cabo-espera-a-proxima-carga-2.webp",
+          "alt": "Presilhas discretas mantêm cabos separados na borda de madeira.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1218-casa2"
+      ],
+      "curatorialNote": "Mantém a ponta do cabo à mão sem colar uma peça no móvel.",
+      "wordCount": 1100
+    },
+    {
       "id": "a-1217-o-canto-que-a-cadeira-dobravel-libera",
       "slug": "o-canto-que-a-cadeira-dobravel-libera",
       "pillar": "Casa",
@@ -6071,6 +6334,76 @@ window.LAVI_EDICOES = {
       "spec": "Escolha cerdas macias e largura menor que a passagem interna. Siga a orientação da esquadria.",
       "img": "/edicoes/2026-12-17/o-trilho-da-janela-depois-da-poeira-2.webp",
       "alt": "Mão passa um pincel estreito no trilho inferior da janela.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1218-casa",
+      "slug": "p-1218-casa",
+      "name": "Um banco baixo e aberto",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Receber",
+      "why": "Dá um lugar à bolsa e à roupa da visita sem levar tudo para outro cômodo.",
+      "spec": "Verifique estabilidade, apoio firme e espaço de passagem. Reaproveite um banco que já esteja em casa.",
+      "img": "/edicoes/2026-12-18/o-banco-que-espera-a-visita-2.webp",
+      "alt": "Casaco dobrado na ponta de um banco de madeira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1218-corpo",
+      "slug": "p-1218-corpo",
+      "name": "Saquinho lavável para fones",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Chegada",
+      "why": "Separa os fones dos outros objetos da bolsa e dá a eles um lugar na volta para casa.",
+      "spec": "Meça os fones como são guardados e confira a orientação do fabricante. Guarde-os secos, sem forçar dobradiças.",
+      "img": "/edicoes/2026-12-18/o-minuto-depois-dos-fones-2.webp",
+      "alt": "Fones de ouvido sobre uma mesa ao lado de um saquinho claro de tecido.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1218-estilo",
+      "slug": "p-1218-estilo",
+      "name": "Extensor removível para colar",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Proporção",
+      "why": "Permite experimentar outro comprimento com o colar que você já usa.",
+      "spec": "Confira se a argola passa no fecho e se o peso do extensor é adequado à corrente.",
+      "img": "/edicoes/2026-12-18/onde-termina-o-colar-2.webp",
+      "alt": "Corrente fina e extensor discreto com argolas e fecho sobre tecido claro.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1218-ritual",
+      "slug": "p-1218-ritual",
+      "name": "Quatro guardanapos laváveis de algodão",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "À mesa",
+      "why": "Uma pequena pilha à mão facilita usar pano também num almoço comum.",
+      "spec": "Prefira algodão lavável com bainha flexível. Confira as instruções para lavagem e secagem.",
+      "img": "/edicoes/2026-12-18/o-guardanapo-de-pano-numa-sexta-qualquer-2.webp",
+      "alt": "Mãos dobram um guardanapo enquanto outros panos descansam na mesa.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1218-casa2",
+      "slug": "p-1218-casa2",
+      "name": "Presilha removível de borda para cabos",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Organização",
+      "why": "Mantém a ponta do cabo à mão sem colar uma peça no móvel.",
+      "spec": "Confira a espessura do tampo e o diâmetro dos cabos. Mantenha os aparelhos descobertos durante a carga.",
+      "img": "/edicoes/2026-12-18/onde-o-cabo-espera-a-proxima-carga-2.webp",
+      "alt": "Presilhas discretas mantêm cabos separados na borda de madeira.",
       "imageWidth": 506,
       "imageHeight": 250
     }
