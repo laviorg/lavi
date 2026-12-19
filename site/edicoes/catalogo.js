@@ -1,6 +1,269 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1219-o-papel-de-presente-que-volta-a-gaveta",
+      "slug": "o-papel-de-presente-que-volta-a-gaveta",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 19 de dezembro",
+      "date": "19 de dezembro de 2026",
+      "publishedAt": "2026-12-19",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O papel de presente que volta à gaveta",
+      "subtitle": "Uma pasta rasa dá lugar ao papel que ainda pode embrulhar e à fita que merece outro laço.",
+      "body": [
+        "Depois que o último pacote se abre, a mesa costuma ficar cheia de coisas que ainda não têm destino. Uma fita azul está inteira, embora tenha ficado com a curva do laço. Um papel verde se rasgou na emenda, mas o centro continua bonito. A mão vai juntando tudo por reflexo, até encontrar um pedaço pequeno demais para cobrir qualquer caixa. É nessa hora, antes de encher uma sacola com sobras, que vale escolher o que voltaria naturalmente à mesa. Não para guardar cada vestígio de dezembro. Só para que o próximo embrulho possa começar com alguma coisa que já existe.",
+        "Abra o papel sobre uma superfície limpa e seca. Em vez de avaliar se ele ainda parece novo, veja quanto restou sem rasgo e onde estão as dobras. Uma folha com uma marca no meio pode servir muito bem para um livro se a linha cair nas costas. Um retângulo menor talvez cubra uma caixinha de sabonete ou faça uma faixa em volta de um pacote de papel liso. Já o pedaço úmido, engordurado ou cheio de fita adesiva pode sair da seleção. Guardar exige espaço; não vale prometê-lo a um material que a gente sabe que vai evitar na próxima vez.",
+        "## O tamanho de um embrulho real",
+        "Uma caixa vazia ajuda a separar uma boa sobra de um pedaço que só ocupa lugar. Pegue a caixa de um livro, de um par de meias ou de outro presente que costuma dar e passe o papel em volta, sem colar. Se as bordas se encontram com alguma folga e sobram abas para os lados, fica fácil imaginar o uso. Quando o papel é estreito, gire a caixa antes de desistir. O desenho pode ficar em outra direção, ou a sobra mostrar que funciona melhor como uma cinta do que como cobertura inteira. Não é preciso guardar a caixa usada como medida.",
+        "Para as folhas que cabem abertas, uma pasta envelope A3 pode evitar a dobra nova que uma gaveta funda acaba impondo. A medida A3 corresponde a 29,7 por 42 centímetros, mas o tamanho útil muda com a costura e o fecho. Compare o espaço interno da pasta com as folhas que você costuma aproveitar. Um papel largo pode ficar no rolo original, se houver lugar onde ele não amasse. Forçar uma folha maior para dentro de uma pasta menor só transfere o problema. E, se uma caixa rasa que já está em casa faz o mesmo trabalho, não há motivo para comprar a pasta.",
+        "Comece pelas folhas maiores e acomode os recortes por cima. Em vez de cortar cada sobra em um retângulo perfeito agora, deixe a decisão para quando souber qual objeto vai embrulhar. Uma aba irregular pode sumir na sobreposição. Fita adesiva antiga que sai sem puxar a cor pode ser retirada devagar; se o papel começar a levantar, é melhor não insistir. Isole uma ponta pegajosa com um pedacinho de papel de descarte para que ela não grude na folha seguinte. A pasta deve fechar sem estufar: o relevo no meio aparece depois como vinco no papel mais fino.",
+        "## A fita não precisa virar um novelo",
+        "Segure a fita e solte o nó com os dedos, sem puxar pelas duas pontas. É comum sobrar uma marca exatamente no trecho que voltaria a fazer o laço, e ela pode passar despercebida quando a fita estiver no lugar. Se for comprida, enrole frouxamente em torno de um cartão liso, com cantos arredondados e sem grampos, ou guarde aberta numa dobra ampla. A fita mais estruturada pede espaço para manter o arco. Quando ela está lançada no meio dos papéis, o volume pode marcar a folha de baixo. Uma divisória leve ou um bolso separado poupa tanto a fita quanto o papel.",
+        "Nem todo trecho curto funciona como laço. Alguns ainda prendem um cartão com o nome de quem vai receber; outros só pedem que a gente os deixe ir. Vale aproximar os que têm comprimento parecido, para não desenrolar três fitas antes de perceber que nenhuma dá a volta na caixa. Ao usar de novo, experimente uma só fita em vez de tentar repetir o arranjo original. Um papel de padaria sem impressão, um resto de papel trabalhado e uma fita usada em outra ocasião podem conviver sem que a combinação pareça improvisada. O presente não precisa combinar com a coleção de sobras.",
+        "## Onde pousar até a próxima vez",
+        "O melhor lugar não é necessariamente junto da decoração de dezembro. Se o papel só volta a aparecer quando se abre uma caixa de enfeites, ele vai ficar invisível nos aniversários e nas visitas do resto do ano. Pode ficar deitado numa prateleira rasa ou apoiado na vertical, sem ceder, perto da tesoura e da fita de fechar pacotes. Evite o fundo sujeito a umidade e a prateleira onde outras coisas pesadas seriam empilhadas por cima. Se mais alguém da casa embrulha presente, basta mostrar a abertura certa. Não é um arquivo: é material para usar, à vista de quem vai precisar.",
+        "Na Curadoria, faz sentido uma pasta envelope A3 rasa, de interior liso e aba que cubra bem a boca, sem uma peça dura saliente na parte em que as folhas se apoiam. Se for opaca, uma inscrição pequena na borda já diz o que tem dentro; se for translúcida, escolha pela facilidade de alcançar o primeiro papel, não pela aparência de todas as cores juntas. Confira onde ela caberia aberta e fechada antes de decidir. Para testar se o formato faz sentido, tente montar o conjunto por alguns dias com uma caixa de camisa ou uma pasta larga que já tenha perdido sua função.",
+        "Antes de devolver a pasta ao lugar, deixe por cima o papel que mais gostaria de ver de novo. O creme com um desenho miúdo pode servir para um presente fora de época. O estampado de dezembro não precisa ficar no alto se só fizer sentido quando o ano virar outra vez. Essa ordem muda conforme o uso e não precisa de etiquetas para cada ocasião.",
+        "No primeiro embrulho do ano seguinte, puxe a pasta antes de procurar o rolo inteiro. É possível que o pedaço verde não sirva para a caixa maior, mas dê o acabamento que faltava na menor. Se as folhas que ficaram nunca chegam à mão, deixe menos na próxima triagem. Também há anos em que não sobra nada que mereça ser guardado, e está tudo certo. O espaço vazio não precisa ser preenchido com material novo. Quando a escolha cabe numa pasta fina, dezembro termina sem deixar mais uma obrigação na casa, e algum papel bonito ainda encontra outra maneira de circular."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-19/o-papel-de-presente-que-volta-a-gaveta-1.webp",
+          "alt": "Mãos alisam papel de presente reaproveitado sobre uma mesa.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-19/o-papel-de-presente-que-volta-a-gaveta-2.webp",
+          "alt": "Pasta envelope de papel kraft com folhas de embrulho e fitas.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1219-casa"
+      ],
+      "curatorialNote": "Guarda folhas reaproveitáveis sem apertar as bordas nem criar novas dobras.",
+      "wordCount": 1087
+    },
+    {
+      "id": "a-1219-um-minuto-antes-de-ligar-a-camera",
+      "slug": "um-minuto-antes-de-ligar-a-camera",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 19 de dezembro",
+      "date": "19 de dezembro de 2026",
+      "publishedAt": "2026-12-19",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Um minuto antes de ligar a câmera",
+      "subtitle": "Um espelho pequeno perto da luz do dia ajuda a fazer uma pausa entre o que se estava fazendo e a conversa que vai começar.",
+      "body": [
+        "O aviso da chamada costuma chegar quando as mãos ainda estão ocupadas. Uma marca no caderno pede resposta, a xícara está quase vazia, e há uma palavra que se queria terminar de escrever antes de falar com alguém. Então aparece, no canto da tela, o próprio rosto. No quadradinho da prévia, a impressão é de que a conversa começou cedo demais: não porque falte alguma coisa na aparência, mas porque os olhos ainda estão no trabalho de cinco segundos atrás. Fechar a prévia por um instante e olhar para fora da tela parece um gesto mínimo. É o suficiente para perceber que a cabeça ainda está longe da reunião.",
+        "Em casa, dá para fazer essa passagem sem sair do cômodo. Um espelho de apoio pequeno, colocado perto da claridade de uma janela, devolve a imagem no ambiente onde você de fato está. Não há enquadramento, aviso nem a tentação de comparar a própria expressão com a de outras pessoas na chamada. Você pode passar um pente uma vez, ajeitar os óculos, ou simplesmente se olhar e decidir não mexer em nada. É um intervalo com começo e fim. A imagem da câmera tem outro trabalho: mostrar se o rosto está visível e se a pessoa do outro lado enxerga o suficiente para acompanhar a conversa.",
+        "## O lugar de um único olhar",
+        "Antes de escolher onde pôr o espelho, experimente pousá-lo numa parte da mesa que já fica livre quando você se levanta. Pode ser a ponta voltada à janela, ou o aparador que você alcança sem arrastar a cadeira. A luz chega melhor quando vem de lado, sem incidir direto nos olhos nem transformar o vidro num retângulo branco. Não é preciso escurecer o quarto inteiro por causa de um reflexo. Às vezes, girar o espelho o bastante para que deixe de mostrar o céu já resolve. Em outro horário, a mesma posição pode refletir só a parede.",
+        "Escolha uma superfície firme, longe da quina e de onde o braço passa com o copo de água. A distância serve quando você consegue se ver sem esticar o pescoço por cima dos objetos e sem precisar segurar o espelho com uma mão. Se a base só oferece uma inclinação e ela aponta para o teto quando você se senta, vale mais mudar de lugar ou usá-lo de pé, na altura de outro móvel, do que improvisar uma pilha de livros que balança. Não há uma posição certa para todo mundo. O arranjo bom é o que pede menos manobras.",
+        "## O que cabe nesse minuto",
+        "Quando o lembrete tocar, termine de registrar a ideia em uma frase, mesmo que ela fique torta. Assim, não é preciso carregar a última linha na memória enquanto responde ao primeiro cumprimento. Levante os olhos. Se quiser, pegue o pente ou use os dedos para tirar do caminho a mecha que insiste em cair sobre os óculos. Uma pessoa que passou a manhã de fones talvez só queira ver onde a haste os deixou desalinhados. Outra pode aproveitar para limpar uma gota no canto da armação. Nada disso é condição para entrar na conversa. O minuto vale mesmo se for usado só para mudar de assunto.",
+        "Há uma diferença entre olhar no espelho e abrir a câmera. Se a prévia mostra uma janela muito clara atrás de você e o rosto quase some, a saída tem a ver com onde a tela está, não com a sua aparência. Mude ligeiramente a direção da cadeira ou teste uma cortina já disponível; confirme na prévia que a conversa vai poder acontecer sem esforço para quem vê. Em seguida, pare de testar. Se a plataforma tiver a opção de ocultar a própria imagem sem desligar a transmissão, pode valer a pena usá-la. Não é necessário vigiar o próprio rosto enquanto se tenta escutar o outro.",
+        "Para uma chamada que entra sem aviso, o rito pode ser ainda menor. Deixe terminar a frase de quem acabou de falar com você na sala, afaste a caneca do mouse e responda. Num dia em que se trabalha perto de outras pessoas, lembre que uma pausa não precisa ocupar o lugar que elas também usam. O espelho não fica permanentemente diante da janela nem vira um posto de arrumação na mesa comum. Você pode preferir fazer esse gesto no corredor, ou ficar com a cadeira virada para a luz por um segundo, sem procurar imagem nenhuma.",
+        "## Um espelho que sabe sair de cena",
+        "Na curadoria, vale procurar um espelho de apoio compacto, de reflexão comum, com base estável e inclinação suficiente para o móvel onde ele vai ser usado. Os modelos que só ampliam bastante podem obrigar a chegar perto demais para encontrar o rosto inteiro. Antes de escolher outro, teste o que você já tem: marque num papel o tamanho aproximado da base, ponha o papel sobre a mesa e faça os movimentos que costuma fazer com o braço. Repare se seria preciso desviar da peça toda vez que pega o caderno. Se puder verificar a dobradiça, procure uma que sustente o ângulo escolhido sem escorregar com um toque leve.",
+        "Reserve o lugar de guardar antes de pôr o espelho em uso. Uma gaveta rasa comporta modelos dobráveis, desde que o vidro não fique em contato com chaves, grampeadores ou outras peças soltas. Uma prateleira baixa pode servir para uma base fixa, se houver espaço para recuar o conjunto da borda. Não há necessidade de mudar o resto da mesa para arranjar lugar para ele. Se o único espaço disponível for justamente onde se abrem livros ou onde cai o cabo do computador, talvez seja melhor usar um espelho que já esteja em outro cômodo.",
+        "Depois da chamada, aproveite para recuperar o espaço de que vai precisar. Recolha o pente se o usou, guarde o espelho e mova a cadeira de volta para a posição em que estava confortável para escrever. A mesa não precisa ficar vazia: o caderno que estava aberto talvez seja a primeira coisa que faça sentido manter ali. A diferença é que nada foi acrescentado ao tampo só para lembrar da reunião por mais duas horas. A pausa teve um objeto, mas o objeto não ficou encarregado de marcar o resto do dia.",
+        "À tarde, quando vier outra chamada, pode ser que você nem tire o espelho da gaveta. O que fica do hábito é a ideia de não saltar da tarefa anterior para o meio da conversa sem perceber a passagem. Uma olhada para o vidro da janela, o tempo de virar a página ou o gesto de apoiar os pés no chão antes de responder cumprem o mesmo papel. O rosto que aparece na tela não precisa ser um rosto preparado. Basta que você tenha tido um instante para chegar junto com ele."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-19/um-minuto-antes-de-ligar-a-camera-1.webp",
+          "alt": "Pessoa diante de um espelho pequeno em mesa iluminada de lado.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-19/um-minuto-antes-de-ligar-a-camera-2.webp",
+          "alt": "Espelho de apoio compacto sobre a borda de uma mesa de madeira.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1219-corpo"
+      ],
+      "curatorialNote": "Permite tirar os olhos da tela e se preparar com calma antes de abrir a câmera.",
+      "wordCount": 1108
+    },
+    {
+      "id": "a-1219-a-manga-que-aparece-de-proposito",
+      "slug": "a-manga-que-aparece-de-proposito",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 19 de dezembro",
+      "date": "19 de dezembro de 2026",
+      "publishedAt": "2026-12-19",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A manga que aparece de propósito",
+      "subtitle": "Camisa aberta, camiseta por baixo e uma borda que muda quando o braço se move. Antes de trocar de roupa, experimente ajustar a camada.",
+      "body": [
+        "Na frente do espelho, a camisa listrada de manga curta parece cair bem sobre a camiseta branca. Você pega a bolsa, levanta o braço para passar a alça pelo ombro e percebe duas pontas de malha saindo por baixo das mangas. De um lado, a camiseta aparece inteira; do outro, enrola onde a camisa encostou. O problema não é que a roupa esteja informal demais. É que as camadas pareciam uma coisa antes do movimento e agora parecem outra. Volte um passo, mas não tire a camisa ainda. Deixe a bolsa no chão, estenda os dois braços e observe onde cada tecido termina. É um bom lugar para começar.",
+        "## Duas bordas em vez de uma",
+        "Quando a manga de baixo acaba antes da de cima, a camisa desenha sozinha a linha do braço. Quando passa um pouco e fica rente ao corpo, aparece como uma segunda borda. Nenhum caso precisa ser corrigido por princípio. Uma camiseta cinza aparecendo sob uma camisa azul escura, por exemplo, pode dar o mesmo acabamento discreto que uma meia aparecendo entre a calça e o sapato. O que costuma incomodar é a borda que some e volta a cada gesto porque encontrou uma manga apertada ou porque os dois tecidos acabam quase no mesmo lugar. Aí vale escolher se você quer mostrar a camiseta ou deixá-la para dentro.",
+        "Comece pela combinação que está em uso. Gire o braço como quem alcança o corrimão de um ônibus e depois deixe a mão cair ao lado do corpo. Se a manga de baixo puxar junto com a de cima, não conte com o tecido voltando sozinho ao lugar a cada movimento. Troque apenas a camiseta por outra com a manga um pouco mais curta, ou conserve a de baixo e compare com uma camisa de manga mais larga. Não faça as duas trocas ao mesmo tempo: com uma só, fica mais fácil perceber se o desconforto vinha da largura, do comprimento ou do atrito entre os tecidos.",
+        "A cor ajuda a decidir quanto da borda deve aparecer. Em duas peças próximas de tom, uma linha de malha fina costuma chamar menos atenção, mesmo sem ser simétrica. Um branco sob um preto marca qualquer diferença de comprimento. Se você gosta desse contraste no braço, procure repeti-lo de um jeito que faça sentido no conjunto, por exemplo com a mesma camiseta visível no centro da camisa aberta. Se prefere destacar só a abertura da camisa, a manga interna mais curta resolve sem que seja preciso procurar uma terceira cor. É uma pergunta sobre onde você quer que o olho pare, não sobre o que pode ou não usar.",
+        "## O que muda quando entra um botão",
+        "Com a camisa aberta, a camiseta ocupa quase toda a frente da roupa. Sua gola, mesmo simples, fica em evidência. Já com um ou dois botões fechados, o pedaço visível encolhe: às vezes sobra só um arco de malha acima do primeiro botão usado. Antes de condenar o arco pelo espelho, sente-se como quem vai almoçar. A abertura desce ou sobe conforme a camisa acomoda nos ombros; veja se o que aparece continua parecendo uma escolha sua. Uma gola redonda próxima do pescoço pode ficar bonita assim. Se ela insiste em dobrar por baixo da vista dos botões, dê mais espaço à abertura ou experimente uma camiseta com a gola um pouco mais baixa.",
+        "Há um terceiro jeito que vale testar quando se quer usar a camada sem abrir a camisa toda. Feche só um botão na altura em que os dois lados da camisa já se encontram sem esforço. A borda fica emoldurando a camiseta na parte de cima, e as pontas ganham liberdade para cair. Se abrir e fechar a camisa altera também o comprimento aparente da manga, pode ser que o tecido esteja preso pelo ombro: puxe de leve a costura para que volte ao lugar e repita o gesto de levantar a bolsa. Se as costas repuxarem de novo, deixar a camisa aberta é melhor do que passar a tarde ajeitando a mesma costura.",
+        "## Espessura antes de quantidade",
+        "No calor, duas peças não precisam ser a resposta automática. Se a camiseta sozinha já serve para o caminho, a camisa pode ir na bolsa para a sala com ar-condicionado. Se você prefere usá-las juntas desde a saída, comece pela malha mais leve que já tem e veja como ela cai sob a camisa, sobretudo na axila e perto dos botões. Uma camiseta encorpada sob uma camisa fina pode imprimir no tecido de cima cada costura. Uma camiseta fina demais, por outro lado, pode não ter o caimento de que você gosta quando tirar a camisa. Pense também nesse segundo uso, não apenas no que a malha faz escondida.",
+        "Quando a camisa tem manga comprida, dobrar a ponta pode dar espaço à mão sem obrigar a dobrar a camiseta junto. Faça primeiro uma dobra simples no punho e caminhe um pouco pela casa com ela. Uma fileira alta de dobras em tecido espesso talvez comece a apertar quando você se sentar e apoiar o antebraço, mesmo que no espelho tenha ficado elegante. Com manga curta, em vez de fazer uma dobra maior para expor a camiseta, experimente virar só a beirada da camisa se ela sustentar a virada sem amassar. Se ficar soltando de um lado, escolha qual das duas bordas você quer mostrar e deixe o resto em paz.",
+        "## Uma camiseta que funcione sozinha",
+        "Se estiver faltando uma base para fazer a combinação, vale procurar uma camiseta de malha leve com a borda da gola bem assentada. Olhe de perto se a costura fica plana quando a peça está solta e vista de novo para ver o que muda nela. A espessura da gola não precisa ser igual à do resto da malha, mas não deve virar um degrau incômodo sob a camisa. Leve como referência a medida da manga de uma peça que você já gosta, tirada com ela estendida sobre a cama. Se puder provar também com a camisa de sempre, melhor: a manga e o ombro dizem mais juntos do que cada uma das peças no cabide.",
+        "Na hora de sair, repita apenas o gesto que denunciou o incômodo: coloque a bolsa no ombro, sente-se para amarrar o sapato ou alcance a chave. Se a borda da camiseta aparece agora do jeito que você queria, não há mais nada para resolver. E se depois do almoço der vontade de tirar a camisa, a composição cumpriu seu papel mesmo assim. A camada de cima mudou o que se via de manhã; não precisa decidir o que você veste no resto do dia."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-19/a-manga-que-aparece-de-proposito-1.webp",
+          "alt": "Camiseta clara sob camisa azul aberta.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-19/a-manga-que-aparece-de-proposito-2.webp",
+          "alt": "Detalhe das duas golas, uma de malha clara e outra de tecido azul.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1219-estilo"
+      ],
+      "curatorialNote": "Uma gola plana cria uma transição discreta entre a pele e a camisa.",
+      "wordCount": 1081
+    },
+    {
+      "id": "a-1219-o-perfume-leve-de-uma-jarra-de-agua",
+      "slug": "o-perfume-leve-de-uma-jarra-de-agua",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 19 de dezembro",
+      "date": "19 de dezembro de 2026",
+      "publishedAt": "2026-12-19",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O perfume leve de uma jarra de água",
+      "subtitle": "Um pedaço de casca de laranja ou um ramo de alecrim já pode mudar a água da tarde. O resto é descobrir quando parar.",
+      "body": [
+        "A laranja foi descascada no fim do almoço. Ainda há pratos no escorredor e, na tábua, uma tira da casca que não chegou a ir para o lixo. Quando você aperta a ponta entre os dedos, sente o perfume antes mesmo de pensar no que fazer com ela. Na mesa, a jarra do almoço está vazia. É possível enchê-la e voltar ao que estava fazendo. Também é possível pôr aquele pedaço de casca na água e lembrar, mais tarde, daquela laranja sem precisar espremer outra.",
+        "Água aromatizada tem fama de pedir muitos ingredientes. Há quem faça uma jarra cheia de rodelas, ramos e cubos de gelo, bonita de olhar antes mesmo de alguém beber. Para uma tarde comum, é mais interessante o contrário. Escolher uma coisa que esteja à mão e decidir o quanto ela deve aparecer. Uma jarra pequena, servida fria, pode ter gosto de água e ainda assim deixar uma nota de laranja no fim do gole. O perfume não precisa chegar antes de você se sentar.",
+        "## Uma casca, em vez de todas",
+        "Se a ideia é aproveitar a laranja do almoço, lave bem a fruta em água corrente antes de descascar. Escolha uma parte íntegra e corte uma tira com utensílio limpo. Não é necessário tirar uma espiral inteira. Um pedaço curto já permite perceber o aroma; a largura e a quantidade podem mudar conforme a fruta e o tamanho da sua jarra. Tire o excesso da parte branca se preferir um sabor mais delicado. Ela tende a amargar quando fica na água, sobretudo se você deixar a casca imersa por mais tempo.",
+        "Na pressa, pode parecer mais fácil jogar uma rodela com casca e polpa. Funciona como outra bebida. A fruta cortada deixa escapar suco, e o próprio gosto da laranja fica mais evidente. Se o que chamou a atenção foi o cheiro que ficou na mão, melhor começar pela parte de fora. É também uma maneira de separar dois usos sem fazer conta: os gomos vão para o prato, e um pedaço da casca, já limpa, vai para a jarra. Não há motivo para aproveitar cada centímetro. O que sobrar segue o destino de sempre.",
+        "## O alecrim não precisa acompanhar",
+        "Na outra ponta da bancada talvez haja um ramo de alecrim que sobrou da cozinha. É uma boa alternativa quando não há laranja ou quando você quer um perfume menos doce. Lave o ramo em água corrente, retire as partes murchas e comece com pouco. Você pode deixá-lo inteiro, para tirá-lo da água sem precisar catar folhas. Se ele estiver muito perfumado, não há por que amassar ou picar. O cheiro que aparece ao aproximar o copo da boca é uma medida mais útil do que o número de folhas.",
+        "Laranja e alecrim podem dividir a jarra, mas vale conhecê-los separados. Quando os dois entram de saída, fica mais difícil descobrir se foi o amargo da casca ou o gosto resinoso da erva que tomou conta. Prove primeiro a água com a casca. Se sentir vontade de juntar o alecrim, coloque um ramo pequeno por um momento e prove de novo. Se a água já estiver como você queria, guarde a erva para outra ocasião. Um aroma escolhido com atenção costuma fazer mais sentido do que dois colocados por hábito.",
+        "## Provar no copo faz diferença",
+        "Use água potável fria e uma jarra limpa. Encha só o que costuma servir naquela parte da tarde. Deixar a jarra na geladeira enquanto o aroma aparece ajuda a mantê-la fresca sem depender de gelo. Depois, despeje um pouco num copo e prove. É mais fácil notar o equilíbrio num gole pequeno do que cheirar o gargalo. Se estiver leve demais para o seu gosto, devolva a jarra à geladeira por mais um tempo. Se o perfume já chegou ao ponto, tire a casca ou o ramo. Não precisa esperar ficar forte para decidir.",
+        "Às vezes a gente põe a jarra na mesa e volta para perto do computador. Quando retorna, a água perdeu o frio e está com um gosto diferente do primeiro gole. Em vez de deixar tudo à temperatura ambiente durante horas, vale trazer à mesa só na hora de servir e guardar o restante na geladeira. A tampa ajuda a proteger o conteúdo entre um copo e outro. E quando a jarra acaba, é melhor lavar e começar de novo do que completar com água nova sobre a mesma casca esquecida.",
+        "Você pode pôr gelo direto no copo, se quiser. Assim quem gosta de água menos fria pode pegar da mesma jarra, e o gelo não fica diluindo tudo enquanto derrete. Um copo de água sem aroma continua sendo uma opção, claro. Pode ser o que você queira depois de um café mais doce ou de uma comida com cheiro marcante. A jarra aromatizada não resolve nada que um copo simples não resolva. O que ela oferece é uma variação pequena, perceptível justamente porque não toma conta da mesa.",
+        "## A jarra da Curadoria",
+        "Antes de procurar outra jarra, olhe o que você usa hoje. Passa uma escova ou uma esponja pela abertura sem esforço? A tira de casca sai inteira quando você inclina a boca sobre a pia? E, quando há pouco líquido, o bico permite servir sem molhar o lado de fora? São perguntas úteis porque o trabalho aparece no fim. Um recipiente estreito pode ficar bonito na mesa e virar um incômodo na hora de tirar a última folha. Se uma jarra ou um pote com tampa que você já tem permite servir e lavar bem, ele dá conta.",
+        "Na Curadoria, a escolha é uma jarra pequena de boca larga e fácil de lavar. Se preferir vidro, procure uma peça de base firme e que dê para segurar sem encher até a borda. A tampa deve sair por inteiro para a limpeza; vale olhar se há frestas ou peças difíceis de alcançar. Confira a altura da jarra no lugar reservado na geladeira e as instruções de lavagem do fabricante. Uma boca larga facilita retirar a casca sem empurrá-la lá para dentro. É um detalhe discreto até a primeira vez em que você precisa disso.",
+        "No fim da tarde, a jarra pode voltar vazia à pia. Fica uma casca sem tanto perfume, fácil de retirar, e o copo que alguém deixou perto da fruteira. Amanhã pode haver ali só água fria. Se outra laranja deixar um cheiro bom na mão, você já sabe o que fazer com um pedaço dela. Não é preciso guardar a receita nem esperar uma visita. Basta lembrar de provar antes de pôr mais."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-19/o-perfume-leve-de-uma-jarra-de-agua-1.webp",
+          "alt": "Jarra de água com casca de laranja e copo sobre uma mesa.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-19/o-perfume-leve-de-uma-jarra-de-agua-2.webp",
+          "alt": "Casca de laranja e ramo de alecrim ao lado de uma jarra pequena.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1219-ritual"
+      ],
+      "curatorialNote": "Facilita servir uma quantidade pequena e retirar a casca ou o ramo sem pescá-los.",
+      "wordCount": 1073
+    },
+    {
+      "id": "a-1219-o-canto-em-que-a-vassoura-descansa",
+      "slug": "o-canto-em-que-a-vassoura-descansa",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 19 de dezembro",
+      "date": "19 de dezembro de 2026",
+      "publishedAt": "2026-12-19",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O canto em que a vassoura descansa",
+      "subtitle": "Sem armário de serviço, guardar a vassoura começa por conhecer a passagem, deixar as cerdas livres e não dividir o mesmo canto com um rodo ainda molhado.",
+      "body": [
+        "No sábado de manhã, a vassoura sai de trás da porta da cozinha e leva junto uma sacola que estava no chão. A porta nunca abre até o fim. Para varrer as migalhas do café, é preciso puxar o cabo por cima da sacola, equilibrar a pá no pé e lembrar onde ficou o rodo. Quando tudo volta para o mesmo canto, é fácil pensar que o problema é a falta de um armário. Mas talvez falte apenas um lugar que funcione para a vassoura sozinha, no trajeto entre a última migalha e a próxima vez em que alguém vai precisar dela.",
+        "Antes de procurar um suporte, vale repetir esse trajeto sem pressa. Em geral, o fim da faxina acontece num lugar diferente do começo. Você começa na sala, junta a poeira perto da cozinha, despeja a pá e só então guarda a vassoura. Se o lugar escolhido estiver no caminho de volta, ela tem menos chance de acabar encostada ao primeiro móvel disponível. Um canto ao lado do tanque pode parecer evidente no papel e ser ruim na prática quando a máquina está aberta ou quando há um cesto de roupa no meio. Um vão ao lado da despensa, menos óbvio, pode servir melhor.",
+        "## O espaço que sobra com a porta aberta",
+        "Medir só a largura da vassoura costuma dar uma impressão generosa do vão. Meça também a parte mais larga da cabeça, incluindo as cerdas soltas, e a distância que a peça fica para fora quando encostada na parede. Depois, simule a retirada: algumas vassouras saem de um gancho apenas depois que o cabo sobe um pouco; outras saem de frente. Esse movimento pede espaço mesmo que o utensílio parado ocupe pouco. Abra a porta na posição em que ela fica quando alguém entra carregando compras, não apenas o suficiente para pôr um pé dentro. A diferença aparece na hora.",
+        "Uma fita métrica ajuda, mas a prova mais simples é segurar a própria vassoura no ponto imaginado e pedir a outra pessoa que faça a passagem habitual. Se estiver sozinho, apoie a vassoura provisoriamente sob sua supervisão, passe com o cesto ou a sacola que costuma levar e retire o utensílio logo depois. Veja onde seu cotovelo passa, se o cabo se aproxima de uma maçaneta ou se as cerdas tocam uma cortina. O melhor lugar pode ser poucos centímetros ao lado do primeiro. E, se a porta precisa alcançar a parede para a passagem ficar livre, atrás dela deixa de ser uma boa opção.",
+        "## Cerdas livres, saída fácil",
+        "Para guardar a vassoura entre usos, prefira uma posição que não deixe as cerdas esmagadas contra o chão ou prensadas pelo peso de outro objeto. Um gancho já instalado pode bastar se o cabo tiver uma alça própria e a peça não balançar contra a parede quando a porta abre. Em algumas casas, um nicho com altura suficiente aceita a vassoura apoiada de cabeça para cima, desde que haja uma maneira estável de mantê-la no lugar. O que não ajuda é inverter o utensílio e improvisar um equilíbrio que desmancha ao menor esbarrão.",
+        "Olhe também para a maneira como a mão vai devolver a vassoura. Um gancho que exige mirar um furo estreito quando você está com a outra mão ocupada vai ser pouco usado. Uma presilha que aperta demais pede um tranco e pode não ser o melhor encaixe para aquele cabo. A altura confortável é aquela em que as cerdas ficam livres sem obrigar ninguém que faz a faxina a elevar o utensílio acima do ombro para guardá-lo. Não há uma medida certa para todas as pessoas ou casas. Teste o gesto com a vassoura que você tem e combine o lugar com quem divide a rotina.",
+        "## O rodo fica onde ainda pode secar",
+        "O rodo tem outro ritmo. Depois de lavar o piso, pode trazer água na borracha ou no pano que se usou junto com ele. Em vez de encostar esse conjunto na vassoura seca ou no rodapé da cozinha, tire o pano, encaminhe-o para a lavagem ou secagem conforme seu uso e deixe o rodo perder a umidade num ponto ventilado que aceite pingos, sem formar uma poça na passagem. Só então ele pode ir para o lugar de guardar. Se os dois utensílios acabam no mesmo nicho, tente dar a cada um seu apoio, sem que uma cabeça fique apertada contra a outra.",
+        "Na prática, isso pode significar que a vassoura seca fica na parede ao lado da despensa, enquanto o rodo passa a tarde perto do tanque e só volta ao nicho no fim do dia. Não é preciso fazer uma estação completa para dois utensílios que raramente chegam juntos. A pá, se tiver um furo ou uma alça, pode ficar no gancho que sobrou. Se não tiver, uma prateleira baixa que já existe e é fácil de limpar resolve melhor do que encaixá-la num lugar instável. Pense no que acontece quando você guarda cada peça, não apenas no aspecto da fotografia em que todas já estão no lugar.",
+        "## O que vale comprar, se ainda faltar apoio",
+        "Na Curadoria, faz sentido considerar uma presilha removível para um único cabo. Antes de escolher, confira a faixa de diâmetro aceita, o peso do utensílio e as superfícies que o fabricante indica. Uma presilha que funciona num azulejo liso pode não ser adequada a uma pintura delicada, a uma parede texturizada ou a um painel úmido. Retirar uma peça adesiva também pode afetar o acabamento, mesmo quando ela é vendida como removível. Se o local não aceita o sistema indicado ou se não há certeza sobre o que passa por trás da parede, não improvise um furo: procure um apoio existente que sirva.",
+        "Se a presilha for adequada, siga o preparo da superfície e o prazo de espera indicados antes de pendurar peso. Ao encaixar a vassoura, deixe as cerdas sem contato com o piso ou com o fundo do nicho e observe se o cabo entra e sai sem puxar toda a peça. Não force um encaixe que só funciona nas primeiras tentativas. Se o melhor ponto disponível não comporta a presilha, volte à medida da passagem: às vezes o que falta não é um suporte novo, mas liberar um gancho ou tirar daquele canto um objeto que poderia estar em outro lugar.",
+        "O sinal de que a mudança funcionou aparece numa manhã comum, quando tem farinha no chão e alguém está saindo pela porta. A vassoura vem à mão sem trazer a sacola junto. Depois, volta ao mesmo ponto sem bater na madeira, sem amassar as cerdas e sem esperar que o rodo seque. Da sala, talvez ninguém veja onde ela ficou. Melhor assim. O lugar certo não precisa transformar o utensílio em peça de decoração. Basta fazer com que ele desapareça quando não é necessário e reapareça logo que faz falta."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-19/o-canto-em-que-a-vassoura-descansa-1.webp",
+          "alt": "Vassoura guardada na vertical num canto de serviço.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-19/o-canto-em-que-a-vassoura-descansa-2.webp",
+          "alt": "Presilha segura um cabo de madeira junto à parede.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1219-casa2"
+      ],
+      "curatorialNote": "Deixa as cerdas livres e tira o cabo da rota de passagem.",
+      "wordCount": 1112
+    },
+    {
       "id": "a-1218-o-banco-que-espera-a-visita",
       "slug": "o-banco-que-espera-a-visita",
       "pillar": "Casa",
@@ -6404,6 +6667,76 @@ window.LAVI_EDICOES = {
       "spec": "Confira a espessura do tampo e o diâmetro dos cabos. Mantenha os aparelhos descobertos durante a carga.",
       "img": "/edicoes/2026-12-18/onde-o-cabo-espera-a-proxima-carga-2.webp",
       "alt": "Presilhas discretas mantêm cabos separados na borda de madeira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1219-casa",
+      "slug": "p-1219-casa",
+      "name": "Pasta envelope rasa para papel de presente",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Organização",
+      "why": "Guarda folhas reaproveitáveis sem apertar as bordas nem criar novas dobras.",
+      "spec": "Meça o papel e a gaveta antes de escolher o tamanho; procure interior liso e aba simples.",
+      "img": "/edicoes/2026-12-19/o-papel-de-presente-que-volta-a-gaveta-2.webp",
+      "alt": "Pasta envelope de papel kraft com folhas de embrulho e fitas.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1219-corpo",
+      "slug": "p-1219-corpo",
+      "name": "Espelho pequeno de apoio",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Pausa",
+      "why": "Permite tirar os olhos da tela e se preparar com calma antes de abrir a câmera.",
+      "spec": "Prefira reflexão comum, base firme e inclinação compatível com sua mesa.",
+      "img": "/edicoes/2026-12-19/um-minuto-antes-de-ligar-a-camera-2.webp",
+      "alt": "Espelho de apoio compacto sobre a borda de uma mesa de madeira.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1219-estilo",
+      "slug": "p-1219-estilo",
+      "name": "Camiseta leve com gola que assenta",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Camadas",
+      "why": "Uma gola plana cria uma transição discreta entre a pele e a camisa.",
+      "spec": "Compare tecido, costura e manga com a camisa que já usa; experimente em movimento.",
+      "img": "/edicoes/2026-12-19/a-manga-que-aparece-de-proposito-2.webp",
+      "alt": "Detalhe das duas golas, uma de malha clara e outra de tecido azul.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1219-ritual",
+      "slug": "p-1219-ritual",
+      "name": "Jarra pequena de boca larga",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "À mesa",
+      "why": "Facilita servir uma quantidade pequena e retirar a casca ou o ramo sem pescá-los.",
+      "spec": "Procure base firme, acesso para lavar a parte interna e tampa simples se for guardar na geladeira.",
+      "img": "/edicoes/2026-12-19/o-perfume-leve-de-uma-jarra-de-agua-2.webp",
+      "alt": "Casca de laranja e ramo de alecrim ao lado de uma jarra pequena.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1219-casa2",
+      "slug": "p-1219-casa2",
+      "name": "Presilha removível para cabo de vassoura",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Organização",
+      "why": "Deixa as cerdas livres e tira o cabo da rota de passagem.",
+      "spec": "Confira o diâmetro, o peso e as superfícies indicadas pelo fabricante. Aproveite apoios seguros que já existam.",
+      "img": "/edicoes/2026-12-19/o-canto-em-que-a-vassoura-descansa-2.webp",
+      "alt": "Presilha segura um cabo de madeira junto à parede.",
       "imageWidth": 506,
       "imageHeight": 250
     }
