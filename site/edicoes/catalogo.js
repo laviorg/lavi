@@ -1,6 +1,268 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1220-o-lugar-do-livro-enquanto-a-comida-fica-pronta",
+      "slug": "o-lugar-do-livro-enquanto-a-comida-fica-pronta",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 20 de dezembro",
+      "date": "20 de dezembro de 2026",
+      "publishedAt": "2026-12-20",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O lugar do livro enquanto a comida fica pronta",
+      "subtitle": "Uma receita aberta pede um pedaço seco da bancada, longe do fogão, e um apoio que não faça da cozinha uma biblioteca.",
+      "body": [
+        "O livro começa aberto na receita certa. Cinco minutos depois, uma tigela ocupa metade da página, a colher passa por cima da outra metade e você precisa levantar a ponta da capa com o punho para ver se eram duas ou três colheres de farinha. Não é falta de bancada. Às vezes é só falta de um lugar para o livro, um lugar que continue fazendo sentido depois que as mãos estiverem ocupadas. A pista está no primeiro movimento que você faz para ler: se precisa afastar alguma coisa ou se curvar sobre uma panela, vale mudar a página de endereço antes de começar.",
+        "## Escolha o lugar de pé",
+        "Num dia em que for cozinhar com o livro, abra a receita antes de separar os ingredientes. Ponha na bancada apenas a tábua e a maior tigela que você imagina usar. Em seguida, faça o caminho entre a pia e o ponto onde vai cortar os alimentos, como faria numa refeição comum. Onde o seu braço passa? De que lado ficam as cascas e a colher suja? É mais fácil enxergar o lugar do livro quando o resto da cozinha já tem um esboço, mesmo que só com dois objetos. O melhor ponto costuma ficar um pouco fora do gesto, mas dentro do olhar.",
+        "O canto mais óbvio nem sempre é o mais tranquilo. Perto da pia, basta enxaguar uma folha de alface para aparecerem gotas onde não havia nenhuma. Junto do fogão, uma receita aberta fica no caminho do calor, da gordura e do vapor. Procure uma superfície firme e seca, afastada dessas duas áreas, de onde dê para ler sem se inclinar nem esticar o braço por cima de uma panela. Numa cozinha curta, pode ser a ponta seca de uma bancada lateral ou um pedaço da mesa de jantar. Se o único ponto disponível fica junto das bocas do fogão, deixe o livro fora dali e consulte a receita antes de cada etapa.",
+        "Também importa de onde vem a luz. Experimente ficar no ponto em que você corta ou mistura e leia duas linhas de uma página sem mudar de posição. Se a sombra do seu ombro cai justo no texto, tente girar o livro um pouco ou transferi-lo para o outro lado. Páginas brilhantes às vezes devolvem a lâmpada bem no meio da lista de ingredientes; um ângulo diferente costuma fazer mais diferença do que aproximar a página. O objetivo não é ler a receita inteira de longe, mas achar depressa o número ou a palavra que falta.",
+        "## Abra o livro que você realmente usa",
+        "Há livros grossos que ficam abertos sozinhos e livretos finos que se fecham assim que a mão sai da página. Há também aquele caderno de receitas que tem espiral e pode ficar dobrado para trás, ocupando quase a largura de uma única folha. Esses três formatos não pedem a mesma coisa. Comece pelo que de fato vai à cozinha. Se o caderno fica quieto numa ponta seca, não há razão para lhe dar um suporte. Se um livro largo invade a tábua quando deitado, vale experimentar pô-lo inclinado para liberar a área de preparo.",
+        "Um suporte de leitura com base firme e inclinação simples pode ajudar, desde que o livro aberto caiba nele sem esforço. Veja quanto mede a parte de baixo com as páginas abertas, não apenas a lombada fechada. Uma borda de apoio rasa costuma deixar a última linha à vista, mas precisa acomodar a espessura da capa. Se houver presilhas, veja se alcançam as páginas com leveza e se podem ser deixadas de lado quando não forem necessárias. Nunca force uma encadernação que só abre até certo ponto. Às vezes, trocar de posição resolve o que uma presilha apertada só conseguiria esconder.",
+        "Antes de escolher um apoio, marque com um pano seco na bancada o retângulo que ele ocuparia. Mexa a tigela, abra a gaveta de talheres e veja se a borda ficou livre. Pense também no que acontece quando for virar uma página. Se o livro precisa ficar tão rente à parede que você bate os dedos toda vez, ou tão perto da borda que parece prestes a cair, aquele espaço não serve. A vantagem de um suporte dobrável é voltar para a gaveta quando o jantar termina. Aberto, porém, ele precisa ser estável no ângulo escolhido. A facilidade de guardar não compensa um apoio que balança.",
+        "## O que vale ler antes de sujar as mãos",
+        "Tem receita que manda reservar uma parte do ingrediente em duas etapas diferentes. Outras escondem no fim da página um tempo de descanso que mudaria os planos de quem já ligou o forno. Leia do começo ao fim enquanto a bancada ainda está limpa. Abra na passagem que vai consultar primeiro e separe, se quiser, uma tira de papel para marcar a segunda. Se o livro ficar na mesa de jantar, anote num pedaço de papel apenas o que costuma escapar da memória, como um tempo, uma proporção ou a ordem de duas etapas. O texto completo pode esperar em segurança, sem receber o mesmo tratamento da tábua de cortar.",
+        "Se precisar voltar à receita com as mãos molhadas, o lugar escolhido já deve permitir uma olhada sem tocar no livro. Para virar a folha, pare, lave as mãos se estiverem sujas e seque bem os dedos. É mais simples do que tentar dobrar a página com o cotovelo ou usar o cabo da colher como marcador. Ao terminar uma etapa, devolva os utensílios ao lugar onde já estavam pousando. Quando a área embaixo do livro deixa de parecer um pedaço de bancada sobrando, você para de estacionar ali o prato usado ou a tigela que acabou de enxaguar.",
+        "## Uma coisa para guardar depois",
+        "O apoio, se houver, não precisa virar parte permanente da cozinha. Feche o livro com as mãos secas, devolva o marcador à página que quer reencontrar e, se for útil, anote separadamente qual ajuste faria da próxima vez. Retire o suporte antes de limpar a bancada. Só o guarde depois de seco, principalmente se as dobradiças ou junções ficam encostadas quando ele fecha. O livro também não precisa morar naquele canto só porque funcionou bem ali por uma hora. O lugar que se abre para usar a receita pode voltar a ficar vazio.",
+        "Na vez seguinte, talvez você faça o mesmo prato sem consultar nada. Mesmo assim, é bom saber onde pôr o livro quando aparecer uma receita nova, ainda mais se houver outra pessoa preparando alguma coisa ao seu lado. Você olha para a página, confirma quando entra o limão e volta à tigela sem procurar onde largou a colher. Entre a comida que está no papel e a que chega à mesa, ter um canto seco para a receita é uma mudança pequena. Seu efeito aparece quando você deixa de pensar nela e consegue prestar atenção no que está cozinhando."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-20/o-lugar-do-livro-enquanto-a-comida-fica-pronta-1.webp",
+          "alt": "Livro de receitas aberto sobre um apoio, na parte seca da bancada.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-20/o-lugar-do-livro-enquanto-a-comida-fica-pronta-2.webp",
+          "alt": "Borda baixa de um suporte de madeira sob as páginas do livro.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1220-casa"
+      ],
+      "curatorialNote": "Deixa a receita à vista e libera o trecho da bancada usado para preparar a comida.",
+      "wordCount": 1118
+    },
+    {
+      "id": "a-1220-quando-os-brincos-saem",
+      "slug": "quando-os-brincos-saem",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 20 de dezembro",
+      "date": "20 de dezembro de 2026",
+      "publishedAt": "2026-12-20",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Quando os brincos saem",
+      "subtitle": "Depois de um dia longo, tirar o par com as duas mãos livres muda o gesto. Um lugar para pousar cada peça basta.",
+      "body": [
+        "Na volta para casa, antes mesmo de trocar de roupa, há quem procure a parte de trás do brinco com a ponta dos dedos. Uma mão segura a peça pela frente, a outra procura a tarraxa, e de repente fica evidente que a bolsa ainda está no ombro. É o tipo de gesto que a gente tenta terminar depressa, no corredor ou já em cima da pia. Também é o tipo de gesto que muda quando as duas mãos estão livres. Deixe a bolsa pousar, escolha um ponto da mesa ou da cômoda e decida se o par sai agora ou só depois. Não há ordem certa. Há apenas a diferença entre fazer isso no ar e ter onde pousar o que se tira.",
+        "## O momento em que o peso aparece",
+        "Um brinco muitas vezes passa o dia quase sem ser percebido. A peça vira parte do rosto que apareceu no espelho de manhã, da voz que saiu na chamada ou do jeito de prender o cabelo para andar no vento. À noite, ao encostar a cabeça no braço do sofá, uma argola muda de posição e volta a ser um objeto. É parecido com notar a costura de uma camisa quando a gente se senta depois de muito tempo em pé: não há nada para corrigir, apenas alguma coisa que voltou à atenção.",
+        "Por isso, gosto da ideia de tirar o par antes de começar outra coisa, mas não como regra. Na casa em que a conversa continua assim que a porta abre, talvez o momento venha depois, quando der para ouvir o pequeno som que o fecho faz entre os dedos. Se os brincos nem incomodam, também não é preciso tirá-los no instante em que se chega. O gesto fica melhor quando nasce do dia, não de uma lista de cuidados esquecida ao lado da cama.",
+        "Para quem usa argolas articuladas, vale reconhecer onde a dobradiça realmente abre, em vez de insistir no lado que parece mais fácil de alcançar. Nos brincos de pino, uma mão fica na frente enquanto a outra retira a tarraxa. Para um fecho menos familiar, a instrução de quem fez a peça vale mais que uma manobra improvisada. A luz não precisa ser forte, mas deve deixar ver o encontro das partes. Se o fecho não cede com o gesto habitual, não force: pare para enxergar melhor ou procure a orientação de quem conhece a peça.",
+        "## Um lugar para cada lado",
+        "Há um jeito de apoiar que resolve boa parte da procura no dia seguinte: tirar um brinco, reunir as partes dele e pousá-lo inteiro antes de passar à outra orelha. Se a tarraxa encaixa no pino sem esforço, deixe-a no lugar. Se é daquelas tão pequenas que exigem atenção para recolocar, dê às duas partes uma mesma cavidade por enquanto. O problema raramente é não ter um porta-joias. É ter quatro partes sobre uma superfície que será usada para outras coisas dez minutos depois.",
+        "Uma xícara sem uso já serve para um par que não se enrosca. Um pires que veio de outro conjunto pode servir também, desde que a borda não seja baixa demais para a menor tarraxa. Antes de escolher um objeto novo, veja o que acontece quando se tira o par numa noite comum. Há um ponto em que você pode apoiar os cotovelos sem esbarrar no que está em volta? O objeto provisório fica longe do bordo do móvel e da passagem de um pé, uma manga ou a cauda de um gato? Essas perguntas valem mais do que combinar a cor da bandeja com a madeira.",
+        "Quem tira os brincos no banheiro pode descobrir que o ponto escolhido troca de função com frequência. Chega uma toalha, alguém pousa um pente ou uma escova, a bancada fica molhada. Em vez de tentar manter aquele canto sempre livre, experimente levar o gesto para o quarto ou para um aparador seco, fora da rota das coisas que chegam da rua. Se a sua vontade é tirar o par logo na entrada, o lugar pode ser ali, desde que haja uma separação real entre as peças e a pilha de chaves, moedas e recibos.",
+        "## O que fazer antes de guardar",
+        "Nem todo brinco que voltou da rua precisa passar por uma limpeza naquele momento. Se ficou uma marca no metal ou pó de maquiagem perto da frente da peça, consulte as instruções de quem a fez antes de escolher pano, produto ou método. O que vale para uma peça maciça pode não servir para outra com banho, pedra colada, pérola ou um detalhe pintado. Não deixe os pares de molho juntos por comodidade. Na dúvida, é melhor adiar a limpeza e consultar o fabricante do que inventar uma solução no fim de um dia cansativo.",
+        "A mesma cautela ajuda na hora de guardar. Um par comprido, com um fio fino ou um elo que se move, pede espaço para deitar sem ficar dobrado sob uma tarraxa. Uma peça que tem uma pedra alta pode ficar separada da outra, em vez de ser largada por cima dela. Não é necessário preparar uma gaveta inteira para acomodar três pares. Dá para reservar a superfície de chegada para o que está em uso e devolver os demais ao estojo que já protege suas peças, assim que houver tempo e luz para fazer isso com calma.",
+        "## Da Curadoria: um prato baixo com dois rebaixos",
+        "Se o mesmo par circula muito e costuma se perder entre outras coisas, eu escolheria um prato estável, com duas cavidades lado a lado e fundo suave. A divisão é mais útil do que uma coleção de espaços: permite encontrar o par sem afastar uma peça para ver o que ficou embaixo. Procure rebaixos largos o suficiente para segurar o brinco pelo corpo e não só pelo fecho. Num fundo forrado, prefira material liso, que não solte fibras nem agarre garras delicadas, e siga a orientação da joalheria para impedir contato com materiais inadequados. A borda precisa conter a menor peça, mas não esconder o que está lá.",
+        "Pode ser que amanhã você escolha outro par. Pode ser que use o mesmo de novo, ou que saia sem nenhum porque a roupa funciona assim. O prato não precisa guardar uma promessa de organização, nem ficar exposto como vitrine. Ele só recebe o que as mãos acabam de tirar. Quando chega a hora de apagar a luz, é bom não ter de conferir o vinco do lençol, virar o bolso da bolsa ou procurar uma tarraxa no chão. Você já chegou há algum tempo. Esse pequeno gesto foi só um dos jeitos de perceber."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-20/quando-os-brincos-saem-1.webp",
+          "alt": "Mão retira um brinco pequeno à luz da janela.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-20/quando-os-brincos-saem-2.webp",
+          "alt": "Par de brincos em um prato de cerâmica com duas cavidades.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1220-corpo"
+      ],
+      "curatorialNote": "Mantém brincos e fechos juntos no momento de tirá-los.",
+      "wordCount": 1076
+    },
+    {
+      "id": "a-1220-a-camisa-branca-muda-de-luz",
+      "slug": "a-camisa-branca-muda-de-luz",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 20 de dezembro",
+      "date": "20 de dezembro de 2026",
+      "publishedAt": "2026-12-20",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A camisa branca muda de luz",
+      "subtitle": "O que a janela, o movimento e a luz do corredor mostram sobre a transparência da peça, antes de você decidir como quer usá-la.",
+      "body": [
+        "Na frente do armário, a camisa parece opaca. Na cozinha, de costas para a janela, o desenho da roupa de baixo aparece no vidro escuro da porta. Entre uma cena e outra, a peça não mudou. Mudaram a direção da luz e o jeito de olhar. O detalhe que parecia invisível de manhã pode ficar nítido quando você espera o ônibus com o sol atrás ou levanta o braço para alcançar uma pasta. Não é preciso considerar isso um defeito. Mas é útil descobrir em casa, com tempo, o que você prefere ver e o que preferiria não pensar mais durante o dia.",
+        "## Olhe com a luz dos dois lados",
+        "Comece pelo espelho que você já usa, mas evite tirar conclusão só dali. Se o quarto tem uma lâmpada no teto e pouco sol, ele mostra uma versão da roupa. Leve a camisa até uma janela com luz indireta e vire de lado. Depois, fique de costas para a claridade e olhe de novo, sem aproximar o rosto do espelho. O que importa não é o detalhe que só aparece a um palmo do vidro. É a impressão de conjunto na distância de uma conversa: o bolso se destaca? A alça desenha uma linha? A camisa deixa entrever a cor de baixo inteira?",
+        "Também vale olhar em um ponto de luz mais fria, se for parecido com o lugar para onde você vai. O corredor do prédio ou a entrada do apartamento costuma bastar. Uma camisa que parece uniforme com o sol pela frente pode mostrar com mais nitidez a sombra de uma costura sob a iluminação lateral. O oposto também acontece. Se for tirar uma foto para comparar, faça de dois lugares com a mesma distância e sem flash. A câmera ajuda a lembrar, mas pode clarear as áreas escuras e apagar nuances. Use o que você viu ao vivo como referência principal.",
+        "## Não faça a prova só de pé",
+        "Quando a camisa fica esticada, muda a área do tecido por onde a luz passa. Sente-se numa cadeira parecida com a do trabalho, incline-se para apanhar um copo e alcance algo acima do ombro. Observe se a linha dos botões abre no peito ou se a barra sobe mais do que você gostaria. Um vão entre botões não é a mesma coisa que transparência. Se ele surge ao sentar ou fechar a camisa sobre a calça, trocar a cor da peça de baixo pode suavizar o contraste, mas não muda o caimento. Tire a barra de dentro, solte um botão ou veja como outra camisa do seu armário se comporta.",
+        "Olhe ainda para os ombros e as costas. Há camisas em que a frente tem bolso, vista dupla ou pequenas pregas, enquanto atrás está tudo numa camada só. A frente ganha uma opacidade que as costas não acompanham. Você não precisa transformar a prova em inspeção. Basta notar de onde sai a diferença. Se o tecido parece calmo enquanto você está parada e só chama atenção quando puxa no braço, talvez um corte mais folgado resolva melhor do que outra camada. Se as costas ficam translúcidas mesmo folgadas, é o próprio tecido que está dando esse efeito.",
+        "## Veja o que a cor e a borda fazem",
+        "Se a ideia é deixar a roupa de baixo menos visível, experimente primeiro o que já está na gaveta. Uma regata branca sob a camisa branca nem sempre desaparece. A área coberta pode ficar mais clara do que a parte em que a camisa toca a pele, e o término da regata acaba virando uma faixa. Uma cor próxima do seu tom de pele, na claridade em que você vai usar a roupa, tende a reduzir essa diferença. Não existe uma cor única para chegar a esse efeito. Pode ser um marrom quente, um bege suave, um tom rosado ou outra cor que converse com a sua pele sem precisar imitá-la exatamente.",
+        "A borda conta tanto quanto a cor. Uma cava grossa pode marcar um desenho que não apareceria com uma cava mais fina. Use a camisa com os botões e a gola do jeito de costume. Compare uma regata com decote mais baixo e outra que passe por perto da gola. Veja onde termina a barra da regata em relação à camisa, especialmente se você gosta de prender só a frente na calça. O melhor teste é andar pela casa alguns minutos. A peça de baixo que sobe a cada passo, gira no corpo ou pede que você ajeite as alças não vale a discrição no espelho.",
+        "Outra possibilidade é não tentar esconder a roupa de baixo. Uma peça escura que aparece de forma deliberada pode combinar com a ocasião e fazer mais sentido do que uma regata escolhida só para sumir. Também dá para usar a camisa como sobreposição, com os primeiros botões abertos e uma peça simples que participe do conjunto. E há dias em que a camisa funciona sem nada diferente do que você já vestiria. Faça a escolha pela situação, pelo clima e pelo conforto. A própria luz pode ser parte do que você gosta no tecido.",
+        "## Só acrescente o que você usaria de novo",
+        "Na Curadoria, uma regata lisa e leve, de bordas baixas e sem costura aparente, entra quando falta uma base discreta que você usaria com mais de uma camisa. Antes de procurar uma nova, confira se alguma peça sua já resolve. Se for experimentar, leve a própria camisa ou vista uma de tecido semelhante e mexa os braços no provador. Veja se a regata adere sem apertar e se a borda da cava não coincide com um ponto em que a camisa estica. Às vezes uma peça boa no cabide sobra no ombro; às vezes a mais simples é a que permanece no lugar.",
+        "Ao conferir o tecido da regata, use o avesso para achar saliências que o lado de fora disfarça. Passe os dedos no contorno da cava e na união das laterais. Se essas bordas são mais altas que o restante da malha, volte à janela com as duas peças no corpo. Uma costura perceptível na mão não precisa aparecer sob a roupa, mas esse pequeno contraste ajuda a entender o que você está vendo.",
+        "Num dia abafado, talvez o ganho de opacidade não compense outra camada. Reserve essa camisa para um passeio em que goste do efeito leve, ou escolha uma peça mais encorpada para a reunião longa. Não há necessidade de consertar a camisa até que sirva para todos os lugares. Se você achou duas maneiras de vesti-la sem ficar puxando a barra ou conferindo o reflexo a cada porta de vidro, já encontrou o que precisava. Na próxima vez, vai saber como aquele branco muda quando você sai do quarto e entra de novo no dia."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-20/a-camisa-branca-muda-de-luz-1.webp",
+          "alt": "Pessoa de camisa branca à luz lateral de uma janela.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-20/a-camisa-branca-muda-de-luz-2.webp",
+          "alt": "Detalhe da trama branca sobre um tecido liso de tom neutro.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1220-estilo"
+      ],
+      "curatorialNote": "Acrescenta uma camada leve quando se quer suavizar a transparência da camisa.",
+      "wordCount": 1096
+    },
+    {
+      "id": "a-1220-o-pote-pequeno-entre-duas-torradas",
+      "slug": "o-pote-pequeno-entre-duas-torradas",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 20 de dezembro",
+      "date": "20 de dezembro de 2026",
+      "publishedAt": "2026-12-20",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O pote pequeno entre duas torradas",
+      "subtitle": "Um pouco de compota de pera, uma colher de servir e tempo para que cada um faça a própria torrada.",
+      "body": [
+        "Na mesa do café, o primeiro barulho é o da torrada que parte. O segundo, mais baixo, vem da colher encostando na borda do pote. Lá dentro há pouca compota de pera, feita em casa, com pedaços que ainda guardam a forma. Não chega para cobrir uma bandeja de pão, nem precisa. Uma colherada basta para que a primeira metade da torrada tenha gosto de fruta e a outra conserve um pouco da manteiga, se foi isso que a pessoa escolheu passar. O pote chega à mesa antes de alguém perguntar o que tem para acompanhar o café. Fica entre duas mãos, perto o suficiente para que nenhuma delas precise interromper a conversa.",
+        "É fácil imaginar a compota como algo que exige uma manhã especial. Em vez disso, vale pensar nela como parte de um café comum, desses em que cada pessoa chega à mesa com um ritmo. Uma já veio de banho tomado. A outra ainda está tentando lembrar onde deixou os óculos. A fruta não precisa fazer as duas se sentarem ao mesmo tempo. Basta que apareça em pequena quantidade, na hora em que houver pão para passar nela. Às vezes o melhor café compartilhado é o que permite que uma pessoa comece antes e que a outra, quando chega, encontre uma colher limpa e uma beirada de mesa livre.",
+        "## Passar a fruta só na hora",
+        "Uma torrada recém-saída da torradeira tem um lado mais áspero. É nele que a colher pode depositar um pedaço macio de pera sem ter de espalhar demais, quase como quem ajeita alguma coisa que já ficaria ali por conta própria. Faça uma metade e deixe a outra para depois; é um jeito de descobrir se o pão pede mais fruta ou se o que deu certo foi justamente o contraste. Se a compota estiver com bastante calda, encoste a colher na parede interna do pote por um instante antes de servir. Você não precisa separar a fruta da calda com cuidado de confeitaria. Só evitar que o líquido atravesse o pão mais depressa do que dá tempo de mordê-lo.",
+        "Não há muito a ganhar montando as duas torradas antes de chamar quem vai comer. O pão esfria e perde parte da graça enquanto espera, e nem todo mundo quer a mesma proporção. Sirva a compota e a torrada separadas: fica mais fácil pegar um pedaço de fruta, provar, voltar ao pote ou simplesmente deixar a segunda fatia sem nada. A única colher pode ser a de servir. O ideal é que ela passe do pote para o prato, sem voltar do pão para a fruta. Dá para fazer isso sem transformar a mesa numa aula de etiqueta: a gente pousa a colher junto ao pote, come com a mão e deixa o percurso claro para quem vem depois.",
+        "## O que cabe numa porção para dois",
+        "Quando a compota está na geladeira, separe só o que pretende levar à mesa. Essa porção pode perder o frio mais intenso enquanto você corta o pão ou passa o café, sem precisar aquecer o pote inteiro nem deixar a compota esquecida na bancada. Prove como gosta: algumas pessoas preferem a fruta ainda fresca, outras percebem melhor o gosto da pera quando ela está menos fria. Isso não é condição para servir bem. Num dia quente, ou se o café tiver de esperar, guarde a compota na geladeira até a hora de comer. O ponto é trocar um passo a mais por uma decisão simples: o que se quer comer agora?",
+        "Um potinho quase cheio ajuda a imaginar o tamanho da porção melhor do que um recipiente grande com o fundo coberto. Nele, as duas pessoas enxergam o que resta sem levantar o pote, e a colher não precisa mergulhar até a mão bater na borda. Se estiverem dividindo uma mesa comprida, vale colocar o pote na diagonal entre os dois pratos, não exatamente no centro geométrico. O centro pode estar ocupado pela cafeteira, pela jarra ou por um jornal aberto. É a distância que a mão percorre que faz diferença. Um pote pequeno pode mudar de posição sem arrastar a mesa inteira junto, inclusive se uma terceira pessoa chegar com uma xícara na mão.",
+        "## Um pote que facilita servir e lavar",
+        "Na Curadoria, eu escolheria um pote baixo de cerâmica esmaltada, com tampa fácil de levantar e boca larga o bastante para que uma colher de sobremesa entre sem raspar dos dois lados. Não precisa combinar com a louça. Precisa ficar firme quando você recolhe o último pedaço de fruta e ter um interior liso, de preferência com a transição entre fundo e parede arredondada, para que uma esponja alcance o canto. Se a peça for anunciada como própria para lava-louças, confira se a orientação vale para a tampa também. Às vezes o corpo vai à máquina e a tampa é de outro material. Vale olhar o conjunto antes de escolher.",
+        "A tampa tem um papel discreto: deixa a porção coberta enquanto se acerta a mesa e pode ser tirada em um gesto só quando a torrada chega. Para essa função, não é preciso comprar um conjunto de potes nem buscar uma vedação especial. Uma tigela pequena com um pires em cima já cumpre o papel de servir, desde que ambos fiquem firmes. A colher também não precisa ser exclusiva da compota, só proporcional: experimente a que já usa para mexer o café ou comer uma sobremesa. Se ela alcançar o fundo sem obrigar você a inclinar a tigela cheia, provavelmente já resolveu o que importava.",
+        "Na hora de recolher, note onde a calda ficou. Se escorreu pela borda, talvez a colher fosse larga demais ou estivesse sendo pousada com o cabo pendendo para fora. Na próxima vez, deixe um pires ao lado, use o mesmo para apoiar a tampa e reserve uma área pequena para a colher. É uma correção de poucos centímetros, sem transformar a bancada em cenário. Depois, lave o que foi à mesa e deixe secar antes de guardar, com a tampa separada se o interior ainda estiver úmido. A cerâmica volta para perto das tigelas que você usa de verdade. No outro dia pode receber iogurte, azeitonas ou o pouco de manteiga que restou. Não precisa esperar outra compota.",
+        "Em algumas manhãs, sobra a última colherada. Em outras, alguém pega a última sem dizer nada, e só se percebe quando o fundo claro aparece. Não há por que medir se cada pessoa comeu exatamente metade. O gosto de dividir uma porção tão pequena está em poder aproximar o pote quando o outro estende a mão, em não ter que perguntar se pode pegar mais e em descobrir que dois pedaços de pão podem pedir coberturas diferentes. O café acaba e a mesa logo volta a servir para outra coisa. O gesto que fica é simples: quando houver um pouco de fruta pronta, há como trazê-la para a mesa sem esperar uma ocasião."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-20/o-pote-pequeno-entre-duas-torradas-1.webp",
+          "alt": "Pote de compota de pera e torradas em uma mesa de café da manhã.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-20/o-pote-pequeno-entre-duas-torradas-2.webp",
+          "alt": "Tampa pousada ao lado do pote de cerâmica com compota de pera.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 6,
+      "relatedProducts": [
+        "p-1220-ritual"
+      ],
+      "curatorialNote": "Deixa uma pequena porção de compota ao alcance de quem divide o café da manhã.",
+      "wordCount": 1131
+    },
+    {
+      "id": "a-1220-quando-a-sala-vira-quarto-por-uma-noite",
+      "slug": "quando-a-sala-vira-quarto-por-uma-noite",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 20 de dezembro",
+      "date": "20 de dezembro de 2026",
+      "publishedAt": "2026-12-20",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Quando a sala vira quarto por uma noite",
+      "subtitle": "Um lugar para dormir começa antes de abrir o sofá. Separe o que já existe, deixe a passagem livre e prepare a volta da sala para a manhã seguinte.",
+      "body": [
+        "De dia, o sofá fica de frente para a estante e a mesinha sustenta um copo, dois livros e um controle remoto. À noite, quando alguém vai dormir ali, a mesma sala precisa cumprir outra tarefa. A mesinha talvez tenha de sair alguns centímetros do lugar. O copo precisa ficar ao alcance da mão, mas já não pode repousar na beirada por onde quem chegou vai se levantar. E aquele conjunto de roupa de cama que parecia completo no armário revela uma pergunta simples: o lençol cobre a superfície inteira quando o sofá está aberto?",
+        "Antes de pensar em comprar qualquer coisa, vale montar a cama uma vez com a luz do dia. É mais fácil perceber por onde se passa, onde sobra piso e qual canto aceita a ponta do lençol. Se o sofá tem mecanismo de abertura, deixe ao redor o espaço indicado e afaste os objetos que podem travar o movimento. Se for um sofá comum, confira se o assento realmente oferece comprimento e apoio adequados para quem vai dormir. Um arranjo bonito não resolve um lugar curto demais. Quando a casa não comporta aquela noite, saber disso cedo é mais gentil do que improvisar na hora de deitar.",
+        "## Abra o armário antes de abrir o sofá",
+        "Reúna o que já existe num único lugar: um lençol para cobrir a superfície, um travesseiro com fronha limpa e uma cobertura para a noite. Comece pelos tamanhos e pelo estado das peças, não pelo conjunto de cores. Um lençol sem elástico pode funcionar muito bem quando tem margem para ficar preso conforme a base permite. Um lençol de casal talvez sobre tanto nas laterais que termine no chão. Experimente sem forçar as costuras e sem enfiar tecido no mecanismo do móvel. Quando tirar tudo, dobre cada peça do jeito que será mais fácil abrir na noite da visita, não do jeito que ocupa menos centímetros na prateleira.",
+        "A cobertura merece uma escolha separada do resto. Numa sala que recebe sol até tarde, pode bastar uma peça leve de algodão; onde o ar circula mais ou a temperatura cai de madrugada, deixe disponível uma opção mais quente que já tenha em casa. Não é preciso empilhar as duas sobre a cama. Uma dobra solta na ponta do sofá diz onde está a camada extra sem fazer a pessoa procurar. Se a cobertura for somente de uso decorativo e você não pretende que seja usada para dormir, retire-a. É mais claro oferecer uma peça boa para aquele fim do que contar com uma convenção que só quem mora na casa conhece.",
+        "Prepare a roupa de cama na ordem inversa em que vai usá-la. A cobertura fica por baixo na pilha de espera, o travesseiro ao lado e o lençol por cima. Isso é menos relevante quando o quarto já tem cama e mais útil quando a cama surge depois da conversa, da louça e do último café. Deixe a pilha num lugar limpo que não vá entrar no caminho da abertura. Se há outras pessoas usando a sala até tarde, combine um horário para transformá-la. Oferecer um canto de descanso inclui dar à visita a possibilidade de dizer que já está com sono.",
+        "## O que muda quando a luz baixa",
+        "Com o sofá aberto, percorra o caminho da cama à porta e ao banheiro. Olhe primeiro para o chão. Um tapete solto, a ponta de uma manta, um carregador cruzando a passagem ou uma cadeira virada de lado podem mudar um percurso antes conhecido. Às vezes basta retirar por uma noite uma peça que durante o dia é útil. Se houver uma luz pequena que possa ser acesa sem atravessar a sala, mostre onde é o interruptor. Em vez de deixar a pessoa descobrir que há três teclas na parede, diga qual delas acende a luz que não ilumina a casa inteira.",
+        "A superfície ao lado da cama só precisa comportar o que será usado ali. Uma mesa estável, com um copo de água longe da borda e espaço para os óculos, já cumpre boa parte da função. Se o único apoio disponível fica alto ou longe demais, considere trocar de lugar dois móveis leves e firmes, desde que a passagem continue desimpedida. Evite transformar livros empilhados em apoio para um copo cheio. E, quando houver privacidade possível, converse sobre a cortina e sobre quais pessoas precisam atravessar a sala pela manhã. Uma informação franca vale mais que prometer silêncio num cômodo que também é corredor.",
+        "Quem dorme fora muitas vezes não quer ser consultado sobre cada detalhe. Uma pergunta breve resolve mais: prefere que a cama esteja pronta agora ou mais tarde? Depois, mostre a cobertura, a água e o caminho, e deixe que a pessoa se acomode. Numa casa pequena, sair da sala por alguns minutos pode oferecer mais privacidade do que acrescentar outro acessório. Também evita que o hóspede precise se trocar enquanto alguém recolhe copos a meio metro do sofá.",
+        "## A sala de volta pela manhã",
+        "No dia seguinte, espere a pessoa se levantar antes de começar a recuperar a sala. Você pode dizer na véspera que não é preciso dobrar nada. Isso tira do hóspede a tarefa de adivinhar quais peças voltam ao armário, quais vão para a lavagem e como o sofá fecha. Recolha a roupa usada e cuide de cada tecido conforme a etiqueta. Só guarde o que estiver limpo e seco. Ao fechar o móvel, tire primeiro a roupa de cama inteira, confira se não ficou nada no vão e depois devolva a mesa e o tapete aos seus lugares. O caminho da noite deixa de existir; a função de dia volta sem que a casa precise ganhar mais um móvel.",
+        "Se as visitas são esporádicas, pode bastar separar no armário as peças boas que você já tem. Quando o lençol e a fronha ficam longe um do outro, um cesto baixo de tecido lavável ajuda a levar os dois de uma vez. Meça o nicho e pense no que realmente precisa caber ali: não é para guardar o enxoval inteiro. Prefira uma forma que possa carregar sem bater o cesto nos móveis e reserve a peça para roupa limpa e seca. Se uma cesta de pano que você já usa estiver livre, experimente antes de procurar outra. O cesto não precisa morar na sala; ele pode voltar para o armário quando o sofá recuperar o lugar de todos os dias.",
+        "É provável que, na próxima visita, você faça duas coisas de outro modo. Talvez deixe a luz menor do outro lado ou descubra que a mesa pode ficar onde estava, desde que o copo vá para o centro. Guarde essa lembrança junto com a roupa limpa, não numa lista de compras. Entre o sofá da conversa e o lugar de dormir há pouco mais do que algumas dobras e um percurso livre. Quando a manhã chega, a casa pode voltar a ser a mesma, e quem passou a noite ali não precisa ter a impressão de que deu trabalho."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-20/quando-a-sala-vira-quarto-por-uma-noite-1.webp",
+          "alt": "Sofá preparado para receber uma pessoa durante a noite.",
+          "caption": "Cena do cotidiano.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-20/quando-a-sala-vira-quarto-por-uma-noite-2.webp",
+          "alt": "Roupas de cama dobradas em um cesto baixo de tecido junto ao sofá.",
+          "caption": "Um detalhe da cena.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1220-casa2"
+      ],
+      "curatorialNote": "Reúne lençol e fronha limpos até a hora de preparar o sofá.",
+      "wordCount": 1146
+    },
+    {
       "id": "a-1219-o-papel-de-presente-que-volta-a-gaveta",
       "slug": "o-papel-de-presente-que-volta-a-gaveta",
       "pillar": "Casa",
@@ -6737,6 +6999,76 @@ window.LAVI_EDICOES = {
       "spec": "Confira o diâmetro, o peso e as superfícies indicadas pelo fabricante. Aproveite apoios seguros que já existam.",
       "img": "/edicoes/2026-12-19/o-canto-em-que-a-vassoura-descansa-2.webp",
       "alt": "Presilha segura um cabo de madeira junto à parede.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1220-casa",
+      "slug": "p-1220-casa",
+      "name": "Suporte dobrável para livro de receitas",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Bancada",
+      "why": "Deixa a receita à vista e libera o trecho da bancada usado para preparar a comida.",
+      "spec": "Confira se a base fica firme e se a borda baixa apoia seu livro aberto sem cobrir a página.",
+      "img": "/edicoes/2026-12-20/o-lugar-do-livro-enquanto-a-comida-fica-pronta-2.webp",
+      "alt": "Borda baixa de um suporte de madeira sob as páginas do livro.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1220-corpo",
+      "slug": "p-1220-corpo",
+      "name": "Pratinho baixo de duas cavidades",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Chegada",
+      "why": "Mantém brincos e fechos juntos no momento de tirá-los.",
+      "spec": "Prefira base firme, fundo liso e cavidades que acomodem o par sem apertá-lo.",
+      "img": "/edicoes/2026-12-20/quando-os-brincos-saem-2.webp",
+      "alt": "Par de brincos em um prato de cerâmica com duas cavidades.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1220-estilo",
+      "slug": "p-1220-estilo",
+      "name": "Regata lisa leve com acabamento discreto",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Camadas",
+      "why": "Acrescenta uma camada leve quando se quer suavizar a transparência da camisa.",
+      "spec": "Compare tom e bordas com a própria camisa sob luz de frente e de lado.",
+      "img": "/edicoes/2026-12-20/a-camisa-branca-muda-de-luz-2.webp",
+      "alt": "Detalhe da trama branca sobre um tecido liso de tom neutro.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1220-ritual",
+      "slug": "p-1220-ritual",
+      "name": "Pote baixo de cerâmica esmaltada com tampa",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "À mesa",
+      "why": "Deixa uma pequena porção de compota ao alcance de quem divide o café da manhã.",
+      "spec": "Procure interior liso, boca larga e tampa fácil de segurar; confira se a peça é própria para alimentos.",
+      "img": "/edicoes/2026-12-20/o-pote-pequeno-entre-duas-torradas-2.webp",
+      "alt": "Tampa pousada ao lado do pote de cerâmica com compota de pera.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1220-casa2",
+      "slug": "p-1220-casa2",
+      "name": "Cesto baixo de tecido lavável",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Receber",
+      "why": "Reúne lençol e fronha limpos até a hora de preparar o sofá.",
+      "spec": "Confira a altura e a largura de onde vai ficar. Prefira um tecido que possa lavar e guardar bem seco.",
+      "img": "/edicoes/2026-12-20/quando-a-sala-vira-quarto-por-uma-noite-2.webp",
+      "alt": "Roupas de cama dobradas em um cesto baixo de tecido junto ao sofá.",
       "imageWidth": 506,
       "imageHeight": 250
     }
