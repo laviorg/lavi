@@ -1,6 +1,276 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1221-o-pano-de-prato-entre-dois-usos",
+      "slug": "o-pano-de-prato-entre-dois-usos",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 21 de dezembro",
+      "date": "21 de dezembro de 2026",
+      "publishedAt": "2026-12-21",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O pano de prato entre dois usos",
+      "subtitle": "Entre secar uma xícara e voltar à gaveta, o pano precisa de um lugar onde possa ficar aberto, fora do caminho e à mão de quem cozinha.",
+      "body": [
+        "Depois do café, uma xícara que ficou de fora da louça precisa ser seca. O pano cumpre a tarefa em segundos, mas a decisão seguinte costuma demorar mais do que deveria: largar perto da pia, devolver à gaveta, pendurar na porta do forno. Em cozinhas pequenas, o pano termina onde coube naquele instante. Uma ponta cai na cuba, outra fica prensada sob a tábua. À tarde, quando alguém procura um tecido seco para enxugar um copo, encontra o mesmo pano de manhã, dobrado sobre si mesmo e ainda úmido no meio.",
+        "Há uma diferença entre guardar o pano e deixá-lo em espera. Pano limpo, completamente seco e fora de uso vai para a gaveta. O que está sujo ou foi usado para limpar um derramamento sai de circulação. Já o pano que só enxugou louça limpa e continua em uso merece um terceiro lugar, onde fique aberto e possa voltar à mão sem disputar espaço com o preparo da próxima refeição. Separar essas três situações evita ter de decidir tudo de novo a cada xícara. Também dá um motivo concreto para não usar a alça do forno como endereço permanente.",
+        "## Onde o pano fica depois do café",
+        "Antes de procurar um suporte, vale observar os dois ou três dias mais comuns da casa. Em que ponto se enxuga o último copo? Para onde vai o pano depois? Quem cozinha costuma pegar o tecido com a mão esquerda porque a direita segura a louça? São perguntas mais úteis do que medir a bancada inteira. Numa cozinha estreita, quinze centímetros livres junto à pia podem ser mais valiosos do que um vão maior do outro lado do fogão. Em outra, o lado da pia recebe tanto respingo que o canto relativamente seco é justamente aquele que parece distante na primeira olhada.",
+        "Um ensaio simples é abrir o próprio pano, sem torcer para caber, e aproximá-lo dos lugares possíveis. Veja se uma ponta tocaria a bancada molhada e se o tecido poderia balançar até a cuba. Pense no que passa por ali: o cabo da frigideira, o escorredor que se levanta, a porta do armário superior. Depois faça o percurso com um copo em uma mão. Se for preciso soltar o copo só para alcançar o pano, desviar de uma travessa ou apoiar a palma numa superfície que costuma estar molhada, o lugar escolhido ainda não funciona para aquela cozinha.",
+        "A alça do forno tem a vantagem evidente de já estar lá. O problema é que não pertence ao pano. Uma pessoa abre o forno sem notar o tecido, outra precisa tirá-lo quando vai cozinhar e o deposita onde der. O pano pode arrastar na porta ou ficar perto do calor. Melhor reservar a área do fogão e do forno ao preparo e escolher um trecho separado para o tecido. A solução não precisa se exibir: um lugar bom é aquele em que o pano deixa de ser movido só para permitir que outra coisa aconteça.",
+        "## Dar espaço ao tecido, não ao objeto",
+        "Nem toda cozinha pede um item novo. Se já há uma barra firme, afastada do calor e em ponto seco, experimente usá-la por alguns dias antes de reservar qualquer área de bancada. Se, para pendurar, você precisa dobrar o pano em quatro, experimente outro pano do acervo, com largura que caiba melhor. É possível que o problema seja a combinação entre barra e tecido, não a falta de espaço. Uma barra por onde a família já pendura objetos diversos, no entanto, pode pedir uma decisão de uso: se tudo voltar a ocupar aquele trecho, o pano também volta ao tampo.",
+        "Quando não existe lugar adequado na parede ou na lateral do móvel, um suporte autônomo de bancada pode fazer sentido. Eu escolheria um modelo discreto, de base estável, com barra lisa e espaço suficiente para deixar o pano aberto tanto quanto o tamanho da cozinha permite. Na hora de medir, a largura útil da barra interessa mais que a largura de ponta a ponta. A altura deve permitir que o pano pendurado não encoste no tampo. E a base, mais do que parecer pequena na foto, precisa caber sem impedir que se puxe a tábua em linha reta.",
+        "A manutenção decide se o suporte continua conveniente. Uma barra muito trabalhada pode prender a trama ou dificultar a passagem do pano de limpeza. Uma base com muitos encaixes expostos dá mais trabalho quando o entorno precisa ser enxugado. Prefira uma peça que possa ser levantada com uma mão, limpa de acordo com o acabamento e recolocada sem esforço. Vale testar a posição ao longo de uma tarde: se a peça se deslocar toda vez que alguém tirar o pano ou se acabar empurrada para a margem da cuba, talvez o formato ou o lugar escolhidos não sirvam.",
+        "## Um lugar que os outros entendem",
+        "Numa cozinha compartilhada, um pano bem colocado resolve pouco se ninguém souber para que serve. O mais natural costuma ser separar pelo endereço. O da louça espera aberto no suporte; o de limpar a bancada fica em outro ponto, perto do que se usa para essa tarefa. Se por acaso ambos têm o mesmo tecido, uma cor ou listra diferente ajuda, mas não é preciso substituir a coleção. Basta escolher entre os que já existem. A distinção deve sobreviver ao dia em que outra pessoa prepara o café e lava os copos, sem precisar de uma conversa toda vez.",
+        "À noite, antes de fechar a cozinha, examine o estado do pano, não o relógio. O que saiu de uso vai para lavar; o que continua limpo e ainda está úmido não ganha nada indo dobrado para uma gaveta. A reserva seca pode ficar logo no alto da pilha, fácil de encontrar sem puxar tudo. Quando o pano pendurado estiver completamente seco e for guardado, dobre-o do modo que caiba no espaço, não do modo que fique mais bonito numa fotografia. Ele voltará dali a pouco para uma tarefa pequena e bastante concreta.",
+        "Há dias em que a bancada inteira é necessária para abrir massa, montar potes ou acomodar a sacola da feira. Um suporte móvel pode sair por algumas horas e voltar logo depois. Convém escolher de antemão um ponto seco para esse intervalo, em vez de empurrá-lo para perto do fogão. Se o suporte sempre precisa sair para que a cozinha funcione, a exceção virou regra: é sinal para experimentar outra posição ou voltar à barra que já existia. O melhor sinal é simples. Depois de enxugar a última xícara, você solta o pano num gesto só e a bancada fica livre para o que vem depois."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-21/o-pano-de-prato-entre-dois-usos-1.webp",
+          "alt": "Pano de prato listrado ao lado de uma xícara em uma bancada de cozinha.",
+          "caption": "Depois do café, o pano precisa de um lugar onde não se dobre úmido.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-21/o-pano-de-prato-entre-dois-usos-2.webp",
+          "alt": "Pano de prato claro aberto sobre uma barra autônoma de bancada.",
+          "caption": "Uma barra livre deixa o pano à mão sem ocupar a área de preparo.",
+          "width": 506,
+          "height": 416
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1221-casa"
+      ],
+      "curatorialNote": "Teste primeiro a barra que já existe. Um suporte que obriga a deslocar a tábua a cada refeição não resolveu o problema.",
+      "wordCount": 1080
+    },
+    {
+      "id": "a-1221-a-agua-antes-de-trocar-de-roupa",
+      "slug": "a-agua-antes-de-trocar-de-roupa",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 21 de dezembro",
+      "date": "21 de dezembro de 2026",
+      "publishedAt": "2026-12-21",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A água, antes de trocar de roupa",
+      "subtitle": "Uma volta na manga, a toalha ao alcance da mão e o pequeno intervalo de lavar o rosto assim que se chega da rua.",
+      "body": [
+        "Às vezes a primeira coisa que dá vontade de fazer ao chegar da rua é lavar o rosto. A bolsa ainda está no ombro, a janela do quarto ainda não foi aberta e não houve tempo de trocar a camisa. Você deixa a bolsa numa cadeira, entra no banheiro e abre a torneira. É nesse momento que a manga, que não incomodou no ônibus nem ao abrir a porta, começa a fazer parte do que acontece. Basta juntar as mãos sob a água e levantá-las até o rosto para um fio alcançar o punho.",
+        "Molhar a manga não estraga o fim de tarde. O incômodo é sair do banheiro com aquela beirada fria que volta a tocar a pele toda vez que você estende o braço. No verão, também se chega em casa de manga comprida: vindo de um escritório com ar-condicionado, de uma viagem em que a camisa serviu de camada extra ou de um dia em que foi mais fácil sair com o que já estava vestido. E nem sempre quem chega vai ficar. Às vezes há dez minutos em casa antes de buscar alguém ou descer de novo.",
+        "## Com as mãos ainda secas",
+        "Antes de abrir a torneira, vale ver como a manga se move. A de uma camiseta mais solta costuma subir com uma dobra larga, sem precisar chegar ao cotovelo. A de uma camisa abotoada pede que o botão seja aberto; puxar o punho fechado pode deixar o tecido tenso e a dobra logo descer. Se a peça for de malha mais justa, talvez seja melhor fazer uma volta só e aceitar que ela fique mais baixa, em vez de espremer o antebraço para que a roupa pareça obedecer.",
+        "Há uma diferença entre subir a manga com o braço esticado e descobrir onde ela fica quando o cotovelo dobra. Faça o movimento uma vez, sem água. As mãos chegam perto do queixo; o antebraço inclina; uma dobra que parecia firme desce um pouco. Dá para ajustá-la nessa hora, sem torcer o tecido. Se ela aperta quando você dobra o braço, solte um pouco. A manga precisa parar alguns instantes acima do punho, não permanecer armada ali pelo resto da noite.",
+        "É também com as mãos secas que a toalha encontra seu melhor lugar. Em alguns banheiros, a toalha fica atrás de quem está na pia. Em outros, está no gancho ao lado, mas longe o bastante para se precisar dar um passo. Se ela já estiver num lugar ao alcance do braço, ótimo. Caso contrário, traga-a para perto antes, de preferência sobre um apoio limpo e seco. Até num lavabo estreito, deixar uma ponta fácil de pegar costuma bastar. Não é preciso reformar o banheiro para inverter a ordem de dois gestos.",
+        "## O caminho que a água faz",
+        "A altura da cuba muda o movimento. Numa pia mais baixa, é natural querer levar as mãos cheias de água até o rosto, quase de pé. Uma aproximação pequena e confortável pode encurtar essa distância. Uma torneira com o jato muito aberto também torna o gesto menos previsível; experimente abrir só o tanto de que precisa. Se você usa um produto para lavar o rosto, deixá-lo ao alcance antes de começar evita procurar um frasco com os dedos pingando. São ajustes de posição e alcance, não uma maneira correta de cuidar da pele.",
+        "Em vez de tirar as mãos depressa da pia, espere um instante sobre a cuba após o último enxágue. É pouco tempo, o suficiente para cair o excesso de água antes de alcançar a toalha. Quando a ponta está perto, dá para secar as mãos e as gotas que chegaram aos antebraços, e só depois tocar no tecido da manga para desfazer a dobra. É nessa última parte que, por distração, muita gente acaba molhando o que tentou proteger: os dedos encontram a barra antes de encontrar a toalha.",
+        "A ideia funciona mesmo se o rosto for lavado antes de sair, e não depois de voltar. Pense em quando você já colocou a roupa que vai usar, percebe que precisa arrumar alguma coisa no rosto e sabe que a toalha ficou no quarto. Compensa ir buscá-la antes. Se você divide o banheiro, talvez a melhor solução seja ter um gancho reservado para a toalha que usa nesse momento, em vez de deixar mais um objeto disputando o balcão com o que é de todo mundo.",
+        "## Se uma dobra não der conta",
+        "Algumas mangas não ficam onde você as deixa. Um tecido muito liso escorrega; uma peça estreita pode ficar desconfortável quando dobrada. Se for possível trocar de roupa antes, essa já é uma boa resposta, e não há razão para comprar nada. Em outros dias, sobretudo se você precisa sair logo com a mesma camisa, vale reparar na frequência do incômodo. Uma vez ou outra, a toalha à mão e um pouco menos de pressa entre o enxágue e o fim resolvem. Se acontece toda noite, uma peça de tecido que fique perto da mão pode ter uso.",
+        "É para esse caso que serve um par de munhequeiras laváveis de tecido. Elas vão no próprio punho, com a manga afastada, para receber parte da água antes que ela encontre a roupa. Na curadoria, faz mais sentido um par simples e macio, que se tira sem esforço e pode secar aberto. Não há necessidade de escolher pelo volume nem pelo número de peças que vêm no pacote. O critério é a faixa ficar firme sem apertar enquanto você move a mão, e ser fácil de lavar segundo a etiqueta.",
+        "Se usar o par, tire-o antes de baixar as mangas e encontre um lugar para deixá-lo aberto até secar, em vez de guardá-lo úmido na gaveta. Antes de comprar, experimente só mudar a posição da toalha por alguns dias. Assim você descobre se é a água descendo pelo braço durante o enxágue ou o gesto apressado de secar que deixa o punho frio. Se a toalha resolve, a melhor escolha é ficar com ela.",
+        "À noite, com mais tempo, talvez você tire a camisa, pendure no cabide e passe pelo banheiro já de camiseta. Noutro dia, a camisa vai ficar no corpo até o jantar, a manga volta à altura de antes e você sai da frente da pia sem pensar de novo no assunto. O que tinha começado como um fio de água no braço acaba sendo uma questão de preparar a mão para o gesto seguinte. A torneira fecha, a toalha recebe o que sobrou e a manga, seca, não pede mais atenção."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-21/a-agua-antes-de-trocar-de-roupa-1.webp",
+          "alt": "Pessoa dobrando a manga clara diante do lavatório.",
+          "caption": "A dobra começa com as mãos secas.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-21/a-agua-antes-de-trocar-de-roupa-2.webp",
+          "alt": "Duas munhequeiras claras de tecido ao lado de uma toalha.",
+          "caption": "Uma peça simples só é útil se a posição da toalha não bastar.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1221-corpo"
+      ],
+      "curatorialNote": "Antes de comprar, teste deixar a toalha perto da pia. O par só faz sentido se a água continuar chegando à manga.",
+      "wordCount": 1072
+    },
+    {
+      "id": "a-1221-quando-a-meia-entra-no-conjunto",
+      "slug": "quando-a-meia-entra-no-conjunto",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 21 de dezembro",
+      "date": "21 de dezembro de 2026",
+      "publishedAt": "2026-12-21",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "Quando a meia entra no conjunto",
+      "subtitle": "Entre a calça e o sapato, uma faixa estreita de cor ou textura muda o conjunto sem exigir que você mude de roupa.",
+      "body": [
+        "Você se veste, calça o sapato e olha no espelho. Em pé, a meia mal aparece. Quando você senta para tomar café, a calça recua e surge uma faixa clara que não estava no seu plano. É o mesmo conjunto, mas de repente o olhar vai direto para o tornozelo. No dia seguinte, com a mesma calça e o mesmo sapato, você troca só a meia. Talvez prefira que a faixa quase desapareça; talvez descubra que gosta de vê-la. O detalhe só precisa fazer sentido nos dois momentos: quando aparece de relance e quando fica à vista por mais tempo.",
+        "É mais fácil decidir de baixo para cima. Separe um par de sapatos e uma calça que você já usa juntos. Pode ser o mocassim preto com a calça cinza de trabalho, ou o tênis de lona com o jeans do fim de semana. Só depois escolha duas meias para comparar. Quando tudo muda de uma vez, é difícil saber o que fez diferença. Com o resto do conjunto igual, fica claro se você prefere o contraste de uma meia creme ou o jeito como a grafite conecta duas peças escuras. Experimente sem dobrar a barra: a ideia é descobrir o que cabe no intervalo que a roupa já deixa.",
+        "## Veja quanto aparece",
+        "Um mocassim baixo costuma deixar uma área de meia maior à vista do que um tênis de boca alta. A mesma meia bege que faz um desenho discreto com o tênis pode virar um retângulo bem marcado com o mocassim. Não é um defeito de nenhum dos pares. É só uma diferença de área. Quando a faixa é estreita, um pouco mais de contraste ajuda a tornar a escolha perceptível. Quando ela é larga, basta uma diferença pequena de tom, ou mesmo um relevo no tecido, para o detalhe aparecer.",
+        "Antes de decidir, sente como você costuma sentar. Apoie os pés no chão, cruze uma perna se esse for seu jeito e veja até onde a meia fica à vista. Uma meia curta pode mostrar só a borda do elástico ou uma faixa de pele que você não queria. Uma ligeiramente mais comprida pode manter a cor inteira entre a calça e o sapato. A altura que funciona não se descobre pela foto do par estendido na mesa. Depende de quanto a sua calça sobe e de onde o sapato termina. Repare também se você prefere essa faixa inteira ou se justamente gosta de deixar um pouco de pele à mostra.",
+        "Olhe no espelho a uma distância normal, não só de cima. Visto da altura dos olhos, o tornozelo ocupa menos espaço do que parece quando você baixa a cabeça para ajustar o sapato. Uma risca que parecia muito evidente na mão pode sumir a dois passos; uma meia clara ao lado de um sapato escuro pode continuar puxando o olhar. Se não houver espelho de corpo inteiro, uma foto simples feita com o celular apoiado mais longe já mostra melhor a proporção do que uma foto tirada junto aos pés.",
+        "## Comece por uma cor que já está ali",
+        "Com sapato preto e calça de alfaiataria cinza, a meia grafite tem uma tarefa simples: fazer a passagem entre o preto e o cinza sem interromper a linha da calça. Com um tom próximo, mas não idêntico, forma-se uma gradação que dá para notar sentado e que quase some em pé. Se a meia for fina e canelada, as linhas aparecem quando a luz bate de lado. Esse relevo é suficiente para quem quer que o detalhe tenha intenção, mas não seja o primeiro elemento a chamar atenção.",
+        "Num conjunto de jeans azul escuro, camiseta marfim e tênis cru, pode funcionar o contrário. Uma meia clara aproxima da camiseta uma cor que já estava no sapato e ganha presença contra o jeans. Não é preciso encontrar um branco idêntico, mas vale pôr o par ao lado do tênis em luz natural. O branco de papel costuma parecer mais frio junto de uma lona amarelada; um cru ou um cinza-claro pode conversar melhor com o tecido. Se você gosta justamente daquele branco bem nítido, use a diferença a seu favor e deixe o detalhe visível.",
+        "Já com uma calça verde-oliva e um sapato marrom, experimente uma meia vinho apagado se tiver uma na gaveta. O vinho não precisa reaparecer na bolsa, no cinto ou na blusa. Nesse caso, é o tom pouco saturado que o aproxima das outras cores, mesmo sendo de uma família diferente. Para ver se funciona, compare com uma meia marrom. A marrom deixa a atenção na calça e no sapato; a vinho acrescenta um ponto de cor. A diferença entre as duas fica mais fácil de avaliar quando você olha o conjunto inteiro, e não só as três cores lado a lado.",
+        "Se quiser experimentar listras, comece com as que se leem bem mesmo quando só uma parte aparece. Uma meia de fundo cinza com listras finas pretas costuma manter o desenho compreensível na pequena abertura abaixo da calça. Já um motivo grande pode mostrar só metade de uma figura ou um bloco de cor. Se isso ficar bonito, ótimo. Se o desenho depender de você puxar a calça para cima, talvez seja mais divertido guardá-lo para outra roupa. A meia deve funcionar quando você esquece que está usando, não apenas na posição em que arrumou tudo diante do espelho.",
+        "## Textura também dá contraste",
+        "Uma meia grossa de tricô pode ficar bonita com um sapato mais robusto, mas mudar o encaixe de um mocassim justo. Antes de pensar na cor, calce o par de verdade e ande um pouco pela casa. Veja se o tecido junta no calcanhar, forma volume sob a língua ou altera o espaço que você costuma ter dentro do sapato. Para um par mais justo, a canelada fina permite um pouco de relevo com menos volume. Para um sapato com mais espaço, uma meia de malha encorpada pode combinar com a lona ou a camurça que já aparecem no conjunto.",
+        "Há ocasiões em que a meia vira o único elemento com textura visível. Pense em uma calça preta lisa e um sapato preto de couro fosco. Uma grafite canelada ainda pertence à mesma faixa escura, mas deixa uma pequena mudança de superfície onde as duas peças se encontram. Se a calça já tem um xadrez miúdo e o sapato tem costuras marcadas, talvez prefira uma meia lisa para que o intervalo fique calmo. Não há obrigação de equilibrar tudo. O teste é notar se você gosta do que se vê quando cada peça tem de dividir um espaço tão pequeno.",
+        "Meias de um mesmo tom também podem ter acabamentos diferentes. Uma malha lisa com um fio mais lustroso reflete a luz e pode se destacar do sapato fosco mesmo sem ser mais clara. A canelada de fio opaco faz o inverso: de longe, parece lisa; de perto, mostra as linhas. Ponha as duas diante da mesma calça, se tiver, e escolha pelo aspecto que você prefere de perto e no espelho.",
+        "## Curadoria: uma canelada fina em grafite",
+        "Se sua gaveta já tem uma meia escura de textura discreta, faça as combinações com ela antes de buscar outra. Se estiver faltando um par para usar especialmente com calças cinza, marinho ou pretas, procure uma canelada fina em grafite, sem estampa e com altura suficiente para acompanhar a sua barra quando você se senta. Repare se a costura na ponta incomoda dentro do seu sapato mais justo. Observe também o grafite na luz do dia: alguns tons puxam para azul e outros para marrom, o que pode mudar a relação com o resto do armário.",
+        "Quando encontrar uma combinação que goste, vale lembrar dela como você lembra de um sapato que funciona com certa calça. Não precisa reorganizar a gaveta por cores nem montar um conjunto novo para a semana. Na próxima vez que usar aquele jeans e o mesmo tênis, você já sabe que a meia clara dá um acabamento diferente da escura. De manhã, pode escolher uma delas e seguir. Ninguém precisa ver a meia o tempo todo para que ela faça parte da roupa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-21/quando-a-meia-entra-no-conjunto-1.webp",
+          "alt": "Meias grafite visíveis entre a calça clara e os mocassins de uma pessoa sentada.",
+          "caption": "Sentar deixa visível o intervalo que quase some em pé.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-21/quando-a-meia-entra-no-conjunto-2.webp",
+          "alt": "Par de meias grafite de malha canelada ao lado de um mocassim.",
+          "caption": "O relevo da malha aparece de perto, mesmo sem muito contraste de cor.",
+          "width": 506,
+          "height": 390
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1221-estilo"
+      ],
+      "curatorialNote": "Compare com a meia escura que você já tem, usando a mesma calça e o sapato que pretende calçar.",
+      "wordCount": 1333
+    },
+    {
+      "id": "a-1221-a-tigela-que-fica-com-as-cascas",
+      "slug": "a-tigela-que-fica-com-as-cascas",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 21 de dezembro",
+      "date": "21 de dezembro de 2026",
+      "publishedAt": "2026-12-21",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A tigela que fica com as cascas",
+      "subtitle": "Uma mexerica descascada à mesa pede pouco: um lugar para as cascas e tempo para dividir os gomos.",
+      "body": [
+        "A primeira mexerica já está pela metade quando alguém percebe que não há onde pôr as cascas. Uma tira fica ao lado do copo, outra cai no colo de quem puxou a cadeira sem intenção de ficar. Da cozinha vem a tigelinha em que se costuma bater um ovo. Ela entra no espaço entre os copos, quem estava de pé se senta, e outra mexerica passa de mão em mão. A fruta não tinha sido servida. Alguém só abriu a sacola da feira.",
+        "O cheiro chega antes de todo mundo começar a comer. É mais forte na hora em que a unha rompe a pele e o polegar se enfia por baixo dela. Há quem consiga tirar a casca quase toda de uma vez, numa tira comprida, e quem a arranque em pedaços bem pequenos, com o olho na conversa e não na fruta. A tigela recebe os dois jeitos. Não há necessidade de aparar os fios brancos nem de arrumar os gomos num prato antes de oferecer um. Dá para estender a mão com a mexerica ainda pela metade e deixar a outra pessoa tirar o gomo que quiser.",
+        "## Onde a mão alcança",
+        "O centro da mesa, nesse caso, não é o meio exato do tampo. É o lugar em que duas pessoas alcançam a tigela sem passar o braço sobre o copo uma da outra. Na mesa estreita da cozinha, às vezes basta deslocar o saleiro e avançar a tigela um palmo. Na mesa comprida, com gente só numa ponta, deixe-a mais perto das cadeiras ocupadas. É a diferença entre soltar a casca de um gesto e ficar segurando aquele pedaço de pele, à espera de uma pausa para pedir que alguém passe o recipiente.",
+        "Se a fruta tiver sementes, dá para deixá-las na meia casca que ficou na mão e pôr tudo na tigela de uma vez. Se houver uma criança à mesa, convém reservar o lugar da tigela longe do cotovelo que vai buscar os gomos, mas ainda a uma distância em que ela possa largar a própria casca. Não é preciso limpar a mesa a cada mexerica. Uma gota na madeira, porém, sai mais depressa com um pano úmido passado na hora do que tentando raspar a mancha seca depois.",
+        "Para duas pessoas, uma tigelinha sobra. Com quatro ou cinco, vale ver o que acontece quando a primeira casca inteira entra: se ela se arma e logo ocupa a boca toda, basta dobrá-la frouxamente com a parte branca para dentro ou pegar um recipiente maior. Não é caso de prensar as cascas para caber mais nem de pôr duas tigelas iguais para a mesa ficar simétrica. Se estiverem todos espalhados, duas louças diferentes, uma em cada ponta, podem fazer mais sentido do que um único centro a que só alguns chegam.",
+        "## Um intervalo que ninguém marcou",
+        "Se as mexericas vierem depois do almoço, a mesa pode continuar quase como estava. Tire os pratos que atrapalham, deixe os copos e ponha duas ou três frutas ao alcance. Não é preciso anunciar sobremesa, sobretudo se nem todo mundo quer comer. Numa tarde em que alguém só veio devolver uma chave, a mesma tigela pode aparecer antes de se pensar em café. Descascando a fruta, as pessoas têm o que fazer com as mãos enquanto decidem se ainda vão ficar mais um pouco.",
+        "Nem sempre vem uma grande conversa. Às vezes quem está sentado quer saber se a banca da esquina ainda abre no domingo. Às vezes há silêncio, interrompido apenas pelas sementes tocando a louça. Uma pessoa oferece um gomo para a outra provar porque a dela veio mais doce. Quem prefere a fruta inteira descasca a sua, e quem não quer fruta não precisa explicar por quê. Essa liberdade de entrar e sair vale mais do que combinar quantas mexericas cada um vai comer ou insistir em descascar a próxima para quem já afastou a cadeira.",
+        "Há uma diferença entre trazer a fruta pronta e deixá-la inteira. A primeira opção é boa quando alguém não consegue ou não gosta de descascar. Nesse caso, abra uma fruta ao lado da pessoa e deixe os gomos num pires limpo, sem misturá-los às cascas. Mas quando todo mundo pode abrir a sua, deixar algumas fechadas permite que se coma uma de cada vez. Ninguém tem de terminar o que já foi preparado. A última mexerica, ainda inteira, pode voltar para a cozinha sem que você precise decidir quem vai ficar com ela.",
+        "Quando as frutas estiverem mais firmes ou aderentes à casca, pode ser mais fácil começar pela parte de cima, perto do cabinho, levantando só um trecho com a unha. Se não ceder, ajude quem pediu em vez de tomar a fruta da mão de quem está tentando. O nome também varia: em algumas casas se pede uma bergamota; em outras, uma tangerina ou uma poncã. É comum que alguém à mesa use outro nome. Não será preciso resolver o assunto para chegar ao segundo gomo.",
+        "## A tigela que já está no armário",
+        "Na Curadoria, faz sentido uma tigela pequena de cerâmica esmaltada, com boca aberta e base firme. Essa é uma descrição do que procurar no armário antes de ser o nome de algo a comprar. Uma cumbuca de servir azeitonas ou aquela tigelinha de sobremesa que perdeu o par já resolve se estiver íntegra. Ponha a primeira casca dentro e veja: ela fica abaixo da borda? A tigela não balança quando a ponta dos dedos toca seu lado? Se sim, está escolhida. Um pires também resolve quando se trata de uma pessoa e uma fruta.",
+        "Entre duas tigelas de tamanho parecido, prefira a que se pega com uma mão e sai da mesa sem esbarrar nos copos. Uma cerâmica esmaltada de interior liso deixa ver se ainda ficou uma semente agarrada depois de descartar as cascas e costuma ser fácil de enxaguar. O esmalte não precisa vir numa cor que combine com o serviço. Na mesa onde há pratos brancos empilhados, um fundo azul ou verde pode até evitar que alguém confunda a tigela de cascas com o pires de gomos.",
+        "Quando a conversa acabar, dobre para dentro a tira de casca que ficou pendurada na borda e leve a tigela à cozinha. Tire o que ficou no fundo, enxágue e lave como faria depois de qualquer outro uso. Ela pode voltar à pilha de onde saiu. Não é necessário reservá-la para as frutas nem planejar em que dia o gesto vai se repetir. Na próxima vez em que uma mexerica começar a ser descascada antes que alguém pense na mesa, já se sabe de onde vem a tigela."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-21/a-tigela-que-fica-com-as-cascas-1.webp",
+          "alt": "Duas pessoas descascam mexericas juntas à mesa.",
+          "caption": "A mesa se forma no tempo de abrir a primeira fruta.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-21/a-tigela-que-fica-com-as-cascas-2.webp",
+          "alt": "Cascas de mexerica em uma tigela clara de cerâmica.",
+          "caption": "A tigela é pequena porque fica perto de quem está descascando.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1221-ritual"
+      ],
+      "curatorialNote": "Comece pela cumbuca que já existe. Se as cascas ficam contidas e a peça não balança, não é preciso trocar.",
+      "wordCount": 1087
+    },
+    {
+      "id": "a-1221-a-porta-fica-aberta-so-um-instante",
+      "slug": "a-porta-fica-aberta-so-um-instante",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 21 de dezembro",
+      "date": "21 de dezembro de 2026",
+      "publishedAt": "2026-12-21",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A porta fica aberta só um instante",
+      "subtitle": "Para levar a roupa dobrada ou voltar com a segunda caixa, basta uma passagem desimpedida enquanto o trabalho dura.",
+      "body": [
+        "O cesto de roupa limpa vai da sala para o quarto com uma pilha de toalhas que ultrapassa a borda. A porta, que parecia aberta o suficiente na primeira olhada, volta devagar. Quem está com o cesto ergue um cotovelo para segurar a maçaneta e acaba entrando de lado. Uma toalha cai bem no ponto em que o corredor encontra o quarto. Na volta para pegar o lençol, acontece quase a mesma coisa. A tarefa é fácil; o trecho entre um cômodo e outro é que pede uma mão a mais.",
+        "É nesse intervalo que um calço de porta pode fazer sentido. Ele fica no chão, segura por alguns minutos uma porta interna que pode permanecer aberta e sai de cena quando a passagem deixa de ser necessária. A porta continua servindo para separar barulho, conversa e luz. Dá para fechá-la assim que termina a arrumação. O objeto só muda a ordem dos gestos: primeiro se prepara o caminho, depois se pega o que precisa ser levado.",
+        "## Antes do primeiro cesto",
+        "Vale fazer o percurso uma vez com as mãos livres. A porta abre para dentro do quarto ou toma uma parte do corredor? Na posição em que costuma ficar, o cesto passa reto ou bate na maçaneta? Do outro lado, há onde pousá-lo sem interromper a passagem de quem vem atrás? Às vezes o melhor ajuste é tirar o banquinho que está recebendo roupa ao pé da cama. A abertura já era suficiente; faltava espaço para completar o movimento.",
+        "Em outra casa, o problema aparece só na segunda viagem. A porta fica aberta quando alguém entra com o primeiro volume, mas fecha enquanto essa pessoa guarda as coisas. Se houver dois moradores em casa, um pode receber os cestos de dentro do quarto. Quando a tarefa é de uma pessoa só, ajuda separar as pilhas por destino e levar menos de uma vez. Uma carga que permite enxergar o chão dá mais margem para passar do que uma pilha alta que exige adivinhar onde acaba o vão.",
+        "Também há portas que ficam quietas quase o dia inteiro e só se movem quando a janela está aberta. Convém reparar nisso antes de comprar qualquer coisa. Se o incômodo dura apenas enquanto se carrega a roupa, pode bastar fazer a mudança de cômodo em outro momento. Se a porta bate com força ou começou a raspar no piso, um apoio no chão não corrige a causa. O primeiro cuidado é com a própria porta; vale tratar o defeito antes de pensar no acessório.",
+        "Essa experiência cabe em portas comuns dentro de casa, como a do quarto, desde que possam ficar abertas. Não cabe em porta corta-fogo, porta de fechamento obrigatório ou saída que precise permanecer desimpedida. Também não vale improvisar com livro, vaso ou peso solto diante do vão. Se apoiar a porta significar deixar qualquer objeto no caminho dos pés, é melhor mudar a ordem da tarefa ou fazer viagens menores.",
+        "## O espaço que fica fora do caminho",
+        "Com a passagem livre, olhe para a borda inferior da porta no lugar em que ela vai parar. Uma trena ou régua permite medir a fresta entre o piso e a porta naquele ponto. Medir com a porta fechada pode dar outra altura, especialmente quando há desnível ou mudança de revestimento ao longo do giro. Compare essa medida com a faixa de encaixe indicada para o calço. Ele precisa alcançar a borda sem exigir força para entrar nem levantar a porta quando é colocado.",
+        "A profundidade disponível importa tanto quanto a altura. Imagine a porta aberta junto a uma parede e o cesto atravessando sem desvio. O apoio precisa caber ao lado desse percurso, fora do vão e de qualquer trecho em que alguém vá pôr o pé. Observe também a volta, quando o cesto vazio talvez seja levado pelo outro braço. Se não houver posição estável em que o calço fique fora dos dois trajetos, aquele lugar não é adequado para ele, por discreto que pareça.",
+        "É fácil escolher só pela cor quando a peça é pequena. Numa casa com piso escuro, porém, uma borracha de cor tão próxima que desapareça à noite pode ser a escolha menos prática. Acabamento fosco e tom neutro já dão sobriedade suficiente; ainda é bom conseguir localizar o objeto com um olhar. Numa peça que entra e sai por poucos minutos, a estética pode estar na maneira como ela some na gaveta depois do uso, e não em ficar invisível no chão.",
+        "Considere também o piso em que o apoio vai tocar. Madeira, cerâmica lisa e revestimento vinílico pedem atenção às indicações do fabricante da peça. Alguns materiais ou acabamentos podem marcar certos revestimentos. Não é preciso furar nem colar nada para experimentar a ideia. Com o piso seco e a área livre, posicione a cunha conforme a orientação do fabricante e confira, de mãos livres, se ela fica estável com o movimento habitual da porta. Se a peça deslizar ou a porta exigir pressão, não insista.",
+        "## A peça que volta para a gaveta",
+        "Na Curadoria, faz sentido uma cunha simples de borracha fosca, com base ampla o bastante para assentar sem balançar e perfil compatível com a fresta e o piso. Procure uma que dê para retirar com a mão sem puxão, usando a outra mão para segurar a porta. A base ampla não deve avançar para o vão. Se já houver um apoio próprio para portas que cumpra essas condições, não há motivo para trocar. Também vale passar uma semana sem comprar e observar em quantos dias a porta realmente atrapalha.",
+        "Numa casa com crianças pequenas ou animais, o calço não é uma forma de garantir que a porta fique aberta. Se houver risco de dedos na dobradiça, de alguém arrancar a peça ou de a porta se mover durante a passagem, deixe o apoio guardado. A alternativa pode ser deixar tudo organizado antes de começar, pedir outra mão quando for possível ou distribuir o trabalho em voltas menores, com uma mão livre para lidar com a porta.",
+        "Um bom lugar para guardar a cunha é aquele a que se chega antes de pegar o primeiro cesto. Na gaveta baixa de uma cômoda, junto aos panos limpos, ela fica disponível para quem vai usá-la; numa caixa fechada e fora do alcance de crianças, se for o caso, também. O lugar de guardar não precisa ser o mesmo da porta: o importante é não deixar a peça à espera da próxima vez na quina do rodapé ou embaixo de um móvel, onde ela acaba no caminho do aspirador.",
+        "Há trabalhos em que essa pequena preparação se repete com gosto. No dia de trocar a roupa de cama, dá para levar primeiro os lençóis, depois as fronhas e, por fim, recolher as peças usadas. A porta fica parada durante essas idas e voltas, desde que a passagem permaneça livre. Na última, pousa-se o cesto, segura-se a porta com uma mão e retira-se o apoio com a outra. O quarto volta a se fechar sem que tenha sido preciso mudar um móvel, furar o piso ou transformar o corredor em lugar de guardar coisas.",
+        "Naquela primeira viagem, a toalha que cai prende o dia por poucos segundos. É uma contrariedade pequena, e só por isso já vale resolver da maneira mais simples que a casa permite. Se bastar carregar duas toalhas de cada vez ou desocupar o lado de dentro do quarto, o assunto termina ali. Se for útil segurar a porta durante a tarefa, são esses poucos minutos que a cunha compra de volta: duas mãos no cesto, os pés livres no corredor e a porta pronta para fechar quando tudo estiver no lugar."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-21/a-porta-fica-aberta-so-um-instante-1.webp",
+          "alt": "Porta interna aberta para um cômodo com um cesto de roupa ao fundo.",
+          "caption": "Uma porta aberta faz diferença quando as duas mãos já estão ocupadas.",
+          "width": 506,
+          "height": 250
+        },
+        {
+          "src": "/edicoes/2026-12-21/a-porta-fica-aberta-so-um-instante-2.webp",
+          "alt": "Cunha de borracha escura apoiada sob a borda inferior de uma porta de madeira.",
+          "caption": "A cunha só entra durante a tarefa e sai depois.",
+          "width": 506,
+          "height": 250
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1221-casa2"
+      ],
+      "curatorialNote": "Use só enquanto precisa da passagem e retire ao terminar. Não é solução para portas corta-fogo ou saídas que precisam ficar livres.",
+      "wordCount": 1261
+    },
+    {
       "id": "a-1220-o-lugar-do-livro-enquanto-a-comida-fica-pronta",
       "slug": "o-lugar-do-livro-enquanto-a-comida-fica-pronta",
       "pillar": "Casa",
@@ -7069,6 +7339,76 @@ window.LAVI_EDICOES = {
       "spec": "Confira a altura e a largura de onde vai ficar. Prefira um tecido que possa lavar e guardar bem seco.",
       "img": "/edicoes/2026-12-20/quando-a-sala-vira-quarto-por-uma-noite-2.webp",
       "alt": "Roupas de cama dobradas em um cesto baixo de tecido junto ao sofá.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1221-casa",
+      "slug": "p-1221-casa",
+      "name": "Suporte de bancada para pano de prato",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Tecido entre usos",
+      "why": "A barra deixa o pano aberto e à mão, sem ocupar a alça do forno.",
+      "spec": "Barra lisa, base firme e altura para deixar o pano acima do tampo.",
+      "img": "/edicoes/2026-12-21/o-pano-de-prato-entre-dois-usos-2.webp",
+      "alt": "Pano de prato claro aberto sobre uma barra autônoma de bancada.",
+      "imageWidth": 506,
+      "imageHeight": 416
+    },
+    {
+      "id": "p-1221-corpo",
+      "slug": "p-1221-corpo",
+      "name": "Par de munhequeiras laváveis de tecido",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "À mão na pia",
+      "why": "Pode receber parte da água antes que escorra para a manga.",
+      "spec": "Faixa macia que não aperte o punho, fácil de tirar e lavar conforme a etiqueta.",
+      "img": "/edicoes/2026-12-21/a-agua-antes-de-trocar-de-roupa-2.webp",
+      "alt": "Duas munhequeiras claras de tecido ao lado de uma toalha.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1221-estilo",
+      "slug": "p-1221-estilo",
+      "name": "Meia fina canelada em grafite",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Cor e textura",
+      "why": "O canelado traz relevo a uma faixa pequena, sem exigir uma cor forte.",
+      "spec": "Malha fina, grafite opaco e altura suficiente para cobrir o tornozelo ao sentar.",
+      "img": "/edicoes/2026-12-21/quando-a-meia-entra-no-conjunto-2.webp",
+      "alt": "Par de meias grafite de malha canelada ao lado de um mocassim.",
+      "imageWidth": 506,
+      "imageHeight": 390
+    },
+    {
+      "id": "p-1221-ritual",
+      "slug": "p-1221-ritual",
+      "name": "Tigela pequena esmaltada para cascas",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Entre as pessoas",
+      "why": "Dá às cascas um lugar que não disputa espaço com os copos nem com os gomos.",
+      "spec": "Cerâmica íntegra e lisa por dentro, boca aberta e base firme.",
+      "img": "/edicoes/2026-12-21/a-tigela-que-fica-com-as-cascas-2.webp",
+      "alt": "Cascas de mexerica em uma tigela clara de cerâmica.",
+      "imageWidth": 506,
+      "imageHeight": 250
+    },
+    {
+      "id": "p-1221-casa2",
+      "slug": "p-1221-casa2",
+      "name": "Cunha baixa de borracha para porta interna",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Passagem livre",
+      "why": "Segura temporariamente uma porta interna comum sem instalar uma ferragem.",
+      "spec": "Borracha fosca, base ampla e altura compatível com a folga sob a porta.",
+      "img": "/edicoes/2026-12-21/a-porta-fica-aberta-so-um-instante-2.webp",
+      "alt": "Cunha de borracha escura apoiada sob a borda inferior de uma porta de madeira.",
       "imageWidth": 506,
       "imageHeight": 250
     }
