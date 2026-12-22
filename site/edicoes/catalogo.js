@@ -1,6 +1,287 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1222-a-cortina-do-box-entre-dois-banhos",
+      "slug": "a-cortina-do-box-entre-dois-banhos",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 22 de dezembro",
+      "date": "22 de dezembro de 2026",
+      "publishedAt": "2026-12-22",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A cortina do box entre dois banhos",
+      "subtitle": "O banho não termina quando a água é fechada. A cortina pede um pouco de espaço para secar e um movimento simples que deixa o banheiro pronto para a próxima pessoa.",
+      "body": [
+        "Depois do banho, quando a água já deixou de correr, há um movimento quase automático: puxar a cortina para um lado, sair do box e seguir o dia. Em muitos banheiros, ela permanece recolhida até a noite, com as pregas juntas e as pontas encostadas no piso. Às vezes, o primeiro banho da manhã começa com o tecido ainda pesado, porque ele passou horas comprimido no mesmo canto. Ninguém precisou decidir conscientemente que seria assim. A cortina apenas ficou na posição em que a última pessoa saiu.",
+        "É possível organizar essa passagem de outro modo. A cortina do box pode continuar uma parte delicada da arquitetura doméstica, em vez de se tornar um objeto que fica permanentemente fora do lugar. Não é preciso ter um banheiro grande, substituir tudo por vidro ou escolher sempre o material mais caro. A diferença está, antes, em entender onde a água cai, como a peça se movimenta e quanto espaço ela precisa ocupar quando não há ninguém usando o chuveiro.",
+        "## Um movimento que prepara o próximo banho",
+        "Se o banheiro permite, experimente deixar a cortina estendida depois de sair, sem apertá-la contra uma das paredes. O material fica distribuído ao longo do varão, em vez de reunido numa coluna de dobras profundas. Não se trata de esticar a peça até ela perder toda a graça, tampouco de tentar fechar hermeticamente a área do chuveiro. Basta desmanchar o volume que se forma quando a cortina é puxada apenas para abrir passagem. O restante depende da ventilação e das condições daquele banheiro.",
+        "Convém fazer isso com naturalidade. Uma peça muito comprida que toca o chão, por exemplo, continua acumulando água na sua base mesmo que o restante esteja estendido. Se a barra costuma cair para fora do box e deixar a água chegar a uma região que deveria permanecer seca, observe essa posição antes de sair. O cuidado funciona melhor quando acompanha a maneira como o banheiro já foi construído. Uma cortina bem posicionada é aquela que protege o entorno durante o banho e encontra uma posição sensata depois dele.",
+        "Esse gesto pode parecer insignificante, mas a regularidade torna visível o que antes passava despercebido. Depois de alguns dias, a pessoa percebe que outras coisas interferem: uma argola que prende na emenda do varão, uma quantidade de tecido excessiva para a largura do box ou uma ponta que encontra o registro quando deveria correr livremente. É mais interessante reconhecer a origem do incômodo do que adicionar uma sucessão de pequenos acessórios.",
+        "## O comprimento e a largura não são apenas escolhas de aparência",
+        "Antes de comprar uma cortina, vale medir a altura útil desde o ponto onde ela efetivamente ficará suspensa. Não confunda a medida do varão com a distância até o chão: argolas, ilhoses e outros tipos de fixação podem alterar o caimento final. A barra deve trabalhar com o desenho do box, seja ele um piso com desnível, uma base elevada ou um espaço delimitado de outra maneira. A água do chuveiro precisa permanecer na área destinada a ela.",
+        "A largura também merece atenção. Uma cortina ampla, com ondas generosas, pode ficar bonita em uma fotografia e funcionar muito bem em um banheiro espaçoso. Em outro, o mesmo volume pode fazer com que a pessoa tenha dificuldade para entrar sem tocar no material. Quando a peça é estreita demais, as bordas talvez não fechem adequadamente. Considere o espaço necessário para o movimento das mãos, o lugar por onde se entra e a distância entre o chuveiro e a cortina. O equilíbrio entre essas medidas é mais útil do que seguir uma proporção estética isolada.",
+        "Quem utiliza um forro separado da cortina decorativa precisa observar as duas camadas. Dependendo da montagem, elas podem ter funções e posições diferentes. Vale consultar as instruções dos respectivos fabricantes: não é toda peça de tecido que pode receber água diretamente, nem todo forro pede o mesmo modo de limpeza. Uma composição que parece leve quando pendurada pode se tornar bastante exigente quando é preciso retirar, lavar e recolocar cada camada.",
+        "## O detalhe que está na altura da mão",
+        "As argolas raramente são o elemento que se destaca quando se olha para a cortina. Mesmo assim, influenciam todos os movimentos do conjunto. Uma argola que não passa por uma emenda ou que agarra nas vizinhas pode exigir que a pessoa puxe o material com força, concentrando a tensão em um ponto da borda. Trocar apenas o elemento de suspensão, quando os demais componentes estão em bom estado, talvez resolva um problema que parecia pertencer à cortina inteira.",
+        "Na Curadoria, a escolha para esse canto é um conjunto de argolas de superfície lisa, sem ornamentos salientes, que permita deslizar a peça no varão existente. Antes de escolher, confira o diâmetro interno da argola e as dimensões da haste, inclusive onde houver mudança de espessura. Verifique também se o sistema de abertura serve aos pontos de fixação da cortina e se a quantidade é suficiente para distribuir seu peso. Em contato frequente com umidade, o material deve ser apropriado para esse ambiente, conforme a indicação do fabricante.",
+        "Há uma elegância discreta nesse tipo de objeto. Ele não compete com o desenho das louças, não multiplica os acabamentos do banheiro e tampouco exige que o restante da casa seja modificado para acompanhá-lo. Funciona como uma pequena continuidade entre a cortina e a haste. A melhor maneira de saber se a escolha faz sentido, de início, é olhar para o conjunto que já existe e perceber onde o movimento encontra resistência.",
+        "## Limpar sem transformar a rotina em uma cerimônia",
+        "O cuidado cotidiano e a lavagem são momentos distintos. Distribuir a cortina no varão depois do banho não substitui a limpeza indicada para o material. Observe as instruções da etiqueta e, quando for necessário lavar a peça, faça isso conforme o método adequado. Algumas cortinas podem ir à máquina; outras pedem limpeza manual. Não vale copiar automaticamente o cuidado dedicado a tecidos da sala ou a roupas pessoais, porque revestimentos e detalhes de acabamento podem ter particularidades.",
+        "Se tirar a cortina é uma atividade complicada, pense nisso ao escolher o modo de fixação. Um sistema que possa ser aberto e fechado com facilidade ajuda a recolocar a peça sem estender desnecessariamente o trabalho. Para quem não alcança confortavelmente a altura do varão, porém, o melhor é procurar ajuda antes de remover ou instalar o conjunto. A organização da casa não compensa um movimento inseguro feito às pressas.",
+        "No fim de um dia comum, o banheiro não precisa parecer intocado. Ele pode ter sido usado diversas vezes, guardar os pequenos vestígios da manhã e continuar acolhedor. É possível sentir essa diferença quando a cortina está inteira à vista, com suas dobras mais suaves, pronta para ser movida pela próxima mão. A cor do tecido pode ser cru, cinza ou qualquer tonalidade que agrade a quem mora ali. O mais importante talvez seja a simplicidade de conseguir sair do banho, colocar a cortina em sua posição de descanso e não precisar pensar nela novamente."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-22/a-cortina-do-box-entre-dois-banhos-1.webp",
+          "alt": "Cortina clara de box estendida sobre varão em banheiro de azulejos neutros",
+          "caption": "Uma cortina estendida ocupa menos atenção do que um tecido embolado.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-22/a-cortina-do-box-entre-dois-banhos-2.webp",
+          "alt": "Argolas metálicas lisas em detalhe sobre o varão e a cortina",
+          "caption": "A argola é o pequeno ponto de contato entre varão e tecido.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1222-casa"
+      ],
+      "curatorialNote": "Antes de trocar as argolas, veja se o varão está firme e se a cortina corre sem esforço. Prefira um conjunto compatível com os ilhoses que você já tem.",
+      "wordCount": 1132
+    },
+    {
+      "id": "a-1222-o-lenco-de-tecido-no-calor-da-rua",
+      "slug": "o-lenco-de-tecido-no-calor-da-rua",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 22 de dezembro",
+      "date": "22 de dezembro de 2026",
+      "publishedAt": "2026-12-22",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O lenço de tecido no calor da rua",
+      "subtitle": "Um pequeno quadrado de algodão acompanha os dias quentes com discrição, desde o bolso até a volta para casa.",
+      "body": [
+        "Quando a rua ainda guarda o calor do meio-dia, até o caminho mais curto pode pedir uma pequena pausa. A gente atravessa duas quadras, espera o sinal abrir, entra numa padaria e percebe que há um pouco de suor junto à testa. É um momento completamente comum, mas o jeito de atravessá-lo muda quando existe um pequeno tecido ao alcance da mão. Um lenço de algodão, dobrado num bolso da bolsa, resolve sem cerimônia uma situação que não precisa tomar conta do resto da tarde. Talvez seja justamente essa a sua graça: um objeto discreto que pode participar do dia inteiro sem chamar atenção para si.",
+        "Um lenço desses não é o quadrado vistoso que se dobra em volta do pescoço, nem precisa ter qualquer função decorativa. Pode até ser um pedaço pequeno de uma cambraia que alguém já tenha em casa, desde que suas bordas estejam bem acabadas e o tecido seja agradável de usar. O importante é que ele aceite ser dobrado, aberto e guardado novamente com facilidade. Não há uma técnica elaborada, nenhuma necessidade de mudar toda a maneira de sair de casa. Basta lembrar que, entre uma coisa e outra, às vezes é bom ter uma alternativa à procura apressada por papel.",
+        "## Um quadrado que se deixa dobrar",
+        "Quando pensamos num lenço para levar conosco durante o calor, as qualidades mais interessantes aparecem de perto. Uma bainha estreita, um tecido que não raspe a pele, uma superfície simples de reconhecer pelo toque. O algodão pode ser uma escolha agradável, mas o nome da fibra não conta a história inteira. Um tecido de algodão grosso, por exemplo, pode ocupar mais espaço do que queremos numa bolsa pequena. Outro tecido, muito fino, pode parecer delicado demais para o nosso ritmo. Se for possível experimentar a dobra e o toque antes da compra, essas observações valem mais do que uma longa descrição na embalagem.",
+        "A dimensão também muda a experiência. Imagine um lenço cerca de um palmo de largura. Aberto, ele oferece espaço suficiente para encontrar uma parte que ainda não foi usada; fechado em quatro, ou mesmo em oito, fica quase do tamanho de um cartão. Essa proporção é apenas uma referência. Algumas mãos preferem um quadrado um pouco maior, outras encontram conforto num retângulo estreito. O ideal é que seja possível abrir uma ponta com uma mão, sem transformar a busca pelo objeto numa pequena operação de desmontar tudo o que está dentro da bolsa.",
+        "## O gesto, antes de entrar",
+        "Há certas passagens no dia que parecem ter um tempo próprio. A chegada ao trabalho depois de andar sob o sol, a espera pela abertura da porta de um consultório, o instante em que encontramos alguém na saída do metrô. Não precisamos apagar os sinais de que viemos da rua. Podemos simplesmente parar por um momento, aproximar o tecido da testa ou do alto do rosto, pressionar levemente e afastá-lo. Se usamos maquiagem, a escolha pode ser evitar o movimento de esfregar, que tende a arrastar o que está sobre a pele. Cada pessoa encontra a maneira mais confortável de fazer isso.",
+        "O interessante é não transformar o lenço em resposta para todas as situações. Se o dia está muito quente e sentimos vontade de descansar, o tecido não substitui uma pausa, água ou um lugar mais fresco. Ele apenas cuida de uma das pequenas coisas que nos acompanham entre ambientes. E não há motivo para esconder o gesto como se o calor fosse algum defeito. Tirar o lenço do bolso diante de uma janela, dobrá-lo novamente, seguir uma conversa. Quase tudo pode acontecer no ritmo normal de um dia que continua.",
+        "## Um bolso que não mistura tudo",
+        "O lugar onde esse quadrado vai morar merece alguma atenção. No fundo da bolsa, ele acaba preso entre as chaves e a carteira, disputando espaço com um pacote de recibos. É melhor experimentar um compartimento que possa ser alcançado sem retirar os outros objetos. Se a bolsa não tem divisórias, um pequeno envelope lavável, de tecido, pode fazer o papel desse bolso interno. A carteira e o telefone permanecem onde sempre estiveram. O lenço ganha só o lugar de que precisa, sem dar origem a um novo conjunto de acessórios para cuidar de um único objeto.",
+        "Vale pensar também no caminho de volta. Um lenço que já foi usado, principalmente quando está úmido, não precisa retornar ao lado de outro que reservamos limpo para mais tarde. Uma segunda bolsinha, diferente pelo toque ou pela cor, oferece uma distinção bastante prática. Se houver apenas um lenço, podemos deixar a parte usada dobrada para dentro até chegar em casa e reservá-lo num lugar separado. Essa dobra serve para arrumar o tecido durante o trajeto, não para torná-lo limpo outra vez. É uma diferença simples que ajuda a lembrar o que foi usado e o que ainda está disponível.",
+        "## O fim da tarde também faz parte",
+        "Quando chegamos em casa, há uma tendência de esquecer na bolsa os pequenos objetos que não voltam imediatamente ao seu lugar. Um bilhete fica dentro da carteira, uma caneta desaparece no revestimento, um lenço permanece dobrado até o dia seguinte. Para que esse hábito seja agradável, podemos incluir a retirada do lenço entre os gestos de chegada, junto de deixar as chaves ou guardar os óculos. Se o tecido estiver úmido e a lavagem não for imediata, deixe-o aberto em local ventilado e adequado, longe das outras peças limpas. Depois, basta seguir a etiqueta de cuidado do tecido ao lavar e secar.",
+        "É possível começar com dois lenços e só acrescentar outros caso surja uma necessidade real. Talvez um fique em uso e o outro espere limpo em casa. Talvez sejam peças de cores distintas e isso facilite reconhecer qual saiu naquele dia. Se o lenço novo tem uma bainha que incomoda ou uma fibra que não combina com nossa preferência, não há obrigação de insistir. O que vale é encontrar um tecido que possa participar da rotina sem exigir mais tempo de manutenção do que o próprio conforto que proporciona.",
+        "## Um detalhe do qual a gente se lembra",
+        "Na Curadoria da Lavi, a escolha é um pequeno lenço de algodão macio, de bordas acabadas e fácil de dobrar. Não precisamos de estampa exclusiva nem de um conjunto que só faça sentido quando todas as peças estão juntas. Uma cor lisa, discreta, ou uma trama com desenho quase imperceptível pode ser suficiente. Antes da escolha, convém verificar as medidas, o acabamento e as instruções de cuidado. E, se já existe um lenço assim na gaveta, vale começar por ele.",
+        "Em dias muito quentes, é possível que esse simples quadrado apareça várias vezes. Em outros, ele nem saia do bolso. Permanece por perto, sem exigir um uso só porque foi levado. Há uma elegância especial nessa possibilidade de estar preparado sem parecer ocupado com o próprio preparo. A rua continua quente, as pessoas entram e saem, os horários apertam ou se alongam. Em algum lugar entre a esquina e a chegada, a mão encontra o tecido, faz o que precisa e volta a ficar livre."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-22/o-lenco-de-tecido-no-calor-da-rua-1.webp",
+          "alt": "Mão com lenço de algodão claro numa mesa externa à sombra",
+          "caption": "O tecido fica à mão, sem transformar a pausa em cerimônia.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-22/o-lenco-de-tecido-no-calor-da-rua-2.webp",
+          "alt": "Lenço de algodão dobrado ao lado de uma pequena bolsa de tecido",
+          "caption": "A dobra permite guardar o lenço num espaço separado.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1222-corpo"
+      ],
+      "curatorialNote": "Escolha um lenço de tamanho que caiba no seu bolso. Separe o que já usou até chegar em casa.",
+      "wordCount": 1146
+    },
+    {
+      "id": "a-1222-o-fecho-da-bolsa-diante-da-roupa-delicada",
+      "slug": "o-fecho-da-bolsa-diante-da-roupa-delicada",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 22 de dezembro",
+      "date": "22 de dezembro de 2026",
+      "publishedAt": "2026-12-22",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O fecho da bolsa diante da roupa delicada",
+      "subtitle": "Uma ferragem discreta pode valer mais que um adorno vistoso quando a bolsa precisa conviver com o tecido que escolhemos vestir.",
+      "body": [
+        "Há dias em que a bolsa está em perfeita harmonia com a roupa enquanto as duas estão sobre a cama. O problema só aparece quando saímos de casa. Uma pequena alavanca de metal alcança a trama do cardigan, ou a ponta de um zíper encontra um fio solto da saia. Às vezes nem percebemos o momento do contato. Só à noite, diante do espelho, notamos um ponto irregular no tecido. Aquela peça que fazia tanto sentido pela cor e pelo desenho passa a pedir um cuidado inesperado. Talvez não seja necessário mudar o conjunto. É possível que a única coisa a rever seja o lugar onde a bolsa encosta.",
+        "A ferragem costuma ficar em segundo plano na hora de escolher o que vestir. Nós reconhecemos de longe a forma de uma bolsa, a cor do couro, o brilho de uma fivela. A superfície de um fecho, por outro lado, só se revela quando o observamos de perto. Uma borda pode ser arredondada ou terminar numa quina fina. O puxador pode ficar recolhido quando não está em uso, ou balançar para fora a cada passo. São diferenças pequenas que ganham importância quando a roupa tem fios aparentes, uma superfície macia ou algum trabalho em relevo. Vale aproximar o olhar antes de atribuir toda a delicadeza ao tecido.",
+        "## O encontro entre superfícies",
+        "Uma roupa de trama aberta coloca diante da bolsa espaços nos quais objetos pequenos podem se prender. É o caso de um tricô leve de verão, com pontos vazados, ou de um crochê usado sobre uma regata. Tecidos com fios finos e compridos na superfície também podem reagir mal quando encontram uma peça saliente. Já uma camisa de tecido mais compacto pode conviver melhor com o mesmo fecho. Isso não significa que exista uma divisão simples entre roupas resistentes e frágeis. Cada peça tem a sua construção, e até um tecido liso pode marcar ou se desgastar quando submetido ao mesmo atrito durante muitas horas.",
+        "Também é preciso distinguir o contato que acontece uma única vez daquele que se repete ao longo da tarde. Abrir a bolsa e sentir um leve roçar na manga não é necessariamente o maior problema. O pequeno movimento que acompanha cada passo merece atenção especial. A bolsa encostada junto à cintura pode deslizar alguns centímetros enquanto caminhamos. Se o puxador gira em direção ao tecido, é provável que volte a tocar a mesma faixa várias vezes. É por isso que uma calça tão bonita ao sair de casa pode apresentar, depois de alguns usos, uma área de aparência diferente exatamente onde costumamos carregar a bolsa.",
+        "## Um minuto diante do espelho",
+        "Antes de sair com uma peça delicada, prepare a bolsa como ela será usada de fato. Coloque o telefone, as chaves e a carteira, feche o compartimento principal e observe como ela se acomoda ao corpo. O peso muda o ângulo de alguns modelos. Uma aba perfeitamente alinhada quando a bolsa está vazia pode ficar um pouco levantada depois que seus objetos ocupam o interior. Preste atenção ao lado voltado para a roupa, inclusive às extremidades do fechamento. Faça isso sob uma boa luz e sem esfregar o acessório no tecido, sobretudo quando a roupa já tiver algum fio aparente.",
+        "Uma olhada no espelho de lado ajuda a encontrar detalhes que não aparecem de frente. Talvez a ponta de uma fivela esteja na altura do quadril, justamente sobre o bolso trabalhado da calça. Talvez a bolsa fique atrás do braço, próxima ao punho de uma blusa bordada. Caminhe alguns passos, pare e simule o gesto de buscar o celular. Veja se o fecho permanece na mesma posição quando você se senta. Se houver uma aproximação evidente com uma área de trama aberta, experimente afastar a bolsa desse ponto ou escolher outra naquele dia. Não é preciso insistir para descobrir se o tecido vai enroscar.",
+        "Há ainda o momento de guardar a chave, ajeitar os óculos ou pegar dinheiro numa fila. Com pressa, o puxador do zíper pode escapar dos dedos e encontrar a manga antes que possamos percebê-lo. Uma abertura que exige pouco esforço permite lidar melhor com esses pequenos gestos. Observe se você consegue alcançar o compartimento principal sem precisar puxar repetidamente a bolsa contra o corpo. A praticidade do fechamento faz parte do estilo, embora raramente seja a primeira coisa que aparece numa fotografia.",
+        "## Escolher pelo acabamento",
+        "Um fecho liso e embutido, que não fique sobressaindo muito da superfície, é uma qualidade interessante para um acessório que vai acompanhar roupas delicadas com frequência. Existem bolsas pequenas nas quais o mecanismo fica parcialmente protegido por uma aba, assim como outras em que o puxador repousa sobre o material da própria bolsa. Nenhuma dessas construções garante que todo contato com a roupa será inofensivo. A aba também pode ter uma ponta rígida, por exemplo. É preciso considerar a peça inteira, incluindo costuras, rebites, bordas e as partes móveis de cada ferragem.",
+        "Quando houver oportunidade de examinar a bolsa numa loja, olhe primeiro para os pontos de acabamento. Uma ferragem arredondada tende a apresentar menos cantos evidentes, mas o brilho do metal não diz se sua borda é regular. Verifique se o fecho fica firmemente encaixado, se as partes móveis repousam numa posição previsível e se o metal não apresenta rebarbas visíveis. Em uma compra online, procure fotografias que mostrem o acessório por trás e aberto, além das imagens habituais de frente. Se as informações não forem suficientes, vale fazer uma pergunta específica sobre o mecanismo, ou esperar por uma oportunidade de conhecer a peça pessoalmente.",
+        "É esse tipo de construção que orienta nossa Curadoria: uma bolsa pequena de superfície relativamente contínua, com fecho liso embutido e ferragens arredondadas. A ideia não é limitar o guarda-roupa aos acessórios sem enfeites. Um fecho ornamental pode ter beleza extraordinária quando combinado a uma roupa adequada. Mas oferecer pouco relevo no lado que encosta no tecido é uma característica especialmente útil para quem gosta de usar camisas finas, tricôs leves e peças com textura. Considere o tamanho real da abertura e a facilidade de alcançar seus pertences antes de decidir pela compra.",
+        "## O cuidado depois do uso",
+        "Se encontrar um fio puxado ao tirar a roupa, evite cortá-lo ou esticá-lo sem entender a construção do tecido. Lembre em que ponto a bolsa ficou durante o dia e examine suas ferragens, com atenção especial aos elementos que parecem ter se soltado ou mudado de posição. Uma peça que antes funcionava bem pode ganhar uma pequena irregularidade com o uso. Se houver dano, procure uma orientação de reparo adequada ao tecido. Às vezes basta deixar a roupa e o acessório separados até ser possível avaliar cada um com calma, sem arriscar aumentar o estrago.",
+        "Nem todo conjunto precisa ser igualmente conveniente para todas as ocasiões. A bolsa de fecho escultural que você adora pode ficar reservada a uma combinação de tecidos compactos, enquanto uma de desenho simples se torna a companhia escolhida para o tricô favorito. É uma forma mais interessante de pensar a relação entre os acessórios que já temos. Assim, a escolha não termina na imagem refletida no espelho. Consideramos também o movimento dos braços, os objetos que vamos alcançar e o caminho que faremos depois de fechar a porta. O acabamento discreto ganha sentido quando permite esquecer a bolsa por um momento e simplesmente aproveitar a roupa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-22/o-fecho-da-bolsa-diante-da-roupa-delicada-1.webp",
+          "alt": "Bolsa pequena de couro marrom ao lado de blusa clara delicada",
+          "caption": "As duas superfícies precisam conversar também quando a bolsa está em uso.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-22/o-fecho-da-bolsa-diante-da-roupa-delicada-2.webp",
+          "alt": "Detalhe de fecho embutido e borda suave de uma bolsa de couro",
+          "caption": "O acabamento da ferragem importa tanto quanto a aparência.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1222-estilo"
+      ],
+      "curatorialNote": "Mais importante que o material anunciado é observar onde o fecho vai tocar a roupa que você costuma vestir.",
+      "wordCount": 1202
+    },
+    {
+      "id": "a-1222-o-biscoito-quebrado-na-mesa",
+      "slug": "o-biscoito-quebrado-na-mesa",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 22 de dezembro",
+      "date": "22 de dezembro de 2026",
+      "publishedAt": "2026-12-22",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O biscoito quebrado na mesa",
+      "subtitle": "Às vezes, o pedaço que se soltou na lata de biscoitos é exatamente o que alguém quer acompanhar com o café.",
+      "body": [
+        "Há um pequeno som que anuncia a abertura de uma lata de biscoitos. A tampa cede, a mão encontra o papel que forra o fundo e, antes mesmo de escolher um, é possível perceber quais chegaram inteiros. Os que se partiram no caminho quase sempre ficam por baixo. Quando vem alguém para o café, temos o hábito de procurar os mais bonitos para passar ao prato. Os outros continuam na lata, à espera de uma ocasião menos importante.",
+        "Mas um biscoito que se quebrou depois de pronto não precisa esperar por outra ocasião. A metade de um amanteigado, com suas bordas irregulares, pode ter o tamanho exato de uma vontade pequena. A pessoa que quer tomar café sem comer muito agradece a possibilidade de escolher um pedaço. A que não conhece o sabor pode experimentá-lo antes de pegar um inteiro. O que parecia um detalhe a esconder passa a ter uma utilidade própria entre as pessoas.",
+        "## Um prato que não exige simetria",
+        "Depois de assar uma fornada em casa ou de abrir uma embalagem comprada para receber alguém, vale olhar o que já existe antes de montar a mesa. Algumas unidades inteiras podem ficar junto das metades maiores, distribuídas num prato baixo. Não é preciso formar desenhos nem deitar todos os pedaços com a face mais bonita voltada para cima. Basta que seja fácil distinguir o que se quer pegar, sem precisar levantar um biscoito para alcançar outro.",
+        "Uma louça de sobremesa, que talvez já esteja no armário há muitos anos, costuma ser mais interessante do que uma travessa enorme para essa tarefa. Quando há poucos biscoitos, o espaço entre eles não parece falta. É o suficiente para deixar as mãos circularem. Em uma mesa redonda onde também cabem xícaras, açucareiro e uma garrafa térmica, o prato pequeno evita que alguém precise movimentar vários objetos para oferecer mais um pedaço à pessoa ao lado.",
+        "Se há crianças maiores e adultos à mesa, cada um pode escolher de acordo com o momento. Um amanteigado grande, uma metade de biscoito de coco, dois pedaços menores de uma receita com raspas de limão. Quando houver tipos diferentes, eles podem ocupar dois pratos ou lados distintos do mesmo prato, desde que se saiba quais são. Essa distinção simples faz sentido para quem tem preferências ou precisa conhecer os ingredientes antes de se servir.",
+        "## O tamanho de um convite",
+        "Nem todas as pausas da tarde merecem a mesma quantidade de coisas. Às vezes, o café só acontece porque duas pessoas acabaram de chegar e têm quinze minutos antes de sair novamente. Outras vezes, começa às quatro, atravessa o fim da luz na janela e termina com alguém contando uma história que os demais desconheciam. Uma mesa que se deixa completar aos poucos funciona muito bem nas duas situações.",
+        "Em vez de colocar logo toda a lata de biscoitos sobre a mesa, experimente trazer apenas o primeiro prato. A travessa volta à cozinha quando necessário, mas não há obrigação de reabastecê-la só porque chegou à metade. É perfeitamente natural que sobrem dois pedaços e que ninguém os queira naquele instante. Na próxima rodada de café, alguém pode mudar de ideia. O gesto de oferecer novamente, sem insistir, tem uma delicadeza que independe da quantidade servida.",
+        "Quando aparecem dois últimos biscoitos inteiros, não é raro que ninguém queira ser a pessoa a pegá-los. O movimento das mãos diminui, todos dizem que já estão satisfeitos e o prato fica ali, quase intacto. Os pedaços tornam essa situação menos cerimoniosa. Há algo de mais casual em aceitar uma pequena porção que já está separada. Não se trata de uma regra de receber bem, mas de reconhecer que a liberdade de comer pouco também é parte da hospitalidade.",
+        "## O que fica na lata",
+        "A lata tem seu próprio ritmo dentro da casa. No primeiro dia, a tampa abre e fecha muitas vezes. Mais adiante, ela passa um tempo quieta na bancada ou dentro do armário. Seu formato deve fazer sentido para o lugar em que se pretende guardá-la e para o modo de tirar os biscoitos. Uma peça muito profunda, por exemplo, pode obrigar a mão a atravessar várias camadas para encontrar os pedaços que se depositaram no fundo.",
+        "Uma lata de biscoitos com tampa simples é a nossa escolha de curadoria para este momento. Preferimos uma peça de abertura larga, pensada para guardar alimentos, que possa ser colocada em uma prateleira sem precisar de espaço extra ao redor para abrir. Também vale observar como a tampa sai e retorna, sobretudo se outras pessoas da casa vão usá-la. O acabamento do interior, as instruções de limpeza e a facilidade de alcançar o fundo são detalhes que merecem atenção.",
+        "Talvez você já tenha uma lata assim. Uma embalagem de metal reaproveitável, feita para alimentos e em bom estado, pode cumprir essa função sem a necessidade de comprar outra. É possível reservar para os biscoitos um recipiente que combine com o que de fato se guarda, em lugar de escolher uma peça grande pela promessa de ter sempre muita coisa dentro dela. Nas semanas em que só há meia dúzia de unidades, o recipiente pequeno é tão bonito quanto aquele cheio.",
+        "## Quando a casa volta ao silêncio",
+        "No momento de recolher as xícaras, aparecem os pedaços bem menores que nunca chegaram ao prato. Algumas receitas deixam pequenas lascas douradas que desmancham quando apertadas com a colher. Se forem de biscoitos que você já iria comer naquele momento, podem acompanhar a última porção de uma sobremesa cremosa, ir sobre iogurte natural ou simplesmente ficar ao lado de uma fruta cortada. São pequenos contrastes de textura que dispensam a ideia de preparar outra receita inteira.",
+        "Essa maneira de olhar o que existe também muda o preparo antes de abrir a porta para alguém. Nem toda fornada será uniforme. Biscoitos de tamanhos diferentes podem ser especialmente bonitos quando ocupam juntos a louça. Não é necessário produzir uma nova remessa apenas para encontrar unidades inteiras o bastante para uma fotografia ou para completar determinada composição. Quem vem à casa provavelmente se lembrará mais do café, da conversa e da cadeira que encontrou livre.",
+        "## Um café que pode acontecer sem motivo",
+        "Há dias em que ninguém virá e a lata ainda estará no armário. Ao perceber que restaram alguns pedaços pequenos, pode ser agradável escolher um deles para comer enquanto se termina o café, com um prato de verdade em vez de fazer isso em pé, de passagem pela cozinha. A mesa não precisa estar toda posta. Um descanso para a xícara, uma janela por onde entra luz e o intervalo entre duas tarefas já dão outra qualidade à tarde.",
+        "O biscoito quebrado talvez diga alguma coisa sobre o espaço que damos à vida comum. Deixá-lo no fundo da lata porque existe outro mais bonito sugere que certas ocasiões merecem mais cuidado do que outras. Oferecê-lo ao lado dos inteiros lembra que é possível trazer esse cuidado para os encontros que não foram combinados, para as visitas curtas e também para a própria companhia. Quando o café termina, pouco importa o formato do último pedaço. Importa que houve lugar para ele na mesa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-22/o-biscoito-quebrado-na-mesa-1.webp",
+          "alt": "Prato de cerâmica com biscoitos inteiros e quebrados ao lado de uma xícara de café",
+          "caption": "Um prato acolhe pedaços de tamanhos diferentes.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-22/o-biscoito-quebrado-na-mesa-2.webp",
+          "alt": "Lata aberta com biscoitos inteiros e pedaços sobre papel próprio para alimentos",
+          "caption": "A lata guarda o restante sem exigir que tudo pareça igual.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1222-ritual"
+      ],
+      "curatorialNote": "Uma lata que você já tem pode servir. Escolha outra apenas se a abertura ou a capacidade não funcionarem para a sua rotina.",
+      "wordCount": 1157
+    },
+    {
+      "id": "a-1222-a-lixeira-quando-as-maos-estao-ocupadas",
+      "slug": "a-lixeira-quando-as-maos-estao-ocupadas",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 22 de dezembro",
+      "date": "22 de dezembro de 2026",
+      "publishedAt": "2026-12-22",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A lixeira quando as mãos estão ocupadas",
+      "subtitle": "O lugar de uma lixeira de pedal se decide no caminho entre a bancada e a pia, com espaço para abrir a tampa, trocar o saco e continuar a tarefa.",
+      "body": [
+        "Há um momento na cozinha em que sobra muito pouco espaço para fazer mais uma coisa. Uma das mãos segura a tábua de cortar; a outra reúne as aparas de uma cenoura que ficaram perto da faca. Para terminar a preparação do almoço, falta apenas descartar o que não será usado. É nessa hora que uma lixeira mal posicionada deixa de ser um detalhe discreto da casa. Se for preciso abandonar a tábua na bancada, puxar a lixeira para fora de um canto e abrir a tampa com a mão, uma tarefa pequena se desdobra em outras três.",
+        "A escolha de uma lixeira costuma acontecer com o olhar voltado para o volume que ela ocupa. Queremos que caiba num recuo da cozinha, tenha uma cor próxima à dos armários ou não chame muita atenção perto da mesa. São critérios razoáveis, mas falta observar o objeto durante os poucos segundos em que ele trabalha. Uma tampa que se abre sem bater em nada e um pedal que pode ser alcançado sem contorcer o corpo fazem parte dessa escolha tanto quanto as dimensões e o acabamento.",
+        "## O caminho que já existe",
+        "Antes de procurar outro modelo, vale acompanhar o trajeto que se faz ao cozinhar. De onde vêm os pequenos descartes? Onde a mão encontra apoio para a tábua, caso seja preciso pousá-la? Por onde passa quem vai buscar uma bebida ou lavar as mãos? A posição mais cômoda talvez esteja perto da bancada, mas não necessariamente logo abaixo dela. Em uma cozinha estreita, alguns centímetros de diferença permitem que duas pessoas circulem sem disputar o mesmo ponto do chão.",
+        "Experimente deslocar a lixeira que já tem para um lugar onde a frente fique voltada para o trecho de circulação. Abra a tampa e simule o gesto de aproximar uma colher ou um recipiente vazio. Faça isso também de lado, como aconteceria se você tivesse acabado de cortar legumes na bancada. Não é preciso adaptar a rotina a uma única posição dos pés. O objeto deve admitir mais de uma aproximação, sem obrigar quem está cozinhando a entrar na passagem de outra pessoa.",
+        "Se houver um tapete junto à pia, observe se a borda dele termina antes da base da lixeira. Um montinho de tecido que entra por baixo pode alterar o apoio de certos modelos. O pedal merece um piso plano e livre. Também convém não escolher o ponto exato em que uma gaveta precisa avançar, mesmo que ela seja aberta apenas algumas vezes por dia. A lixeira pode ficar próxima sem se tornar um poste no corredor.",
+        "## Medir o espaço em uso",
+        "Uma lixeira de pedal tem pelo menos duas alturas importantes: a altura com a tampa fechada e a que ela alcança quando está completamente aberta. As duas podem ser bastante diferentes. Se houver uma prateleira baixa, uma bancada suspensa ou o puxador de uma gaveta acima do lugar escolhido, meça esse vão. Considere também o movimento da parte traseira da tampa, pois alguns mecanismos precisam de uma pequena folga junto à parede.",
+        "Outra medida é a profundidade. Anote a distância da parede até a borda que se pode ocupar sem atrapalhar o caminho. Nos desenhos de alguns fabricantes, o pedal aparece como uma saliência em relação ao corpo da lixeira. Verifique se ele está incluído nas dimensões informadas. Um perfil de quatro centímetros a mais parece insignificante numa fotografia, mas pode ser justamente onde encosta a ponta do pé de quem passa depressa pela cozinha.",
+        "Para visualizar essas medidas, basta traçar o contorno aproximado com algumas folhas de papel sobre o chão, por um tempo curto e enquanto ninguém está circulando. Retire o papel antes de voltar às atividades. Olhar essa área a partir da porta ajuda a perceber se faz sentido um modelo mais comprido, com a largura menor, ou um corpo arredondado. Ao receber o objeto, confirme novamente as folgas no lugar escolhido antes de descartar a embalagem, se isso for possível.",
+        "## O pedal e a abertura",
+        "Há quem use a lixeira com o pé direito e há quem se aproxime naturalmente pelo esquerdo. O desenho de um pedal largo, que ofereça espaço suficiente para a parte da frente do sapato, pode tornar a escolha da posição menos rígida. Mas o tamanho não é o único critério. A intensidade da pressão necessária também varia conforme o mecanismo. Uma tampa pesada demais para a rotina de alguém da casa pode acabar sendo levantada à mão.",
+        "Se puder avaliar o modelo antes de comprar, procure um movimento de abertura fácil de interromper, em vez de contar apenas com o quanto a tampa sobe. Verifique a forma de apoiar a base do objeto, o ruído do fechamento e se a tampa, aberta, fica longe da parede. Esses pormenores têm mais importância durante o café da manhã, quando alguém ainda dorme, do que numa loja cheia de sons.",
+        "Uma lixeira perto da área de preparo precisa ficar em um ponto em que o gesto de descartar não passe por cima de pratos prontos ou de alimentos que ainda serão usados. Isso não exige um arranjo de cozinha idealizado. Numa bancada pequena, basta deixar perto de uma extremidade um espaço para colocar os utensílios que já cumpriram sua função. Pode ser mais fácil reunir as cascas num prato vazio do que andar muitas vezes pelo mesmo caminho.",
+        "## A troca do saco faz parte da medida",
+        "Um balde interno removível é especialmente interessante quando a lixeira tem de permanecer num lugar apertado durante boa parte do dia. Na hora da troca, não basta conseguir abrir a tampa. É preciso erguer o balde ou retirar o saco sem que a borda fique presa no armário. Se necessário, reserve a possibilidade de puxar a lixeira para um trecho mais livre apenas durante essa tarefa. Há diferença entre deslocá-la brevemente para cuidar dela e ter de mudar sua posição toda vez que se joga alguma coisa fora.",
+        "O saco pode ser escolhido com base no formato e na capacidade informados para o balde, considerando a abertura e a altura. Não é necessário esperar que ele esteja completamente cheio para retirá-lo. Uma margem de material livre na boca do saco facilita juntar as extremidades. Também ajuda não compactar os descartes com força para aproveitar o último espaço: quando chega a hora de tirar o conjunto, o peso e o formato podem dificultar o movimento.",
+        "Vale decidir onde ficam os sacos vazios. Se a lixeira não comportar um rolo sem atrapalhar o encaixe do balde, mantenha-o em uma gaveta próxima, junto de outros materiais de uso doméstico. Assim, depois de remover o saco, há uma reposição à mão. O restante do cuidado com as peças acompanha as instruções do fabricante e o material de que cada uma é feita.",
+        "## Um objeto que não interrompe o gesto",
+        "Na Curadoria, faz sentido uma lixeira de pedal compacta, com balde interno removível e proporções que permitam medir a abertura da tampa antes da escolha. Não precisa combinar exatamente com os armários. Uma cor mais próxima à do piso ou um acabamento discreto podem fazer o objeto recuar visualmente, desde que a frente continue acessível. O principal é descobrir se ela cabe naquele endereço particular da casa, respeitando inclusive quem cozinha de um jeito diferente. Quando o pé encontra o pedal e a mão consegue terminar o que estava fazendo, a lixeira deixa de disputar a atenção com a tarefa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-22/a-lixeira-quando-as-maos-estao-ocupadas-1.webp",
+          "alt": "Lixeira compacta clara junto aos armários de uma cozinha",
+          "caption": "A posição deixa o gesto cotidiano mais simples.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-22/a-lixeira-quando-as-maos-estao-ocupadas-2.webp",
+          "alt": "Lixeira de pedal aberta com balde interno removível",
+          "caption": "A medida da tampa aberta e do balde também importa.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1222-casa2"
+      ],
+      "curatorialNote": "Experimente o percurso na cozinha antes de comprar. Uma lixeira precisa caber com a tampa aberta e permitir retirar o balde inteiro.",
+      "wordCount": 1199
+    },
+    {
       "id": "a-1221-o-pano-de-prato-entre-dois-usos",
       "slug": "o-pano-de-prato-entre-dois-usos",
       "pillar": "Casa",
@@ -7411,6 +7692,76 @@ window.LAVI_EDICOES = {
       "alt": "Cunha de borracha escura apoiada sob a borda inferior de uma porta de madeira.",
       "imageWidth": 506,
       "imageHeight": 250
+    },
+    {
+      "id": "p-1222-casa",
+      "slug": "p-1222-casa",
+      "name": "Argolas lisas para cortina de box",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Banheiro · pequenos detalhes",
+      "why": "Facilitam o movimento da cortina sem exigir uma troca de decoração.",
+      "spec": "Verifique o diâmetro do varão, a espessura dos ilhoses, a abertura e a compatibilidade com um ambiente úmido.",
+      "img": "/edicoes/2026-12-22/a-cortina-do-box-entre-dois-banhos-2.webp",
+      "alt": "Argolas metálicas lisas em detalhe sobre o varão e a cortina",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1222-corpo",
+      "slug": "p-1222-corpo",
+      "name": "Lenço de algodão de bolso",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Cuidado cotidiano",
+      "why": "Um pequeno quadrado macio pode acompanhar a rotina sem ocupar muito espaço.",
+      "spec": "Algodão de toque agradável, costura plana, tamanho dobrável e instruções de lavagem claras.",
+      "img": "/edicoes/2026-12-22/o-lenco-de-tecido-no-calor-da-rua-2.webp",
+      "alt": "Lenço de algodão dobrado ao lado de uma pequena bolsa de tecido",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1222-estilo",
+      "slug": "p-1222-estilo",
+      "name": "Bolsa pequena de fecho embutido",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Acessórios · acabamento",
+      "why": "O acabamento liso é uma escolha a considerar quando a bolsa toca tecidos delicados.",
+      "spec": "Inspecione o fecho, as quinas externas, as ferragens e a região de contato com o corpo com a bolsa cheia.",
+      "img": "/edicoes/2026-12-22/o-fecho-da-bolsa-diante-da-roupa-delicada-2.webp",
+      "alt": "Detalhe de fecho embutido e borda suave de uma bolsa de couro",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1222-ritual",
+      "slug": "p-1222-ritual",
+      "name": "Lata de biscoitos com tampa simples",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Mesa · pequenos rituais",
+      "why": "Um recipiente com boca acessível ajuda a servir o que já existe em casa.",
+      "spec": "Interior próprio para contato com alimentos, tampa removível simples e tamanho adequado ao volume preparado.",
+      "img": "/edicoes/2026-12-22/o-biscoito-quebrado-na-mesa-2.webp",
+      "alt": "Lata aberta com biscoitos inteiros e pedaços sobre papel próprio para alimentos",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1222-casa2",
+      "slug": "p-1222-casa2",
+      "name": "Lixeira compacta de pedal com balde removível",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Cozinha · circulação",
+      "why": "O pedal pode deixar as mãos livres quando o objeto está colocado em uma passagem confortável.",
+      "spec": "Meça a altura de tampa aberta, o alcance do pedal, a largura e a retirada do balde interno.",
+      "img": "/edicoes/2026-12-22/a-lixeira-quando-as-maos-estao-ocupadas-2.webp",
+      "alt": "Lixeira de pedal aberta com balde interno removível",
+      "imageWidth": 506,
+      "imageHeight": 330
     }
   ],
   "featured": [
