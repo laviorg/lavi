@@ -1,6 +1,290 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1223-a-caixa-que-espera-os-enfeites-de-dezembro",
+      "slug": "a-caixa-que-espera-os-enfeites-de-dezembro",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 23 de dezembro",
+      "date": "23 de dezembro de 2026",
+      "publishedAt": "2026-12-23",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A caixa que espera os enfeites de dezembro",
+      "subtitle": "Antes de desmontar a decoração, vale reservar um lugar onde as pequenas coisas da festa possam descansar até o próximo ano.",
+      "body": [
+        "Neste momento de dezembro, quando a casa ainda está enfeitada e há uma reunião por fazer, pensar em guardar a decoração parece um pouco fora de hora. Mas a tarefa pode começar antes mesmo de se tirar o primeiro laço da árvore. Não é preciso antecipar a despedida da festa. Basta saber onde vão parar aquelas peças que, na próxima semana ou no começo de janeiro, precisarão deixar a sala. A caixa que vai recebê-las faz tanta parte do cuidado com a decoração quanto a superfície em que elas estão expostas agora.",
+        "Quem mora num apartamento pequeno conhece bem a diferença entre guardar o que está à mão e guardar o que tem um lugar previsto. Há anos em que a estrela vai para o fundo de uma sacola, as bolas ficam entre duas toalhas e um pequeno presépio termina distribuído em três gavetas. Quando chega o próximo dezembro, começa uma investigação doméstica. As peças aparecem aos poucos, algumas em locais de que ninguém se lembrava. A intenção de reservar um lugar para elas vem justamente de evitar que esse ritual de procura se repita.",
+        "## Olhar o conjunto antes de comprar a caixa",
+        "Uma tarde tranquila já permite fazer um inventário mental dos enfeites, sem desmontar nada. Quantas peças são rígidas, quantas se dobram, quais têm formas irregulares? Uma árvore artificial desmontável pede uma solução diferente daquela usada para guardar pequenas figuras de cerâmica. A guirlanda com folhas firmes também não deve ser tratada como os laços de tecido. Não é necessário reunir tudo numa única embalagem. É melhor que cada grupo tenha um volume de armazenamento que respeite sua forma do que tentar reproduzir dentro de uma caixa a disposição que se vê sobre a mesa.",
+        "Imagine que haja uma dúzia de bolas, algumas fitas, anjinhos antigos, um conjunto de estrelas de papel e uma casinha de madeira. Quem olha apenas para a quantidade de objetos tende a escolher um espaço muito menor do que o necessário. Uma figura alta pode determinar a profundidade de todo um compartimento, enquanto uma peça leve, porém larga, precisa de uma área livre ao redor. Os adornos com pontas e os que têm acessórios delicados dão uma ideia melhor das dimensões que interessam. Meça algumas dessas peças, depois compare com o espaço disponível no armário.",
+        "Talvez não seja preciso comprar coisa alguma. Uma caixa firme que já existe em casa, complementada com pequenas caixas que se encaixam dentro dela, pode organizar boa parte do conjunto. O importante é que o arranjo seja fácil de compreender e de montar outra vez. Se todo dezembro for necessário descobrir uma combinação exata de formatos para que a tampa feche, a organização terá criado uma dificuldade que antes não existia.",
+        "## Escolher o que realmente retorna",
+        "A retirada dos enfeites costuma acontecer quando a rotina já começa a recuperar o ritmo normal. O desejo é de terminar logo. Contudo, colocar na caixa todas as coisas que estavam espalhadas pela casa significa deixar para o próximo ano decisões que poderiam ser tomadas agora. Um ornamento recebido de uma pessoa querida pode merecer ser conservado mesmo sem combinar com a decoração atual. Já uma peça comprada para completar um conjunto, que nunca encontrou seu lugar, talvez possa seguir para outra casa se ainda estiver em bom estado.",
+        "Não é uma seleção baseada exclusivamente na aparência. Objetos da família nem sempre correspondem ao gosto de todos e, ainda assim, podem ter uma história que vale conhecer. É interessante separar essas recordações das coisas de uso comum. Uma pequena figura da infância pode ganhar uma embalagem individual, identificada com o nome de quem a guardava. Esse detalhe não transforma a caixa em arquivo de museu. Apenas permite que a história continue próxima do objeto, em vez de depender de uma lembrança que alguém precisará contar toda vez que a peça sair do armário.",
+        "## Dar às formas um pouco de espaço",
+        "Os materiais pedem tratamentos distintos. Peças de vidro ou cerâmica merecem ser envolvidas individualmente com proteção adequada ao acabamento, como papel macio e limpo, sem comprimir a superfície. Se o objeto já veio com uma embalagem que o acomoda bem e ela está em boas condições, vale aproveitá-la. Nunca se deve confiar na facilidade com que uma pequena peça desaparece entre duas maiores: a ausência de espaço para movimentação ao fechar a caixa não equivale, necessariamente, a um bom encaixe.",
+        "Os tecidos, por sua vez, podem ocupar uma zona separada, sem pontas ou arestas em contato com eles. As fitas aceitam ser enroladas suavemente para reduzir vincos indesejados, enquanto os enfeites planos de papel podem descansar juntos sobre uma superfície lisa e firme. O ideal é respeitar a estrutura de cada objeto, mantendo a decoração seca e limpa antes de acomodá-la. Se uma guirlanda ainda está úmida depois de uma noite de chuva, espere que seque de acordo com os materiais de que é feita.",
+        "Enfeites luminosos também podem ter seu próprio lugar. Antes de recolhê-los, siga as orientações de desligamento e armazenamento do fabricante, evitando forçar fios e conectores. Onde houver um conjunto identificado, mantenha junto dele as instruções ou a informação sobre o modelo. Esse pequeno gesto evita que, meses mais tarde, uma peça sem identificação seja confundida com outra parecida.",
+        "## Um armário que não esquece dezembro",
+        "O lugar mais escondido da casa nem sempre é o mais conveniente para um objeto sazonal. Se a caixa permanecer comprimida entre malas pesadas ou num canto sujeito à umidade, retirá-la vai exigir um esforço desnecessário. Uma prateleira seca, de acesso praticável, onde o conteúdo não precise receber outros volumes em cima, tende a ser mais funcional. Considere também o peso da caixa quando estiver cheia e a facilidade com que ela pode ser recolhida e transportada.",
+        "Uma etiqueta simples, escrita na face que fica visível, costuma bastar. Em vez de apenas escrever “Natal”, experimente especificar “Árvore: bolas e estrelas” ou “Mesa: figuras e fitas”. Quando o fim de ano se aproxima, a primeira caixa pode sair antes da segunda e a casa começa a mudar aos poucos. Não é preciso abrir todas as embalagens ao mesmo tempo nem deixar elementos de uma decoração anterior sobre cada superfície disponível.",
+        "## A caixa que se adapta",
+        "Na Curadoria, faz sentido considerar uma caixa organizadora com divisórias ajustáveis, e não necessariamente um modelo concebido para bolinhas do mesmo tamanho. Uma tampa de encaixe simples, paredes firmes e um interior que permita mudar a largura dos nichos são características úteis quando a coleção cresce ou se transforma. Confira as medidas úteis de cada compartimento com as peças já protegidas, além das dimensões externas da caixa. A possibilidade de retirar apenas uma divisória pode resolver a acomodação de uma estrela maior. Separadores não substituem a proteção dos objetos frágeis.",
+        "Guardar dezembro com cuidado não significa comprometer-se com a mesma decoração no ano que vem. A casa poderá mudar, assim como a rotina e a vontade de reunir pessoas. Uma boa organização torna essas mudanças mais fáceis. Basta abrir a tampa e reconhecer as peças, escolher as que combinam com a ocasião e preservar as demais sem recomeçar a procura. É uma maneira tranquila de encerrar a festa: deixar que ela permaneça, por enquanto, numa parte discreta da casa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-23/a-caixa-que-espera-os-enfeites-de-dezembro-1.webp",
+          "alt": "Enfeites de dezembro separados sobre uma mesa de madeira com caixa organizadora",
+          "caption": "Reservar o lugar antes de desmontar a decoração.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-23/a-caixa-que-espera-os-enfeites-de-dezembro-2.webp",
+          "alt": "Detalhe de uma caixa com divisórias e enfeites protegidos individualmente",
+          "caption": "Compartimentos diferentes para objetos que não precisam ficar empilhados.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1223-casa"
+      ],
+      "curatorialNote": "Uma caixa já disponível em casa pode cumprir o mesmo papel com divisórias e proteção individual. Meça os enfeites antes de escolher.",
+      "wordCount": 1169
+    },
+    {
+      "id": "a-1223-a-escova-de-dentes-na-casa-de-outra-pessoa",
+      "slug": "a-escova-de-dentes-na-casa-de-outra-pessoa",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 23 de dezembro",
+      "date": "23 de dezembro de 2026",
+      "publishedAt": "2026-12-23",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A escova de dentes na casa de outra pessoa",
+      "subtitle": "Dormir fora de casa significa levar alguns hábitos consigo. Um lugar para a escova ajuda a encontrar intimidade sem ocupar o espaço de quem nos recebe.",
+      "body": [
+        "Depois de uma noite de conversa, quando os copos já foram recolhidos e alguém procura um lençol limpo para o sofá, chega aquele momento em que precisamos do banheiro. Abrimos a bolsa, encontramos a escova de dentes e percebemos que não sabemos onde deixá-la. A pia tem dois copos, talvez um frasco de sabonete e algumas coisas de uso pessoal. Nada ali foi necessariamente disposto para a visita. A familiaridade com o gesto de escovar os dentes contrasta com a pequena hesitação de fazê-lo em um lugar que não conhecemos. É uma das primeiras vezes na noite em que sentimos que vamos dormir em outra casa.",
+        "Há quem resolva tudo carregando a escova de volta para a mala. Há também quem procure uma fresta entre os objetos da bancada e a deixe ali até a manhã seguinte. Em ambos os casos existe uma preocupação legítima: não incomodar quem nos recebeu e, ao mesmo tempo, não perder de vista algo que voltaremos a usar em poucas horas. Nem toda casa tem um banheiro separado para hóspedes, tampouco é necessário prepará-lo como se fosse um quarto de hotel. Algumas das melhores visitas acontecem justamente em apartamentos pequenos, onde a rotina de todos continua quase igual.",
+        "## Descobrir o espaço disponível",
+        "Se a chegada acontece tarde, perguntar onde é possível deixar as coisas de banho pode ser mais simples do que tentar adivinhar. A pessoa que mora ali sabe qual prateleira fica livre, se o gabinete costuma ser aberto pelas crianças e em que lugar a toalha de rosto é pendurada. Uma escova e um tubo pequeno de creme dental exigem pouquíssimo espaço, mas o lugar faz diferença. Uma bancada que amanhece ocupada por um secador, por exemplo, talvez não seja a melhor escolha. É mais fácil combinar antes do que encontrar nossos pertences deslocados pela manhã.",
+        "Deixar a escova em um copo junto às de outras pessoas pode parecer um jeito natural de incluí-la na casa. Ainda assim, é preferível que cada uma tenha seu próprio lugar e que as cerdas não se encostem. Não precisamos chegar com mais um recipiente específico para uma visita curta. Um copo limpo emprestado, escolhido com quem nos recebe, pode resolver o problema. Se houver uma prateleira seca, também vale usar o próprio estojo aberto como apoio temporário, desde que o formato permita manter a parte das cerdas sem tocar nas superfícies ao redor.",
+        "O que fazemos com a nécessaire é outra decisão. Muitas têm vários compartimentos para acomodar maquiagem, cremes e objetos compridos, mas, na hora de encontrar um lugar para abri-las, parece que todo o banheiro fica pequeno. Podemos deixar a bolsa no quarto e levar apenas o que usaremos naquele momento. Isso permite que outra pessoa se arrume sem precisar deslocar um conjunto de frascos. Se a pia é compartilhada, limpar os respingos que deixamos e recolher o tubo de creme dental ao terminar constitui um cuidado concreto com os próximos minutos de quem também irá utilizá-la.",
+        "## Um estojo que acompanha a viagem",
+        "A escova que passa de casa para casa é capaz de percorrer um caminho surpreendentemente variado dentro da bagagem. Fica junto de uma camisa dobrada, entre cabos de carregador ou perto de uma embalagem que já foi aberta. Guardá-la em um estojo próprio dá a ela um lugar reconhecível, separado das demais coisas. Podemos ter a mesma escova de sempre, desde que o comprimento do cabo caiba, sem que as cerdas fiquem pressionadas pela tampa. Uma escova elétrica maior pede atenção às medidas. Não há vantagem em comprar um modelo de viagem se o que possuímos já funciona.",
+        "Ao escolher um estojo, convém observar como ele se abre e se tem aberturas para a circulação de ar, em vez de olhar apenas para o acabamento externo. Um fecho que não exige muita força facilita o uso com as mãos recém-enxaguadas. O interior simples, sem muitas cavidades estreitas, é mais fácil de lavar e enxaguar. Um modelo rígido de duas partes permite verificar visualmente se ficou algum resíduo em uma extremidade. A cor pode ser agradável, mas não precisa seguir a tonalidade da nécessaire. Entre duas pessoas que viajam juntas, cores diferentes ajudam a identificar os pertences.",
+        "O estojo não substitui o tempo necessário para a escova secar ao ar. Após usá-la e enxaguá-la, deixe-a em uma posição que favoreça a secagem, em lugar adequado da casa. Não é preciso fechá-la ainda molhada para que o banheiro volte a parecer arrumado. Se houver necessidade de sair cedo no dia seguinte, podemos cuidar disso logo ao acordar, antes de escolher a roupa ou sentar para o café. O intervalo entre esses pequenos gestos nos dá a oportunidade de perceber se a escova e o próprio estojo estão secos antes de juntá-los ao restante da bagagem.",
+        "## Voltar a fazer a mala",
+        "Uma noite curta fora de casa nem sempre merece desfazer a mala por completo. Às vezes a bolsa fica fechada sobre uma cadeira e só retiramos dela o pijama. Outras vezes, dependendo da duração da visita, vale reunir tudo em uma pequena bandeja que o anfitrião tenha disponibilizado, junto de um pente ou do creme de uso habitual. O importante é que exista um lugar lógico para procurar a escova ao partir. Quem já desceu as escadas com a mala pronta e precisou voltar ao banheiro para buscá-la conhece a utilidade desses pequenos pontos de referência.",
+        "Há manhãs em que o tempo não coopera. Uma carona chega mais cedo, o grupo resolve tomar café fora ou a pessoa que nos hospedou precisa usar o banheiro para se preparar para o trabalho. Se ainda não foi possível secar a escova, não convém tratar um estojo fechado como solução para a umidade. Procure um modo de mantê-la arejada e separada dos pertences até que seja possível deixá-la secar novamente. Ao chegar ao destino, retire-a da bagagem. O estojo também deve ser aberto, lavado quando necessário e deixado secar antes de voltar ao armário.",
+        "## A delicadeza de estar à vontade",
+        "Uma casa emprestada por uma noite nos deixa conhecer de perto os hábitos dos outros. A luz que preferem acender quando já escureceu, o lugar em que guardam as toalhas ou a ordem em que saem dos quartos pela manhã. Não precisamos reproduzir esses hábitos, nem pedir permissão para cada gesto comum. Existe um ponto intermediário em que encontramos espaço para fazer o que fazemos todos os dias, com tranquilidade, respeitando a forma como aquela casa funciona. Isso vale tanto para uma noite na casa de parentes quanto para a primeira vez no apartamento de um amigo.",
+        "Na partida, há algo de bom em devolver a bancada ao estado em que a encontramos. Recolhemos a escova, o creme dental, retiramos os respingos do espelho se houver e conferimos se deixamos alguma coisa na prateleira. O estojo volta para o pequeno bolso da bolsa onde sabemos que o encontraremos. É possível que, na próxima visita, o anfitrião já tenha separado um copo para nós. Às vezes a intimidade se estabelece assim, pela repetição de uma situação corriqueira. Chegamos com o essencial, encontramos onde deixá-lo durante uma noite e seguimos viagem sem que a casa precise deixar de ser aquilo que é."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-23/a-escova-de-dentes-na-casa-de-outra-pessoa-1.webp",
+          "alt": "Escova de dentes e estojo de viagem em banheiro iluminado por luz natural",
+          "caption": "O essencial para uma noite fora, sem ocupar toda a bancada.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-23/a-escova-de-dentes-na-casa-de-outra-pessoa-2.webp",
+          "alt": "Estojo claro com aberturas de ventilação ao lado da escova de dentes",
+          "caption": "Um estojo que se pode lavar e deixar aberto entre os usos.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1223-corpo"
+      ],
+      "curatorialNote": "Não é preciso comprar um estojo para cada viagem. Um recipiente limpo e adequado pode acompanhar a escova, desde que ela não fique úmida dentro de uma embalagem fechada.",
+      "wordCount": 1173
+    },
+    {
+      "id": "a-1223-o-colete-de-linho-num-dia-de-calor",
+      "slug": "o-colete-de-linho-num-dia-de-calor",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 23 de dezembro",
+      "date": "23 de dezembro de 2026",
+      "publishedAt": "2026-12-23",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O colete de linho num dia de calor",
+      "subtitle": "Uma peça de alfaiataria sem mangas, escolhida pelo que permite fazer e pelas roupas que já encontra no armário.",
+      "body": [
+        "Há manhãs de dezembro em que vestir uma camiseta parece pouco para o compromisso que vem depois, mas a ideia de acrescentar um blazer faz desistir do conjunto antes mesmo de sair de casa. É nessa diferença entre a roupa de trabalho e a roupa de verão que o colete encontra um lugar interessante. As linhas dos ombros, a abertura à frente e a presença de alguns botões evocam a alfaiataria sem necessariamente exigir mangas, punhos ou uma segunda peça de tecido sobre os braços.",
+        "Isso não quer dizer que todo colete seja fresco. Um modelo pensado para acompanhar um terno pode ter sido construído para funcionar de um jeito bastante diferente de uma peça concebida para ser vestida numa tarde quente. Vale olhar para o tecido e para a construção antes de se decidir pelo aspecto da fotografia. São detalhes que mudam a experiência quando se passa algumas horas andando pela cidade, entrando em ambientes climatizados e voltando para a rua.",
+        "## Começar pelo avesso",
+        "É comum procurar um colete pela cor ou pelo desenho do decote. Mas vire a peça do avesso e observe as costuras, a composição indicada na etiqueta e a forma como o tecido interno acompanha o externo. Um forro pode dar estabilidade, proteger as costuras e facilitar o deslizamento da peça. Numa roupa de verão, porém, importa perceber se essa camada acrescenta uma espessura que faz sentido para você. Há bons modelos com forro parcial e outros sem forro, desde que tenham acabamento cuidadoso.",
+        "O linho puro e os tecidos que misturam linho com outras fibras merecem ser avaliados individualmente. A composição sozinha não conta toda a história. A densidade da trama, o peso e a estrutura do colete influenciam o resultado. Entre dois modelos aparentemente iguais, experimente segurar a frente de cada um na mão, dobrar ligeiramente o tecido e perceber qual se aproxima da sensação que você procura. Nem todo tecido encorpado é um erro, assim como nem todo tecido fino é agradável de usar.",
+        "Outra observação útil é a parte de trás. Alguns coletes têm uma fivela ajustável, outros apresentam pences bastante marcadas e outros ainda conservam uma linha quase reta. Se o objetivo é conseguir vesti-lo em situações variadas, uma modelagem que deixa alguma folga no tronco costuma oferecer mais possibilidades. A folga, entretanto, precisa caber também nos ombros. Se a cava é grande a ponto de deixar partes da roupa íntima visíveis de um modo que incomoda, não adianta compensar escolhendo um tamanho maior.",
+        "## O movimento muda a medida",
+        "Um dos momentos mais reveladores do provador acontece quando deixamos de olhar diretamente para o espelho. Sente-se, estenda o braço como se fosse alcançar algo numa prateleira e movimente os ombros para trás. Observe se a fileira de botões repuxa, se a gola se afasta demais do corpo ou se o tecido sobe junto com os braços. A peça não precisa permanecer imóvel enquanto você se mexe. O que interessa é perceber se será necessário rearranjá-la a cada gesto.",
+        "A posição da barra também merece ser pensada em relação à calça ou à saia que você costuma usar. Uma ponta que termina logo acima do cós pode funcionar muito bem com uma cintura mais alta. Com um cós baixo, talvez apareça uma faixa de pele que não era a intenção. Um colete mais comprido oferece outra proporção e pode acompanhar calças retas, mas é bom conferir se a frente continua confortável quando se senta.",
+        "Essas verificações valem tanto para quem pretende usar a peça aberta sobre outra roupa quanto para quem quer fechá-la como uma blusa. Neste último caso, olhe o conjunto perto de uma janela, quando for possível, porque um tecido claro pode parecer diferente sob a luz do dia. Confira a abertura entre os botões e o que acontece com o decote ao se inclinar. Uma camada fina por baixo pode resolver certas questões de opacidade, desde que não torne a combinação menos confortável.",
+        "## Três possibilidades que começam no armário",
+        "A primeira maneira de experimentar o colete é tratá-lo como uma blusa de linha estruturada. Escolha uma calça que você já conhece, de cintura e comprimento confortáveis, e teste a peça fechada. Com uma calça ampla de algodão ou uma saia de movimento fluido, o colete desenha um contraste entre a parte superior mais definida e a inferior menos rígida. Não é preciso procurar o conjunto vendido na mesma coleção, nem reproduzir exatamente a cor do tecido.",
+        "A segunda possibilidade é aproveitar uma regata lisa que esteja em uso. Um colete aberto permite enxergar o desenho da gola da regata e introduz duas linhas verticais à frente do corpo. Se essa roupa for usada durante boa parte do dia do lado de fora, verifique se as duas camadas juntas ainda parecem adequadas ao trajeto. Um conjunto que funciona na sala com o ventilador ligado pode não ser o mesmo que você escolheria para caminhar até o metrô.",
+        "A terceira é levar o colete para perto de uma peça menos formal, como o jeans que tem bom caimento ou a bermuda de sarja que você costuma vestir aos fins de semana. Nesse caso, vale observar a escala dos elementos. Um colete de botões pequenos e discretos pode conversar bem com a costura aparente do jeans. Já um modelo com botões grandes, bolsos destacados e muitas linhas de recorte talvez peça uma parte de baixo mais simples.",
+        "## A matéria vista de perto",
+        "O linho costuma apresentar pequenas irregularidades, e as marcas de uso aparecem ao longo do dia. Se você gosta dessa textura, ela pode ser parte daquilo que torna a roupa bonita. É diferente, no entanto, de aceitar qualquer costura torta, botão mal preso ou frente que deforma. Repare na junção dos painéis, nas casas dos botões e no encontro da barra com o acabamento interno. Esses pontos ficam expostos justamente porque o colete tem um desenho relativamente simples.",
+        "Quando a peça volta do passeio, confira a etiqueta antes de colocá-la com as outras roupas para lavar. Um tecido misto, um forro ou uma entretela podem exigir cuidados diferentes do que se imaginava pela aparência externa. Observe também o método de secagem e as indicações para passar. Não há obrigação de devolver à roupa a lisura do provador toda vez que se usa, nem razão para ignorar os vincos que você prefere tirar. O cuidado depende da composição e do acabamento específicos.",
+        "## Curadoria: um colete que não pede um novo conjunto",
+        "A escolha aqui seria um colete de linho ou mistura de linho, com corte reto, tecido de peso leve e uma frente de botões que feche sem tensão. Tons como areia, cru e cinza amarronzado podem ser bons candidatos, mas o primeiro critério deve ser a proximidade com as roupas que você já possui. Uma cor mais escura, se combina com várias peças de verão, pode ser tão útil quanto aquela que aparece nas fotografias de uma coleção.",
+        "Antes de comprar, experimente mentalmente o colete com duas partes de baixo e uma regata que usa com frequência. Se não consegue imaginá-lo sem acrescentar outros itens à lista, talvez seja melhor deixar a ideia em espera. Caso exista algo parecido no seu armário, comece por adaptar essa peça. É a possibilidade de repetir um gesto de vestir, e não a quantidade de roupa acrescentada a ele, que faz um colete merecer espaço durante os meses de calor."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-23/o-colete-de-linho-num-dia-de-calor-1.webp",
+          "alt": "Mulher com colete de linho claro e calça escura em ambiente de verão",
+          "caption": "O colete sem mangas em uma composição simples.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-23/o-colete-de-linho-num-dia-de-calor-2.webp",
+          "alt": "Detalhe da trama e dos botões de um colete de linho",
+          "caption": "Trama, acabamento e construção vistos de perto.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1223-estilo"
+      ],
+      "curatorialNote": "Experimente primeiro o colete com a calça, a regata ou a saia que já usa. A composição e o forro importam tanto quanto o corte.",
+      "wordCount": 1199
+    },
+    {
+      "id": "a-1223-o-brinde-que-nao-precisa-de-alcool",
+      "slug": "o-brinde-que-nao-precisa-de-alcool",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 23 de dezembro",
+      "date": "23 de dezembro de 2026",
+      "publishedAt": "2026-12-23",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O brinde que não precisa de álcool",
+      "subtitle": "Na mesa de fim de ano, a atenção com que se oferece uma bebida vale mais do que o rótulo da garrafa.",
+      "body": [
+        "No fim de dezembro, há um instante em que a conversa diminui de volume, alguém procura a própria taça e todos voltam os olhos para a mesa. É a hora do brinde. Às vezes, uma pessoa ainda está com o copo vazio porque a única garrafa aberta contém uma bebida que ela não quer tomar. A quem recebe cabe uma providência pequena, mas capaz de mudar a cena inteira: trazer outra bebida com a mesma atenção, na mesma hora, antes que seja preciso pedir. Não sabemos por que alguém não bebe álcool, nem precisamos saber. O convite está feito para a pessoa, não para o que ela vai escolher beber.",
+        "## Preparar a escolha antes da chegada",
+        "É fácil pensar nas bebidas sem álcool apenas quando alguém avisa que não vai beber. O problema dessa lógica aparece na cozinha, quando já há convidados na sala e descobrimos que a alternativa é uma garrafa esquecida na porta da geladeira. A organização começa quando fazemos a lista do que será servido. Se a ocasião pede algo com gás, um suco de uva gaseificado ou uma água com gás podem fazer parte dela desde o início. Quem prefere bebidas menos doces tem uma possibilidade, e quem gosta de um pouco de doçura tem outra. O ideal é escolher pensando nos sabores, na comida e nas pessoas à mesa.",
+        "Não é necessário transformar a reunião numa degustação. Duas opções escolhidas com cuidado podem funcionar melhor do que muitas garrafas abertas sem propósito. Uma bebida de uva, por exemplo, faz sentido quando há tempo para um aperitivo, mas talvez não seja a escolha de quem quer beber água durante todo o jantar. Vale manter a água disponível, com ou sem gás, de maneira que não seja preciso interromper uma conversa para procurá-la. Se já sabemos que alguma visita tem uma preferência particular, podemos perguntar o que ela gostaria de encontrar, com a mesma naturalidade com que perguntamos se alguém prefere café ou chá.",
+        "## O lugar das bebidas na mesa",
+        "Uma taça bonita quase sempre pede espaço para ser usada. Em uma mesa pequena, ocupada por pratos, travessas e guardanapos, colocar três garrafas grandes no centro cria uma espécie de barreira entre as pessoas. Podemos servir as bebidas em uma superfície próxima, como a ponta do bufê ou uma bancada, desde que esteja livre de objetos que possam atrapalhar. Assim, as garrafas permanecem à mão e a mesa conserva o espaço necessário para os pratos. Quem estiver servindo não precisa atravessar a sala cada vez que alguém estender o copo.",
+        "Colocar as opções sem álcool juntas, em vez de deixá-las escondidas atrás das demais, é uma maneira bastante direta de facilitar a escolha. Não há por que fazer uma delas parecer especial ou excepcional. Os próprios rótulos ajudam a identificar o conteúdo, e um pequeno cartão escrito à mão pode ser útil quando transferimos uma bebida para uma jarra. Nomear a bebida é mais esclarecedor do que colocar uma identificação genérica. Água com gás, suco de uva ou limonada são descrições que dispensam explicações longas. Se houver bebidas de aparência semelhante, o cuidado de diferenciá-las torna-se ainda mais importante.",
+        "Quando dispomos de uma geladeira pequena, sobretudo numa ceia com muitas travessas ainda esperando a vez, é possível decidir o que precisa estar frio na hora de servir e deixar um espaço para a reposição. Uma garrafa já aberta pode ficar sobre um apoio apropriado, ao alcance e à vista de quem a escolheu. Quanto mais simples for o caminho entre a bebida e a taça, menos trabalho terá a pessoa que recebe. Essa simplicidade deixa o anfitrião um pouco mais livre para sentar-se, ouvir e participar daquilo que a casa se preparou para acolher.",
+        "## Servir sem fazer distinções",
+        "Há bebidas que ficam visualmente bonitas em taças altas, outras que parecem mais convidativas num copo baixo. Não existe regra que reserve uma dessas formas para determinada bebida numa reunião doméstica. Gosto da liberdade de abrir o armário e escolher os copos que conversam com a ocasião, sem separar o vidro mais bonito apenas para algumas pessoas. Se a casa tem seis taças iguais, por exemplo, elas podem acompanhar seis escolhas diferentes. O que muda é o conteúdo, não a importância do lugar de cada pessoa na mesa.",
+        "Quando se serve uma bebida com gás, é agradável fazer isso com alguma calma para observar a espuma e a altura do líquido. Encher o copo até a borda torna o gesto de erguer a taça mais difícil e deixa pouco espaço para quem prefere colocar gelo. Podemos perguntar se a pessoa quer gelo ou uma bebida bem fria, se ambas as possibilidades estiverem disponíveis. A resposta pertence a quem vai beber. Também não é preciso acrescentar enfeites a todos os copos. Uma rodela de limão junto às bebidas, numa pequena louça, permite que cada um componha seu próprio copo. O serviço fica bonito justamente por não exigir que tudo seja idêntico.",
+        "## A taça que acompanha a noite",
+        "Uma taça baixa de vidro transparente, com base estável, é uma escolha interessante para quem deseja aproveitar o mesmo conjunto em ocasiões diferentes. A transparência deixa à vista a cor da bebida, o gelo e as pequenas bolhas do gás, sem depender de decoração. A base oferece uma presença discreta sobre a mesa, e a altura menor pode ser conveniente quando há travessas circulando. Antes de comprar qualquer conjunto, vale observar as taças e os copos que já temos. Muitas vezes, existem peças esquecidas no armário que só precisam de uma ocasião menos formal para entrar em uso.",
+        "Se houver necessidade de acrescentar peças, experimente avaliar o tamanho do copo em relação à própria mão e ao espaço disponível na prateleira. Segure-o da maneira como faria ao conversar sentado à mesa. Veja se é confortável, se a borda tem acabamento regular e se a forma facilita a lavagem de acordo com as indicações do fabricante. Uma taça que cabe no armário sem empurrar as outras para o fundo e que pode acompanhar tanto um suco numa tarde tranquila quanto um brinde de festa tende a ganhar mais lugar na rotina. Não é o número de peças que revela o cuidado de uma casa, mas a maneira como elas encontram uso.",
+        "## Quando chega a hora do brinde",
+        "Talvez a pessoa que ergue a taça queira apenas agradecer pela presença dos amigos. Talvez exista alguém a quem a família queira dedicar algumas palavras. Em ambos os casos, é delicado aguardar até que quem deseja participar tenha algo no copo. Não precisamos pedir justificativa a quem escolheu água, insistir para que experimente outra bebida ou converter uma escolha pessoal em assunto diante de todos. Se alguém prefere não levantar a taça, também não há nada a corrigir. O brinde pode ser um gesto coletivo sem que deixe de respeitar o ritmo de cada pessoa.",
+        "O que guardamos de uma noite assim raramente é a marca de uma garrafa. Pode ser a voz de alguém dizendo uma frase inesperada, a risada que veio no meio dos agradecimentos ou o cuidado de quem nos ofereceu uma bebida sem fazer perguntas. A hospitalidade mora nesses detalhes: na escolha que já estava à disposição, na taça que ninguém precisou disputar, na liberdade de passar o resto da noite conversando. Ao olhar novamente para a mesa, depois que todos se sentam, percebemos que nada faltou ao brinde. Cada pessoa ergueu o que tinha vontade de beber."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-23/o-brinde-que-nao-precisa-de-alcool-1.webp",
+          "alt": "Mãos erguendo taças baixas com bebida clara e gaseificada em uma mesa de festa",
+          "caption": "O brinde inclui o que cada pessoa escolheu beber.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-23/o-brinde-que-nao-precisa-de-alcool-2.webp",
+          "alt": "Duas taças baixas transparentes com bebida gaseificada sobre madeira",
+          "caption": "A apresentação pode ser a mesma para bebidas diferentes.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1223-ritual"
+      ],
+      "curatorialNote": "Copos que já estão no armário servem igualmente ao brinde. O importante é oferecer opções sem distinção de cuidado.",
+      "wordCount": 1207
+    },
+    {
+      "id": "a-1223-a-toalha-que-nao-sobra-na-mesa-pequena",
+      "slug": "a-toalha-que-nao-sobra-na-mesa-pequena",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 23 de dezembro",
+      "date": "23 de dezembro de 2026",
+      "publishedAt": "2026-12-23",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A toalha que não sobra na mesa pequena",
+      "subtitle": "Um tecido de medida precisa libera os cantos, acompanha as cadeiras e deixa espaço para a reunião acontecer.",
+      "body": [
+        "Quando a mesa precisa acomodar o almoço, as travessas e a passagem de quem vem da cozinha, alguns centímetros de tecido fazem mais diferença do que parece. Uma toalha que funciona bem sobre uma mesa grande pode formar volumes nas pontas de uma mesa menor, prender na cadeira e carregar um prato junto quando alguém puxa o tecido sem perceber. O problema não está necessariamente na toalha. Muitas vezes ela apenas pertence a uma proporção diferente daquela que temos em casa.",
+        "Na véspera de receber gente, vale olhar a mesa como ela será usada, não apenas como aparece vazia. A cadeira sai do lugar, uma bolsa pousa no encosto, alguém traz uma segunda travessa e uma criança se aproxima para alcançar o pão. Uma boa composição pode ser tão simples quanto um tecido claro que acompanha o contorno do móvel, deixando livres as mãos de quem se senta e as pernas de quem se levanta.",
+        "## A medida começa no tampo",
+        "Antes de abrir a gaveta das toalhas, meça o comprimento e a largura do tampo, sem contar a parte que pertence à estrutura inferior. Uma mesa de 120 por 75 centímetros, por exemplo, pode receber uma toalha de 150 por 105 centímetros com uma queda de 15 centímetros em cada lado. Uma de 160 por 115 terá 20 centímetros de queda. São dois resultados visualmente distintos para uma diferença que, ao dobrar o tecido na prateleira, mal se nota.",
+        "Não é preciso tratar esses números como uma regra de etiqueta. A altura do tampo, o tipo de cadeira e o espaço disponível ao redor é que vão dizer onde a sobra se torna inconveniente. Em uma mesa estreita que fica junto à parede, a menor das duas medidas pode ser a mais interessante. Já em uma mesa livre, de pés recuados e com espaço para circular, alguns centímetros a mais podem cair bem sem interferir no uso.",
+        "Também vale prestar atenção à forma do móvel. Uma toalha retangular sobre um tampo com cantos arredondados não precisa imitá-los, mas as pontas naturalmente descem mais do que o centro de cada lado. Quanto mais tecido excedente, maior essa diferença. Por isso, experimente a toalha sobre a mesa real em vez de decidir apenas pela indicação de lugares estampada na embalagem. Duas mesas para quatro pessoas podem ter dimensões bastante diferentes.",
+        "## A cadeira faz parte da escolha",
+        "Uma vez estendida a toalha, puxe a cadeira como faria para se sentar, acomode-se e volte a colocá-la no lugar. Se o tecido entra entre o assento e o corpo ou fica enroscado nas pernas, observe de qual lado isso acontece. Às vezes a largura está bem resolvida, mas o comprimento sobra nas cabeceiras. Uma toalha pode servir perfeitamente para as laterais de uma mesa e ainda atrapalhar quem ocupa as suas extremidades.",
+        "Em casas com crianças pequenas, prefira uma queda discreta ou deixe o tampo descoberto quando elas estiverem à mesa. O pano ao alcance da mão pode deslocar o que está em cima dele. Uma peça que parece conveniente durante o dia pode não ser a melhor opção quando a superfície reúne copos cheios e pratos quentes. A mesma atenção se aplica à passagem de adultos, especialmente se a sala for apertada ou houver uma cadeira extra junto ao corredor.",
+        "Se a mesa é extensível, anote duas medidas: a de todos os dias e a que corresponde à abertura completa. Pode fazer sentido reservar uma toalha maior para quando houver visitas e usar uma menor no restante do mês. Não há necessidade de manter as duas sempre à mão. A primeira pode ficar guardada com os objetos usados em reuniões maiores, enquanto a outra mora na gaveta de uso cotidiano.",
+        "## O desenho acompanha o espaço",
+        "Em um ambiente compacto, uma toalha inteiramente estampada não é um erro. Uma listrada pode dar continuidade à superfície, uma floral pode conversar com a louça simples que já se tem e uma lisa revela melhor a textura do algodão. Antes de escolher, coloque um prato, um copo e o objeto que costuma permanecer no centro da mesa. Nem sempre precisamos de uma toalha que se destaque sozinha. Ela pode fazer um belo trabalho justamente quando deixa o restante aparecer.",
+        "Uma cor intermediária, como um areia mais quente, um azul acinzentado ou um verde discreto, pode criar uma pausa entre o tampo e os objetos. Em vez de combinar a tonalidade com todos os elementos da casa, pense na luz da sala: o tecido muda de aspecto na manhã clara e à noite sob a luminária. Julgar a cor no ambiente em que será usada costuma ser mais revelador do que olhar uma fotografia de catálogo.",
+        "## Um tecido que participa do cotidiano",
+        "Algodão e misturas com outras fibras são opções comuns para a mesa, mas a composição por si só não resolve como será a rotina de lavagem. Uma trama mais encorpada pode cair de maneira diferente de uma mais leve. Acabamentos, tingimento e instruções da etiqueta também importam. Quem lava toalhas com frequência deve considerar se a peça exige cuidados compatíveis com a sua rotina e se ela precisa de muito esforço para ficar como gosta.",
+        "Uma pequena irregularidade no tecido pode ser encantadora, enquanto uma barra repuxada costuma chamar atenção para o lugar errado. Se estiver escolhendo uma peça nova, olhe de perto as costuras e a indicação de medidas. Vale conferir, conforme as orientações do fabricante, se o tecido pode encolher após a lavagem. Se já há uma toalha em casa, meça-a como está hoje, e não a partir da dimensão original anotada na embalagem.",
+        "## Quando a toalha que temos é maior",
+        "Uma das melhores decisões talvez seja não comprar nada. Uma toalha ampla e lisa pode ser dobrada de maneira uniforme antes de ir para a mesa, desde que as camadas fiquem planas e a dobra não crie uma saliência sob a louça. Teste a disposição com os pratos que serão usados. Se eles oscilarem ou a dobra se desfizer a cada gesto, vale substituir o arranjo por algo mais simples.",
+        "Também há a possibilidade de usar apenas um caminho curto ou jogos americanos sobre o tampo, caso já existam no armário. Essa alternativa preserva o tecido maior para as ocasiões em que a mesa ganha extensões ou muda de lugar. Em superfícies delicadas, observe se as peças usadas oferecem a proteção necessária e recorra a descansos apropriados para travessas quentes. Nenhuma toalha tem de fazer sozinha o trabalho de proteger a madeira, servir de enfeite e acomodar todos os pratos.",
+        "## Uma peça para guardar com intenção",
+        "Para quem realmente precisa de outra toalha, uma retangular de algodão ou mistura, com dimensões informadas claramente e uma barra simples, é um ponto de partida interessante. A seleção faz mais sentido depois que as medidas forem conferidas, inclusive as cabeceiras e a abertura das cadeiras. Um desenho discreto enriquece a mesa de dezembro, mas também pode ser retomado em fevereiro, quando as travessas dão lugar ao almoço habitual.",
+        "Ao levantar da mesa, a toalha ideal não precisa ter assumido o papel principal da reunião. Talvez ninguém tenha notado seus quinze centímetros de queda, as bordas bem assentadas ou a facilidade de acomodar uma cadeira extra. Melhor assim. É um cuidado pequeno que devolve atenção ao que aconteceu sobre a mesa, ao que foi servido e ao tempo que as pessoas tiveram para ficar ali."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-23/a-toalha-que-nao-sobra-na-mesa-pequena-1.webp",
+          "alt": "Mesa pequena de madeira com toalha de algodão clara de queda curta e uniforme",
+          "caption": "A toalha em proporção à mesa e à circulação.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-23/a-toalha-que-nao-sobra-na-mesa-pequena-2.webp",
+          "alt": "Detalhe do canto de uma mesa com bainha da toalha e cadeira livre",
+          "caption": "A queda curta deixa o entorno disponível.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 11,
+      "relatedProducts": [
+        "p-1223-casa2"
+      ],
+      "curatorialNote": "Antes de comprar, teste a toalha que já possui com as cadeiras em uso. A queda necessária depende da altura e da forma da mesa.",
+      "wordCount": 1192
+    },
+    {
       "id": "a-1222-a-cortina-do-box-entre-dois-banhos",
       "slug": "a-cortina-do-box-entre-dois-banhos",
       "pillar": "Casa",
@@ -7760,6 +8044,76 @@ window.LAVI_EDICOES = {
       "spec": "Meça a altura de tampa aberta, o alcance do pedal, a largura e a retirada do balde interno.",
       "img": "/edicoes/2026-12-22/a-lixeira-quando-as-maos-estao-ocupadas-2.webp",
       "alt": "Lixeira de pedal aberta com balde interno removível",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1223-casa",
+      "slug": "p-1223-casa",
+      "name": "Caixa organizadora com divisórias ajustáveis",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Guardar com cuidado",
+      "why": "Mantém objetos de tamanhos diferentes separados e facilita reconhecer as peças no próximo dezembro.",
+      "spec": "Divisórias móveis, tampa firme e medidas compatíveis com o armário. Prefira interior liso e use proteção macia para as peças delicadas.",
+      "img": "/edicoes/2026-12-23/a-caixa-que-espera-os-enfeites-de-dezembro-2.webp",
+      "alt": "Detalhe de uma caixa com divisórias e enfeites protegidos individualmente",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1223-corpo",
+      "slug": "p-1223-corpo",
+      "name": "Estojo ventilado para escova de dentes",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Pequenos hábitos",
+      "why": "Separa a escova do restante da bolsa durante o trajeto e oferece um lugar próprio para ela.",
+      "spec": "Material lavável, tamanho adequado à escova e aberturas para ventilação; deixe a escova secar ao ar antes de fechar.",
+      "img": "/edicoes/2026-12-23/a-escova-de-dentes-na-casa-de-outra-pessoa-2.webp",
+      "alt": "Estojo claro com aberturas de ventilação ao lado da escova de dentes",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1223-estilo",
+      "slug": "p-1223-estilo",
+      "name": "Colete leve de linho com corte reto",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Alfaiataria de verão",
+      "why": "A estrutura dos ombros e a ausência de mangas permitem experimentar proporções diferentes com peças que já existem no armário.",
+      "spec": "Linho ou mistura indicada na etiqueta; corte reto, cava confortável e frente sem tensão ao abotoar. Observe forro e transparência.",
+      "img": "/edicoes/2026-12-23/o-colete-de-linho-num-dia-de-calor-2.webp",
+      "alt": "Detalhe da trama e dos botões de um colete de linho",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1223-ritual",
+      "slug": "p-1223-ritual",
+      "name": "Taça baixa de vidro com base estável",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Um gesto de hospitalidade",
+      "why": "Uma taça de formato simples pode servir bebidas diferentes com a mesma atenção.",
+      "spec": "Vidro transparente, base larga que assente na mesa e borda confortável. Escolha um volume adequado à forma de servir.",
+      "img": "/edicoes/2026-12-23/o-brinde-que-nao-precisa-de-alcool-2.webp",
+      "alt": "Duas taças baixas transparentes com bebida gaseificada sobre madeira",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1223-casa2",
+      "slug": "p-1223-casa2",
+      "name": "Toalha retangular de algodão com medidas definidas",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Proporções da mesa",
+      "why": "Um tecido escolhido a partir das medidas da mesa acomoda as cadeiras e permite circulação sem excesso nas pontas.",
+      "spec": "Algodão ou mistura lavável conforme etiqueta; confira largura, comprimento, queda pretendida e acabamento da barra.",
+      "img": "/edicoes/2026-12-23/a-toalha-que-nao-sobra-na-mesa-pequena-2.webp",
+      "alt": "Detalhe do canto de uma mesa com bainha da toalha e cadeira livre",
       "imageWidth": 506,
       "imageHeight": 330
     }
