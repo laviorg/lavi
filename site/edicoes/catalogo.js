@@ -1,6 +1,296 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1224-o-ventilador-que-nao-disputa-espaco",
+      "slug": "o-ventilador-que-nao-disputa-espaco",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 24 de dezembro",
+      "date": "24 de dezembro de 2026",
+      "publishedAt": "2026-12-24",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O ventilador que não disputa espaço",
+      "subtitle": "Entre a janela, a mesa e o sofá, o melhor lugar para um ventilador de verão é aquele que continua fazendo sentido quando a casa está em movimento.",
+      "body": [
+        "No calor, a vontade de encontrar logo um pouco de vento costuma decidir onde o ventilador vai ficar. Ele aparece em cima da mesa de jantar, muda para o aparador durante a tarde e termina a noite perto da cama. O problema raramente é o modo como o aparelho combina com os móveis. É a pequena negociação que se repete sempre que alguém precisa atravessar a sala, puxar uma cadeira ou encontrar uma tomada. Em uma casa confortável, não deveria ser necessário reorganizar o ambiente inteiro cada vez que se liga um ventilador.",
+        "Há uma forma mais tranquila de olhar para esse objeto de uso tão cotidiano: dar a ele um lugar pensado para a estação, mesmo que esse lugar seja provisório. Não é esconder o aparelho quando chegam visitas, nem comprar outro só porque o modelo que se tem não pertence a uma determinada estética. É perceber onde o vento faz falta e descobrir que tipo de espaço pode ser reservado para produzi-lo, sem retirar da casa as possibilidades que ela já oferece.",
+        "## Começar por quem está no cômodo",
+        "Uma sala pode parecer ampla em uma fotografia e exigir movimentos muito precisos quando está sendo usada. A cadeira que recebe uma visita avança alguns centímetros; a porta do armário precisa abrir; alguém passa carregando duas xícaras. Antes de escolher um canto para o ventilador, é interessante observar a sala num fim de tarde comum. Onde as pessoas se sentam? De que lado costumam entrar? Em que direção bate a luz? Onde estão as superfícies de apoio que continuam livres depois de tudo isso?",
+        "Faça essa observação também no quarto, principalmente se o aparelho for levado de um ambiente para o outro. Uma cômoda que já recebe roupa dobrada talvez não seja o melhor lugar para uma peça que precisa ficar estável e desobstruída. Um criado-mudo que comporta uma luminária, um copo e um livro tampouco precisa dar conta de mais uma função. Uma superfície alternativa, que não esteja na trajetória de abrir a janela ou se levantar da cama, pode simplificar bastante o fim da noite.",
+        "## Quanto espaço existe de verdade",
+        "O tamanho do ventilador nem sempre é tão evidente quanto parece na caixa. A base define o espaço que ele ocupa em repouso, mas a parte superior pode avançar além dela. Se houver oscilação, o movimento da cabeça também precisa ser considerado. Pense no aparelho inteiro, incluindo a saída do fio, e não somente na dimensão da grade. Em uma estante baixa, por exemplo, não basta caber entre dois livros se o movimento do ventilador fica limitado pela lateral do móvel.",
+        "Uma maneira simples de experimentar uma posição, antes mesmo de adquirir o objeto, é recortar um pedaço de papel com a medida aproximada da base informada pelo fabricante. Coloque o papel sobre a mesa ou o aparador que está imaginando. Puxe a cadeira próxima, abra a gaveta e veja se o local continua conveniente. Depois, considere a altura total e a área livre ao redor exigida pelo manual. As proporções reveladas nessa pequena simulação são muito mais importantes que a imagem de um aparelho isolado em fundo branco.",
+        "## Um fio que não atravessa o caminho",
+        "Entre dois lugares adequados quanto à altura e à firmeza do apoio, a posição da tomada pode ser o critério decisivo. O percurso do fio deve permanecer longe da passagem de pés, das rodas de cadeiras e de portas que possam prendê-lo. Não vale esconder o cabo sob o tapete apenas para produzir uma sala visualmente mais limpa. O que está fora de vista pode continuar interferindo no uso diário da casa.",
+        "Considere a instalação e as orientações de alimentação do fabricante, sem improvisar uma ligação para alcançar um ponto distante. Se o aparelho tiver de mudar de lugar, vale escolher antecipadamente um segundo ponto de uso que reúna as mesmas condições. Em vez de desconectar o ventilador a cada vez que se quer abrir um armário, por exemplo, é preferível organizar a superfície em que ele permanece. A mudança deixa de ser um incômodo repetido para se tornar uma transição eventual entre dois ambientes.",
+        "## O vento e os outros sons da casa",
+        "À mesa de jantar, o som do motor importa de um modo diferente do que importa ao lado da bancada em que se trabalha sozinho. Há quem goste de escutar uma conversa em volume baixo, assim como há quem prefira ler em silêncio antes de dormir. Se você está escolhendo um aparelho novo, vale consultar os níveis de velocidade, as informações de ruído disponibilizadas pelo fabricante e as possibilidades de inclinação. Não presuma que dois modelos de dimensões semelhantes tenham o mesmo comportamento, nem que o mais potente seja necessariamente o mais agradável para aquela situação.",
+        "Com o ventilador que já existe, a questão passa a ser experimentar os ajustes disponíveis de acordo com as atividades do dia. Pode fazer sentido mudar a direção da cabeça antes de alterar a velocidade. Às vezes, uma posição mais lateral permite que duas pessoas compartilhem a mesa sem que o fluxo incida diretamente sobre os papéis de apenas uma delas. Se houver objetos muito leves na superfície, guarde-os antes de ligar o aparelho. Essa organização é mais eficaz que colocar outros objetos pesados sobre eles numa tentativa de compensar o vento.",
+        "## Quando o ventilador também entra na rotina de limpeza",
+        "Um aparelho que vive próximo à janela ou à estante merece atenção quando se faz a limpeza daquele móvel. A poeira na grade costuma se tornar visível ao olhar de lado, sobretudo nos pontos que recebem a luz da tarde. Incluí-lo na rotina não exige criar um ritual complicado: desligue o aparelho, desconecte-o da tomada e siga as instruções do manual para limpar as partes permitidas. Nem todo modelo é feito para abrir a grade da mesma forma. Não force o encaixe nem use produtos ou métodos de limpeza que o fabricante não indique.",
+        "A escolha do lugar pode tornar esse cuidado mais fácil. Se o ventilador estiver cercado por peças frágeis, será preciso retirar várias coisas antes de chegar ao aparelho. Um espaço com acesso livre e superfície simples de limpar favorece a manutenção do conjunto. É uma diferença bonita, embora discreta, entre a casa que tem de ser desmontada para funcionar e aquela em que as coisas podem ser cuidadas sem interromper o restante do dia.",
+        "## O que procurar em uma peça nova",
+        "Na curadoria para esse uso, faz sentido considerar um ventilador compacto de mesa, com base firme, grade de proteção e inclinação regulável. Examine as dimensões completas, as informações sobre os ajustes e o acesso previsto para a limpeza. Se o modelo tiver oscilação, confira se é possível utilizá-lo também numa direção fixa. Uma peça de formato contido pode ser uma escolha interessante para quem mantém o mesmo aparelho entre a mesa de trabalho e o quarto, desde que cada ponto de apoio seja adequado.",
+        "Cor e acabamento entram nessa decisão quando as condições fundamentais já estão atendidas. Uma superfície mate pode conversar bem com a madeira ou com o metal dos móveis; um aparelho claro pode parecer mais discreto junto a uma parede de tom próximo. Mas um ventilador bem colocado não precisa se passar por um objeto decorativo. Ele pode estar visível, com sua forma reconhecível e seu propósito declarado, sem que isso diminua o cuidado dedicado ao ambiente.",
+        "Quando o verão passar, talvez o lugar escolhido volte a receber uma luminária, uma pequena bandeja ou simplesmente nada. Até lá, o que se espera de um ventilador é bastante concreto: que ofereça o vento desejado, esteja acessível e não transforme os deslocamentos ordinários pela casa em obstáculos. É assim que um objeto funcional encontra sua proporção no ambiente, ao lado de tudo o que a vida já pede dele."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-24/o-ventilador-que-nao-disputa-espaco-1.webp",
+          "alt": "Ventilador de mesa claro sobre aparador de madeira junto à janela",
+          "caption": "Um lugar para o vento sem interromper a passagem.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-24/o-ventilador-que-nao-disputa-espaco-2.webp",
+          "alt": "Ventilador de mesa com base firme sobre uma superfície de apoio",
+          "caption": "A base e o percurso do fio merecem atenção antes da escolha.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1224-casa"
+      ],
+      "curatorialNote": "Antes de comprar outro aparelho, experimente a posição do que já tem com a circulação e o acesso à tomada desimpedidos.",
+      "wordCount": 1251
+    },
+    {
+      "id": "a-1224-o-pente-depois-de-lavar-o-cabelo",
+      "slug": "o-pente-depois-de-lavar-o-cabelo",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 24 de dezembro",
+      "date": "24 de dezembro de 2026",
+      "publishedAt": "2026-12-24",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O pente depois de lavar o cabelo",
+      "subtitle": "Um objeto de acabamento simples e dentes bem espaçados pode acompanhar o desembaraçar no ritmo de cada cabelo.",
+      "body": [
+        "Depois de fechar o chuveiro, há quem procure imediatamente uma escova. Há também quem espere o cabelo perder um pouco da água antes de encostar nele. A diferença entre esses dois gestos parece pequena, mas diz muito sobre a maneira como aprendemos a cuidar do próprio cabelo. O tempo que funciona para uma pessoa nem sempre é o tempo que funciona para outra, mesmo quando os fios têm uma aparência semelhante.",
+        "Nesse intervalo entre o banho e a roupa limpa, o pente de dentes largos encontra uma função bastante simples. Ele ajuda a organizar as mechas sem exigir um acabamento perfeito. É um objeto discreto, que pode ficar junto do espelho, passar a manhã na gaveta e voltar a ser útil na próxima lavagem. Seu valor está mais no contato com os fios e na facilidade de manuseio do que em qualquer promessa feita na embalagem.",
+        "## Reconhecer o momento de pentear",
+        "Em um dia de pressa, pode ser tentador tentar desembaraçar tudo de uma vez, passando o pente desde a raiz até as pontas. Quando aparece um nó, a mão insiste no mesmo movimento, às vezes sem perceber o quanto está puxando. Experimente inverter essa ordem. Separe uma pequena mecha, apoie a parte que está acima do nó com a mão livre e procure desfazer primeiro as pontas. Só depois leve o pente um pouco mais para cima.",
+        "Há cabelos que passam melhor por esse momento enquanto estão úmidos, com um produto de enxágue ainda distribuído nos fios, conforme as instruções de uso. Outros ficam mais fáceis de organizar depois que a toalha absorve o excesso de água. Vale observar em qual dessas situações o pente desliza com menos esforço. O objetivo é encontrar a condição em que a mão não precise trabalhar contra o cabelo, seja com ele úmido, molhado ou já quase seco.",
+        "Ao encontrar uma mecha especialmente embaraçada, deixe as condições mudarem antes de insistir. Talvez dividir o volume ajude. Às vezes, é possível separar com a ponta dos dedos os fios que se cruzaram, sem fazer a força que um puxão exigiria. Esse modo de pentear leva um pouco mais de atenção nas primeiras tentativas, mas permite descobrir quais regiões realmente pedem cuidados diferentes.",
+        "## O espaço entre os dentes",
+        "Dois pentes que parecem iguais na prateleira podem se comportar de maneiras muito distintas na mão. Olhe para a largura dos dentes, a distância entre eles e a forma das pontas. Em modelos de dentes muito estreitos e compridos, por exemplo, talvez haja mais atrito do que você gostaria ao passar por mechas volumosas. Um pente de dentes bem espaçados permite trabalhar por partes sem necessariamente separar cada fio do conjunto.",
+        "O essencial é procurar um acabamento liso. Passe os dedos com delicadeza pelas bordas e observe as junções, especialmente nas bases dos dentes. Se houver uma rebarba perceptível ou uma emenda que pareça áspera, vale escolher outro. Os detalhes que pouco aparecem na fotografia de um produto podem se tornar evidentes em contato com o cabelo. Quando se trata de um objeto de uso frequente, a clareza desse acabamento importa.",
+        "O material também tem um papel na escolha, mas não precisa ser o critério principal. Há pentes de plástico rígido com linhas bonitas, peças de acetato com desenhos translúcidos e modelos de madeira de superfície polida. Antes de decidir por uma dessas opções, considere onde o pente será usado. Se a ideia é levá-lo para perto do chuveiro, verifique se o fabricante indica que ele pode ser molhado e qual é a maneira adequada de limpá-lo. Nem todo material aceita o mesmo tipo de manutenção.",
+        "## O fio tem seus próprios desenhos",
+        "No cabelo liso, um pente de dentes largos pode ser suficiente para desfazer os nós antes de secar ou deixar o cabelo cair como está. Quem gosta de um acabamento mais alinhado talvez prefira, em outro momento, uma escova ou um pente mais fino. Não há razão para pedir ao primeiro pente da rotina que faça todas as outras funções.",
+        "No cabelo ondulado, vale perceber se as ondas que começam a aparecer depois do banho correspondem à forma que você quer manter. Passar repetidamente o pente por uma mecha já organizada pode alterar esse desenho, sobretudo se você pretende deixá-la secar naturalmente. Um movimento feito apenas para desembaraçar é diferente de outro feito para construir um acabamento. Quando a intenção muda, o modo de usar a ferramenta também pode mudar.",
+        "Em cabelos cacheados ou crespos, desembaraçar pequenas seções durante a lavagem ou em outra etapa que deixe a passagem confortável do pente pode fazer mais sentido do que trabalhar o cabelo inteiro de uma vez. Algumas pessoas preferem organizar os fios com os dedos, outras recorrem ao pente. O que merece ser respeitado é o modo como as mechas se agrupam, a resposta ao toque e, principalmente, o resultado que cada pessoa deseja obter. O padrão de curvatura por si só não determina uma rotina.",
+        "## A forma que cabe na mão",
+        "Imagine usar o pente com uma mão úmida, enquanto a outra separa uma seção do cabelo. É nessa situação que certos detalhes de desenho deixam de ser apenas estéticos. Um cabo com espaço suficiente para a pegada inteira pode dar mais conforto a quem tem cabelo comprido. Já um modelo sem cabo, com uma base curva que se acomoda na palma, pode funcionar melhor para quem quer um objeto compacto.",
+        "O peso também merece atenção. Um objeto pesado demais pode cansar a mão em um desembaraçar mais demorado. Um pente muito flexível, por sua vez, talvez não ofereça a firmeza que você espera. Isso não significa que os dentes precisem ser perfeitamente rígidos. Significa apenas que a flexibilidade da peça deve combinar com a maneira como você pretende segurá-la, sem obrigar os dedos a apertar a base constantemente.",
+        "Na curadoria, faz sentido começar por um pente de dentes largos com superfície lisa, pontas arredondadas e tamanho suficiente para uma pegada confortável. A ideia é buscar um objeto compatível com seu cabelo e com a sua maneira de lavar e pentear. Um bom desenho, aqui, aparece muito mais na execução de um gesto do que no número de acessórios que vêm acompanhando a peça.",
+        "## O que acontece depois do uso",
+        "O pente que acaba de passar por cabelos úmidos talvez volte à bancada com algumas gotículas de água e resíduos do produto utilizado durante a lavagem. Antes de guardá-lo, retire os fios que ficaram entre os dentes e limpe-o da maneira indicada para o seu material. Deixe-o secar completamente em uma superfície limpa, arejada e que não acumule água.",
+        "Se o lugar do pente é uma gaveta, pense em deixá-lo aberto sobre uma toalha pequena ou uma bandeja seca por um instante, antes de devolvê-lo ao lugar habitual. Assim, o objeto não precisa ficar permanentemente exposto na bancada, que às vezes é compartilhada com outras pessoas ou simplesmente pequena para comportar tudo de que se precisa durante a manhã.",
+        "É possível que você já tenha em casa um pente que reúna essas características e que só tenha deixado de experimentar com mais atenção. Nesse caso, basta recuperar o objeto e mudar um detalhe da rotina. O prazer desse pequeno cuidado não precisa começar em uma compra. Pode começar na próxima lavagem, quando a mão encontra o primeiro nó nas pontas e escolhe, sem pressa, o movimento seguinte."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-24/o-pente-depois-de-lavar-o-cabelo-1.webp",
+          "alt": "Pente de dentes largos sobre bancada de banheiro com toalha clara",
+          "caption": "Um pequeno objeto que encontra lugar perto do espelho.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-24/o-pente-depois-de-lavar-o-cabelo-2.webp",
+          "alt": "Pessoa usando pente de dentes largos junto ao cabelo úmido",
+          "caption": "Separar uma mecha e desembaraçar sem pressa.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 11,
+      "relatedProducts": [
+        "p-1224-corpo"
+      ],
+      "curatorialNote": "Comece com o pente que já tem e descubra em qual etapa da lavagem ele passa pelas mechas com menos esforço.",
+      "wordCount": 1194
+    },
+    {
+      "id": "a-1224-o-vestido-que-nao-precisa-de-uma-segunda-peca",
+      "slug": "o-vestido-que-nao-precisa-de-uma-segunda-peca",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 24 de dezembro",
+      "date": "24 de dezembro de 2026",
+      "publishedAt": "2026-12-24",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O vestido que não precisa de uma segunda peça",
+      "subtitle": "No calor, um corte bem pensado, um tecido adequado e liberdade de movimento permitem vestir-se com uma única peça, sem prescindir do cuidado.",
+      "body": [
+        "Um vestido inteiro resolve uma questão muito concreta do verão: a vontade de ficar bem-vestida sem passar muito tempo diante do armário. Há manhãs em que combinar uma saia com uma blusa é quase um prazer. Em outras, sobretudo quando faz calor antes mesmo de sair de casa, escolher uma única peça que já tenha proporção, caimento e acabamento suficientes é um descanso. Isso não exige um guarda-roupa diferente nem uma ocasião especial. Exige que o vestido tenha sido pensado para acompanhar o corpo em movimento, e não apenas para aparecer bonito no cabide.",
+        "Um modelo midi de linhas simples é um bom ponto de partida porque pode fazer sentido tanto no trabalho quanto num almoço prolongado ou numa visita ao fim da tarde. A extensão do tecido faz parte de sua presença. Se o corte estiver bem resolvido, uma sandália que já temos, uma bolsa usada diariamente e talvez um pequeno brinco bastam. A escolha começa, porém, antes do acessório. Começa ao perceber se a peça funciona sem tudo aquilo que costumamos pôr sobre ela para corrigir um detalhe.",
+        "## O vestido no lugar onde será usado",
+        "Vale experimentar um vestido imaginando uma cena do dia em que ele vai sair do armário. No caminho até o trabalho, talvez seja preciso subir uma escada com uma bolsa e um café nas mãos. Em uma casa de família, pode ser necessário alcançar pratos numa prateleira, sentar numa cadeira baixa ou ajudar a buscar água para alguém. Em um almoço na rua, o vento muda de direção quando chegamos à mesa. São movimentos banais, e por isso mesmo dizem mais sobre a escolha do que uma imagem estática num espelho.",
+        "A largura da saia tem bastante influência nessa liberdade. Uma saia reta pode ser suficiente se houver espaço para a passada habitual ou uma fenda colocada onde o corpo consegue usufruí-la. Um corte evasê pode facilitar a caminhada, mas a quantidade de tecido altera a maneira como a peça se comporta ao vento e ao sentar. Não há motivo para preferir sempre um formato ao outro. Convém apenas notar se o vestido acompanha o ritmo que a pessoa já tem, em vez de fazê-la adotar uma postura diferente para conseguir usá-lo.",
+        "## O tecido, perto e longe da luz",
+        "No verão, é tentador escolher um vestido porque ele parece leve quando seguramos a barra. Mas peso, textura e transparência são características diferentes. Um tecido que deixa passar um pouco de luz pode ter ótimo caimento, porém exigir roupa íntima específica. Outro pode ser mais encorpado sem ser necessariamente desconfortável para o uso pretendido. A etiqueta informa a composição e os cuidados, e permite entender melhor o que estamos levando para casa. O toque, a construção e a forma como o tecido repousa sobre a pele completam a impressão.",
+        "O provador costuma oferecer iluminação artificial bastante uniforme. Em casa, aproximar-se de uma janela num momento claro do dia ajuda a perceber o que acontece com as áreas menos cobertas, como a saia e a região das costas. É possível que uma peça que parecia opaca tenha certa transparência contra a luz; isso não é um defeito universal, mas pode ser incompatível com o que se procura. Se o propósito é ter um vestido que funcione sozinho, é melhor reconhecer essa particularidade antes de se desfazer da etiqueta. Em compras à distância, observe as imagens de diferentes ângulos e procure informações sobre forro, composição e política de troca.",
+        "As costuras também têm importância. Quando o tecido principal é fino, margens volumosas podem desenhar linhas inesperadas na superfície. Quando há forro, a sensação muda, especialmente se ele ficar preso ao corpo enquanto a camada de fora se move. Um acabamento discreto não precisa ser invisível em cada centímetro; precisa fazer sentido dentro do conjunto. Vire a peça do avesso e veja como ela foi montada. A parte que não se mostra nas fotografias será a que ficará em contato com o corpo durante horas.",
+        "## O que acontece quando nos sentamos",
+        "Uma coisa é decidir a altura de um vestido em pé, com os braços soltos. Outra é vê-lo quando a cadeira desloca parte do tecido. Dentro da proposta midi, não existe uma única medida correta: diferentes alturas de perna, sapatos e modelos mudam a relação entre o comprimento e o tornozelo. Uma barra que termina perto da metade da panturrilha em uma pessoa pode chegar a outro ponto em outra. A pergunta interessante é se, depois de se sentar e levantar, é possível continuar a conversa sem ter de reorganizar imediatamente a roupa.",
+        "O mesmo cuidado vale para o decote e a abertura dos braços. Estender a mão como quem vai pegar um livro numa estante é uma forma simples de notar se o vestido puxa na axila, se o decote muda muito de posição ou se uma alça escorrega. Há peças amplas que ficam firmes nos ombros e peças ajustadas que se movimentam bem. O ideal não está apenas em quantos centímetros sobram, mas na relação entre essa folga e o desenho do corte. Também vale verificar a posição de uma eventual faixa na cintura. Se ela precisa ser apertada para a peça ficar no lugar, talvez não seja o vestido que se deseja para um dia quente.",
+        "## Um desenho que aceita os acessórios de sempre",
+        "Se houver um vestido assim no armário, procure primeiro os complementos que já funcionam com as outras roupas. Uma bolsa de proporções menores pode ser útil num encontro curto, enquanto uma maior faz sentido quando o dia envolve compromissos e objetos que precisam nos acompanhar. Uma sandália discreta não se torna menos interessante só porque já foi usada muitas vezes. Um sapato fechado, desde que adequado à temperatura e ao trajeto, também pode dar outra leitura ao mesmo vestido. O contraste não precisa vir da quantidade de elementos do conjunto; pode vir da mudança de textura entre a roupa e o couro da bolsa, por exemplo.",
+        "Ao escolher uma cor, convém pensar menos em uma suposta paleta ideal e mais no que se gosta de ver durante um dia inteiro. Um vestido azul profundo talvez converse naturalmente com a bolsa marrom que está em casa. Um tom cru pode ser bonito perto de acessórios em preto, mas a sua transparência merece atenção especial. Um verde discreto pode funcionar como cor principal sem exigir acessórios que o repitam. O estilo aparece nessa pequena liberdade de fazer as peças existentes conviverem sem necessidade de correspondência exata.",
+        "## Uma peça que volta ao armário",
+        "A manutenção merece um lugar nessa escolha. Quem costuma lavar a roupa à mão pode preferir um vestido que aceite esse procedimento conforme a etiqueta. Quem usa máquina deve consultar as instruções específicas antes do primeiro ciclo. A forma de secar e passar também interfere na disposição de usar a peça outra vez. Se ela servir apenas nos dias em que temos tempo de tirar cada vinco, talvez não cumpra a função de tornar as manhãs mais simples.",
+        "É esse o sentido de incluir um vestido midi de corte claro entre as escolhas de curadoria. Observe um tecido cuja composição e acabamento sejam compatíveis com o clima e com os cuidados que pode oferecer, um decote confortável e um comprimento que permita andar e sentar à vontade. Nem toda pessoa precisa comprar um vestido novo. Muitas vezes, basta reconhecer qual dos que já temos consegue reunir essas características. A peça que fica bem sem uma segunda por cima não precisa dominar o armário. Basta que, num dia de calor, esteja entre as primeiras em que pensamos."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-24/o-vestido-que-nao-precisa-de-uma-segunda-peca-1.webp",
+          "alt": "Detalhe do caimento de um vestido midi verde em pátio de paredes claras",
+          "caption": "Linhas simples e liberdade de movimento.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-24/o-vestido-que-nao-precisa-de-uma-segunda-peca-2.webp",
+          "alt": "Vestido midi de tom areia em uma pessoa sentada em cadeira de madeira",
+          "caption": "O caimento merece atenção também ao sentar.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1224-estilo"
+      ],
+      "curatorialNote": "Escolha primeiro um vestido que já esteja no armário e experimente-o com os sapatos que usa de verdade.",
+      "wordCount": 1223
+    },
+    {
+      "id": "a-1224-a-colher-que-fica-com-cada-travessa",
+      "slug": "a-colher-que-fica-com-cada-travessa",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 24 de dezembro",
+      "date": "24 de dezembro de 2026",
+      "publishedAt": "2026-12-24",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A colher que fica com cada travessa",
+      "subtitle": "A forma do talher, o espaço da mesa e os pequenos cuidados que permitem dividir a comida sem interromper a conversa.",
+      "body": [
+        "Uma travessa chega à mesa com o arroz ainda desenhando pequenas montanhas. A pessoa ao lado estende a mão à procura de uma colher, encontra o talher que reservou para o próprio prato e hesita. Alguém pede que lhe passem a colher da outra travessa. Num instante, os braços se cruzam por cima da louça e o assunto que estava sendo contado perde o fio. É uma pequena interrupção, dessas que quase nunca merecem comentário. Mas basta deixar com cada travessa o utensílio que lhe corresponde para que a refeição encontre outro ritmo.",
+        "Esse cuidado vale tanto para a mesa de quatro lugares de uma terça-feira quanto para aquela que recebe mais gente em dezembro. Não diz respeito a uma regra de etiqueta ou à necessidade de apresentar pratos impecáveis. Uma boa colher de servir faz parte daquilo que torna a mesa compreensível para quem acabou de se sentar. Se é fácil entender por onde começar, pegar uma porção e passar a travessa adiante, há menos razões para interromper uma conversa que ainda está começando.",
+        "## A forma acompanha o que se serve",
+        "A escolha começa pela comida. O arroz solto, por exemplo, costuma ficar mais fácil de repartir com uma colher de concha larga e pouco profunda. Ela recolhe os grãos e permite acomodá-los no prato sem exigir uma colherada muito carregada. Um ensopado com bastante caldo pede algo diferente: um utensílio mais fundo, capaz de colher o líquido junto dos pedaços. Às vezes a concha que já existe na cozinha é exatamente o que falta, mesmo que não faça parte do conjunto de talheres que costuma ir à mesa.",
+        "Para uma salada de folhas grandes, duas peças que trabalhem juntas podem ser mais convenientes do que uma colher isolada. Para uma salada de legumes cortados em pedaços pequenos, uma colher com borda arredondada costuma dar conta do recado. E uma torta que mantém o formato ao ser cortada merece uma espátula própria, em vez de uma colher com a qual seria preciso escavar a primeira fatia. A ideia é encontrar a forma mais natural de retirar uma porção, sem desmontar o que ficou na travessa.",
+        "Há uma diferença entre o talher com que cozinhamos e aquele que deixamos junto da louça. Na panela grande, um cabo comprido pode ser bastante oportuno. À mesa, porém, o mesmo comprimento talvez acabe avançando sobre os copos ou prejudicando o equilíbrio de uma tigela rasa. Vale observar a profundidade do recipiente e o espaço de que dispõe quem vai se servir. Um utensílio proporcional aos dois é mais útil do que um talher grande escolhido apenas porque parece mais solene.",
+        "## Deixar a colher visível",
+        "Imagine uma travessa oval, relativamente baixa, com legumes assados. A colher fica disposta ao longo da borda, com o cabo voltado para o espaço de onde a mão vai chegar. Não há necessidade de posicioná-la precisamente no centro nem de encontrar um ângulo perfeito. Ela precisa estar à vista, acessível e bem apoiada. Se o cabo tende a cair para dentro quando a quantidade de legumes diminui, uma pequena peça de apoio ao lado resolve de maneira discreta. Uma peça de cerâmica lisa que já está no armário pode cumprir essa função.",
+        "O mesmo raciocínio muda quando a mesa recebe mais pessoas. Em vez de atravessar o centro com todos os cabos voltados para a mesma cadeira, pode-se distribuir os pratos principais perto dos pontos de onde serão passados. Quem recebe uma travessa consegue apoiar o talher sem ter de desviar a mão de um copo cheio. E quem acaba de se servir já sabe que aquele utensílio segue junto da louça, evitando que fique esquecido no prato de alguém.",
+        "Em casas onde os acompanhamentos são apresentados em várias tigelas pequenas, acontece de um único talher acabar circulando entre todas elas. A alternativa mais simples é separar, antes de chamar as pessoas, tantas colheres quantas forem as necessárias. Uma colher de sobremesa pode ter a medida certa para um molho mais espesso; uma colher comum, para azeitonas ou tomates pequenos. Não é preciso procurar cinco modelos diferentes. O que importa é que cada pessoa consiga servir o que deseja sem depender do caminho de outra mão.",
+        "## O espaço entre duas travessas",
+        "Uma mesa estreita talvez não comporte todas as porções de uma refeição de uma só vez. Se a louça já toma quase toda a largura, acrescentar suportes grandes para os utensílios ou uma cesta decorativa pode tornar a situação ainda menos confortável. Nesses casos, funciona bem deixar na mesa os pratos que estão sendo compartilhados naquele momento. Uma nova travessa pode chegar quando outra sai. Essa sucessão não exige qualquer formalidade. É apenas uma forma de evitar que receber alguém signifique comer com os cotovelos encostados aos copos.",
+        "Outra possibilidade é usar a bancada próxima para organizar as travessas, com seus respectivos talheres, permitindo que as pessoas componham o prato antes de ocupar a cadeira. Quem prefere uma porção pequena decide ali mesmo quanto quer pegar. Para repetir, encontra exatamente o mesmo utensílio ao retornar à bancada. É uma disposição que dispensa a presença constante de alguém encarregado de servir, o que pode ser especialmente agradável para quem passou parte da tarde preparando a comida.",
+        "## Quando vale escolher um conjunto",
+        "Talvez a gaveta de casa já tenha uma colher de servir pesada, uma concha de cabo simples e dois garfos que funcionam bem à mesa. Se estão em boas condições e atendem aos recipientes mais usados, não há obrigação de trocar nada. É interessante reparar, durante as próximas refeições, quais utensílios acabam fazendo falta. Às vezes são os dois pratos que chegam juntos, como um arroz e um refogado, que revelam a necessidade de uma segunda colher semelhante à primeira.",
+        "Para quem costuma dividir a comida em travessas, um conjunto de colheres de servir em aço inox é uma possibilidade a considerar. Procure cabos que pareçam confortáveis na mão, bordas sem rebarbas e formatos que combinem com os recipientes que já possui. Vale conferir as medidas das peças antes de escolher. Uma colher com cerca de vinte centímetros pode ser proporção agradável para uma tigela média, enquanto outra um pouco maior talvez alcance melhor o fundo de uma travessa. Não precisam ter o mesmo desenho das colheres de sobremesa.",
+        "Peças com cabos simples e acabamento discreto tendem a conviver visualmente com diferentes louças. Uma tigela herdada, um prato fumê e uma travessa branca não perdem seu caráter porque compartilham a mesma família de talheres. É também possível separar essas peças na própria gaveta, próximas umas das outras, para facilitar o gesto de escolhê-las quando forem necessárias. O cuidado aqui está menos na uniformidade da mesa do que na facilidade de prepará-la sem fazer várias viagens à cozinha.",
+        "Quando tudo está servido, o restante acontece com bastante liberdade. Alguém pede a travessa mais distante, outra pessoa prefere um pouco menos de molho e quem está à cabeceira volta a contar a história que tinha começado. Ninguém precisa reparar que as colheres foram pensadas antes. Elas simplesmente estão ali, prontas para acompanhar a comida de um lado para o outro. Talvez seja essa a dimensão mais bonita de uma mesa bem preparada: o trabalho anterior desaparece um pouco e quem se senta encontra lugar para estar presente."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-24/a-colher-que-fica-com-cada-travessa-1.webp",
+          "alt": "Pessoas conversando à mesa com travessas de arroz e legumes e colheres para servir",
+          "caption": "Os utensílios acompanham aquilo que se serve.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-24/a-colher-que-fica-com-cada-travessa-2.webp",
+          "alt": "Duas colheres de servir em aço inox, uma vazada, ao lado de uma travessa de legumes",
+          "caption": "Diferentes tamanhos de colher para diferentes travessas.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1224-ritual"
+      ],
+      "curatorialNote": "Separe os talheres que já tem antes de escolher um conjunto. A forma de cada colher importa mais do que a uniformidade.",
+      "wordCount": 1186
+    },
+    {
+      "id": "a-1224-o-abrigo-para-o-sapato-molhado",
+      "slug": "o-abrigo-para-o-sapato-molhado",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 24 de dezembro",
+      "date": "24 de dezembro de 2026",
+      "publishedAt": "2026-12-24",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O abrigo para o sapato molhado",
+      "subtitle": "Uma bandeja discreta, um pouco de espaço para secar e o hábito de não levar a chuva até o restante da casa.",
+      "body": [
+        "Há uma diferença entre voltar para casa num dia de chuva e voltar para casa trazendo a chuva nos pés. No primeiro caso, basta fechar a porta e trocar de roupa. No segundo, a sola do sapato ainda desenha pequenas meias-luas de água no chão, mesmo quando já parece quase seca. O problema costuma reaparecer alguns minutos depois, quando alguém precisa atravessar o mesmo caminho de meias ou descalço. Um lugar destinado aos calçados úmidos elimina parte desse desencontro entre a rua e a vida dentro de casa.",
+        "Não precisa ser uma sapateira nova, nem pressupor que todo mundo tenha o costume de tirar os sapatos ao chegar. Basta reconhecer que a água pede uma pausa diferente daquela que damos a um par usado em dia de sol. Uma bandeja baixa, lavável, com uma borda que ajude a conter as gotas, pode receber os calçados durante essa pausa. Quando eles estão prontos para voltar ao armário, o objeto recupera sua simplicidade: fica limpo, discreto e à espera da próxima chuva.",
+        "## O lugar da pausa",
+        "As primeiras escolhas são de posição, não de matéria. Observe onde você consegue ficar por alguns segundos para se descalçar sem atrapalhar quem chega atrás. Em um apartamento pequeno, talvez seja junto a uma parede que já fica fora da passagem. Em uma casa com lavanderia próxima de uma porta lateral, o caminho natural pode ser outro. O endereço certo para a bandeja é aquele que faz sentido para a chegada real, com suas sacolas, mochilas e mãos ocupadas.",
+        "Experimente antes de comprar. Marque no piso, com folhas de jornal ou papel seco, o retângulo que imagina ocupar. Abra completamente a porta, passe segurando uma sacola e observe a trajetória habitual dos moradores. Deixe espaço tanto para a bandeja quanto para os pés de quem vai retirar os sapatos. Uma bandeja que obriga todos a caminhar de lado não representa uma boa economia de espaço.",
+        "Existe ainda a tentação de aproveitar o trecho sob um móvel muito baixo. Convém verificar se será possível alcançar os calçados sem precisar arrastá-los contra a madeira e se há circulação de ar suficiente para o material. O mesmo cuidado vale para um canto inteiramente fechado. O abrigo deve permanecer acessível, sobretudo quando for a hora de retirar a água e limpar a bandeja.",
+        "## O tamanho vem dos pares",
+        "Antes de olhar para as medidas anunciadas, reúna os sapatos que costumam voltar molhados. Um par de tênis comprido ocupa mais espaço do que uma sapatilha; duas sandálias largas colocadas lado a lado podem exigir uma área maior do que se supõe. Meça o conjunto como se ele já estivesse sobre a bandeja, sem empilhar nem encostar um calçado no outro. Isso permite avaliar o tamanho interno necessário, que pode ser menor do que a medida externa impressa na embalagem.",
+        "Imagine, por exemplo, dois pares com aproximadamente 29 centímetros de comprimento, dispostos lado a lado, que juntos ocupem 44 centímetros de largura. Um espaço interno útil de 48 por 33 centímetros deixa uma pequena margem para acomodá-los. Trata-se apenas de um exemplo geométrico; a preferência por botas, os números dos calçados e a rigidez das laterais da bandeja mudam essa conta. Uma família que chega em horários diferentes talvez possa usar um objeto menor do que aquela que retorna da rua sempre na mesma hora.",
+        "A borda merece atenção semelhante. Ela delimita a área em que as gotas podem ficar e facilita o transporte cuidadoso do recipiente até o lugar da limpeza. Não é necessário escolher uma parede alta: o uso aqui não é o de uma bacia. O contorno baixo dá ao objeto um aspecto leve, deixa os sapatos à mostra e permite colocá-los sobre a base sem um movimento exagerado da perna. Ainda assim, deve ser suficientemente visível para que ninguém esbarre sem perceber.",
+        "## A água não termina quando a porta fecha",
+        "Uma bandeja recebe a umidade que escorre, mas não seca o calçado por conta própria. Se houver água acumulada embaixo das solas, retire-a. O calçado pode precisar de outro lugar para completar a secagem, especialmente quando chegou realmente encharcado ou quando o forro também está úmido. A melhor forma de cuidar dele depende da composição e das orientações de conservação que acompanham aquele modelo.",
+        "Em vez de aplicar a mesma regra a todos os pares, procure entender o que diferencia um material do outro. Tecido, couro, materiais sintéticos e suas combinações podem pedir cuidados diversos. Evite improvisar fontes de calor intenso ou deixar automaticamente tudo sob o sol direto. Consulte as orientações do fabricante quanto à ventilação, à retirada de palmilhas, se forem removíveis, e ao procedimento de limpeza indicado.",
+        "Às vezes o barro se desprende facilmente quando a sola já não está encharcada; outras vezes o procedimento deve ser diferente. Uma bandeja lavável facilita cuidar da superfície que recebe esses resíduos, sem transformar a limpeza do calçado em uma tarefa executada inteiramente no chão da casa. É possível reservar um pequeno pano próprio para essa área, sem misturá-lo aos usados na cozinha.",
+        "## Uma peça que não precisa provar que está ali",
+        "Na curadoria, vale procurar uma bandeja de sapatos lavável, com borda baixa e uma base estável, especialmente pensada para o uso pretendido. Tons próximos ao do piso, como cinza, areia ou grafite suave, costumam tornar o contorno menos presente na composição visual. Em um piso com desenho marcante, uma superfície lisa pode dar respiro ao conjunto. Escolher apenas pela aparência, contudo, seria ignorar o trabalho que a peça precisa fazer depois de uma tarde de chuva.",
+        "Observe o interior e as laterais. Superfícies com poucos relevos são mais fáceis de alcançar durante a limpeza; já um relevo discreto pode ser conveniente se sua geometria permitir retirar resíduos sem esforço excessivo. Verifique a indicação de uso com água, os produtos de limpeza permitidos e se a peça inteira pode ser lavada. Nem todo material resiste da mesma forma à umidade prolongada, e uma borda não garante que o líquido jamais alcance o piso. Se aparecer água do lado de fora, enxugue e revise o modo como a peça está sendo usada.",
+        "Considere também o peso quando vazia. É ela que você vai levantar para limpar, não apenas olhar na fotografia do produto. Uma peça de base firme, mas manejável, com cantos que não prendam o pano, tende a ser mais conveniente no uso repetido. Procure um formato que não balance sobre o seu piso. Se houver textura na parte de baixo, confira se ela é compatível com o acabamento da superfície onde ficará apoiada.",
+        "## Quando volta o sol",
+        "A bandeja não precisa permanecer ocupada depois que o tempo abre. Retirar os pares quando estiverem secos e reservar alguns minutos para lavar e secar o recipiente é parte do mesmo hábito de chegar. Se houver pouco espaço, guarde a peça limpa em posição segura até que precise dela outra vez. Em uma casa de circulação intensa, pode fazer sentido mantê-la no lugar, desde que não passe a receber objetos que nada têm a ver com sua função original.",
+        "Nas semanas em que chove quase todas as tardes, é bom saber exatamente onde os sapatos podem ficar quando alguém abre a porta. Nem todo vestígio da rua precisa ser impedido de entrar. Basta oferecer a ele um destino provisório. O pequeno retângulo no chão torna agradável um detalhe que dificilmente aparece em fotografias de interiores: poder atravessar a sala, pouco depois de chegar, com a sensação de que os próximos passos já pertencem à casa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-24/o-abrigo-para-o-sapato-molhado-1.webp",
+          "alt": "Entrada de apartamento com sapatos sobre bandeja baixa",
+          "caption": "Deixar os pares em um ponto sem interromper a circulação.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-24/o-abrigo-para-o-sapato-molhado-2.webp",
+          "alt": "Detalhe de sapatos úmidos numa bandeja de borda baixa",
+          "caption": "Uma superfície lavável para a volta de um dia de chuva.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1224-casa2"
+      ],
+      "curatorialNote": "Teste primeiro uma bandeja que já exista, adequada ao piso e com espaço suficiente para os pares de uso habitual.",
+      "wordCount": 1216
+    },
+    {
       "id": "a-1223-a-caixa-que-espera-os-enfeites-de-dezembro",
       "slug": "a-caixa-que-espera-os-enfeites-de-dezembro",
       "pillar": "Casa",
@@ -8114,6 +8404,76 @@ window.LAVI_EDICOES = {
       "spec": "Algodão ou mistura lavável conforme etiqueta; confira largura, comprimento, queda pretendida e acabamento da barra.",
       "img": "/edicoes/2026-12-23/a-toalha-que-nao-sobra-na-mesa-pequena-2.webp",
       "alt": "Detalhe do canto de uma mesa com bainha da toalha e cadeira livre",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1224-casa",
+      "slug": "p-1224-casa",
+      "name": "Ventilador compacto de mesa com base firme",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Conforto",
+      "why": "Uma peça de porte contido pode encontrar lugar no verão sem ocupar a passagem ou disputar a mesa inteira.",
+      "spec": "Confira as dimensões do conjunto, a estabilidade da base, a grade de proteção, a inclinação e os espaços livres indicados pelo manual.",
+      "img": "/edicoes/2026-12-24/o-ventilador-que-nao-disputa-espaco-2.webp",
+      "alt": "Ventilador de mesa com base firme sobre uma superfície de apoio",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1224-corpo",
+      "slug": "p-1224-corpo",
+      "name": "Pente de dentes largos com acabamento liso",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Cabelo",
+      "why": "Um pente simples, de boa pegada e espaçamento confortável, pode acompanhar o desembaraçar conforme a textura e o momento da lavagem.",
+      "spec": "Observe as pontas arredondadas, a ausência de rebarbas, a firmeza e os cuidados de limpeza indicados para o material.",
+      "img": "/edicoes/2026-12-24/o-pente-depois-de-lavar-o-cabelo-2.webp",
+      "alt": "Pessoa usando pente de dentes largos junto ao cabelo úmido",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1224-estilo",
+      "slug": "p-1224-estilo",
+      "name": "Vestido midi de corte simples",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Verão",
+      "why": "Uma peça inteira que funciona por si só pode facilitar os dias quentes, sem exigir novos acessórios.",
+      "spec": "Considere composição, opacidade, construção do decote, abertura dos braços e liberdade da passada e ao sentar.",
+      "img": "/edicoes/2026-12-24/o-vestido-que-nao-precisa-de-uma-segunda-peca-2.webp",
+      "alt": "Vestido midi de tom areia em uma pessoa sentada em cadeira de madeira",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1224-ritual",
+      "slug": "p-1224-ritual",
+      "name": "Colheres de servir em aço inox",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Mesa",
+      "why": "Um utensílio adequado a cada travessa torna a distribuição das porções mais intuitiva e a mesa mais prática.",
+      "spec": "Confira as medidas do cabo e da concha, as bordas sem rebarbas e a proporção com os recipientes que já usa.",
+      "img": "/edicoes/2026-12-24/a-colher-que-fica-com-cada-travessa-2.webp",
+      "alt": "Duas colheres de servir em aço inox, uma vazada, ao lado de uma travessa de legumes",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1224-casa2",
+      "slug": "p-1224-casa2",
+      "name": "Bandeja lavável para sapatos de borda baixa",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Entrada",
+      "why": "Reserva um lugar para pousar os pares úmidos sem transformar todo o piso da entrada em área de secagem.",
+      "spec": "Meça o maior par e o local de apoio, confira a borda, a estabilidade e a facilidade de remover água e limpar.",
+      "img": "/edicoes/2026-12-24/o-abrigo-para-o-sapato-molhado-2.webp",
+      "alt": "Detalhe de sapatos úmidos numa bandeja de borda baixa",
       "imageWidth": 506,
       "imageHeight": 330
     }
