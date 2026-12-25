@@ -1,6 +1,285 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1225-a-altura-que-os-temperos-pedem",
+      "slug": "a-altura-que-os-temperos-pedem",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 25 de dezembro",
+      "date": "25 de dezembro de 2026",
+      "publishedAt": "2026-12-25",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A altura que os temperos pedem",
+      "subtitle": "Uma prateleira pode ter espaço de sobra e ainda esconder o que você mais usa. A solução começa pela vista, não pela compra de mais potes.",
+      "body": [
+        "Você procura o cominho e encontra dois vidros de páprica. Um deles está pela metade; o outro entrou em casa numa compra de última hora, quando o primeiro parecia ter acabado. O cominho estava atrás dos dois, com o rótulo virado para a parede. Essa pequena história de cozinha não é sobre ter temperos demais. É sobre uma prateleira que mostra só a primeira fila, como se a segunda não existisse.",
+        "Uma bancada estreita pode guardar bem cinco frascos. Uma prateleira funda talvez esconda quinze. A diferença não está apenas na capacidade de cada uma, mas no que se vê da posição em que se cozinha. É ali, com a frigideira no fogo e uma mão ocupada, que a arrumação precisa fazer sentido. Não é preciso deixar tudo à mostra. É preciso encontrar o que você veio buscar sem abrir uma clareira no meio dos vidros.",
+        "## Olhe de onde você cozinha",
+        "Antes de esvaziar o armário, abra a porta como faria num dia comum. Aponte para três temperos sem tocar neles. Se um só aparece quando você se abaixa ou inclina o corpo, repare no que está na frente: é um frasco mais alto, a borda da prateleira ou a própria posição da porta? Subir o vidro pode ajudar no primeiro caso; nos outros dois, trocar de prateleira pode resolver mais que qualquer acessório.",
+        "Faça o mesmo exercício depois que escurece. Um móvel que recebe luz boa pela manhã pode deixar o fundo na sombra na hora de preparar o jantar. Às vezes basta virar os rótulos para a frente e liberar um pouco de espaço entre as fileiras. Se a prateleira está acima da linha dos olhos, elevar os frascos de trás pode piorar a leitura. Nesse caso, uma fila única mais baixa, ou a frente de uma gaveta com os nomes legíveis de cima, costuma valer um teste.",
+        "Observe também a distância da mão. O tempero que você alcança sem olhar pode estar num ponto confortável para você, mas atrás de uma panela ou alto demais para outra pessoa da casa. Para decidir onde ficam os frascos compartilhados, vale pedir que cada pessoa pegue um e o devolva. É na devolução que se descobre se aquele espaço realmente pertence ao vidro ou só estava disponível para a fotografia.",
+        "## Arrume primeiro o que já existe",
+        "Tire os frascos de uma prateleira por vez e ponha-os sobre a mesa. Não é necessário transferir tudo para embalagens iguais. O vidro original pode trazer modo de conservação, data e outras informações que somem quando só se copia o nome do tempero. Deixe visíveis os rótulos que funcionam e, nos que você vive confundindo, acrescente uma identificação simples sem encobrir a informação original. Se houver pacotes de reposição, guarde-os fechados conforme a embalagem e num lugar em que sejam lembrados.",
+        "Separe o que participa de comidas reais. Pense no feijão de terça, nos ovos do almoço, no molho feito quando chega alguém. Coloque perto do alcance os frascos que entram nessas cenas. O tempero que só sai no fim do ano pode continuar no armário, sem disputar a primeira fila com o que volta à mão toda semana. Guarde a reposição noutra área, mas não tão longe que comprar de novo pareça mais fácil do que conferir o que restou.",
+        "Uma boa experiência é manter por alguns dias apenas os frascos em uso mais frequente numa fila. Devolva cada um depois de cozinhar, sem se preocupar com simetria. Quando algum começa a aparecer no lugar de outro, procure entender o motivo. Talvez a colher não passe entre dois potes largos. Talvez o nome só fique visível quando o vidro é girado. O tamanho da folga necessária depende tanto do que você pega quanto do jeito como a mão entra ali.",
+        "Não tome a bancada como destino automático. Ela pode ser o lugar mais próximo do preparo, mas não necessariamente o mais indicado para guardar todos os temperos. Uma janela que pega sol numa parte do dia, a saída de calor de um aparelho ou o vapor de uma panela mudam as condições daquele canto. Siga o que pedem os rótulos e, se o ponto não combina com a conservação indicada, mantenha os frascos em local apropriado e leve à bancada só o necessário enquanto cozinha.",
+        "## Quando um degrau ajuda",
+        "Um suporte escalonado pode resolver bem a segunda fila quando o móvel está abaixo da linha dos olhos e há altura para tirar um vidro sem roçar a prateleira de cima. Antes de escolher, meça profundidade, largura e altura disponíveis com a porta fechada, contando dobradiças e outras saliências. Depois, com a porta aberta, veja a folga que falta para pegar o frasco mais alto e tirá-lo sem esbarrar nos vizinhos. O espaço de guardar nem sempre é o espaço de usar.",
+        "Experimente imaginar três frascos reais sobre o suporte, não três cilindros de tamanho idêntico. Um pote largo pode ocupar mais de um lugar. Um vidro com a base estreita pode não assentar bem num degrau raso. Preste atenção na profundidade de cada patamar, não apenas na medida total do organizador. Se der vontade de pôr o maior no fundo porque fica bonito, confira se ainda se lê a etiqueta do que está ao lado. Às vezes a melhor distribuição é alternar alturas, não ordenar como numa vitrine.",
+        "Para a Curadoria, eu procuraria um suporte escalonado compacto, com degraus planos, fundo firme e superfícies acessíveis para limpar. A ficha precisa permitir comparar as medidas dos patamares com as bases dos seus frascos e informar o uso e a limpeza indicados. Escolha pelo que cabe e pelo que se vê, não pelo número máximo de potes que a foto comporta. Se duas filas só funcionarem com o segundo degrau vazio nas pontas, conte com esse espaço vazio desde o início.",
+        "Em cozinhas pequenas, é tentador acrescentar um acessório sempre que uma coisa some. Mas um degrau também ocupa volume. Se ele obriga a empurrar os frascos de uso diário para a beirada ou a guardar os compridos deitados sem que a embalagem permita, vale preferir uma fila só. A prateleira pode guardar menos frascos e, ainda assim, servir melhor. Aproveitar espaço não é o mesmo que preencher espaço.",
+        "## O que muda de uma semana para outra",
+        "Depois de uma semana, escolha uma refeição e faça o caminho sem rearrumar nada para o teste. Se você acha o que procura e devolve o vidro sem mover o outro, a prateleira está cumprindo o papel dela. Se aquele tempero que ficou na frente está intocado e o de trás vem para fora todo dia, troque os dois de lugar. O arranjo pode mudar junto com a cozinha, sem que isso signifique refazer o móvel.",
+        "A melhor medida talvez apareça no próximo arroz: você abre a porta, reconhece o frasco pelo nome e chega a ele pela esquerda, onde sobrou o espaço de uma mão. A prateleira não ficou mais funda. Foi a segunda fila que finalmente entrou na cozinha."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-25/a-altura-que-os-temperos-pedem-1.webp",
+          "alt": "Frascos de tempero sobre suporte escalonado em armário claro",
+          "caption": "A diferença de altura torna a segunda fileira visível.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-25/a-altura-que-os-temperos-pedem-2.webp",
+          "alt": "Detalhe de frascos de especiarias organizados em níveis",
+          "caption": "O suporte precisa acomodar a base inteira de cada frasco.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1225-casa"
+      ],
+      "curatorialNote": "Escolha pela profundidade disponível e pelas bases dos frascos que já usa.",
+      "wordCount": 1140
+    },
+    {
+      "id": "a-1225-o-sabonete-que-volta-seco-para-a-mala",
+      "slug": "o-sabonete-que-volta-seco-para-a-mala",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 25 de dezembro",
+      "date": "25 de dezembro de 2026",
+      "publishedAt": "2026-12-25",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O sabonete que volta seco para a mala",
+      "subtitle": "O último banho da viagem fica mais simples quando a barra tem onde escorrer antes de voltar ao estojo.",
+      "body": [
+        "No último dia fora de casa, o banheiro revela tudo o que ainda não entrou na mala. Há uma escova no copo, um frasco junto ao espelho e uma barra de sabonete na quina do boxe. Quase tudo pode ser guardado na hora. O sabonete pede alguns minutos e, como ninguém pensou neles, acaba embrulhado no que estiver mais perto. Na chegada, é aquele volume que você reconhece pelo tato antes mesmo de abrir a nécessaire.",
+        "Uma barra não precisa estar seca por inteiro para viajar bem. Precisa, sobretudo, não ir fechada numa poça. Sacudir a água, deixar a superfície perder o brilho molhado e conferir o fundo do recipiente são gestos pequenos. A vantagem está em fazê-los antes de calçar o sapato, quando ainda há outras coisas a resolver. Deixar o sabonete para o fim da arrumação funciona, desde que ele comece a escorrer antes.",
+        "## O banho entra primeiro na ordem das coisas",
+        "Se o horário de saída é apertado, vale tomar banho antes de dobrar a última camiseta ou conferir as tomadas. Terminou de usar a barra? Tire-a do jato e ponha-a sobre uma superfície que deixe a água escoar. Uma saboneteira aberta com bandeja elevada resolve bem esse intervalo. O canto do boxe, mesmo parecendo mais prático, pode receber água do próximo banho. Na bancada, escolha um ponto firme, longe da beirada e da área em que todo mundo lava as mãos.",
+        "Não há um número de minutos que sirva para qualquer barra. Uma recém-aberta e uma bem gasta não se comportam do mesmo jeito. O banheiro em que o vapor demora a sair também é diferente de um lavabo arejado. Em vez de acertar um relógio, observe a peça: há gotas embaixo? A base ainda deixa molhado o ponto em que encosta? Ao revisar a mala, volte ao banheiro e olhe também o fundo da saboneteira. Às vezes, é ali, não na barra, que ficou a água.",
+        "O pensamento de deixar a barra secando é bom até o momento em que se esquece dela. Para não precisar confiar só na memória, deixe a nécessaire aberta no lugar em que vai conferir os últimos objetos. Se o banheiro for compartilhado, ela pode ficar no quarto, faltando apenas o estojo. O espaço vazio entre a escova e o pente lembra o que ainda precisa entrar, sem deixar a bolsa inteira em cima da pia.",
+        "## A pressa muda o jeito de guardar",
+        "Há dias em que o banho e a saída ficam encostados um no outro. Nesse caso, deixe a água escorrer por alguns instantes e, se o rótulo não indicar outro cuidado, encoste um pano limpo e seco de leve nas faces mais molhadas. Não é preciso esfregar, nem usar papel fino que pode se desfazer e ficar colado na barra. Se ela estiver macia, é melhor manusear pouco. Feche o estojo só depois de esvaziar o reservatório, caso exista, e seque a parte de fora antes de colocá-lo na bolsa.",
+        "O estojo não precisa viajar junto do que você menos quer molhar. Se houver um bolso separado, ele é melhor vizinho para a saboneteira do que um livro, um carregador ou a única roupa limpa da volta. Quando a tampa não é feita para vedar, uma bolsa impermeável separada pode proteger o restante da bagagem durante o trajeto. Ela é uma solução de transporte, não um lugar para deixar a barra fechada dias a fio. Na primeira oportunidade razoável, abra o estojo de novo e retire qualquer água acumulada.",
+        "É mais comum exagerar no tamanho da barra do que sentir falta de um pedaço enorme num fim de semana. Se já existe em casa uma barra em uso, veja se ela cabe inteira numa saboneteira pequena, sem precisar ser partida. O raciocínio não vale para todo tipo de produto: alguns têm instruções específicas de armazenamento, e o rótulo é o lugar para conferir isso. Se a embalagem pede que a barra fique no recipiente original, organize a viagem em torno dele, não do estojo que você comprou para outra coisa.",
+        "## O que conta numa saboneteira de viagem",
+        "Na Curadoria, eu escolheria uma saboneteira com tampa firme e uma bandeja drenante que saia por inteiro. A bandeja tem uma função singela: manter a barra elevada em relação ao fundo, para que ela não volte a encostar na água que acabou de soltar. Ser removível importa porque você consegue despejar a água, passar um pano no interior e ver se os cantos ficaram secos, sem precisar virar o conjunto com o sabonete ainda dentro.",
+        "Na hora de escolher, vale olhar a medida interna com a bandeja no lugar, sobretudo a altura. Um estojo parece generoso na mão, mas pode fechar mal com uma barra oval ainda nova. Prefira um tamanho que permita pegar o sabonete pelas laterais, sem enfiar a unha para tirá-lo. No banheiro, a tampa precisa abrir sem exigir um malabarismo de dedos molhados. Dentro da bolsa, precisa ficar fechada. Se o fabricante não informa que o estojo é estanque, não conte com ele como se fosse: firmeza da tampa e vedação são coisas diferentes.",
+        "Se já houver um bom estojo em casa, não há motivo para trocá-lo só pela bandeja. Uma solução é usar a saboneteira do banheiro para escorrer, quando houver uma disponível, e só pôr a barra no seu recipiente no momento de sair. Se for passar por duas hospedagens no mesmo dia, convém guardar o estojo onde possa alcançá-lo sem desmontar a mala. A pequena vantagem aparece quando você chega para outro banho e não tem de abrir o pacote de roupas para encontrar o sabonete.",
+        "## A volta termina no banheiro",
+        "Em viagens de carro, às vezes dá vontade de deixar o estojo entreaberto no painel para adiantar a secagem. É mais simples fechá-lo para o trajeto e voltar a abrir quando houver uma bancada firme. Assim você não precisa procurar a tampa ou limpar uma marca de sabonete no meio das coisas.",
+        "Na volta para casa, é tentador deixar a nécessaire fechada até desfazer a mala inteira. Mas o sabonete e os outros itens que viajaram com umidade podem sair antes das roupas. Ponha a barra no lugar habitual, esvazie a base, retire a bandeja e deixe as peças do estojo secarem separadamente. Se houver resíduos, siga os cuidados do fabricante do estojo. Na próxima viagem, você vai querer encontrá-lo pronto no armário, não reservado para uma tarefa extra na manhã da saída.",
+        "Há viagens em que esse arranjo parece preciosismo, até o dia em que você abre a mala numa cama emprestada e tudo o que precisa para o banho está no mesmo lugar, sem ter molhado o que veio junto. A boa saboneteira ajuda, mas o gesto que faz diferença é anterior à compra: lembrar do sabonete quando ainda há tempo para ele escorrer. Enquanto a água escorre, ainda dá tempo de revisar a gaveta e recolher o carregador."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-25/o-sabonete-que-volta-seco-para-a-mala-1.webp",
+          "alt": "Sabonete em barra em estojo aberto com bandeja drenante",
+          "caption": "Uma bandeja removível facilita escoar a água antes de guardar.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-25/o-sabonete-que-volta-seco-para-a-mala-2.webp",
+          "alt": "Estojo de sabonete junto a uma nécessaire de viagem",
+          "caption": "O estojo também precisa caber na nécessaire sem apertar os outros itens.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1225-corpo"
+      ],
+      "curatorialNote": "Deixe a barra e o recipiente secarem quando possível; tampa firme não significa vedação.",
+      "wordCount": 1122
+    },
+    {
+      "id": "a-1225-a-bolsa-de-palha-fora-da-praia",
+      "slug": "a-bolsa-de-palha-fora-da-praia",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 25 de dezembro",
+      "date": "25 de dezembro de 2026",
+      "publishedAt": "2026-12-25",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A bolsa de palha fora da praia",
+      "subtitle": "Na cidade, a trama ganha outro papel: põe textura no conjunto. Forro, fecho e alças decidem se a bolsa acompanha o dia inteiro.",
+      "body": [
+        "Na mesa de um restaurante, uma bolsa de palha fica entre o pé da cadeira e a barra de uma calça escura. Não há areia, saída de banho nem aquele chapéu que costuma aparecer ao lado dela nas vitrines de dezembro. Há um copo suando sobre a mesa e um molho de chaves que a dona da bolsa encontra sem tirar os olhos da conversa. Talvez seja assim que a peça faça mais sentido fora da praia: não como uma citação das férias, mas como um objeto de uso, feito de um material que muda a aparência do que está em volta.",
+        "A pergunta não é se a cidade admite palha. Basta observar como uma trama clara aparece junto de um tecido liso para perceber que sim. A pergunta é se aquela bolsa, com aquele fundo e aquelas alças, serve ao dia que você tem. Uma cesta aberta pode ser perfeita para um almoço a pé e péssima para quem atravessa dois terminais antes de chegar ao trabalho. Uma peça estruturada com fecho pode funcionar nos dois trajetos. Vista de frente, a diferença nem sempre aparece.",
+        "## A textura entra onde o tecido é liso",
+        "Uma camisa branca de algodão e uma calça de sarja marinho não precisam de muita coisa. A bolsa de fibra trançada, usada junto delas, acrescenta um relevo que se nota mesmo quando todas as cores são discretas. Num vestido preto sem estampa, a própria sombra que a trama desenha já dá interesse ao conjunto. É um modo simples de variar a roupa de sempre sem introduzir mais uma cor, sem combinar todos os acessórios e, principalmente, sem comprar um uniforme novo para o verão.",
+        "Se a roupa já tiver textura, o teste muda. Tricô aberto, renda e linho com fios grossos não precisam ser evitados, mas vale prestar atenção a onde a bolsa toca. Uma ponta rígida na lateral pode prender o fio de uma blusa. Acontece também com alças ásperas sobre tecidos finos. Experimente levar a bolsa junto ao corpo e caminhar um pouco. Às vezes basta mudar o lado de uso ou preferir uma alça mais lisa; em outros casos faz sentido reservar aquela combinação para quando a bolsa puder ir na mão.",
+        "Na dúvida entre duas formas, eu compararia as proporções com a roupa que mais uso. Uma bolsa larga e baixa ocupa espaço ao lado do quadril e na cadeira do café. Uma mais estreita pode ficar perto do corpo no corredor do ônibus, mas talvez seja funda demais para achar o cartão depressa. A forma não precisa seguir uma regra de estilo. Importa o espaço que ela toma e o gesto que pede de você.",
+        "## Do almoço ao trabalho informal",
+        "Para sair só para almoçar, óculos, celular, carteira e chaves já dão uma medida útil. Coloque esses objetos na bolsa que você tem antes de imaginar outra. Veja quais precisam estar à mão, quais devem ficar separados e se o fundo aguenta tudo sem dobrar de um jeito que empurre os objetos para o centro. Um bolso interno evita que as chaves raspem nos óculos. Se não houver bolso, um estojo compacto pode fazer o mesmo papel sem obrigar a comprar uma bolsa nova.",
+        "Para um dia de trabalho informal, acrescente o que de fato vai junto: um caderno, um carregador, uma garrafa pequena ou um livro. Se há notebook na rotina, vale decidir se a bolsa precisa mesmo levá-lo. Uma trama bonita não deve ser tomada como proteção para eletrônicos. Pode ser mais confortável reservar a bolsa trançada aos dias sem computador do que tentar encaixar nele tudo o que cabe numa mochila. O critério é o que você realmente carrega, inclusive na volta.",
+        "Há ainda a ida até a mesa. Com as mãos ocupadas, você consegue tirar o cartão de transporte e fechar a bolsa de novo? A alça acomoda no ombro sem precisar ser reajustada a cada esquina? Teste com o peso habitual e, se for comprar, com uma camada de roupa parecida com a que costuma vestir. Uma alça que passa sem esforço sobre uma camiseta pode ficar curta por cima de um blazer leve. E uma peça agradável quando vazia pode pesar depois de uma garrafa, um livro e uma volta pela feira.",
+        "## O que fica por dentro",
+        "O forro evita o contato direto de objetos pequenos com as aberturas da trama. Vale ver como ele está preso: se escorrega para o lado na hora de abrir o fecho ou se sobra tecido onde o zíper passa, o problema vai se repetir no uso. Um tecido interno claro facilita encontrar miudezas; um mais escuro pode ser uma escolha sensata para quem leva tinta, maquiagem ou chaves de uso diário. Mais importante do que a cor é poder ver o fundo e retirar o que cai nele.",
+        "O fecho pode ocupar a abertura inteira ou apenas juntar as duas bordas no meio. São soluções para situações diferentes. Um botão central já reduz o quanto a bolsa se abre ao ir do colo à cadeira. No transporte cheio, prefiro um fechamento mais contínuo e objetos de acesso rápido organizados num bolso interno. Nada disso transforma a bolsa em cofre; diminui apenas a necessidade de andar prestando atenção nela. Vale abrir e fechar algumas vezes com a peça apoiada contra o corpo, não só sobre o balcão.",
+        "## Curadoria: uma bolsa média, com forro e fecho",
+        "Se você quer uma só para almoço e trabalho informal, eu procuraria uma bolsa média de fibra trançada, com forro firme, uma abertura que dê acesso ao fundo e fecho que você consiga manusear sem apoiar a peça. Leve a lista mental do que vai dentro, e compare as medidas internas, não só a largura anunciada. Veja também o peso da bolsa vazia, a fixação das alças e se há fios salientes onde ela encosta na roupa. Se a peça que você tem já cumpre essas condições, a escolha pode ser simplesmente voltar a usá-la.",
+        "Palha é o nome que a gente costuma dar ao visual, não uma instrução de limpeza. A trama pode ser de fibra vegetal, cordão de papel ou material sintético, e a alça e o forro ainda podem pedir cuidados diferentes. Antes de usar pano úmido, escova ou produto, confira a orientação da peça. Se ela molhar na rua, não guarde úmida nem acelere a secagem com calor sem saber como o material reage. Quando a bolsa ficar alguns dias sem sair, retire o peso de dentro e guarde sem empilhar objetos sobre a trama.",
+        "No fim, a bolsa de palha na cidade pode ser tão simples quanto aquele instante no restaurante: a cadeira tem onde acolhê-la, as chaves estão no lugar e ninguém precisa tirar a peça do caminho toda vez que passa. A textura ainda está lá, bonita junto à calça escura. Só não depende mais da paisagem para parecer em casa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-25/a-bolsa-de-palha-fora-da-praia-1.webp",
+          "alt": "Mulher com roupa urbana clara e bolsa média de fibra trançada",
+          "caption": "A fibra natural conversa com tons neutros sem depender de um cenário de praia.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-25/a-bolsa-de-palha-fora-da-praia-2.webp",
+          "alt": "Detalhe da bolsa trançada com alças e acabamento discreto",
+          "caption": "Forro e fecho fazem diferença na rotina de uma bolsa urbana.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1225-estilo"
+      ],
+      "curatorialNote": "Confira o acabamento interno, a capacidade e as orientações de limpeza da fibra.",
+      "wordCount": 1118
+    },
+    {
+      "id": "a-1225-o-calendario-que-ganha-datas-de-encontro",
+      "slug": "o-calendario-que-ganha-datas-de-encontro",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 25 de dezembro",
+      "date": "25 de dezembro de 2026",
+      "publishedAt": "2026-12-25",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O calendário que ganha datas de encontro",
+      "subtitle": "Como reservar um dia para almoços e visitas no próximo ano, sem fazer da vontade de se ver mais uma obrigação.",
+      "body": [
+        "No fim de dezembro, depois que os pratos do almoço voltam para o armário, alguém diz que no ano que vem vocês precisam se ver mais. A frase costuma ser sincera. Também é sincero o silêncio que se segue quando ninguém sabe se o primeiro sábado de fevereiro já está tomado. Em vez de prometer mais presença para daqui a doze meses, às vezes vale abrir o calendário e fazer uma pergunta menor: em que dia daria para tomar um café sem precisar correr depois?",
+        "Datas de encontro não precisam competir com férias, aniversários ou festas de família. Podem dar lugar ao que raramente ganha convite: um almoço com a tia de quem se ouvem sempre as histórias pela metade, uma ida à feira com o amigo que vive do outro lado da cidade, uma tarde na casa de alguém que passou a trabalhar aos sábados. Há encontros que não acontecem por falta de um dia em comum, não por falta de vontade. Marcar uma possibilidade no papel ajuda a separar uma coisa da outra.",
+        "## Comece pelo encontro que está fazendo falta",
+        "Não abra o calendário pelo mês de janeiro só porque ele vem primeiro. Comece por uma pessoa e por uma cena que você gostaria de viver de novo. Talvez seja fazer pão de queijo com a irmã, dividir uma mesa de plástico na calçada ou levar um bolo para quem já não sai tanto. Quando o encontro tem alguma forma, fica mais fácil perguntar por um dia e imaginar uma alternativa, caso esse dia não exista.",
+        "Antes de propor datas, convém distinguir o que é vontade sua e o que precisa ser decidido junto. Você pode querer receber todo mundo para almoçar no domingo. Para quem pega duas conduções e entra cedo no trabalho na segunda, um lanche perto de casa pode ser mais viável e igualmente gostoso. Apresentar a ideia junto com duas possibilidades dá material para a conversa. Escolher o lugar, o cardápio e o horário antes de ouvir os outros só torna mais difícil dizer que não.",
+        "Dois ou três encontros no primeiro trimestre já dão um começo, se houver fôlego. Não use essa conta como meta. Um almoço que foi simples de combinar vale mais do que um domingo por mês reservado até dezembro, se a ideia da sequência já causa cansaço. Deixe meses em branco. As pessoas mudam de turno, de bairro, de disposição. O calendário que você preenche no Natal não precisa prever quem todos serão no próximo inverno.",
+        "## Dê dois nomes às datas",
+        "No papel, vale separar o que é sugestão do que está confirmado. Um ponto de interrogação ao lado de um sábado já serve. No calendário digital, escreva “a combinar” no título. O importante é que todos saibam se precisam guardar aquele horário ou se ele está ali só para a conversa não se perder. Uma data rabiscada pode ser revista sem que ninguém sinta que desmarcou algo que nunca aceitou.",
+        "Para um almoço maior, em que alguém precisa trocar o turno ou comprar uma passagem, a antecedência importa. Para um café entre duas pessoas do mesmo bairro, talvez baste combinar na semana. Mais útil do que estabelecer uma regra igual para tudo é dizer quando vocês voltam a falar do encontro. “Na quinta vemos se dá” funciona melhor que uma sucessão de mensagens soltas durante dez dias. E, se ninguém confirmar, o horário volta a ficar livre.",
+        "O calendário de mesa pode ficar no lugar onde a rotina da casa é conversada, perto das chaves ou do aparelho de café. Mas ele não precisa ser a única versão da agenda. Se o encontro envolve quem mora longe, mande só a informação acertada pelo canal que as pessoas já usam. Para quem prefere telefone, vale a mesma coisa: um recado claro com dia, lugar e horário. Não faz sentido exigir um aplicativo novo para marcar uma visita.",
+        "## Planejar também é repartir o trabalho",
+        "Em encontros de família, é comum a mesma pessoa perguntar quem vem, abrir a casa, lembrar as restrições de comida e confirmar se alguém vai precisar de carona. Um jeito de repartir essa tarefa é anotar, junto com a data, uma responsabilidade pequena: “Lia pergunta o horário”, “Rafa leva a sobremesa”, “eu confirmo a mesa”. Combine antes com quem vai fazer. Um nome escrito sem conversa é só outra forma de passar trabalho adiante.",
+        "Antes de fechar o lugar, pergunte o que pode facilitar a ida. Às vezes é uma mesa onde dê para conversar sem gritar, um percurso sem escadas, um horário próximo do ônibus ou um preço que ninguém precise explicar por que não pode pagar. Algumas pessoas conseguem dar uma resposta no grupo; outras preferem falar em particular. Não é necessário registrar o motivo. Na página que todos veem, basta anotar a decisão que interessa ao encontro.",
+        "Nem toda reunião precisa caber no formato que a família já conhece. Se cozinhar para oito virou uma carga, pode haver almoço para quatro, bolo comprado ou uma hora de conversa numa praça com banco à sombra. Quem costuma chegar mais cedo ou sair antes também pode participar. Dizer “estaremos lá das duas às quatro, passa quando der” às vezes torna a visita possível para quem não poderia reservar a tarde inteira.",
+        "## Na Curadoria: um calendário de mesa sem datas fixas",
+        "Para esse uso, faz sentido um calendário de mesa sem o ano impresso e com quadrados que comportem letra normal. A melhor página não é necessariamente a mais limpa quando vazia: é a que continua legível depois de receber um horário, uma mudança e o nome de quem vai confirmar. Procure um espaço separado para anotações, de modo que a pergunta sobre a próxima visita não tome o lugar dos compromissos já acertados.",
+        "Se ele vai ficar à vista, confira se a base se sustenta onde será colocada e se os números podem ser lidos na luz que costuma haver ali. Um modelo sem datas fixas pede alguns minutos para preencher o mês, mas permite começar em fevereiro ou saltar um período em que não há nada a marcar. Antes de comprar, experimente durante um mês com uma folha dobrada, uma grade simples e um canto reservado para decisões pendentes. Se a folha funcionar, ela pode ser o seu calendário.",
+        "Em algumas casas, ajuda escolher uma palavra que faça sentido para todos: almoço, passeio, visita. Quem passa pela mesa entende a proposta de relance, sem precisar adivinhar se deve levar alguma coisa ou vestir roupa de festa.",
+        "Vale voltar à página de vez em quando, não para verificar quem cumpriu a promessa, mas para ver que convites ainda fazem sentido. Uma data pode virar outra. Um almoço pode virar ligação. E talvez o melhor encontro do mês seja justamente aquele que surgiu porque havia um sábado livre. O calendário ganha seu valor quando ajuda a abrir espaço para as pessoas, sem fechar esse espaço em torno delas."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-25/o-calendario-que-ganha-datas-de-encontro-1.webp",
+          "alt": "Calendário de mesa e lápis junto de duas xícaras",
+          "caption": "É possível separar algumas datas sem preencher todas as semanas.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-25/o-calendario-que-ganha-datas-de-encontro-2.webp",
+          "alt": "Mão anotando uma data no calendário sobre a mesa",
+          "caption": "Uma anotação provisória pode ser ajustada antes do encontro.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1225-ritual"
+      ],
+      "curatorialNote": "O calendário serve à convivência, não a uma cobrança de presença.",
+      "wordCount": 1125
+    },
+    {
+      "id": "a-1225-a-caixa-que-recolhe-os-brinquedos-antes-do-jantar",
+      "slug": "a-caixa-que-recolhe-os-brinquedos-antes-do-jantar",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 25 de dezembro",
+      "date": "25 de dezembro de 2026",
+      "publishedAt": "2026-12-25",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A caixa que recolhe os brinquedos antes do jantar",
+      "subtitle": "Na sala que a família divide, guardar começa por liberar a passagem. O que ainda é brincadeira pode ter onde esperar.",
+      "body": [
+        "Quando alguém leva a travessa para a mesa, a sala ainda pode ser uma cidade. Há uma ponte de blocos junto ao sofá, dois carros parados perto da porta e um dinossauro que, pelo que se entende da conversa, está a caminho do hospital. Para os adultos, começa a hora do jantar. Para quem estava no chão, a história chegou a um ponto em que não dá vontade de parar. Recolher os brinquedos funciona melhor quando a casa deixa claro o que precisa sair do caminho e abre uma pequena exceção para o que ainda está acontecendo.",
+        "Essa exceção pode ser o canto de um aparador para a ponte, se a superfície for firme e o brinquedo puder ficar ali com segurança. Pode ser também a promessa bem concreta de retomar a brincadeira depois, começando pelas mesmas peças. Nem todo cenário merece ser preservado, nem toda interrupção precisa apagar o que veio antes. Em uma sala que serve para brincar, receber visitas e fazer as refeições, combinar onde a história pode esperar costuma ser mais útil do que exigir que ela termine no mesmo minuto em que alguém põe os pratos.",
+        "## Categorias do tamanho da brincadeira",
+        "Vale começar pelo que realmente aparece no chão, em vez de imaginar uma organização que serviria para qualquer casa. Se todo dia ficam livros de um lado e carrinhos do outro, essas duas categorias já fazem boa parte do trabalho. Blocos podem ter um lugar próprio se costumam sair todos juntos. Para os bichos de pano que vão do sofá ao quarto, talvez baste um canto combinado ou uma caixa comum. A divisão está boa quando a criança consegue decidir onde guardar sem precisar perguntar por cada objeto.",
+        "Com crianças menores, costuma ajudar nomear um grupo de cada vez. “Os carros voltam para esta caixa” é mais fácil de acompanhar do que “arrume a sala”. Quem lê um pouco mais ou já conhece a rotina pode preferir cuidar de uma área inteira. Se uma etiqueta fizer diferença, o desenho de uma roda ou de um livro pode ser mais reconhecível à distância do que uma palavra em letra pequena. Mas, se a caixa aberta já mostra o que tem dentro, não é necessário fabricar um sistema de etiquetas para manter a rotina de pé.",
+        "Também não vale desmanchar uma construção só para devolver as peças à categoria certa. Um tabuleiro baixo pode acolher um projeto em andamento, desde que encontre uma superfície onde não atrapalhe. Em compensação, um quebra-cabeça que vai voltar para a estante costuma ficar mais fácil de encontrar se as peças continuarem na embalagem própria, em vez de migrarem para uma caixa de miudezas. A regra pode mudar conforme o brinquedo. O importante é que faça sentido na próxima vez em que ele sair, não só na hora em que some de vista.",
+        "## Do chão ao jantar",
+        "Reserve a passagem que liga a sala à mesa, à porta e ao corredor. É nessa faixa que uma pessoa carregando pratos olha menos para o chão, e é ali que interessa recolher primeiro. Na prática, isso pode significar deixar uma boneca no sofá por mais alguns minutos e guardar os carrinhos imediatamente. Ao lado da zona de brincar, escolha um ponto de chegada para a caixa que não estreite a passagem nem impeça uma porta de abrir. Teste o caminho mais comum da casa, inclusive com as cadeiras puxadas.",
+        "Em vez de chamar para guardar quando o jantar já esfriou, avise enquanto ainda dá tempo de terminar uma ação. “Na próxima volta do carro, vamos abrir espaço para passar” é um acordo que cabe na brincadeira. O adulto pode começar a recolher em vez de só dar a instrução: reúne os livros enquanto a criança traz os animais, por exemplo. Em dia de festa, quando há mais gente e mais coisas no chão, talvez só dê para liberar o caminho antes de comer. A revisão miúda pode ficar para outro momento.",
+        "Em casas onde convivem crianças de idades diferentes, uma caixa aberta ao alcance de todos só deve receber brinquedos que possam ficar ali. Peças pequenas, acessórios removíveis e jogos destinados às crianças mais velhas pedem um lugar separado, inacessível aos menores, respeitando a indicação de idade do fabricante. Aprender a separar os brinquedos não substitui o cuidado do adulto: antes de apagar a luz, vale olhar sob os móveis e junto ao rodapé, onde uma pecinha costuma parar depois de um chute sem querer.",
+        "## Uma caixa boa deixa ver o fundo",
+        "Para essa rotina, a curadoria é uma caixa rasa e aberta, com bordas arredondadas e possibilidade de empilhar quando convém. A pouca profundidade ajuda a achar o brinquedo sem virar tudo no chão. A abertura dispensa erguer e segurar uma tampa pesada. Para uso diário, o melhor lugar costuma ser um nicho baixo e estável onde a caixa possa sair pela frente. Se houver várias, vale alinhar as de uso frequente lado a lado e reservar o empilhamento para caixas vazias ou manejadas por adultos, sem formar uma pilha instável ao alcance das crianças.",
+        "Antes de escolher, pegue uma caixa de papelão baixa que já esteja em casa e experimente com o grupo de brinquedos que mais circula. Observe se sobra espaço para pegar um item sem retirar os outros. Use as medidas externas, incluindo bordas e eventuais alças, para conferir a folga no móvel. Ao comparar modelos, procure uma base firme e pontos de pega que uma mão pequena consiga alcançar. Se a caixa ganha peso demais para ser movida com conforto, talvez o grupo fique melhor dividido em duas menores, ou o recipiente precise ficar parado no lugar de guardar.",
+        "A aparência pode ajudar a caixa a participar da sala, mas não precisa ditar se um brinquedo tem direito a estar ali. É possível gostar de uma caixa de cor tranquila e ainda aceitar que a girafa amarela fique com a cabeça de fora. Uma fileira inteira de recipientes idênticos pode até dificultar a rotina, se ninguém souber em qual deles estão os blocos. Antes de comprar mais, teste a primeira por alguns dias e veja se ela de fato volta para o nicho ou se passa a noite junto da mesa.",
+        "Se ninguém souber mais o que ficou no fundo, retire duas ou três coisas esquecidas e deixe a criança decidir se quer brincar com elas de novo. Faça isso em outra hora, com calma. A caixa do jantar precisa resolver a passagem de hoje, não decidir o destino de cada brinquedo da casa.",
+        "Na manhã seguinte, a medida do arranjo talvez apareça quando alguém pega o carrinho sem chamar ninguém e quando outra pessoa cruza a sala sem precisar desviar. São dois usos do mesmo espaço, e os dois cabem. A caixa que ajudou na noite anterior está no lugar onde a brincadeira pode começar de novo. Se a ponte ficou montada, já tem por onde o carro passar."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-25/a-caixa-que-recolhe-os-brinquedos-antes-do-jantar-1.webp",
+          "alt": "Caixas abertas baixas com blocos e brinquedos em uma sala",
+          "caption": "Caixas baixas deixam o conteúdo visível durante a brincadeira.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-25/a-caixa-que-recolhe-os-brinquedos-antes-do-jantar-2.webp",
+          "alt": "Mãos guardando bloco de madeira em caixa rasa de brinquedos",
+          "caption": "Guardar com a criança pode ser um gesto breve de transição.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1225-casa2"
+      ],
+      "curatorialNote": "Organize por categorias simples e mantenha peças pequenas fora do alcance quando necessário.",
+      "wordCount": 1136
+    },
+    {
       "id": "a-1224-o-ventilador-que-nao-disputa-espaco",
       "slug": "o-ventilador-que-nao-disputa-espaco",
       "pillar": "Casa",
@@ -8474,6 +8753,76 @@ window.LAVI_EDICOES = {
       "spec": "Meça o maior par e o local de apoio, confira a borda, a estabilidade e a facilidade de remover água e limpar.",
       "img": "/edicoes/2026-12-24/o-abrigo-para-o-sapato-molhado-2.webp",
       "alt": "Detalhe de sapatos úmidos numa bandeja de borda baixa",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1225-casa",
+      "slug": "p-1225-casa",
+      "name": "Suporte escalonado compacto para temperos",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "ORGANIZAÇÃO",
+      "why": "Deixa os frascos de trás mais fáceis de identificar sem tirar os da frente.",
+      "spec": "Patamares planos, base firme e medidas compatíveis com os frascos e a prateleira.",
+      "img": "/edicoes/2026-12-25/a-altura-que-os-temperos-pedem-2.webp",
+      "alt": "Detalhe de frascos de especiarias organizados em níveis",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1225-corpo",
+      "slug": "p-1225-corpo",
+      "name": "Saboneteira de viagem com bandeja drenante removível",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "CUIDADO",
+      "why": "Separa a barra da água acumulada e permite limpar o estojo antes de guardá-lo.",
+      "spec": "Tampa firme, bandeja removível, cantos de fácil limpeza e tamanho compatível com a barra.",
+      "img": "/edicoes/2026-12-25/o-sabonete-que-volta-seco-para-a-mala-2.webp",
+      "alt": "Estojo de sabonete junto a uma nécessaire de viagem",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1225-estilo",
+      "slug": "p-1225-estilo",
+      "name": "Bolsa média de fibra trançada com forro e fecho",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "ACESSÓRIOS",
+      "why": "Acrescenta textura natural a peças urbanas de linhas simples.",
+      "spec": "Forro, fecho discreto, fundo firme e alças confortáveis para o uso pretendido.",
+      "img": "/edicoes/2026-12-25/a-bolsa-de-palha-fora-da-praia-2.webp",
+      "alt": "Detalhe da bolsa trançada com alças e acabamento discreto",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1225-ritual",
+      "slug": "p-1225-ritual",
+      "name": "Calendário de mesa sem datas fixas",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "ORGANIZAÇÃO",
+      "why": "Oferece espaço visível para combinar datas e deixar margem para imprevistos.",
+      "spec": "Base estável, quadrados amplos e espaço livre para notas a lápis.",
+      "img": "/edicoes/2026-12-25/o-calendario-que-ganha-datas-de-encontro-2.webp",
+      "alt": "Mão anotando uma data no calendário sobre a mesa",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1225-casa2",
+      "slug": "p-1225-casa2",
+      "name": "Caixa rasa aberta empilhável de bordas arredondadas",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "ORGANIZAÇÃO",
+      "why": "Permite recolher e encontrar brinquedos maiores sem pilhas de tampas.",
+      "spec": "Baixa altura, bordas arredondadas, base estável e tamanho adequado ao espaço e à idade.",
+      "img": "/edicoes/2026-12-25/a-caixa-que-recolhe-os-brinquedos-antes-do-jantar-2.webp",
+      "alt": "Mãos guardando bloco de madeira em caixa rasa de brinquedos",
       "imageWidth": 506,
       "imageHeight": 330
     }
