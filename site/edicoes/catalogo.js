@@ -1,6 +1,283 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1226-a-batida-que-a-porta-do-armario-deixa-de-fazer",
+      "slug": "a-batida-que-a-porta-do-armario-deixa-de-fazer",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 26 de dezembro",
+      "date": "26 de dezembro de 2026",
+      "publishedAt": "2026-12-26",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A batida que a porta do armário deixa de fazer",
+      "subtitle": "Uma porta que chega ao móvel com delicadeza muda o som da cozinha. Antes de revestir o encontro, descubra onde ele acontece.",
+      "body": [
+        "À noite, com a louça finalmente guardada, alguém abre o armário para buscar um copo. A porta fecha com um estalo seco, que chama a atenção de quem já estava na sala. Ninguém a bateu de propósito. O mesmo movimento, à luz do dia, passaria despercebido. Mas quando os outros sons da casa diminuem, esse pequeno encontro entre duas superfícies ganha outra presença.",
+        "Pode ser que a porta da cozinha faça o mesmo ruído há anos e você só tenha começado a repará-lo depois de mudar a hora de preparar o café. Ou que um armário recém-instalado tenha dobradiças agradáveis de usar, mas ainda encontre o móvel num ponto duro. Não é preciso transformar cada som doméstico num problema. Vale cuidar daquele que se repete, incomoda e tem uma origem que você consegue identificar.",
+        "## Escute o último instante",
+        "Abra a porta e feche devagar, sem acrescentar força ao movimento habitual. Repare em que momento aparece o som. É durante a abertura, como um rangido? Acontece nos últimos centímetros, quando uma face encontra outra? Ou continua por um instante, como alguma coisa vibrando dentro do armário? Parece uma distinção pequena, mas são três situações diferentes. Um pequeno amortecedor adesivo só faz sentido no encontro das superfícies. Não resolve o ruído de uma dobradiça, de uma peça frouxa nem de objetos que se encostam na prateleira.",
+        "Procure, com a porta aberta, indícios de onde ela costuma tocar o móvel. Às vezes, o ponto de contato coincide com a beirada de uma lateral; às vezes há um pequeno amortecedor antigo que se soltou ou perdeu o formato. Outra possibilidade é a porta tocar o fundo do móvel de maneira irregular. Feche-a lentamente e olhe de lado antes de decidir. Não ponha os dedos na área de fechamento para descobrir onde as peças se encontram.",
+        "Compare duas portas vizinhas se tiverem o mesmo tipo de construção. O que há entre a face de uma delas e o móvel que não existe na outra? Se a porta já parece desalinhada, raspa numa lateral ou precisa ser levantada para fechar, um adesivo acrescentaria material justamente onde já existe pouco espaço. Nesse caso, antes de escolher um amortecedor, vale pedir orientação a quem instalou o móvel ou a alguém que possa avaliar o ajuste das ferragens. Não tente compensar uma porta torta acumulando peças na borda.",
+        "## A delicadeza é também uma medida",
+        "Um amortecedor adesivo de silicone pode ser quase invisível na face interna de uma porta. Mas a transparência não diz quanto ele ocupa. Preste atenção à espessura, não apenas ao diâmetro. O mesmo ponto que parece espaçoso à vista pode ter uma folga curta quando a porta assenta. Colocar uma peça muito alta pode deixar o alinhamento diferente do das portas vizinhas. A peça precisa acomodar o encontro sem impedir o fechamento normal.",
+        "Observe as soluções que o móvel já tem. Muitos armários saem com amortecimento nas dobradiças ou pequenos apoios no ponto de contato. Não faz sentido sobrepor um adesivo a um amortecedor existente para engrossá-lo. É melhor entender como aquela porta foi projetada, sobretudo se ela fecha por pressão ou tem um sistema de abertura sem puxador. Um apoio fora do lugar pode interferir nesses movimentos.",
+        "Na hora de procurar uma peça, compare as dimensões anunciadas com o espaço disponível no ponto identificado, sem introduzir instrumentos na fresta durante o fechamento. Se houver dúvida sobre a altura adequada, procure a recomendação do fabricante das ferragens ou do móvel antes de acrescentar material. Num armário que recebe a mão muitas vezes ao dia, preservar a facilidade original de abrir e fechar vale mais do que reduzir um estalo a qualquer custo.",
+        "Repare também na diferença entre a cozinha e os outros armários da casa. A porta de um buffet com frente laqueada pode precisar de cuidados diferentes dos de um móvel laminado. Uma peça adesiva capaz de acomodar o contato num deles não está automaticamente indicada para o outro. A escolha tem de considerar a superfície em que o adesivo ficará, não apenas a aparência dele.",
+        "## Um ponto discreto antes da porta inteira",
+        "Comece por ler o que o fabricante do amortecedor informa sobre superfícies compatíveis, preparo, aplicação e retirada. Confira também as orientações de cuidado do acabamento do móvel. Não improvise solvente para remover resíduos de uma peça antiga nem use líquido que possa alterar pintura ou verniz. Se a face interna tem uma película delicada, acabamento antigo ou uma superfície com textura, não presuma que todo adesivo transparente possa ficar ali sem deixar vestígio.",
+        "Quando o fabricante permite esse uso, faça primeiro um teste de compatibilidade num ponto pouco visível do mesmo acabamento, seguindo o modo de aplicar e retirar indicado. O teste não garante que a superfície permanecerá intacta no futuro, mas ajuda a evitar que a primeira tentativa seja feita bem na frente do móvel. Se o adesivo tiver comportamento indesejado ou se a remoção indicada não for compatível com o acabamento, não prossiga.",
+        "Escolhido um modelo compatível, siga as orientações para preparar a face e aplicar a peça onde há o contato identificado, deixando livres dobradiças e demais ferragens. Respeite eventual tempo de espera indicado antes do uso. Feche a porta sem pressa e veja se ela ainda assenta como antes. Olhe a linha formada com as portas vizinhas. Se ficou uma fresta que antes não existia ou se o mecanismo deixou de responder normalmente, interrompa o uso e procure remover o amortecedor conforme a orientação recebida, sem forçar a porta.",
+        "Não comece com vinte peças distribuídas por todos os armários. Escolha uma porta que se fecha muitas vezes na rotina e observe como aquele pequeno apoio convive com ela durante os dias seguintes. Veja se o amortecedor continua no lugar, se recebe o contato previsto e se a superfície ao redor permanece em boas condições. Se uma peça se desprender, retire-a da área de uso e confira se há resíduos antes de pensar em substituí-la.",
+        "## O que procurar na Curadoria",
+        "A escolha que eu levaria para uma cozinha de linhas simples é um amortecedor adesivo transparente de silicone, de baixo perfil, com dimensões claras e indicação expressa de compatibilidade com o acabamento do móvel. Mais interessante do que um conjunto com dezenas de unidades é encontrar um modelo que descreva altura, largura, aplicação e retirada. O que parece quase imperceptível na fotografia da loja pode ter uma presença bem diferente quando instalado; por isso a medida vem antes da quantidade.",
+        "Depois da faxina, quando você passa um pano pelo interior do armário, aproveite para olhar os apoios que já estão ali. Um que deixou de cumprir seu papel merece atenção, mas não é necessário trocar todos por convenção. O cuidado com esses encontros é feito de pequenas observações, não de uma reforma escondida atrás de cada porta.",
+        "Talvez, naquela mesma hora da noite, o copo volte a sair do armário e ainda se ouça a dobradiça, o vidro na bancada, a conversa de alguém passando pelo corredor. São sons que pertencem à casa. O objetivo não era fazê-la calar. Era tornar mais delicado o gesto que se repetia sem necessidade de chamar atenção."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-26/a-batida-que-a-porta-do-armario-deixa-de-fazer-1.webp",
+          "alt": "Mão junto à porta de um armário claro de cozinha",
+          "caption": "O ruído costuma surgir no último instante do movimento.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-26/a-batida-que-a-porta-do-armario-deixa-de-fazer-2.webp",
+          "alt": "Pequenos amortecedores transparentes junto à madeira clara",
+          "caption": "A medida e a superfície importam mais que a quantidade.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1226-casa"
+      ],
+      "curatorialNote": "Observe o ponto de contato da porta e a folga antes de escolher o amortecedor.",
+      "wordCount": 1163
+    },
+    {
+      "id": "a-1226-a-roupa-do-treino-antes-de-voltar-para-casa",
+      "slug": "a-roupa-do-treino-antes-de-voltar-para-casa",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 26 de dezembro",
+      "date": "26 de dezembro de 2026",
+      "publishedAt": "2026-12-26",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A roupa do treino antes de voltar para casa",
+      "subtitle": "Separar o que já foi usado do que ainda vai vestir ajuda a atravessar o resto do dia sem desmontar a bolsa.",
+      "body": [
+        "Você terminou o treino, trocou de camiseta e agora tem de seguir para outro compromisso. A roupa com que chegou está dobrada no banco do vestiário. A que acabou de tirar ainda guarda calor e umidade. O problema começa quando ambas precisam caber na mesma bolsa, junto de uma agenda, do almoço ou da blusa que será usada à noite. Ninguém reserva muito tempo para esse pedaço da manhã, mas é nele que uma arrumação aparentemente resolvida se desfaz.",
+        "Vale pensar na roupa usada como um conjunto que ainda tem um destino: a lavagem. Para chegar até lá, ela vai passar pelo ônibus, pelo banco traseiro do carro, pelo pé da mesa no escritório. Talvez a bolsa fique fechada por algumas horas. A melhor organização não depende de encontrar o lugar perfeito para cada peça no caminho, e sim de poder retirar as que já não estão limpas sem mexer nas demais.",
+        "## Um espaço que muda de função",
+        "Quando a troca acontece longe de casa, levar uma peça dobrada separadamente faz diferença. Imagine um dia em que você saiu usando roupa de treino e levou um conjunto para vestir depois. Ao abrir a bolsa, existe ali um espaço reservado para a camiseta e a calça limpas. Depois da troca, esse espaço fica livre. Em vez de devolver a roupa usada diretamente para o mesmo fundo da bolsa, uma sacola de tecido dobrada pode ocupar o volume que sobrou. Ela acompanha a mudança de roupa, não a atividade em si.",
+        "Se o treino vier no fim do expediente, a ordem se inverte. Você quer encontrar a roupa esportiva sem precisar retirar o resto das coisas. Guarde-a separadamente pela manhã e deixe a sacola da roupa usada vazia num ponto fácil de alcançar, como o bolso acima do zíper. Essa pequena distinção evita uma dúvida comum no vestiário: qual foi mesmo a camiseta que ainda não usei? Quando se tem duas peças parecidas, a aparência sozinha nem sempre resolve.",
+        "Na hora de tirar a roupa suada, uma sacola aberta sobre o banco permite acomodar as peças com as mãos livres. Não é necessário dobrá-las com cuidado de gaveta. Basta reunir o que vai para casa no mesmo lugar, sem deixar uma meia enrolada por dentro da manga ou comprimir a camiseta como se fosse uma toalha de praia. Peças que ficam espremidas umas nas outras são difíceis de conferir quando chega o momento de abrir a sacola e lavar.",
+        "## O caminho não termina na porta do vestiário",
+        "Uma camiseta apenas usada e uma peça bastante úmida exigem arrumações diferentes. No primeiro caso, a separação física da roupa limpa costuma bastar durante o trajeto. No segundo, é importante lembrar que uma sacola de tecido comum deixa passar umidade. Não a acomode junto ao caderno, do lado da blusa de trabalho ou embaixo de algo que possa apertá-la durante a viagem. Se houver água visível, procure retirar o excesso conforme as instruções da peça antes de guardar. Quando for razoável, prefira transportar a roupa úmida separadamente.",
+        "Há um detalhe que costuma escapar quando se organiza a bolsa apenas para caber tudo: o volume da roupa ao chegar não é exatamente o mesmo de quando saiu. Uma camiseta que estava dobrada em quatro partes pode agora ocupar toda a largura da sacola. Meias e calças ficam juntas por conveniência, mas convém não forçar o cordão para fechar um espaço que já está cheio. O manual da sua rotina é o próprio caminho. Se a bolsa fica sob a mesa em que trabalha, por exemplo, a sacola interna precisa sair por uma abertura que possa ser usada sem espalhar tudo no chão.",
+        "Num dia que inclui mercado ou um almoço na rua depois do treino, talvez a roupa fique com você por mais tempo do que imaginava. Se houver um local apropriado, reservado e permitido em que se possa abrir a sacola ou pendurar a roupa, vale aproveitar a oportunidade. Caso contrário, apenas separe as peças e dê prioridade a elas assim que chegar em casa. Não é uma tarefa que precise ser resolvida diante de todos. A conveniência de um sistema discreto está justamente em não ter de organizar publicamente tudo aquilo que levamos para vestir.",
+        "## Na curadoria, uma sacola que sai inteira",
+        "Eu escolheria uma sacola lavável, de tecido leve, com cordão e uma abertura ampla o suficiente para receber a maior peça que costuma voltar depois do treino. O tamanho deve ser observado com a roupa dentro, não pela medida da sacola vazia. Uma peça que caiba sem precisar ser espremida deixa espaço para puxar as demais para fora no momento de lavar. Se você usa uma roupa mais volumosa, como uma calça comprida e um agasalho, veja se consegue colocá-las e retirá-las sem ficar tentando abrir a boca do tecido com as duas mãos.",
+        "O cordão deve fechar o suficiente para impedir que uma meia saia durante a caminhada, mas a sacola não precisa fazer as vezes de um recipiente vedado. Uma trama fina e leve é fácil de carregar dobrada. Isso não significa que seja impermeável, nem há motivo para esperar dela propriedades que o tecido e o fabricante não anunciem. A função aqui é agrupar peças usadas sem que se misturem à roupa limpa. Se você já tem em casa uma sacola com essas características, verifique como deve lavá-la e experimente o arranjo antes de procurar uma nova.",
+        "Também não é indispensável escolher um tecido escuro para ocultar o conteúdo. Uma cor distinta da sacola que leva a roupa limpa já cumpre um papel útil. Dentro de uma mochila com forro escuro, uma sacola em tom claro pode ser mais fácil de localizar. Veja ainda se o cordão fica guardado sem se prender a zíperes ou outros pertences. São pontos que parecem mínimos na compra, mas aparecem exatamente no momento em que alguém está tentando fechar a bolsa usando um banco emprestado e contando os minutos para sair.",
+        "## Na chegada, antes de guardar a bolsa",
+        "O último gesto acontece em casa. Antes de colocar a mochila no armário, retire a sacola e abra-a. Separe a roupa para lavar conforme suas etiquetas de cuidado; se não puder lavar logo, tire as peças úmidas de dentro da sacola e deixe-as secar de maneira apropriada. Não esqueça de olhar também para o tecido que passou o dia em contato com elas. Ele pode ter se umedecido. Se precisar de lavagem, siga suas próprias instruções e deixe-o secar antes de dobrar para a próxima saída.",
+        "Para quem costuma chegar com outras demandas, é útil escolher onde esse gesto vai acontecer. Pode ser perto do cesto de roupa, no banheiro ou em outro ponto reservado. Evite apenas que a sacola cheia fique esquecida dentro da bolsa até o próximo treino. Quando voltamos para casa, temos vontade de simplesmente largar o volume que carregamos o dia todo. É um alívio compreensível, e ele chega ainda mais depressa quando existe uma coisa a retirar primeiro. A roupa volta para a rotina doméstica; a bolsa fica pronta para seguir outro caminho."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-26/a-roupa-do-treino-antes-de-voltar-para-casa-1.webp",
+          "alt": "Mãos colocando uma camiseta esportiva em uma sacola de tecido",
+          "caption": "O lugar da roupa usada começa a mudar no vestiário.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-26/a-roupa-do-treino-antes-de-voltar-para-casa-2.webp",
+          "alt": "Sacola de cordão ao lado de roupa esportiva dobrada",
+          "caption": "Uma sacola simples facilita retirar tudo ao chegar.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1226-corpo"
+      ],
+      "curatorialNote": "Use para o trajeto, retire o conteúdo ao chegar e cuide das peças conforme a etiqueta.",
+      "wordCount": 1145
+    },
+    {
+      "id": "a-1226-o-chapeu-de-palha-que-encontra-a-cidade",
+      "slug": "o-chapeu-de-palha-que-encontra-a-cidade",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 26 de dezembro",
+      "date": "26 de dezembro de 2026",
+      "publishedAt": "2026-12-26",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O chapéu de palha que encontra a cidade",
+      "subtitle": "Uma aba que convive com o caminho, e não só com a roupa, faz do chapéu um acessório para os dias comuns do verão.",
+      "body": [
+        "Antes de atravessar a rua, você tira o chapéu para olhar o nome de um ônibus ao longe. Quando entra na padaria, segura a peça pela aba por falta de um lugar melhor para deixá-la. Na volta, passa por um corredor entre prédios onde o vento muda de direção. São momentos pequenos, mas dizem bastante sobre a possibilidade de usar um chapéu na cidade. O que parece tão natural numa fotografia de férias precisa fazer companhia ao corpo em um percurso cheio de interrupções. Vale encontrar uma peça que não transforme todas essas interrupções em ocasiões especiais.",
+        "Há uma razão para gostar da aparência de um chapéu de fibra tramada mesmo quando não estamos viajando. A copa dá um contorno inesperado à roupa que já conhecemos, e a aba cria uma linha horizontal sobre o rosto, um detalhe que pode mudar bastante a impressão do conjunto. Nem sempre é preciso escolher um modelo que chame atenção. Um chapéu de desenho simples, sem grandes adornos, pode conversar com uma camiseta gasta de tanto uso, com uma camisa clara ou com o vestido que a gente colocou justamente por não querer pensar muito no que vestir.",
+        "## O desenho da aba",
+        "Experimente o chapéu olhando primeiro para um ponto distante, e só depois para o espelho. É uma boa maneira de perceber se a aba acompanha a posição em que você costuma manter a cabeça. Uma aba que cai muito sobre os olhos talvez tenha de ser levantada a cada vez que você tenta ler uma placa. Uma aba mais reta pode se projetar bastante na lateral, algo que faz diferença quando se passa perto de muita gente ou se vira para cumprimentar alguém. O efeito elegante visto de frente precisa funcionar também de perfil e durante uma conversa.",
+        "A chamada aba média não tem uma largura única. Em vez de procurar uma medida universal, observe quanto a aba avança à frente do rosto e de cada lado da cabeça. Experimente olhar para cima, baixar o olhar e virar devagar de um lado para o outro. Quem usa óculos pode colocar a peça sobre a mesa ao lado deles e depois vestir os dois: repare se o chapéu toca nas hastes, muda a posição dos óculos ou exige ajustes que você não está acostumada a fazer. Esse detalhe raramente se percebe numa foto de produto.",
+        "A altura e a forma da copa também merecem atenção. Uma copa alta, com uma dobra marcada, muda a silhueta de um jeito diferente de uma arredondada e baixa. A mesma pessoa pode gostar das duas, sem que nenhuma precise ser mais adequada ao formato do seu rosto. Compare com as roupas em que se reconhece. Uma camisa de corte amplo talvez fique interessante com a nitidez de uma copa mais geométrica; um conjunto de linhas retas pode ganhar leveza com uma copa suave. Essas relações são possibilidades de composição, não fórmulas de correção do corpo.",
+        "## Quando o acessório precisa sair da cabeça",
+        "Para vestir um chapéu numa manhã de vento, procure entender antes como ele assenta. Meça a circunferência da cabeça no ponto em que pretende usá-lo e compare com as instruções de tamanho do fabricante. Se houver ajuste interno, experimente o intervalo disponível sem apertar demais. O modo habitual de arrumar os cabelos também conta na prova. Um chapéu pode parecer firme com o cabelo solto e ficar diferente quando há um penteado preso. Nenhum ajuste, porém, elimina a necessidade de tirar a peça quando o vento está forte ou quando ela prejudica a visão.",
+        "Imagine o percurso que você fará com mais frequência. Em uma ida a pé ao almoço, provavelmente haverá uma mesa ou uma cadeira onde apoiar o chapéu por algum tempo. No trajeto de metrô, haverá catracas, corredores e momentos em que as mãos fazem falta. Uma aba de formato mais discreto pode tornar esses deslocamentos menos trabalhosos. Mesmo assim, considero importante planejar como transportar o chapéu fora da cabeça. Se a bolsa não comporta sua largura, a alternativa é levá-lo na mão ou deixá-lo em casa nos dias em que esse gesto atrapalha.",
+        "Existem modelos anunciados como dobráveis, outros cuja forma depende de uma estrutura relativamente firme. Uma fibra que parece maleável na aba pode não tolerar bem um vinco na copa. Consulte a indicação de armazenamento da peça antes de tentá-la enrolar ou achatar. Se estiver comprando especificamente para levar dentro de uma bolsa, procure uma indicação clara de como o modelo pode ser dobrado e quanto espaço ocupará nessa condição. Assim a portabilidade deixa de ser uma expectativa vaga e vira algo que você consegue comparar com o tamanho real da sua bolsa.",
+        "## Um chapéu para as roupas que você já tem",
+        "Experimente começar com duas combinações comuns do armário. A primeira pode ser uma calça de algodão com camisa sem estampa e sapatos que você usa para andar no bairro. A segunda, talvez um vestido leve ou uma bermuda com camiseta. Se os conjuntos parecem prontos quando você está sem chapéu, observe o que acontece quando o coloca. Pode ser que a peça acrescente exatamente o detalhe que você procura. Pode ser também que o contraste entre as duas tramas, da roupa e do chapéu, seja mais marcante do que você gostaria para aquele dia.",
+        "Uma fita estreita em torno da copa deixa aparecer bastante da fibra. Uma fita larga já funciona quase como uma segunda cor e pode criar uma ligação bonita com roupas escuras ou claras. Não há necessidade de substituir cintos, sandálias ou bolsas para aproximar esses tons. As cores naturais das tramas, aliás, variam entre peças e podem mudar de aparência conforme a luz. Eu olharia primeiro para a relação entre o chapéu e o tecido que estará perto dele, como a gola de uma camisa, antes de tentar fazer todos os materiais do conjunto parecerem idênticos.",
+        "Na volta para casa, retire o chapéu e examine a faixa que esteve em contato com a testa. A limpeza dessa região pode exigir uma orientação diferente daquela indicada para o restante da copa. Tramas de fibra vegetal, papel, mistura têxtil ou materiais sintéticos não respondem necessariamente da mesma forma à água ou ao calor. Siga os cuidados descritos para a sua peça. Um lugar arejado, de dimensões suficientes para a aba não ficar comprimida por outros objetos, é um bom começo para organizar a volta do acessório ao armário.",
+        "## Curadoria: aba média e ajuste interno",
+        "Se houver espaço para mais um chapéu na rotina, a seleção da Lavi seria um modelo de fibra tramada, com aba média pouco inclinada, desenho discreto e ajuste interno compatível com a medida da cabeça. Confira a largura da aba, a altura da copa, a faixa de contato com a pele e a composição do material. Se for comprar pela internet, veja as medidas em centímetros e a indicação de conservação, em vez de confiar apenas na classificação do tamanho. Caso encontre uma peça já esquecida no alto do armário que funcione no seu trajeto, comece por ela.",
+        "O chapéu que encontra a cidade pode ser justamente aquele que você coloca para ir buscar o pão, guarda ao sentar e torna a vestir quando sai. Em dezembro, esse tipo de pequena familiaridade tem seu encanto. Não exige roupa de viagem, nem um compromisso com determinado estilo. Apenas oferece um contorno novo aos dias que a gente já vive."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-26/o-chapeu-de-palha-que-encontra-a-cidade-1.webp",
+          "alt": "Mulher com chapéu tramado e roupa leve em rua ensolarada",
+          "caption": "A proporção da aba conversa com o percurso e a roupa.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-26/o-chapeu-de-palha-que-encontra-a-cidade-2.webp",
+          "alt": "Chapéu de fibra natural apoiado sobre madeira clara",
+          "caption": "A trama e a estrutura orientam o cuidado entre usos.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1226-estilo"
+      ],
+      "curatorialNote": "Examine proporção, ajuste, estrutura e instruções de cuidado antes de escolher.",
+      "wordCount": 1201
+    },
+    {
+      "id": "a-1226-o-queijo-que-se-divide-sem-cerimonia",
+      "slug": "o-queijo-que-se-divide-sem-cerimonia",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 26 de dezembro",
+      "date": "26 de dezembro de 2026",
+      "publishedAt": "2026-12-26",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O queijo que se divide sem cerimônia",
+      "subtitle": "Uma pequena seleção, o utensílio certo e espaço para repartir: receber duas ou três pessoas sem transformar a visita numa ocasião formal.",
+      "body": [
+        "Perto do fim da tarde, quando alguém avisa que vai passar em casa, o queijo costuma ser uma das poucas coisas que já estão à mão. Um pedaço de meia cura da feira, um queijo cremoso que sobrou do café da manhã, um prato bonito que estava debaixo de outros três. Não é preciso transformar a notícia da visita num compromisso de cozinha. Entre tirar a embalagem e levar o queijo à mesa, há escolhas pequenas que ajudam a fazer desse gesto uma boa recepção.",
+        "Para duas ou três pessoas, a graça está em ter o que repartir, não em preencher uma tábua até as bordas. Uma variedade diferente daquela que se come sempre em casa pode trazer assunto para a conversa. Também pode não haver nada de novo. Um queijo de que todos gostam, servido com tranquilidade, é uma boa razão para sentar um pouco mais. Antes de decidir o que comprar, vale pensar em como a visita deve acontecer: um lanche depois do trabalho, algo antes do jantar ou simplesmente uma tarde sem horário para terminar.",
+        "## A diferença de textura",
+        "Dois queijos contrastantes costumam ser suficientes para uma pequena mesa. Um meia cura de massa firme, que pode ser cortado em pedaços ou fatias, permite pegar porções sem muita preparação. Um queijo de consistência macia pede outro gesto: colher uma pequena quantidade, espalhar sobre um pedaço de pão ou simplesmente depositá-la no prato. Não há necessidade de reunir variedades de origens e preços muito diferentes para experimentar essas duas texturas.",
+        "Olhe primeiro para o que as pessoas costumam comer. Se os convidados preferem sabores suaves, é possível obter contraste com um queijo fresco e outro um pouco mais firme. Se gostam de sabores marcantes, um único queijo mais intenso, em quantidade modesta, pode acompanhar o que já está na despensa. A seleção deve nascer do paladar dos presentes. A mesa não precisa parecer uma vitrine de queijaria para dar vontade de provar o que há nela.",
+        "Vale preparar uma pequena parte de cada peça para servir e deixar o restante acondicionado de acordo com as instruções do fabricante. Em vez de cortar tudo em cubos antes da chegada de quem vem, deixe um pedaço que possa ser dividido depois, com o utensílio adequado. É um jeito de acomodar apetites diferentes. Se houver mais vontade, dá para repor. Se a conversa tomar outro rumo e ninguém quiser repetir, o alimento que ficou devidamente guardado segue disponível para outra ocasião.",
+        "## Uma tábua com espaço para as mãos",
+        "Experimente arrumar os queijos no prato de servir antes de abrir os acompanhamentos. Uma tábua pequena ou um prato de cerâmica firme pode receber duas peças, desde que sobre espaço para o utensílio pousar e para as mãos se aproximarem. Um queijo que precisa de corte não deve ficar espremido entre uma tigela de geleia e um cacho de uvas. A peça sobre a qual se serve pode ser simples, mas precisa estar apoiada numa superfície estável.",
+        "Pão, torrada ou biscoito podem ficar numa cesta ou num prato à parte, evitando ocupar toda a área do queijo. Não é obrigatório acrescentar fruta, mel, castanhas e geleias. Escolha um acompanhamento de que goste e que já faça sentido na casa. Talvez sejam duas fatias de goiabada, cortadas com seu próprio utensílio, para quem quiser fazer a conhecida combinação doce e salgada. Talvez não seja necessário acrescentar nada. A liberdade de misturar é mais interessante do que montar cada porção pelo convidado.",
+        "Antes do encontro, pergunte com naturalidade se alguém tem alguma restrição alimentar, sem exigir explicações. Guarde as embalagens e as listas de ingredientes para consulta. Reúna utensílios próprios para cada preparação e, se for preciso, combine previamente o que é possível oferecer sem misturas. Quando houver dúvida sobre alergias ou risco de contato, não improvise nem prometa que uma comida é adequada. O convidado pode orientar sua própria escolha e dizer se prefere trazer algo. Quem não come queijo também merece encontrar na mesa alguma coisa pensada para si, e não apenas um prato vazio.",
+        "## O gesto de servir",
+        "Há uma diferença entre usar o mesmo utensílio que corta um pedaço firme e leva o queijo macio para o prato. No segundo caso, uma pequena espátula com lâmina curta e larga facilita recolher uma porção com pouco movimento. Ela é uma peça de serviço, não uma faca para fazer força nem uma colher para cavar. Uma vez deixada junto do queijo, indica de maneira discreta como ele pode ser repartido.",
+        "Coloque pratos pequenos ao alcance das pessoas. Além de dar lugar para as porções, eles permitem que cada um decida como vai provar os queijos, sem precisar equilibrar tudo sobre uma torradinha. Se a mesa for estreita, pode ser melhor deixar o prato de servir perto de uma das pontas e passar as porções. Em outros momentos, basta aproximar uma cadeira e deixar o prato no centro. O lugar de sentar determina mais a disposição da tábua do que qualquer regra de apresentação.",
+        "Consulte as orientações de conservação dos queijos escolhidos ao planejar a hora de servir. Não é necessário deixar a peça sobre a mesa desde a manhã nem esperar que todos terminem a conversa para recolher o que sobrou. Quando a parte servida já não está sendo consumida, dê a ela o destino indicado pelas condições de conservação e pelo fabricante; não conte com o aspecto ou o cheiro como prova de que pode ser guardada. Uma visita pode continuar com café e água mesmo depois de o queijo sair da mesa.",
+        "## Na Curadoria: uma pequena espátula de servir queijo macio",
+        "Entre os utensílios que valem observar para esse tipo de recepção, escolheria uma espátula de serviço em aço inoxidável, com área curta o suficiente para caber no prato e larga o bastante para recolher uma porção de queijo cremoso. Um cabo confortável, com uma transição suave para a lâmina, faz sentido sobretudo se a peça for usada repetidas vezes. Antes de decidir, veja como os dedos se acomodam ao cabo e se ele pode ser apoiado no prato sem deixar a parte de servir tocar a mesa.",
+        "Uma espátula sem enfeites em excesso costuma se integrar bem ao que já existe na cozinha. Confira o material do cabo e as orientações de limpeza da peça inteira: nem todos os cabos aceitam os mesmos cuidados que o inox. Se já houver em casa um utensílio próprio, que recolhe e deposita a porção sem despedaçá-la, experimente usá-lo antes de comprar. O valor da peça está em ajudar no serviço, não em completar um conjunto.",
+        "Quando a última pessoa se levanta, talvez reste na mesa apenas um prato, a espátula e duas migalhas. Pode ter sido uma tarde inteira ou pouco mais de vinte minutos entre compromissos. Receber não exige ensinar alguém a reconhecer o ponto de um queijo nem conduzir uma degustação. O prazer pode estar em deixar o pedaço que você gosta ao alcance de outra pessoa e perguntar, quando ela acaba, se quer mais um."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-26/o-queijo-que-se-divide-sem-cerimonia-1.webp",
+          "alt": "Pequena seleção de queijos e utensílios em mesa de madeira",
+          "caption": "Uma pequena seleção pode acolher uma visita breve.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-26/o-queijo-que-se-divide-sem-cerimonia-2.webp",
+          "alt": "Espátula curta de metal ao lado de queijo macio em prato",
+          "caption": "O utensílio certo respeita a textura e o espaço da mesa.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1226-ritual"
+      ],
+      "curatorialNote": "Para texturas diferentes, reserve utensílios próprios e considere as necessidades dos convidados.",
+      "wordCount": 1141
+    },
+    {
+      "id": "a-1226-o-gelo-que-cabe-no-congelador-pequeno",
+      "slug": "o-gelo-que-cabe-no-congelador-pequeno",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 26 de dezembro",
+      "date": "26 de dezembro de 2026",
+      "publishedAt": "2026-12-26",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O gelo que cabe no congelador pequeno",
+      "subtitle": "Antes de encher uma segunda forma, vale observar onde a primeira consegue ficar: um lugar plano, alcançável e que não exija reorganizar o congelador inteiro.",
+      "body": [
+        "Na hora de buscar gelo, às vezes é preciso retirar uma embalagem de ervilhas, inclinar uma bandeja de carne e equilibrar uma sacola que ameaça cair. O que deveria levar alguns segundos acaba virando uma pequena negociação com o congelador. A forma ocupa pouco espaço quando está sobre a pia. Lá dentro, porém, precisa de uma superfície plana, de uma folga para sair inteira e, quando ainda contém água, de um caminho que não obrigue a virar a mão. É esse espaço, e não apenas a medida do objeto, que interessa observar.",
+        "Um congelador pequeno muda bastante de uma semana para outra. Há dias em que acomoda apenas os ingredientes de sempre; em outros, recebe sobras de uma refeição em família e compras que precisam ser guardadas. Reservar um pequeno lugar para o gelo pode facilitar a rotina, principalmente se o recipiente couber com a porta aberta e as gavetas na posição em que normalmente ficam. Não é necessário esvaziar tudo para estudar esse lugar. Comece no momento em que usaria a forma, com o congelador tal como está.",
+        "## A medida muda quando o espaço está ocupado",
+        "Retire a forma que você tem e observe a largura real do ponto onde ela ficava. A altura entre duas superfícies pode parecer suficiente quando se olha de frente, mas a borda de uma prateleira ou o puxador de uma gaveta às vezes diminui o vão disponível. Meça o menor trecho desse percurso, incluindo a abertura pela qual a forma passará. Se o congelador tiver gavetas, considere também a folga para fechar a gaveta e a porta. Alguma embalagem pode avançar um pouco além da sua posição habitual mesmo quando tudo parece estar acomodado.",
+        "Uma experiência com a forma vazia ajuda a entender o movimento. Coloque-a na vaga escolhida e retire-a como faria se houvesse água dentro, sem incliná-la nem arrastar o que está ao lado. A mão precisa alcançar a borda com firmeza. Se o único modo de tirá-la exige levantar primeiro outro recipiente, talvez aquele seja um bom lugar para um item usado com menos frequência, mas pouco conveniente para o gelo. E a superfície precisa estar nivelada e estável, não apoiada sobre sacos que mudam de formato conforme seu conteúdo é retirado.",
+        "Em alguns aparelhos, o lugar mais prático já foi previsto pelo fabricante. Vale consultar o manual antes de tirar divisórias ou modificar a arrumação interna e seguir suas orientações sobre circulação de ar e capacidade. Às vezes, deslocar apenas uma embalagem pequena de uso eventual abre uma vaga que estava escondida. Uma forma estreita, colocada com a borda menor voltada para a frente, pode caber melhor do que uma forma larga, desde que o comprimento não atrapalhe a retirada. Em outros casos, uma peça curta deixa mais fácil o acesso ao que está atrás. É o desenho do congelador da casa que determina a escolha.",
+        "## Entre encher e retirar",
+        "O transporte começa na pia. Encher a forma depois de ter aberto um caminho no congelador evita ficar com água nas mãos enquanto se procura lugar para apoiá-la. Use água potável e siga a indicação de enchimento do fabricante. Quando existe uma linha de nível, ela ajuda a deixar espaço para o congelamento. Uma tampa simples de encaixe pode facilitar o movimento, mas não se deve pressupor que ela vede o recipiente completamente. Ainda é preciso levá-lo na horizontal e verificar se ficou bem assentado.",
+        "Uma tampa permite cobrir o gelo enquanto ele permanece no congelador e ajuda a separar seu conteúdo dos outros alimentos. Não transforma, contudo, uma superfície suja numa superfície adequada. Mantenha a forma limpa conforme as instruções do material, use as mãos limpas ao manipulá-la e evite encostá-la em embalagens que possam estar vazando. Procure guardá-la longe de alimentos crus que precisem de acondicionamento próprio. Se houver derramamento sobre a forma ou dúvida sobre o contato com algum resíduo, descarte o gelo afetado e limpe o recipiente conforme as instruções antes de reutilizá-lo.",
+        "Na retirada, importa tanto a maneira de soltar o gelo quanto a liberdade de levar a forma de volta à pia. Não force uma bandeja rígida além do movimento previsto para ela, nem improvise uma ponta metálica para tirar um cubo. Há formatos que soltam o gelo com uma leve torção e outros que têm uma base flexível própria para pressionar uma cavidade de cada vez. Siga a orientação de uso da sua peça. Se costuma precisar de apenas dois ou três cubos, vale pensar numa forma que permita retirar essa quantidade sem tocar desnecessariamente nos restantes.",
+        "## A quantidade que se renova na rotina",
+        "Antes de pensar numa reserva maior, observe como o gelo realmente sai de casa. Há quem use alguns cubos todos os dias; há quem só lembre que existe gelo quando recebe visitas. Na primeira situação, uma forma de tamanho justo, que possa ser esvaziada e reabastecida com facilidade, talvez resolva melhor do que duas formas espalhadas por cantos diferentes. Na segunda, uma forma pequena pode ficar na vaga de sempre, sem disputar a prateleira com ingredientes que entram todas as semanas.",
+        "A curadoria é uma forma compacta de gelo, com tampa de encaixe e base estável, apropriada para o contato com alimentos e para as temperaturas do congelador. Ao comparar modelos, confira as medidas externas com a tampa colocada e procure saber como deve ser feita a limpeza. Uma borda que se possa segurar confortavelmente ajuda na hora de transportar. Uma tampa que exija puxar com muita força por um canto pode ser menos cômoda quando a forma já estiver gelada. Para avaliar isso, vale entender o mecanismo antes de decidir pela quantidade ou pelo desenho dos cubos.",
+        "Evite calcular a capacidade da forma olhando apenas para uma fotografia do gelo pronto. O número de cavidades diz pouco sobre o tamanho de cada cubo, e uma peça mais alta pode ocupar justamente a altura que faz falta à gaveta. Compare a altura e a largura totais, não apenas as medidas da área que recebe água. E, se a prateleira é curta, talvez uma forma que produz menos gelo de cada vez seja a que melhor aproveita o espaço disponível.",
+        "Com uma tarde mais movimentada à vista, encher a forma com antecedência e respeitar as orientações do aparelho e do recipiente costuma ser mais sensato do que tentar criar espaço sobre a hora. E a casa que já dispõe de uma boa forma não precisa necessariamente de outra. Experimente mudar primeiro a posição em que ela fica. Quando chegar a hora de buscar gelo, repare se foi possível abrir a gaveta, retirar os cubos e guardar o recipiente sem deslocar nada. Numa cozinha com poucos centímetros livres, essa pequena sequência de movimentos já é uma maneira bastante concreta de ganhar espaço."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-26/o-gelo-que-cabe-no-congelador-pequeno-1.webp",
+          "alt": "Forma de gelo dentro de uma gaveta de congelador",
+          "caption": "A forma precisa de um lugar plano para entrar e sair.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-26/o-gelo-que-cabe-no-congelador-pequeno-2.webp",
+          "alt": "Forma compacta de gelo com tampa removível sobre bancada",
+          "caption": "O tamanho real inclui a tampa e o espaço para a mão.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1226-casa2"
+      ],
+      "curatorialNote": "Meça a gaveta e o espaço para retirar a forma inteira; siga o manual do recipiente.",
+      "wordCount": 1103
+    },
+    {
       "id": "a-1225-a-altura-que-os-temperos-pedem",
       "slug": "a-altura-que-os-temperos-pedem",
       "pillar": "Casa",
@@ -8823,6 +9100,76 @@ window.LAVI_EDICOES = {
       "spec": "Baixa altura, bordas arredondadas, base estável e tamanho adequado ao espaço e à idade.",
       "img": "/edicoes/2026-12-25/a-caixa-que-recolhe-os-brinquedos-antes-do-jantar-2.webp",
       "alt": "Mãos guardando bloco de madeira em caixa rasa de brinquedos",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1226-casa",
+      "slug": "p-1226-casa",
+      "name": "Amortecedores adesivos transparentes de baixo perfil",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Pequenos ajustes",
+      "why": "Suavizam o encontro entre superfícies quando o ponto de contato e o acabamento são compatíveis.",
+      "spec": "Silicone transparente, altura e diâmetro informados, adesivo indicado para a superfície.",
+      "img": "/edicoes/2026-12-26/a-batida-que-a-porta-do-armario-deixa-de-fazer-2.webp",
+      "alt": "Pequenos amortecedores transparentes junto à madeira clara",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1226-corpo",
+      "slug": "p-1226-corpo",
+      "name": "Sacola leve lavável de tecido com cordão",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Trânsito entre rotinas",
+      "why": "Permite retirar juntas as peças usadas sem desmontar o restante da bolsa.",
+      "spec": "Tecido leve lavável, abertura ampla e cordão ajustável; não destinada a conter líquidos.",
+      "img": "/edicoes/2026-12-26/a-roupa-do-treino-antes-de-voltar-para-casa-2.webp",
+      "alt": "Sacola de cordão ao lado de roupa esportiva dobrada",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1226-estilo",
+      "slug": "p-1226-estilo",
+      "name": "Chapéu de fibra tramada de aba média e ajuste interno",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Acessório do cotidiano",
+      "why": "A aba moderada e o ajuste de medida tornam o chapéu mais fácil de experimentar com o guarda-roupa existente.",
+      "spec": "Fibra tramada, aba de largura média e ajuste interno conforme circunferência.",
+      "img": "/edicoes/2026-12-26/o-chapeu-de-palha-que-encontra-a-cidade-2.webp",
+      "alt": "Chapéu de fibra natural apoiado sobre madeira clara",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1226-ritual",
+      "slug": "p-1226-ritual",
+      "name": "Espátula pequena de inox para servir queijo macio",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Mesa compartilhada",
+      "why": "Uma lâmina curta e larga ajuda a servir queijos macios sem ocupar toda a mesa.",
+      "spec": "Aço inox, ponta larga e curta, cabo confortável, cuidado conforme a indicação do fabricante.",
+      "img": "/edicoes/2026-12-26/o-queijo-que-se-divide-sem-cerimonia-2.webp",
+      "alt": "Espátula curta de metal ao lado de queijo macio em prato",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1226-casa2",
+      "slug": "p-1226-casa2",
+      "name": "Forma compacta de gelo com tampa de encaixe",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Congelador pequeno",
+      "why": "A base firme e a tampa ajudam a organizar o espaço disponível sem multiplicar recipientes.",
+      "spec": "Dimensões externas informadas, base estável, tampa compatível e material indicado para congelamento.",
+      "img": "/edicoes/2026-12-26/o-gelo-que-cabe-no-congelador-pequeno-2.webp",
+      "alt": "Forma compacta de gelo com tampa removível sobre bancada",
       "imageWidth": 506,
       "imageHeight": 330
     }
