@@ -1,6 +1,286 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1227-a-tabua-que-desaparece-depois-do-uso",
+      "slug": "a-tabua-que-desaparece-depois-do-uso",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 27 de dezembro",
+      "date": "27 de dezembro de 2026",
+      "publishedAt": "2026-12-27",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A tábua que desaparece depois do uso",
+      "subtitle": "Há objetos que só precisam ocupar lugar enquanto cumprem uma tarefa. Para uma tábua de passar roupa, esse espaço começa a ser pensado antes de abri-la.",
+      "body": [
+        "A camisa está pronta, o ferro foi desligado e a tábua ainda ocupa a sala. Uma das cadeiras precisa ficar um pouco afastada para ninguém encostar nos pés dela. Depois do almoço, a tábua continua ali. Não porque haja outra pilha de roupa à espera, mas porque guardá-la exige tirar duas coisas de um armário, desviar de uma porta e encontrar um jeito de encaixar a peça entre a vassoura e a caixa de ferramentas.",
+        "Em casas pequenas, esse tipo de móvel provisório pode passar mais tempo montado do que em uso. A dificuldade não está no ato de dobrar a tábua, mas no que acontece depois. Se guardar é uma segunda tarefa, maior do que a primeira, é compreensível que a peça espere. Um bom lugar para ela muda esse intervalo entre terminar e devolver a sala, o quarto ou a área de serviço ao que normalmente acontece ali.",
+        "Isso não significa que toda casa precise de uma tábua de passar. Há quem prefira usar roupas como saem do varal, quem escolha peças que exigem pouco cuidado e quem tenha apenas uma camisa que pede atenção em ocasiões específicas. Não há obrigação de incorporar o ferro à rotina. Mas, se a tábua já mora na casa e serve a alguma finalidade, vale fazer com que apareça e desapareça sem reorganizar o restante dos móveis.",
+        "## Medir a tábua e o caminho",
+        "A medida que mais chama atenção na loja costuma ser a área de trabalho. Para quem vive num apartamento compacto, outras dimensões importam tanto quanto essa: altura, largura e espessura da peça dobrada. Um modelo com superfície curta pode continuar bastante comprido quando fechado. Uma tábua que parece delgada na fotografia pode ter os pés e a armação ocupando mais espaço do que o tampo sugere.",
+        "Comece com o móvel que você possui. Com ele fechado, frio e sem o ferro apoiado, confira o espaço que ocupa de uma extremidade à outra. Inclua as partes de metal que sobressaem, não só o trecho revestido de tecido. Depois compare essas medidas com o lugar de guardar. Um vão entre armário e parede pode comportar a largura, mas não ter espaço suficiente à frente para inserir e retirar a peça. Uma porta de correr pode reduzir a abertura disponível mesmo quando o interior parece amplo.",
+        "Observe primeiro o percurso com a tábua fechada. Se ela passa pelo corredor apenas inclinada num ângulo difícil, ou obriga a virar o corpo entre dois móveis, talvez o local de guarda fique melhor perto da área de uso. Não trabalhe em torno de uma passagem bloqueada. Em vez disso, experimente o trajeto com a porta aberta e o chão livre, antes de decidir onde colocar qualquer suporte. As dimensões de um armário dizem o que cabe dentro dele; a abertura diz o que é possível tirar de lá.",
+        "Também importa como a tábua permanece guardada. Não conte apenas com o fato de que ela se encosta bem em uma parede. Siga a posição de armazenamento indicada pelo fabricante e escolha um apoio que comporte a peça fechada sem risco de tombar. Se pretende usar um suporte para guardar na vertical, verifique se foi feito para a tábua e se a superfície e a fixação são adequadas conforme as respectivas orientações. Nem todo puxador ou gancho disponível num móvel foi pensado para receber esse peso.",
+        "## O lugar de abrir pode ser diferente do lugar de guardar",
+        "Uma área de serviço estreita talvez seja o lugar mais conveniente para guardar a tábua, mas não abra espaço suficiente para trabalhar. O quarto pode oferecer uma parede livre, embora não tenha lugar no armário. Não há inconveniente em separar as duas funções, desde que o trajeto seja fácil e que a superfície onde se abre a peça permita uma instalação adequada.",
+        "Experimente o posicionamento antes de ligar o ferro. Abra a tábua conforme as instruções, verifique a trava e o assentamento dos pés, e observe se todos encontram um piso firme e plano. Veja de que lado você vai retirar e devolver as roupas e se há espaço para mudar de posição sem tropeçar nos apoios. Preserve a circulação da casa, inclusive a abertura das portas. Não confie em tapetes ou calços improvisados para compensar uma superfície irregular.",
+        "Pense também na tomada e no caminho do fio. A disposição precisa seguir a orientação de uso do ferro e evitar que o cabo cruze um local por onde alguém vai passar. Se a área escolhida só funciona quando ninguém abre a porta ou atravessa a sala, procure outro ponto. O uso por pouco tempo não torna uma passagem menos necessária. Uma tábua pequena faz mais sentido quando cabe nas atividades da casa, não apenas no quadrado que resta entre elas.",
+        "## O momento em que a tarefa acaba",
+        "Depois de desligar o ferro, siga as instruções de manuseio e deixe-o esfriar completamente no apoio indicado pelo fabricante, em local apropriado e fora do alcance de crianças e animais. A tábua e o seu revestimento também devem estar frios, secos e em condições de serem guardados. Não tente acelerar o recolhimento fechando tudo ainda quente ou envolvendo o ferro em tecido.",
+        "Pode ajudar ter um lugar definido para a roupa que já ficou pronta. Uma peça com cabide pode ir direto ao armário quando estiver nas condições adequadas; outras podem seguir para a superfície onde costumam ser dobradas. Assim, a tábua não precisa virar um segundo móvel de apoio depois que sua função termina. Espere o conjunto esfriar e organize o restante sem pressa. Feche a tábua apenas como está previsto no manual, mantendo mãos e pés longe das articulações durante o movimento.",
+        "Se o local escolhido está sempre ocupado por objetos temporários, vale rever a arrumação ao redor. O espaço para a tábua funciona melhor quando é realmente reservado. Pode haver uma faixa dedicada atrás de uma porta de armário apropriada, um compartimento estreito ou outro local compatível. Não é necessário comprar um móvel novo para isso. Talvez a mudança seja reunir em outro ponto coisas que foram deixando de servir naquele.",
+        "## O que vale procurar na Curadoria",
+        "Entre tantas opções, eu começaria por uma tábua dobrável com dimensões claras nos dois estados, fechada e aberta, trava de funcionamento indicada e pés que possam assentar firmemente no piso escolhido. Uma superfície compacta precisa ainda fazer sentido para as peças que você costuma passar. Confira as instruções de abertura, regulagem, armazenamento e manutenção do revestimento. Se a sua tábua já atende a esses critérios, uma mudança de lugar pode ser suficiente.",
+        "Ao longo das semanas, observe se a tarefa acaba de fato quando o ferro esfria. Se ainda é preciso mover três coisas para guardar a tábua, talvez ela tenha ficado no mesmo lugar inconveniente, só que agora com uma dobra diferente. A casa não precisa parecer maior depois de reorganizada. Basta que, quando chega a noite, seja possível sentar na cadeira que você gosta de usar sem que a tábua ainda esteja esperando por uma decisão."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-27/a-tabua-que-desaparece-depois-do-uso-1.webp",
+          "alt": "Tábua de passar aberta em uma lavanderia clara com camisa de algodão",
+          "caption": "Uma superfície de trabalho que só aparece quando é necessária.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-27/a-tabua-que-desaparece-depois-do-uso-2.webp",
+          "alt": "Tábua dobrada guardada na vertical junto de tecidos",
+          "caption": "Em repouso, a tábua ocupa o espaço estreito que foi reservado para ela.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1227-casa"
+      ],
+      "curatorialNote": "A sugestão é uma referência de formato, não um modelo testado. Meça o vão antes de comprar.",
+      "wordCount": 1135
+    },
+    {
+      "id": "a-1227-a-faixa-que-fica-ao-lado-da-pia",
+      "slug": "a-faixa-que-fica-ao-lado-da-pia",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 27 de dezembro",
+      "date": "27 de dezembro de 2026",
+      "publishedAt": "2026-12-27",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A faixa que fica ao lado da pia",
+      "subtitle": "Prender os fios por um instante pode tornar a lavagem do rosto mais simples, sem transformar o espelho num lugar de cobrança.",
+      "body": [
+        "Há uma hora do dia em que o cabelo parece querer participar de tudo. Você aproxima o rosto da pia e uma mecha desce pela testa; quando tenta afastá-la, já está com as mãos molhadas. A água alcança a raiz de um lado, o cabelo escorre para perto da orelha e o rosto ainda espera pelo primeiro gesto. É uma cena pequena, repetida muitas vezes, especialmente para quem tem franja ou fios curtos junto ao rosto. Acessórios de cabelo costumam entrar na conversa quando queremos sair de casa. Um deles também pode fazer sentido no banheiro, mesmo quando ninguém mais vai vê-lo.",
+        "A faixa que interessa aqui não é a que termina um penteado. É uma peça simples, colocada antes de abrir a torneira e retirada logo depois. Se uma faixa que você já possui funciona bem para isso, não há por que procurar outra. A utilidade é muito concreta: afastar aquilo que cai para a frente enquanto as duas mãos estão ocupadas. O resto do cabelo pode continuar exatamente como estava.",
+        "## Um gesto que começa com as mãos secas",
+        "A primeira vantagem de ter uma faixa ao alcance está na ordem dos movimentos. Antes de lavar o rosto, você deixa a passagem da água desimpedida e coloca o cabelo para trás com as mãos secas. Assim, não precisa interromper o que está fazendo para procurar um elástico na gaveta ou tentar arrumar uma mecha com a ponta do dedo. A faixa é particularmente útil para os fios que não chegam a um rabo de cavalo. Quem usa o cabelo curto talvez conheça melhor essa pequena dificuldade do que quem tem o comprimento necessário para prendê-lo inteiro.",
+        "Não é preciso levar o acessório tão para trás que ele deixe toda a testa exposta. Basta afastar os fios que costumam alcançar o rosto. A posição confortável varia de pessoa para pessoa. Se a faixa pressiona as laterais da cabeça ou fica descendo sobre as sobrancelhas quando você se inclina, tente outra posição. Se ela simplesmente não se acomoda, vale usar uma presilha que já tenha ou até deixar a mecha para o lado durante a lavagem. Uma solução não deve exigir tantos ajustes quanto o próprio incômodo que a motivou.",
+        "A diferença entre prender muito cabelo e conter apenas alguns fios também tem relação com o momento. Quem acorda com o cabelo solto pode precisar reunir mais volume. Quem chega à noite com um coque talvez queira afastar somente as pontas que escaparam junto às têmporas. No segundo caso, não é necessário desmontar um penteado inteiro para colocar a faixa. Experimente o que funciona com a posição em que o cabelo já está, em vez de fazer dele uma tarefa nova.",
+        "## O espelho não precisa orientar tudo",
+        "Na frente da pia há dois trabalhos diferentes. Um é lavar o rosto; o outro é julgar o que se vê quando se está perto do espelho. Convém não confundi-los. A faixa serve bem ao primeiro. Ela permite olhar menos para os fios e fazer o que precisava ser feito. Não há necessidade de usá-la para manter o cabelo afastado durante todo o restante da manhã, nem de encontrar uma maneira especialmente fotogênica de posicioná-la.",
+        "Num banheiro compartilhado, a vantagem de uma peça simples aparece ainda mais. Quando há outra pessoa esperando, você provavelmente não quer abrir uma caixa inteira de acessórios só para encontrar o que vai manter a franja para trás. Uma peça que se coloca sem complicação resolve uma parte da rotina em poucos gestos. É o contrário de transformar o rosto e o cabelo numa sequência de obrigações antes de sair de casa.",
+        "O jeito de lavar o rosto não precisa mudar porque se acrescentou uma faixa. Continue usando os produtos e os cuidados que já fazem parte da sua rotina, de acordo com as suas necessidades e as orientações de cada produto. A faixa não tem a função de cuidar da pele nem de tratar o cabelo. Seu mérito está em facilitar o acesso ao rosto. Quando acabar, tire-a, confira se molhou e siga o dia. Não é preciso fazer uma intervenção no penteado para compensar as marcas que o tecido possa ter deixado.",
+        "## Na curadoria, uma peça de tecido macio",
+        "Na hora de escolher uma faixa, eu procuraria uma de algodão macio ou de tecido absorvente lavável, cuja textura seja agradável também nas bordas. Uma peça larga o suficiente para conter os fios, mas que não seja tão grande que alcance a área que você quer lavar. A abertura deve acomodar a cabeça sem exigir força para passar pelas orelhas. Um ajuste suave é mais interessante do que um elástico muito firme, especialmente num acessório que foi pensado para ser usado durante poucos minutos.",
+        "Se houver um fecho ajustável, observe como as duas partes se encontram. De nada adianta a faixa se ajustar muito bem quando está colocada se é preciso desembaraçar um grupo de fios todas as vezes que ela sai. A costura interna também merece atenção. Dobras grossas e acabamentos rígidos podem incomodar justamente na parte que fica apoiada atrás da cabeça. Não há uma largura ou uma medida ideal para todo mundo. Pense na maneira como a faixa vai passar pela sua cabeça e no cabelo que de fato precisa conter.",
+        "Outra característica que faz diferença é a quantidade de tecido. Uma faixa muito volumosa pode ser agradável ao toque, mas ocupar espaço numa pia pequena e demorar mais para secar depois de molhada. Uma peça simples e leve costuma ser mais fácil de acomodar perto da toalha. A cor pode acompanhar os tons do banheiro ou destoar deles de propósito, para que a peça seja localizada com facilidade. O que importa é que você consiga encontrá-la sem ter de procurar entre os objetos de outras pessoas da casa.",
+        "## Depois do uso, um lugar para secar",
+        "Faz sentido manter a faixa por perto, mas isso não significa deixá-la bem na borda da cuba. Há banheiros em que a água alcança quase toda a bancada. Nesse caso, um gancho pequeno ou um ponto seco e reservado ao lado da toalha pode ser mais adequado. Em casas onde existe pouco espaço, a faixa também pode ficar junto aos acessórios do quarto, desde que, depois de usada, tenha onde secar antes de voltar à gaveta.",
+        "Confira as instruções de lavagem da sua faixa. Se ela se molhou de leve, deixe o tecido aberto e espere secar antes de guardar. Quando precisar lavar, faça isso de acordo com a etiqueta e seque a peça adequadamente. Não há vantagem em comprar várias faixas só para fazer rodízio obrigatório. Para quem usa a mesma peça pela manhã e à noite, vale sobretudo encontrar um lugar no qual ela possa permanecer estendida nesse intervalo. Uma pequena argola de tecido ajuda se a sua bancada já é bastante ocupada.",
+        "Ao voltar ao espelho, você talvez nem lembre que usou a faixa. A água ficou onde precisava ficar, os fios não exigiram atenção a cada movimento e o cabelo pôde seguir sem outro compromisso. É dessa discrição que o acessório tira seu valor. Um objeto que presta um serviço breve, tem onde repousar depois e não exige que o resto do dia seja organizado em função dele."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-27/a-faixa-que-fica-ao-lado-da-pia-1.webp",
+          "alt": "Mulher com faixa de tecido clara junto à pia de banheiro",
+          "caption": "O cabelo fica afastado do rosto durante um gesto simples.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-27/a-faixa-que-fica-ao-lado-da-pia-2.webp",
+          "alt": "Faixa de tecido macio sobre uma superfície clara ao lado de toalha",
+          "caption": "Uma faixa que pode secar entre os usos.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1227-corpo"
+      ],
+      "curatorialNote": "A faixa ilustrada é uma referência editorial de formato, sem alegação de cuidado dermatológico.",
+      "wordCount": 1175
+    },
+    {
+      "id": "a-1227-o-botao-que-muda-a-camisa",
+      "slug": "o-botao-que-muda-a-camisa",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 27 de dezembro",
+      "date": "27 de dezembro de 2026",
+      "publishedAt": "2026-12-27",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O botão que muda a camisa",
+      "subtitle": "Antes de trocar uma peça de roupa inteira, vale olhar para o pequeno acabamento que a mão encontra todas as manhãs.",
+      "body": [
+        "Uma camisa que acompanha vários anos da vida acaba adquirindo alguns sinais particulares. A gola fica mais macia, a dobra das mangas encontra um lugar quase automático e um dos botões pode perder um pouco do brilho que tinha quando a peça chegou ao armário. Às vezes a mudança mais interessante não é substituir a camisa, mas olhar para aquilo que já se pode reparar. Um conjunto de botões novos muda pouco a quantidade de tecido e muito a maneira como a gente percebe a roupa. O gesto pede apenas um cuidado: entender o que a peça já faz bem antes de mexer nela.",
+        "Há camisas em que os botões quase desaparecem na cor do tecido, e outras nas quais formam uma linha visível do pescoço até a cintura. Uma camisa de algodão azul que parece austera com botões totalmente brancos pode ganhar uma superfície mais suave com um acabamento perolado discreto, em tom próximo ao do tecido. Em outra camisa, de colarinho firme e costura bem marcada, esse mesmo brilho talvez acrescente um detalhe de que ela não precisa. Não é a quantidade nem o preço dos botões que determina a beleza do resultado, mas a relação bastante próxima entre o tecido e cada pequeno círculo.",
+        "## A medida que costuma passar despercebida",
+        "Comece colocando a camisa sobre uma superfície plana. Compare um dos botões que estão em bom estado com o botão que precisa de reposição. Uma régua ajuda a conferir o diâmetro; também importa perceber a espessura, a borda e se a peça tem dois furos, quatro furos ou uma haste na parte de trás. Meça mais de um botão. É comum que os punhos ou as pontas do colarinho usem peças menores do que as da frente. Não suponha, portanto, que um único tamanho servirá em todos os lugares só porque os botões parecem iguais a certa distância.",
+        "Abra e feche um botão intacto para lembrar como ele passa pela casa. Uma peça ligeiramente mais grossa ou com uma borda muito diferente pode exigir mais esforço mesmo tendo o mesmo diâmetro. Não alargue as casas com tesoura só para fazer um botão novo caber. Se a compatibilidade não estiver clara, a primeira experiência pode ser com uma única reposição, antes de comprar um conjunto. Uma costureira também pode ajudar a avaliar se o tecido e as casas estão em condições de receber a troca sem a necessidade de uma intervenção maior.",
+        "Procure ainda por um botão de reserva. Algumas camisas trazem um ou dois costurados junto à etiqueta interna, perto da barra ou numa pequena bolsa que acompanhou a compra. Se o objetivo é recompor exatamente a aparência anterior, esse detalhe pode encerrar a busca. Em caso de dúvida entre preservar e alterar o acabamento original, experimente guardar os botões retirados num envelope identificado com o nome ou a descrição da camisa. Assim será mais fácil encontrá-los se um dia você preferir devolver a peça ao seu aspecto anterior. Um detalhe tão pequeno é fácil de confundir com o de outra roupa.",
+        "## A escolha do brilho",
+        "O acabamento perolado não define, por si só, a composição do botão. Há peças de materiais diferentes que produzem uma superfície marfim ou cinza com brilho suave, às vezes quase fosco. Veja a descrição do material e a orientação de conservação, sem atribuir a ele uma origem que não está indicada. Dois botões semelhantes na fotografia da loja podem ser bastante diferentes ao lado da camisa. Um talvez reflita a luz com maior intensidade, o outro tenha um brilho nublado que fica visível apenas quando a pessoa se movimenta.",
+        "Uma boa maneira de escolher é aproximar alguns botões soltos do tecido em luz natural indireta. Tire uma fotografia se precisar comparar depois, mas olhe sobretudo para a peça de perto. Numa camisa branca de trama marcada, um botão branco com brilho muito intenso pode parecer mais solene do que você gostaria. Um acabamento levemente marfim costuma criar uma distinção mais perceptível no branco frio. Se o tecido é quase creme, é possível que a melhor combinação seja justamente a que deixa o botão desaparecer quando visto de frente.",
+        "Para uma camisa de riscas, considere que o botão será colocado sobre várias cores. Um acabamento de tonalidade discreta entre a cor do fundo e a da risca pode reduzir a sensação de que cada botão interrompe o desenho do tecido. Já numa camisa grafite de algodão, uma peça em cinza perolado pode deixar aparecer a construção da frente sem criar o contraste muito evidente de um branco intenso. São aproximações, não regras. O resultado precisa agradar com a calça que você costuma vestir, com a manga dobrada e com a camisa aberta ou fechada até a altura que prefere.",
+        "## A roupa que continua no armário",
+        "Antes de trocar todos os botões, examine onde cada um está costurado. Procure tecido desgastado, linhas rompidas ou marcas deixadas por uma reposição anterior. Uma camisa fina pode ter uma região enfraquecida perto de uma casa. Uma grossa, por outro lado, pode pedir uma forma de fixação diferente da que funciona em tecidos leves. Não presuma que apenas uma agulha e um fio resolvam qualquer situação. Se houver rasgo ou desgaste importante, vale consultar quem faz ajustes em vez de aumentar a tensão sobre uma área aparentemente frágil.",
+        "O modo de alinhavar o novo botão também interfere no desenho da roupa. Um conjunto delicado pode perder parte da graça quando a linha de fixação tem uma cor muito distante da superfície. Em algumas camisas, essa diferença faz parte de uma escolha intencional de acabamento; em outras, o fio deve ficar em segundo plano. Observe a costura dos botões originais e, se decidir mandar fazer a troca, leve a camisa junto com a referência de como gostaria que ficasse. É uma conversa mais precisa do que pedir apenas botões novos. O mesmo vale se você fizer o ajuste em casa e já tiver alguma experiência de costura.",
+        "## Curadoria: botões simples de acabamento perolado",
+        "Uma boa seleção para reposição é um pequeno conjunto de botões de camisa de dois ou quatro furos, com acabamento perolado discreto e diâmetro compatível com os originais. Confira as dimensões, a espessura e as indicações de lavagem antes da compra. Conte quantos botões são necessários e quantos têm medidas diferentes; se houver disponibilidade, guarde uma ou duas unidades extras de cada tamanho usado. Reserve a troca do conjunto inteiro para quando ela realmente fizer sentido. Uma camisa que precisa apenas de um botão pode continuar bonita com uma reposição bem escolhida, sem que os demais precisem sair.",
+        "Quando vestir a camisa outra vez, observe como ela fecha no trecho em que foi reparada e se a frente continua repousando naturalmente sobre o corpo. Pode ser que ninguém note a mudança. Talvez você mesma esqueça que um dia procurou o tamanho daquele pequeno botão. Isso também é uma boa medida do resultado. A camisa voltou a fazer parte dos dias comuns, não como uma novidade que precisa ser exibida, mas como uma peça que ainda tem muito a acompanhar."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-27/o-botao-que-muda-a-camisa-1.webp",
+          "alt": "Mão aproxima um botão de uma camisa de algodão listrada",
+          "caption": "Um detalhe pequeno pode mudar como o tecido é percebido.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-27/o-botao-que-muda-a-camisa-2.webp",
+          "alt": "Botões claros de quatro furos junto a punho de camisa e linha",
+          "caption": "Antes de trocar, confira a medida e o acabamento.",
+          "width": 506,
+          "height": 330
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1227-estilo"
+      ],
+      "curatorialNote": "A aparência perolada é uma referência visual e não implica que o material seja madrepérola natural.",
+      "wordCount": 1152
+    },
+    {
+      "id": "a-1227-o-pouco-azeite-que-chega-a-mesa",
+      "slug": "o-pouco-azeite-que-chega-a-mesa",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 27 de dezembro",
+      "date": "27 de dezembro de 2026",
+      "publishedAt": "2026-12-27",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O pouco azeite que chega à mesa",
+      "subtitle": "Um galheteiro pequeno, uma porção suficiente e o cuidado com a última gota: servir o azeite à parte sem complicar a rotina.",
+      "body": [
+        "Na mesa de domingo, o azeite costuma chegar depois da primeira garfada. Alguém prova o tomate, pede um pouco e recebe a garrafa que estava perto do fogão. A mão inclina um tanto a mais do que pretendia, a última gota fica no gargalo e, quando a garrafa volta a seu lugar, há uma pequena marca no tecido da mesa. É um acontecimento banal, mas diz muito sobre a diferença entre um recipiente que serve para guardar e outro que ajuda a servir.",
+        "Há almoços em que o azeite entra no preparo e não precisa aparecer entre os pratos. Em outros, chega justamente porque duas pessoas gostam de temperar de maneiras diferentes. Basta um pouco para acompanhar a entrada, a fatia de pão ou os legumes que vieram à mesa sem um tempero definitivo. A ideia de um pequeno galheteiro nasce dessa liberdade: trazer só o que se imaginou usar, em um recipiente que permita acrescentar o azeite aos poucos.",
+        "## Antes de pôr o azeite na mesa",
+        "O primeiro cuidado não está na escolha do galheteiro. Está em decidir se ele é realmente necessário. Se há uma garrafa de tamanho confortável, com uma tampa fácil de abrir e um gargalo que permite servir sem derramar, talvez seja melhor levá-la à mesa tal como veio. Um recipiente a mais representa uma coisa a mais para limpar e não precisa fazer parte da rotina de todas as casas.",
+        "Quando o azeite é comprado em recipiente grande, porém, servir diretamente dele pode ser incômodo. Pense numa mesa para duas ou três pessoas, com salada e arroz, onde não há muito espaço entre os pratos. A garrafa de origem pode ficar no lugar de costume e uma pequena quantidade ser transferida para um galheteiro limpo e seco, se as condições de conservação previstas no rótulo permitirem esse uso. Observe o que diz a embalagem original sobre o produto. O recipiente de mesa não deve substituir a forma de conservação indicada pelo fabricante.",
+        "Não é preciso preencher o galheteiro até a altura do gargalo. Comece com a quantidade que parece suficiente para aquele almoço. Se houver necessidade de mais, é possível preparar outra porção usando um recipiente adequado. Encher o pequeno vidro apenas para que ele pareça completo não traz vantagem ao serviço. Aliás, a mesa talvez se beneficie mais de um pequeno galheteiro que termina vazio do que de uma garrafa cheia que precisa ficar esperando a próxima refeição.",
+        "## O bico dosador muda o gesto",
+        "Quem já tentou servir uma gota de azeite sobre uma única fatia de tomate sabe que a velocidade com que ele sai nem sempre acompanha a intenção da mão. Um bico dosador pode ajudar a orientar o fio, mas não há um formato que funcione da mesma maneira em todos os recipientes. A maneira como o líquido entra no gargalo, a inclinação necessária e a existência de uma pequena peça para fechar a abertura influenciam o gesto.",
+        "Ao olhar um galheteiro, imagine a posição em que ele será usado. O recipiente deve permitir que a mão permaneça firme enquanto se inclina o vidro e volta a colocá-lo na vertical. Um bico muito comprido pode chegar perto demais do prato, enquanto um gargalo sem espaço para os dedos torna incômoda a retirada da tampa. Não é preciso antecipar cada movimento. Basta perguntar se o conjunto parece fácil de recolocar no lugar depois de servir.",
+        "Um bico dosador removível tem outra vantagem prática: permite alcançar partes que ficam escondidas quando ele está encaixado no recipiente. Antes de levar um modelo novo para casa, confira como se desmonta, quais peças devem ser retiradas e o que o fabricante recomenda para a limpeza. Um acabamento discreto pode ser bonito quando visto por fora, mas deixa de interessar se torna difícil o acesso ao interior da peça.",
+        "## O lugar do azeite entre os pratos",
+        "Um galheteiro pequeno pode ficar num pratinho, principalmente se depois do uso houver uma gota no gargalo ou na parte externa do vidro. Esse apoio não precisa ser um objeto próprio para azeite. Um pequeno prato que já faça parte da louça costuma ser suficiente. O importante é que o vidro repouse de maneira estável e que ninguém precise se esticar sobre uma travessa quente para alcançá-lo.",
+        "Em uma mesa comprida, deixe o recipiente junto do prato de legumes ou salada. Quando alguém o pedir, passe-o pelo espaço livre entre os pratos, em vez de incliná-lo sobre a comida de outra pessoa. A simplicidade do azeite servido à parte está justamente em evitar que todos recebam o mesmo tempero. Há quem prefira o tomate sem nada, quem goste de pôr azeite no arroz e quem reserve o pequeno fio para a última fatia de pão.",
+        "Depois de servir, vale olhar se ficou uma gota na parte externa do bico. Se necessário, limpe a parte de fora com material limpo adequado, sem colocar tecido ou papel dentro da abertura. Não se trata de manter a mesa impecável a cada minuto. Uma gota também faz parte do almoço. A ideia é impedir que o recipiente continue passando de mão em mão com a lateral escorregadia e que as marcas de azeite se espalhem por outros objetos.",
+        "## O cuidado depois do almoço",
+        "Quando a mesa é recolhida, é fácil esquecer o galheteiro no canto da bancada. Antes de simplesmente guardá-lo, verifique o que restou. Não complete azeite antigo com azeite novo: em vez disso, cuide da porção restante conforme as instruções da embalagem original. Só devolva ao recipiente original se o rótulo indicar expressamente que isso é adequado. Na ausência dessa orientação, não faça a devolução por hábito.",
+        "A limpeza merece entrar na rotina da peça. Retire o bico quando isso estiver previsto no seu modo de uso, lave as partes conforme as instruções dos materiais e deixe que sequem por completo antes de usar novamente. Um galheteiro cujo interior não pode ser alcançado facilmente talvez exija mais cuidado do que a casa deseja assumir. Se isso for um empecilho, voltar à garrafa original não é desistir de um ritual. É preservar a simplicidade que o motivou.",
+        "## Na Curadoria: um galheteiro de vidro escuro",
+        "Para quem prefere servir o azeite numa peça própria, procuraria um galheteiro pequeno de vidro escuro, com bico dosador removível e tampa. A cor escura pode ter uma presença discreta junto a louças e toalhas claras, mas, por si só, não garante determinadas condições de conservação. Antes de escolher, olhe as dimensões externas, a estabilidade da base, a facilidade de abrir e fechar a tampa e as orientações de uso. Prefira uma capacidade que faça sentido para a mesa, não para a quantidade de azeite adquirida de uma só vez.",
+        "Também é importante conseguir ver, dentro do limite que o acabamento do vidro permite, quanto foi colocado. Se o modelo escolhido dificulta essa observação, uma porção medida antes de transferir pode facilitar o serviço. Evite comprar um conjunto completo só para ter uma peça de azeite. Uma pequena garrafa que cabe na mesa e na mão basta.",
+        "O almoço pode acabar sem que ninguém faça um comentário sobre o galheteiro. Talvez tenha sido sua melhor contribuição: levou um pouco de azeite ao lugar onde ele fazia falta, permitiu que cada pessoa temperasse o próprio prato e saiu da mesa sem levar consigo a atenção de todos."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-27/o-pouco-azeite-que-chega-a-mesa-1.webp",
+          "alt": "Galheteiro de vidro escuro numa mesa com salada e pão",
+          "caption": "O azeite pode chegar à mesa em pequena quantidade.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-27/o-pouco-azeite-que-chega-a-mesa-2.webp",
+          "alt": "Pequeno galheteiro escuro de bico metálico junto a prato branco",
+          "caption": "Um bico discreto facilita o gesto de servir.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1227-ritual"
+      ],
+      "curatorialNote": "A seleção é uma referência editorial, sem garantia de conservação. Não complete resíduos de azeite antigo.",
+      "wordCount": 1185
+    },
+    {
+      "id": "a-1227-o-rolo-de-papel-que-nao-sai-do-lugar",
+      "slug": "o-rolo-de-papel-que-nao-sai-do-lugar",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 27 de dezembro",
+      "date": "27 de dezembro de 2026",
+      "publishedAt": "2026-12-27",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O rolo de papel que não sai do lugar",
+      "subtitle": "Na bancada pequena, um porta-rolo faz sentido quando permite tirar o papel e devolver a mão ao que estava fazendo, sem ocupar o espaço de preparar a comida.",
+      "body": [
+        "Há um pequeno intervalo entre perceber que alguma coisa caiu na bancada e começar a limpá-la. É nele que a mão procura um pano, uma esponja ou uma folha de papel. Se o rolo estiver deitado atrás da cafeteira, costuma vir com ele uma pilha de guardanapos ou o fio de um aparelho. Se estiver em pé, mas sem apoio, pode tombar justamente quando alguém puxa a ponta. São inconvenientes pequenos que se tornam mais perceptíveis quando a cozinha está cheia ou quando se tem uma das mãos ocupada com outra tarefa.",
+        "O papel de cozinha não precisa ser tratado como resposta para qualquer limpeza. Um pano limpo, destinado à tarefa adequada, pode bastar para enxugar a bancada depois de lavada ou secar uma gota de água. O papel tem lugar quando preferimos usar uma folha e descartá-la depois, conforme o que estamos limpando. É mais fácil fazer essa distinção se tanto o pano quanto o rolo estiverem em pontos conhecidos da cozinha. Assim, a primeira coisa que a mão encontra não precisa ser sempre a que acaba sendo usada.",
+        "## A bancada vista de onde se trabalha",
+        "Para escolher a posição do rolo, observe uma refeição comum. Onde você costuma deixar a saladeira enquanto corta os ingredientes? Em qual lado da pia apoia um utensílio que acaba de enxaguar? Há uma parte da bancada que parece livre até o momento em que chega a tábua. Outra pode ser quase sempre vazia, mas fica atrás de uma chaleira e só permite alcançar o papel passando o braço por cima do aparelho. Uma quina pouco disputada e alcançável sem cruzar por superfícies quentes é um candidato melhor.",
+        "Se a cozinha é pequena, vale testar a posição antes com o rolo que você tem. Deixe-o num canto seco, com folga em relação à borda, e experimente abrir o armário, usar os equipamentos próximos e colocar a tábua no ponto habitual. Na hora de trabalhar, note se ainda consegue pegar o papel sem afastar nada. Preserve as áreas reservadas ao uso seguro dos equipamentos, inclusive as distâncias de fontes de calor indicadas nos manuais. Um rolo de papel precisa ficar ao alcance da mão, mas longe da chama, do calor e dos respingos frequentes.",
+        "Às vezes, a bancada tem espaço suficiente no comprimento e falta profundidade. Uma base circular de apenas alguns centímetros a mais pode impedir que uma travessa seja apoiada inteira no lugar de sempre. Use um pedaço de papel para desenhar o contorno aproximado do suporte que considera comprar e coloque o molde onde ele ficaria, retirando-o antes de começar a cozinhar. Olhe também para cima, especialmente quando a bancada fica sob um armário. A altura disponível tem que permitir retirar o rolo vazio e encaixar um novo sem bater na prateleira.",
+        "## O que acontece quando a ponta é puxada",
+        "Um suporte vertical tem uma vantagem muito concreta: o rolo permanece apoiado por uma base enquanto gira para entregar o papel. Essa vantagem diminui quando a base desliza ou quando toda a peça se inclina no momento em que alguém puxa a folha. O problema pode estar na superfície escolhida, na maneira de puxar ou no próprio suporte. Compare opções com uma base suficientemente larga em relação à altura total, estável sobre uma superfície plana, e procure uma descrição clara da forma de uso. Alguns suportes contam com uma parte feita para auxiliar no corte, outros dependem de segurar o rolo enquanto se destaca a folha.",
+        "Não é necessário que toda cozinha tenha um mecanismo sofisticado para retirar papel com uma mão. Se as duas mãos estiverem livres na maior parte do tempo, um suporte simples pode desempenhar bem a função. Quando uma mão costuma estar ocupada com ingredientes, não vale tentar compensar um suporte instável puxando mais depressa ou apoiando-o em outro objeto. Termine a ação que estiver fazendo e pegue o papel com as mãos disponíveis. Repare também se o papel gira de maneira regular, sem ficar travado na haste ou escapar para cima. Isso ajuda a avaliar se o rolo e o suporte realmente combinam.",
+        "A medida do tubo de papelão que existe no centro do rolo merece atenção antes da compra. A haste precisa entrar nele e deixar a folga necessária para o movimento previsto pelo fabricante do suporte. Confira também o diâmetro externo de um rolo novo, quando ainda tem todas as folhas. Um suporte que acomoda bem o último trecho de papel pode ficar apertado na primeira semana de uso, especialmente se houver um braço lateral. Essas informações importam mais do que a aparência do porta-rolo visto sozinho na fotografia.",
+        "## Trocar sem desmontar a cozinha",
+        "A peça da curadoria é um porta-rolo vertical, de base estável e lavável, com haste compatível com o tubo dos rolos usados na casa. Ao escolher um modelo, verifique as dimensões da base, a altura montada, a maneira de colocar um rolo novo e as instruções de limpeza. Materiais diferentes pedem cuidados diferentes. Mesmo quando a base é lavável, o suporte pode ter feltro, borracha ou uma parte interna que não deve permanecer submersa. A facilidade de retirar a peça da bancada e limpar a superfície embaixo conta muito na rotina.",
+        "Reserve um lugar para os rolos de reposição que seja seco e fique protegido de respingos. Se eles são guardados na embalagem original, pode ser mais fácil perceber quantos ainda restam antes das compras. Pense na troca como parte da rotina, não como uma pequena reforma do canto: retire o tubo vazio, limpe o apoio se necessário e coloque a reposição somente quando o suporte estiver seco. Evite encaixar um rolo novo por cima de uma superfície úmida ou suja. Quando algum líquido alcançar o papel, retire e descarte a parte afetada, ou o rolo inteiro se não for possível distinguir até onde foi o contato.",
+        "Uma bancada com menos objetos nem sempre é a melhor solução para alguém que cozinha todos os dias. Pode fazer sentido ter ali apenas os itens que voltam à mão com frequência, desde que cada um tenha o espaço necessário para ser usado. Se o suporte atual já funciona, talvez baste deslocá-lo alguns centímetros em vez de comprar outro. Uma semana de uso revela bastante: veja se a base continua na mesma posição, se você encontra o pano quando precisa dele e se ainda há lugar para apoiar a assadeira.",
+        "Se mais de uma pessoa prepara as refeições, vale combinar a posição e observar se ela também serve à mão de quem trabalha do outro lado da pia. O melhor lugar pode mudar quando a família muda o uso da bancada ou passa a usar uma cafeteira maior.",
+        "No fim, a presença do porta-rolo na cozinha interessa menos do que a ausência de uma pequena dificuldade. A mão alcança o que precisa, o recipiente fica no lugar previsto e a bancada continua disponível para o próximo gesto. O papel pode ser apenas papel: algo que a gente usa quando faz sentido e que, no resto do dia, não pede atenção."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-27/o-rolo-de-papel-que-nao-sai-do-lugar-1.webp",
+          "alt": "Mão retira papel de um porta-rolo vertical na bancada da cozinha",
+          "caption": "O papel fica perto de onde é usado, sem tomar o caminho da bancada.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-27/o-rolo-de-papel-que-nao-sai-do-lugar-2.webp",
+          "alt": "Porta-rolo vertical de base firme com rolo branco",
+          "caption": "Uma base estável ajuda a manter o suporte no lugar.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1227-casa2"
+      ],
+      "curatorialNote": "Ilustração de um tipo de suporte, não teste de estabilidade de produto específico.",
+      "wordCount": 1147
+    },
+    {
       "id": "a-1226-a-batida-que-a-porta-do-armario-deixa-de-fazer",
       "slug": "a-batida-que-a-porta-do-armario-deixa-de-fazer",
       "pillar": "Casa",
@@ -9172,6 +9452,76 @@ window.LAVI_EDICOES = {
       "alt": "Forma compacta de gelo com tampa removível sobre bancada",
       "imageWidth": 506,
       "imageHeight": 330
+    },
+    {
+      "id": "p-1227-casa",
+      "slug": "p-1227-casa",
+      "name": "Tábua de passar dobrável de pés firmes",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Organização",
+      "why": "Uma tábua que abre apenas quando é usada e guarda-se sem ocupar a circulação.",
+      "spec": "Escolha dimensões abertas e fechadas compatíveis com a casa, trava de abertura e apoio estável; consulte o manual.",
+      "img": "/edicoes/2026-12-27/a-tabua-que-desaparece-depois-do-uso-2.webp",
+      "alt": "Tábua dobrada guardada na vertical junto de tecidos",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1227-corpo",
+      "slug": "p-1227-corpo",
+      "name": "Faixa macia lavável para o cabelo",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Cuidado cotidiano",
+      "why": "Segura os fios sem transformar a rotina diante da pia em uma cerimônia.",
+      "spec": "Tecido macio lavável, ajuste confortável e sem costuras ásperas; seque conforme a etiqueta.",
+      "img": "/edicoes/2026-12-27/a-faixa-que-fica-ao-lado-da-pia-2.webp",
+      "alt": "Faixa de tecido macio sobre uma superfície clara ao lado de toalha",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1227-estilo",
+      "slug": "p-1227-estilo",
+      "name": "Conjunto de botões de camisa com acabamento perolado",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Acabamento",
+      "why": "Uma reposição discreta ajuda a recuperar a continuidade de uma camisa já querida.",
+      "spec": "Compare o diâmetro, espessura, cor e número de furos com o original; confira a passagem pela casa do botão.",
+      "img": "/edicoes/2026-12-27/o-botao-que-muda-a-camisa-2.webp",
+      "alt": "Botões claros de quatro furos junto a punho de camisa e linha",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1227-ritual",
+      "slug": "p-1227-ritual",
+      "name": "Galheteiro pequeno de vidro escuro com bico removível",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Mesa cotidiana",
+      "why": "Uma pequena quantidade de azeite pode circular à mesa sem a embalagem maior.",
+      "spec": "Bico dosador removível, tampa compatível e interior que permita limpeza e secagem; siga o rótulo do azeite.",
+      "img": "/edicoes/2026-12-27/o-pouco-azeite-que-chega-a-mesa-2.webp",
+      "alt": "Pequeno galheteiro escuro de bico metálico junto a prato branco",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1227-casa2",
+      "slug": "p-1227-casa2",
+      "name": "Porta-rolo vertical com base estável lavável",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Cozinha",
+      "why": "Deixa o papel ao alcance quando ele é necessário sem consumir uma gaveta inteira.",
+      "spec": "Base firme, haste compatível com diâmetro interno e altura do rolo; procure superfícies fáceis de limpar.",
+      "img": "/edicoes/2026-12-27/o-rolo-de-papel-que-nao-sai-do-lugar-2.webp",
+      "alt": "Porta-rolo vertical de base firme com rolo branco",
+      "imageWidth": 506,
+      "imageHeight": 610
     }
   ],
   "featured": [
