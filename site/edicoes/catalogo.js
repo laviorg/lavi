@@ -1,6 +1,287 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1228-a-escova-que-alcanca-o-fundo-da-garrafa",
+      "slug": "a-escova-que-alcanca-o-fundo-da-garrafa",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 28 de dezembro",
+      "date": "28 de dezembro de 2026",
+      "publishedAt": "2026-12-28",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A escova que alcança o fundo da garrafa",
+      "subtitle": "Uma garrafa estreita pode ser agradável de usar e difícil de cuidar. Vale escolher a escova pensando no caminho até o fundo e na volta.",
+      "body": [
+        "Há dias em que a garrafa volta para a pia depois de acompanhar a manhã inteira. Vem de dentro de uma bolsa, do lado da mesa de trabalho ou do quarto onde alguém a deixou na noite anterior. É fácil enxaguar o gargalo e pôr a garrafa para secar. O que acontece lá embaixo, no encontro entre a parede e a base, nem sempre é tão fácil de ver. Uma esponja passa pela boca, mas a mão não passa. E, quando tudo parece limpo por fora, ainda falta um gesto que aquele formato não facilita.",
+        "O mesmo acontece com a jarra que usamos para servir água no almoço. Ela tem a boca pequena de que gostamos, não ocupa tanto espaço na geladeira e parece bonita ao lado dos copos. Na hora de lavar, porém, é complicado alcançar o fundo. Nesse momento, o que importa é ter à mão um utensílio proporcional ao objeto, não um conjunto de cinco escovas que vivem num armário distante.",
+        "Uma escova de cabo longo pode ocupar um lugar modesto na cozinha. Para que faça sentido, precisa entrar no recipiente, alcançar os pontos que você quer lavar e sair de novo sem exigir força. São movimentos simples e diferentes entre si. A escolha começa por observar a garrafa, mais do que pela aparência da escova.",
+        "## A medida da parte que não aparece",
+        "Separe a garrafa que mais usa e veja como ela é construída. Uma boca estreita pode se abrir num corpo bastante largo. O inverso também acontece em recipientes de formato quase cilíndrico, nos quais as paredes permanecem próximas do gargalo. A escova que chega bem às laterais de um pode passar folgada no outro, tocando apenas uma faixa do interior. Uma cabeça grande demais talvez nem atravesse a entrada.",
+        "Observe as medidas da boca, do corpo e da altura útil. Confira na descrição da escova a largura da cabeça, a extensão do cabo e o tamanho do trecho que efetivamente traz cerdas. A medida total do utensílio não é a mesma que a distância alcançada dentro da garrafa. Parte do cabo precisa permanecer do lado de fora, onde a mão consegue segurá-lo e conduzir o movimento de maneira confortável.",
+        "O desenho da ponta também merece atenção. Certas garrafas têm uma transição arredondada entre o fundo e as laterais; outras apresentam um encontro mais marcado. As cerdas dispostas em torno da ponta podem oferecer contato diferente das que aparecem apenas nas laterais. Isso não significa que toda escova arredondada seja adequada para todo recipiente. O conjunto precisa permitir alcançar o interior sem forçar o gargalo nem empurrar partes rígidas contra a superfície.",
+        "Se você já tem uma escova, vale experimentar o movimento no recipiente frio e vazio, observando se ela alcança o fundo e sai sem prender. Se o cabo termina muito perto da boca, talvez falte espaço para segurar. Se as cerdas se prendem no gargalo, não insista puxando de repente. Essa dificuldade já é informação suficiente para reconsiderar a combinação.",
+        "## O material não é só questão de aparência",
+        "Antes da primeira lavagem, confira o que informa o fabricante sobre a conservação do recipiente. Há garrafas de vidro simples, de aço inoxidável, de plástico e de outros materiais. Algumas têm revestimentos internos ou componentes que não devem receber cerdas abrasivas. Uma escova macia ao toque não está automaticamente indicada para qualquer acabamento. Siga as instruções da garrafa e as indicações de uso do utensílio.",
+        "O mesmo vale para o produto de limpeza e a temperatura da água. Não é necessário improvisar uma mistura mais forte porque o recipiente é comprido ou porque você não consegue ver cada canto. Use a forma de lavagem indicada para aquele material. Quando há uma marca persistente ou algo que não se consegue remover, procure a orientação de quem fez a peça antes de tentar raspar sua superfície com um objeto que não foi escolhido para isso.",
+        "Quando a garrafa tem tampa, vedação ou canudo, há outros pontos que não pertencem à escova principal. Observe se o fabricante prevê a retirada desses componentes para a lavagem e como orienta montá-los depois. Algumas peças podem precisar de um utensílio mais estreito e de outro tipo de cuidado. Se não houver instrução para desmontar uma tampa, não force suas partes. O fato de uma vedação parecer removível não garante que possa ser retirada.",
+        "Uma pequena vantagem de ter a escova certa por perto é que a limpeza deixa de depender tanto de encontrar outra coisa na cozinha que caiba no gargalo. Ao mesmo tempo, é importante não confundir o acesso ao fundo com a certeza de que todo tipo de resíduo foi removido. A limpeza depende da peça, dos materiais e do método adotado. A escova é um auxílio para alcançar algumas superfícies, não uma promessa de desinfecção.",
+        "## O caminho de volta para a pia",
+        "Depois da lavagem, enxágue o recipiente segundo as orientações de cuidado e confira a saída da água. Uma garrafa muito estreita, apoiada de boca para baixo diretamente sobre uma superfície plana, pode ficar sem espaço para escoar. Vale procurar no escorredor um lugar firme onde ela fique na posição permitida pelo fabricante, sem precisar equilibrá-la sobre outros objetos. Deixe as peças secarem do modo indicado antes de fechar e guardar a garrafa.",
+        "A escova também precisa voltar limpa da tarefa. Enxágue as cerdas e observe se permanecem resíduos entre elas. Siga as instruções próprias para a limpeza do utensílio e deixe-o secar no local recomendado. Uma escova que fica escondida no fundo de um copo fechado por outras escovas pode ser difícil de examinar e de recuperar na lavagem seguinte. Dedicar-lhe um ponto acessível da área de serviço facilita tanto o uso quanto o cuidado.",
+        "Se você só tem uma jarra estreita que usa de vez em quando, talvez a escova não precise morar permanentemente junto da torneira. Pode ficar num compartimento próximo, desde que possa ser guardada conforme as orientações de conservação e já esteja seca. Numa cozinha em que as garrafas aparecem todos os dias, uma solução simples que se integra ao escorredor pode ser mais conveniente. A escolha deve seguir a rotina, não o desejo de que a pia pareça sempre desocupada.",
+        "## Uma escova para procurar na Curadoria",
+        "Eu começaria por uma escova de cabo longo, cabeça proporcional ao gargalo, cerdas flexíveis e espaçadas de forma que se possa enxaguá-las conforme as orientações de cuidado. Prefira uma descrição que informe as dimensões, os materiais compatíveis e como lavar e secar o utensílio. Se você tem recipientes muito diferentes em casa, confira se o mesmo modelo serve para eles antes de comprar um conjunto.",
+        "Observe, por fim, o modo de guardar a escova. Nenhum detalhe de acabamento importa mais que poder segurá-la bem, enxaguá-la e encontrar seu lugar quando a tarefa acaba. A peça que vale a escolha é aquela que se ajusta aos objetos que a casa já usa.",
+        "Amanhã, quando a garrafa estiver ao lado das chaves ou a jarra voltar à mesa, ninguém precisará reparar no utensílio que ficou na cozinha. Está ali para o momento em que a água acabar. Uma boa escova não precisa conquistar um lugar de destaque. Basta alcançar o pedaço da garrafa que antes ficava distante da mão."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-28/a-escova-que-alcanca-o-fundo-da-garrafa-1.webp",
+          "alt": "Garrafa de vidro e escova comprida sobre bancada clara de cozinha",
+          "caption": "Uma escova cabe na rotina quando também cabe no gargalo.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-28/a-escova-que-alcanca-o-fundo-da-garrafa-2.webp",
+          "alt": "Escova de cabo longo próxima ao gargalo de uma garrafa transparente",
+          "caption": "A cabeça e o cabo precisam trabalhar juntos até o fundo.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1228-casa"
+      ],
+      "curatorialNote": "Antes de escolher, compare a largura da cabeça com o gargalo e a profundidade da garrafa; reserve um lugar ventilado para deixar a escova secar.",
+      "wordCount": 1174
+    },
+    {
+      "id": "a-1228-a-lixa-que-encontra-lugar-na-necessaire",
+      "slug": "a-lixa-que-encontra-lugar-na-necessaire",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 28 de dezembro",
+      "date": "28 de dezembro de 2026",
+      "publishedAt": "2026-12-28",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A lixa que encontra lugar na nécessaire",
+      "subtitle": "Um acessório pequeno, escolhido pelo toque e guardado com cuidado, pode resolver um incômodo comum sem exigir uma rotina de manicure.",
+      "body": [
+        "Você percebe primeiro pela roupa. A mão passa pela manga de uma camisa e uma unha fica presa num fio. Ou a ponta do dedo encontra uma borda irregular enquanto fecha a bolsa. São pequenos incidentes que acontecem muito longe do momento que talvez tenha reservado para cuidar das unhas. Não significam que você deveria estar com as mãos sempre arrumadas. Significam apenas que há uma aresta incomodando, e que encontrar uma lixa por perto pode encurtar bastante a história.",
+        "A nécessaire que já acompanha o dia raramente admite mais um objeto sem reclamar. Há um protetor labial, uma escova, chaves que entraram de última hora e um canto no qual se esperava guardar alguma coisa mais comprida. A lixa vale procurar por esse canto não pela ideia de ter as unhas sempre impecáveis, mas pela frequência com que um detalhe na ponta de um dedo interfere no que estamos fazendo. Para quem trabalha com tecidos, por exemplo, uma borda áspera não é só um assunto do espelho. É algo que se nota ao manusear uma peça.",
+        "## Resolver o detalhe, não reorganizar as mãos",
+        "Se há uma pequena irregularidade numa unha, não é preciso decidir naquele instante como serão todas as outras. Uma lixa fina permite trabalhar apenas o ponto que está incomodando. Sente-se num lugar firme, com iluminação suficiente para enxergar o que quer ajustar. Apoie a mão e faça movimentos leves, conferindo de vez em quando o resultado. Às vezes, a diferença que você procura é tão pequena que não vale insistir depois que deixa de senti-la.",
+        "O acabamento de uma unha tem muito a ver com o que cada pessoa acha confortável. Quem tem unhas curtas talvez prefira acompanhar a linha que já existe em vez de definir um formato. Quem usa as unhas compridas pode desejar apenas suavizar um cantinho que começa a prender na roupa. A preferência pode ser diferente nas duas mãos. A atividade aqui é tão comum quanto aparar a ponta de um fio solto na manga: cuidar do que está atrapalhando, sem transformar tudo o que se vê em algo que precisa ser modificado.",
+        "Também há momentos em que faz mais sentido não usar a lixa. Se você está no ônibus, tentando se segurar com a outra mão, espere até chegar a um lugar estável. Se a iluminação não permite enxergar bem a borda da unha, deixe para depois. E, se houver dor ou uma lesão, não trate isso como uma simples irregularidade a ser lixada. O acessório foi escolhido para uma tarefa modesta. Não cabe a ele resolver tudo o que pode acontecer com as unhas.",
+        "## O tamanho importa menos do que parece",
+        "Uma lixa muito comprida pode parecer confortável quando está apoiada na bancada de casa, mas encontra mais dificuldade para caber numa bolsa pequena. A versão compacta merece atenção justamente porque pode seguir com você sem tomar conta da nécessaire. O tamanho ideal, porém, não é necessariamente o menor que encontrar. Uma lixa curta demais pode exigir que os dedos se aproximem da superfície que se está usando, sem deixar um bom apoio para a mão.",
+        "Imagine a maneira como você a seguraria numa mesa comum. A peça precisa ter um espaço suficiente para o polegar e os outros dedos, sem ficar dançando na mão. Quando houver um cabo ou uma parte lisa destinada à pega, observe sua forma. Uma borda reta e discreta parece bonita numa fotografia de catálogo, mas a experiência de segurar o objeto é mais importante para saber se ele pode acompanhar o dia.",
+        "Também vale distinguir o tamanho da lixa do tamanho do estojo. Algumas peças ocupam pouco espaço sozinhas, mas a proteção que vem com elas acrescenta comprimento e largura. Meça ou compare o conjunto com o lugar em que pretende guardá-lo. Uma bolsa com bolsos internos estreitos pode acomodar muito bem um estojo plano; uma nécessaire de abertura curta talvez não permita introduzi-lo de uma vez. Escolher pela embalagem completa evita que a lixa acabe sempre do lado de fora da proteção.",
+        "## Na curadoria, uma lixa de vidro",
+        "Eu escolheria uma lixa de vidro de acabamento fino, com as extremidades bem acabadas e um estojo compatível. A superfície não precisa parecer exuberante. Uma peça simples, que deixe claro onde apoiar os dedos e onde lixar, é suficiente. Vale consultar a descrição do fabricante para entender a finalidade da superfície e os cuidados de manutenção. Existem lixas destinadas a tarefas diferentes, e uma destinada a um trabalho intenso não é necessariamente a melhor companhia para uma aresta pequena no meio da tarde.",
+        "O vidro pede uma atenção particular no transporte. A lixa deve voltar ao estojo depois do uso, e o estojo deve encontrar uma posição em que não fique esmagado por objetos pesados. Evite deixá-la solta junto às chaves ou no fundo da bolsa, onde acaba recebendo tudo o que se guarda por cima. Se já existe um estojo em casa, confira se a lixa fica firme dentro dele sem precisar forçar a entrada. Uma proteção específica para suas medidas pode ser mais sensata do que um recipiente muito maior, em que a peça se movimenta livremente.",
+        "Se a lixa sofrer uma queda, observe seu estado antes de voltar a usá-la. Uma lasca ou uma rachadura é motivo para deixar a peça de lado. Não vale tentar corrigir a própria superfície do vidro para continuar usando o acessório. E não é necessário trocar uma boa lixa que já tenha apenas porque a de vidro parece uma alternativa interessante. O critério é o acabamento que você consegue fazer com leveza e a possibilidade de guardar o objeto de maneira adequada.",
+        "## Um objeto pessoal, com endereço certo",
+        "A lixa pode acompanhar a bolsa todos os dias ou permanecer na nécessaire que sai de casa apenas durante viagens. Seja qual for a escolha, convém que seja de uso pessoal. Numa casa onde mais de uma pessoa divide o banheiro, uma forma simples de distinguir os estojos evita confusão. Não há necessidade de colocar nomes em tudo; peças guardadas em lugares diferentes já resolvem boa parte dessa questão.",
+        "Após usar, retire os resíduos e cuide da lixa seguindo as orientações do fabricante. Deixe que seque, caso tenha sido lavada, antes de devolvê-la à proteção. Escolha um lugar estável na bancada para realizar esse pequeno cuidado, especialmente quando as mãos estão molhadas. A nécessaire não deve virar o lugar em que se acumulam objetos que ainda precisam ser limpos ou secos. Nesse sentido, é útil deixar o estojo ao lado da peça enquanto está fora, como um lembrete de que as duas voltam juntas para a bolsa.",
+        "Há uma beleza bastante prática em saber onde está um objeto quando precisamos dele. Se você lembra de ter uma lixa, mas precisa tirar cinco coisas da bolsa para encontrá-la, talvez seja hora de escolher outro bolso, não de comprar outra lixa. Um espaço reservado, mesmo pequeno, ajuda a distinguir aquilo que você carrega por hábito daquilo que realmente usa. Quando a ponta de uma unha voltar a incomodar contra a manga, o gesto será breve. O tecido deixa de prender, a lixa volta ao estojo e a camisa pode seguir seu caminho."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-28/a-lixa-que-encontra-lugar-na-necessaire-1.webp",
+          "alt": "Nécessaire de tecido claro ao lado de lixa de vidro e estojo",
+          "caption": "Uma peça pequena pode ter lugar próprio na bolsa.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-28/a-lixa-que-encontra-lugar-na-necessaire-2.webp",
+          "alt": "Mão segurando uma lixa de vidro junto ao estojo de proteção",
+          "caption": "O estojo não é enfeite: ajuda a resguardar a lixa de impactos.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1228-corpo"
+      ],
+      "curatorialNote": "Escolha uma superfície que permita movimentos gentis e guarde a lixa limpa e seca conforme as instruções do material.",
+      "wordCount": 1167
+    },
+    {
+      "id": "a-1228-o-forro-que-muda-a-queda-da-calca",
+      "slug": "o-forro-que-muda-a-queda-da-calca",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 28 de dezembro",
+      "date": "28 de dezembro de 2026",
+      "publishedAt": "2026-12-28",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O forro que muda a queda da calça",
+      "subtitle": "Duas camadas de tecido podem dar à roupa uma aparência completamente diferente. Para escolher bem, é preciso observá-las quando o corpo sai do lugar.",
+      "body": [
+        "Uma calça clara parece perfeita enquanto a gente está de pé em frente ao espelho. A linha da perna desce sem interrupção, o tecido faz uma dobra suave sobre o sapato e nada parece fora do lugar. Depois vêm os gestos comuns: sentar para tomar café, guardar a carteira no bolso, levantar e dar alguns passos. É nessa sequência que aparecem detalhes que o espelho parado não mostrou. Talvez uma camada interna tenha subido junto com a perna. Talvez o tecido de fora esteja preso numa costura. O desenho da calça mudou, embora a roupa continue sendo exatamente a mesma.",
+        "É fácil atribuir tudo isso ao tecido que se vê. Mas vale virar a calça do avesso antes de decidir se ela funciona para você. Um forro bem integrado pode permitir que a camada externa se mova com certa independência. Dependendo do material, do corte e das superfícies em contato, pode acontecer o contrário. Uma peça que parece leve no cabide pode ganhar rigidez ou volume quando vestida. Não há um acabamento que dispense a prova. O interesse está em descobrir o que as duas camadas fazem juntas.",
+        "## Onde a segunda camada termina",
+        "Há calças com forro apenas em parte da perna, outras com uma camada interna que chega perto da barra. Também existem peças sem forro, cujas costuras internas recebem diferentes tipos de acabamento. Em casa, é fácil perceber a diferença colocando as peças lado a lado, do avesso, e acompanhando com a mão o caminho da cintura ao fim da costura lateral. Não se preocupe primeiro em descobrir qual delas parece mais refinada. Observe o comportamento das duas superfícies e escolha o que conversa melhor com a finalidade da roupa.",
+        "Um forro parcial pode reduzir a transparência em uma região sem acrescentar tecido a toda a extensão da perna. Vale conferir onde ele acaba. Em certos materiais claros, a diferença entre a área com duas camadas e a área com uma só pode aparecer contra a luz. Num tecido de fora mais fluido, veja se a extremidade da camada interna fica aparente quando a perna dobra. Para algumas pessoas, essa linha passa despercebida e não faz diferença. Para outras, acaba sendo o primeiro detalhe que se nota. Tudo depende também de quanto a iluminação muda durante o uso.",
+        "Já uma calça com forro integral não precisa necessariamente parecer pesada. Dependendo dos tecidos e da forma como estão unidos, pode ter um movimento agradável. Mas repare se existe espaço para que uma camada deslize em relação à outra. Num modelo de alfaiataria, a estrutura que parece interessante à primeira vista talvez fique diferente na hora de fazer uma passada mais larga. Se a calça pede uma alteração de comprimento, observe ainda se a camada interna também terá de ser ajustada. O acabamento de uma barra não é igual em todas as peças.",
+        "## A textura no lugar onde a roupa encosta",
+        "Passe a mão com delicadeza pelo lado de dentro da calça. A textura que você sente ali pode ser bastante diferente da superfície externa. Observe se a camada interna repousa naturalmente sobre a mão ou se fica presa ao tecido que a envolve. Procure costuras salientes na altura da cintura, nos bolsos e nas junções do forro. Uma costura pode não chamar atenção quando você está de pé, mas aparecer como uma pressão incômoda quando o corpo se dobra. Isso não significa que qualquer relevo interno seja um defeito. Importa perceber se ele interfere nos seus movimentos habituais.",
+        "Uma calça sem forro, com tecido de toque agradável e acabamento interno cuidadoso, talvez seja exatamente o que faz falta no armário para os dias mais quentes. Uma com forro pode servir melhor a determinados tecidos, situações ou preferências pessoais. O clima brasileiro não transforma uma dessas construções numa escolha certa para todas as pessoas. A quantidade de tecido, a folga, o toque e a forma como a roupa acompanha o movimento precisam ser considerados juntos. Uma segunda camada muito justa pode atrapalhar uma peça que, por fora, parece ter espaço suficiente para caminhar.",
+        "Se você está em casa e dispõe de duas calças que costuma alternar, faça uma comparação simples. Vista a primeira e sente durante alguns minutos. Levante, caminhe pela casa e só então vá ao espelho. Observe a altura da barra e se foi necessário arrumar o tecido com as mãos. Repita com a segunda, sem tentar imitar uma maneira especial de andar. Trata-se de perceber o que acontece numa manhã qualquer. Às vezes a calça de que gostamos mais no espelho não é aquela que escolhemos quando sabemos que vamos passar muito tempo na rua.",
+        "## Da rua à cadeira, sem reajustar a roupa",
+        "Um percurso de verão pode começar numa calçada quente, continuar dentro de um ônibus cheio e terminar diante de um computador em uma sala refrigerada. Pense num desses trajetos ao experimentar a calça. Se for possível, sente numa cadeira com os pés apoiados naturalmente no chão. Confira se a camada interna puxa em algum lugar, se o bolso permanece acessível e se o tecido externo forma dobras que você precisa corrigir ao se levantar. Uma calça não tem de permanecer sem marcas durante o dia inteiro. Algumas dobras fazem parte da beleza de um tecido de uso cotidiano.",
+        "Observe também a relação com a própria roupa íntima. Uma superfície que desliza bem sobre um material pode ter um comportamento diferente sobre outro. Faça a prova com peças parecidas com as que usa normalmente, em vez de tentar reproduzir um conjunto pensado especialmente para o provador. Se você costumava gostar da calça e um pequeno incômodo apareceu depois de uma lavagem, confira a etiqueta e o estado das costuras. É melhor identificar onde o tecido começou a se prender do que remover o forro às pressas. Uma modificação pode alterar o desenho de toda a peça.",
+        "## Curadoria: uma reta leve com forro parcial",
+        "Para quem procura uma calça de linhas simples, a seleção que eu faria é um modelo reto, de tecido leve, com forro parcial e acabamento interno que não chame atenção na superfície externa. Confira as medidas da cintura e da perna, a região coberta pelo forro e os cuidados de lavagem. Se for comprar pela internet, procure fotografias internas ou uma descrição suficientemente clara da construção. A composição informada para o tecido principal não descreve necessariamente o material do forro. Se essa diferença não estiver especificada, vale perguntar antes de decidir.",
+        "Na hora de cuidar da peça que você já tem, siga as recomendações da etiqueta também para secar e passar. Duas camadas podem reagir de maneira diferente ao calor, à umidade ou à tração. Antes de levar a calça para um ajuste, mostre ao profissional tanto o lado externo como o interno, especialmente se for mudar o comprimento ou a largura de alguma parte. Nem todo forro pode ser removido ou modificado sem afetar o acabamento. Às vezes, trocar a combinação de roupas ou separar aquela calça para dias diferentes resolve uma dificuldade sem necessidade de costura.",
+        "No fim da tarde, você volta para casa, pendura a calça e percebe que passou o dia sem pensar muito nela. É um elogio possível a um bom acabamento interno. Ele não precisava ganhar destaque no espelho, nem justificar uma compra por conta própria. Estava ali, quieto, acompanhando o modo como o tecido encontrava as pernas, a cadeira e a rua."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-28/o-forro-que-muda-a-queda-da-calca-1.webp",
+          "alt": "Calça reta clara de tecido leve pendurada em cabide",
+          "caption": "A aparência da calça começa antes de vesti-la.",
+          "width": 506,
+          "height": 610
+        },
+        {
+          "src": "/edicoes/2026-12-28/o-forro-que-muda-a-queda-da-calca-2.webp",
+          "alt": "Detalhe interno de forro claro e costuras da calça",
+          "caption": "Observe também a construção interna e a liberdade de movimento.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1228-estilo"
+      ],
+      "curatorialNote": "Experimente a calça sentada, andando e à luz natural; a construção vale mais do que a descrição do material.",
+      "wordCount": 1199
+    },
+    {
+      "id": "a-1228-o-sorvete-que-chega-em-pequenas-porcoes",
+      "slug": "o-sorvete-que-chega-em-pequenas-porcoes",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 28 de dezembro",
+      "date": "28 de dezembro de 2026",
+      "publishedAt": "2026-12-28",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O sorvete que chega em pequenas porções",
+      "subtitle": "Sabores escolhidos com cuidado, tigelas à mão e espaço para repetir, sem deixar o tempo da conversa governar o sorvete.",
+      "body": [
+        "No meio da tarde de dezembro, depois de um almoço que se estendeu mais do que o previsto, alguém pergunta se ainda há sorvete. A resposta costuma vir da cozinha, enquanto outra pessoa já procura as tigelas no armário. Não há muito o que preparar e, talvez por isso, essa seja uma das sobremesas mais agradáveis de servir em casa. Ela chega sem anunciar um segundo momento formal à mesa, com a liberdade de quem pode aceitar um pouco agora ou esperar o café.",
+        "O sorvete tem, porém, uma particularidade que faz diferença quando há visita. O tempo da conversa e o tempo do serviço não são os mesmos. Enquanto uma pessoa termina de contar uma história, o conteúdo de um pote que ficou sobre a bancada começa a mudar de consistência. Em vez de tentar apressar o fim da conversa, vale organizar a sobremesa de outro modo: ter os recipientes e a colher preparados e buscar no congelador apenas o que vai ser servido.",
+        "## Sabores que dão vontade de repetir",
+        "Para receber duas, três ou quatro pessoas, não é necessário criar uma pequena sorveteria em casa. Um sabor de que todos gostem pode ser suficiente. Se houver espaço e vontade de variar, a combinação de duas opções distintas dá margem para experimentar sem ocupar o congelador com potes abertos. Baunilha e maracujá, por exemplo, oferecem contrastes diferentes daqueles de chocolate e coco. A escolha depende tanto do gosto de quem recebe quanto do que os convidados costumam preferir.",
+        "Perguntar sobre essas preferências antes da visita ajuda. Há quem goste de sabores de fruta, quem prefira sobremesas com chocolate e quem não tome sorvete. Se uma pessoa disser que prefere não comer determinado ingrediente, não tente deduzir suas razões nem decidir por ela. Vale manter as embalagens com as listas de ingredientes à disposição e verificar as informações pertinentes. Não suponha que um sorvete de fruta esteja livre de leite, por exemplo, apenas por causa do sabor indicado na frente do pote.",
+        "Quando houver alergias ou outras restrições, combine as opções com antecedência, inclusive utensílios e possíveis contatos entre preparações, sem prometer que algo é seguro. Se não for possível oferecer um sorvete adequado, uma fruta inteira que a pessoa prefira ou outra sobremesa que ela conheça pode ser uma alternativa, desde que a escolha seja conversada. O importante é não fazer da chegada à cozinha o momento em que alguém descobre que não terá o que comer.",
+        "## A tigela antes do pote",
+        "Em dias muito quentes, vale deixar a bancada organizada antes de abrir o congelador. Escolha as tigelas, prepare as colheres de sobremesa e abra um lugar firme para apoiar o recipiente. Se faltam duas tigelas iguais, use as que já existem. A sobremesa não perde nada ao chegar numa pequena peça de cerâmica clara para uma pessoa e num copo baixo, com boca larga, para outra. O que interessa é que cada um consiga segurar o que recebeu e alcançar o sorvete com a própria colher.",
+        "Para começar, uma porção pequena permite sentir o sabor e decidir se há vontade de mais. Não precisa ter a forma perfeita de uma bola para cumprir esse papel. É possível fazer uma porção de cada sabor numa tigela, se a pessoa quiser experimentar os dois, ou apenas uma do sabor escolhido. O gesto de perguntar antes de servir é particularmente simpático quando a sobremesa vem depois de um almoço abundante. Nem todos estarão com a mesma fome.",
+        "Siga as instruções de conservação e serviço do fabricante de cada sorvete. Em vez de deixar o pote esperando que todos decidam o que querem, pergunte primeiro e sirva quando estiver pronto. Mantenha os recipientes nas condições indicadas no rótulo e evite deixá-los derreter à espera de outra rodada. Não tente recuperar o sorvete simplesmente voltando a congelá-lo depois de ter derretido. Se a conservação ficou comprometida, siga as orientações pertinentes de descarte, sem decidir apenas pela aparência.",
+        "## Um acompanhamento de cada vez",
+        "Uma maneira de tornar interessante essa sobremesa, sem aumentar demais o trabalho, é oferecer um único acompanhamento. Para sorvete de creme, pode ser um pouco de chocolate raspado. Para um sabor de fruta, uma escolha simples pode ser coco em flocos, se combinar com o gosto dos presentes. Deixe a adição num recipiente à parte, com seu próprio utensílio. Quem prefere o sorvete sem nada mantém essa possibilidade.",
+        "Uma tigela de pedaços de manga, já preparada conforme as condições de conservação apropriadas, também pode ficar ao lado. É um complemento que traz outra textura, mas que não precisa ser distribuído nas tigelas antes de perguntar. A delicadeza de servir porções pequenas está em permitir que uma pessoa acrescente um pouco agora e, se quiser repetir, faça outra combinação. Não se trata de montar variações até que todos provem tudo.",
+        "Se houver pouco espaço na mesa, não leve os potes de sorvete para que cada um se sirva enquanto conversa. Prepare as tigelas de acordo com os pedidos e distribua-as. O recipiente de acompanhamento pode ficar junto de quem quiser usar, sem que seja preciso atravessar a mesa com uma colher cheia. Quando alguém pedir mais sorvete, sirva a próxima porção de acordo com as mesmas orientações de conservação. Essa segunda ida à cozinha não representa uma falha na organização. É parte do prazer de servir só o necessário.",
+        "## Na Curadoria: uma boleadora pequena",
+        "A colher boleadora em aço inoxidável, com cabo firme, é uma peça a considerar para quem costuma servir sorvete em casa. Eu escolheria um modelo de concha pequena, que permita recolher uma quantidade modesta de cada vez e caiba em tigelas de tamanhos variados. Uma peça com cabo confortável pode tornar mais simples o movimento de dentro para fora do pote. Antes de comprar, veja se consegue envolver o cabo com a mão, sem depender apenas das pontas dos dedos.",
+        "A forma da concha deve fazer sentido para o sorvete mais frequentemente comprado em casa. Não é necessário um modelo com muitos mecanismos para preparar duas ou três tigelas. Um utensílio de construção simples, com acesso fácil à região entre a concha e o cabo, costuma ser mais prático de examinar ao escolher. Confira o material de todas as partes e as instruções de limpeza. Se houver uma peça móvel, verifique como ela deve ser higienizada e se o conjunto é apropriado para o modo como a sua casa lava a louça.",
+        "Use o utensílio adequado para cada sabor ou mantenha as preparações separadas conforme o que foi combinado com os convidados, sobretudo quando houver restrições. Uma colher grande que você já tem, firme e própria para servir, pode realizar bem boa parte do trabalho. Antes de acrescentar mais uma peça à gaveta, vale tentar organizar a sobremesa com as que a cozinha oferece.",
+        "Depois que as tigelas foram recolhidas, talvez alguém ainda peça uma última porção. Talvez todos prefiram ficar conversando. A casa não precisa decidir isso antes da visita. Basta permitir que o sorvete apareça quando há vontade de comê-lo e volte ao seu devido lugar quando a tarde pede outra coisa."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-28/o-sorvete-que-chega-em-pequenas-porcoes-1.webp",
+          "alt": "Duas pequenas tigelas de sorvete sobre mesa de verão",
+          "caption": "Uma sobremesa partilhada não precisa chegar em grandes quantidades.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-28/o-sorvete-que-chega-em-pequenas-porcoes-2.webp",
+          "alt": "Colher boleadora de aço inox junto a tigela de sorvete",
+          "caption": "Porções pequenas deixam a conversa decidir se haverá outra.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1228-ritual"
+      ],
+      "curatorialNote": "Não é preciso medir todas as porções com rigor; o utensílio serve para tornar mais simples o gesto de oferecer um pouco a cada pessoa.",
+      "wordCount": 1156
+    },
+    {
+      "id": "a-1228-o-protetor-que-separa-as-panelas-empilhadas",
+      "slug": "o-protetor-que-separa-as-panelas-empilhadas",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 28 de dezembro",
+      "date": "28 de dezembro de 2026",
+      "publishedAt": "2026-12-28",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O protetor que separa as panelas empilhadas",
+      "subtitle": "Guardar uma panela dentro da outra economiza espaço quando as peças são compatíveis, o armário aguenta o peso e a próxima retirada pode acontecer sem esforço.",
+      "body": [
+        "De manhã, na hora de preparar os ovos, basta abrir a porta do armário para ouvir o ruído de metal contra metal. A frigideira pequena saiu junto da panela maior, o cabo encontrou a prateleira de cima, e foi preciso apoiar duas peças sobre a bancada para usar apenas uma. Talvez o conjunto estivesse bem arrumado na noite anterior. A questão é que as panelas guardadas em pouco espaço precisam entrar e sair desse espaço repetidas vezes, em ordens diferentes. É nesse movimento que a maneira de empilhar revela se funciona.",
+        "Um separador entre duas superfícies pode ajudar a reduzir o atrito durante o armazenamento. Antes de escolhê-lo, vale olhar para a relação entre as panelas, o tamanho do armário e o uso que cada uma recebe. Algumas peças cabem umas dentro das outras com bastante naturalidade. Outras encontram um cabo ou uma borda no meio do caminho. Forçar esse encontro para acomodar mais uma panela faz perder o benefício de ter um armário organizado: abrir a porta e retirar o que é necessário.",
+        "## A ordem começa na retirada",
+        "Escolha uma das panelas que você mais utiliza e procure saber o que precisa sair junto para alcançá-la. Se é a peça de baixo de uma pilha comprida e pesada, experimente uma ordem diferente. Talvez ela possa ficar num ponto próprio, ao lado das outras. Uma panela de uso eventual pode ficar em outro compartimento, desde que seja possível retirá-la de forma segura quando chegar a vez. A frequência importa, mas não deve decidir sozinha a ordem das peças empilhadas. Entre as que podem ficar encaixadas, a estabilidade e o peso vêm primeiro.",
+        "A peça que serve de base precisa estar assentada por inteiro numa superfície firme, sem balançar. Pense no peso conjunto e respeite o limite de carga informado para a prateleira, incluindo tudo que já está guardado sobre ela. Uma panela pequena e pesada pode exigir mais atenção nessa composição do que outra maior e leve. Se for difícil alcançar qualquer uma das peças, se a pilha se inclinar ou se os utensílios precisarem ser retirados todos juntos, não insista em empilhar. Deixe algumas lado a lado, ou use outro lugar que comporte as peças separadas.",
+        "Observe os cabos sem olhar apenas para a economia de centímetros. Um cabo comprido às vezes se acomoda bem entre duas peças; em outro conjunto, ele mantém a panela suspensa sem apoio suficiente. Quando os utensílios ficarem alinhados, abra e feche a porta do armário para verificar a folga. O cabo não deve projetar-se sobre a passagem, nem precisar ser pressionado pela porta. Se todos os cabos só cabem numa direção em que as mãos não conseguem pegá-los com firmeza, a organização merece uma segunda tentativa.",
+        "## Antes do contato, o tempo de secar",
+        "A pia cheia no fim do almoço costuma misturar etapas que antes eram fáceis de distinguir. A primeira panela que chegou ao escorredor parece seca, enquanto a última ainda está esfriando. É melhor respeitar o tempo de cada peça, seguindo as instruções do fabricante para seu resfriamento e lavagem. Antes de empilhar, verifique se cada panela está completamente fria e seca, inclusive do lado de fora. Uma gota que se esconde numa borda ou no encontro do cabo com o corpo pode passar despercebida quando olhamos só para o interior.",
+        "O separador destinado ao armário também deve estar limpo e seco. Ele não é um apoio para panela quente, não serve para o fogão e não substitui uma superfície apropriada para receber calor. Guarde-o reservado ao armazenamento de panelas frias. Se estiver úmido, melhor deixá-lo secar de acordo com as instruções do material antes de recolocá-lo. Uma peça de tecido guardada entre as panelas também precisa poder ser retirada para limpeza. Deixar os protetores sempre presos aos utensílios, sem examiná-los, dificulta perceber quando acumulam resíduos.",
+        "Numa cozinha em que o espaço do escorredor é limitado, reserve uma pequena área para concluir essa etapa antes de devolver as panelas ao armário. Pode ser o lugar onde uma delas costuma secar sobre uma superfície apropriada. Se ainda falta secar mais uma peça, espere em vez de encaixá-la sobre as que já estão prontas. Na próxima vez que a panela for utilizada, será bom encontrá-la seca e livre para sair, sem precisar separar um tecido que ficou colado na superfície pela umidade.",
+        "## O feltro entre uma peça e outra",
+        "A curadoria propõe separadores laváveis de feltro macio, destinados a proteger as superfícies que entram em contato quando panelas compatíveis são guardadas juntas. É necessário que o fabricante da panela permita essa maneira de guardar. Um protetor não corrige a falta de apoio de um utensílio sobre o outro, e não torna toda combinação apropriada. O feltro deve cobrir os pontos de contato sem ficar amontoado no fundo, pois uma dobra espessa pode mudar a posição da peça apoiada sobre ele.",
+        "Compare as dimensões dos separadores com as panelas que já tem. Alguns formatos abrem pequenos braços que acompanham o fundo e parte das laterais; outros são simplesmente redondos. A escolha depende do encontro real entre as duas peças, incluindo a borda e a curvatura dos lados. Ao testar a disposição com as panelas frias, coloque o separador entre elas, encaixe sem pressionar e confira se ambas permanecem estáveis. Não vale escolher um protetor grosso apenas para preencher uma folga grande: se uma panela não assenta corretamente na outra, talvez seja melhor guardá-las em pontos diferentes.",
+        "Procure um feltro macio, fácil de retirar e com instruções claras de lavagem e secagem. Faça essa manutenção quando necessário, e examine de vez em quando a superfície do protetor. Uma partícula dura retida pelo tecido pode entrar em contato com o acabamento da panela. O cuidado com a limpeza vale tanto para as duas faces do separador quanto para as partes de dentro e de fora dos utensílios. Evite prender uma camada extra de tecido entre peças que já ficavam apertadas sem ela.",
+        "Um conjunto de panelas que ocupa dois níveis do armário pode parecer grande na hora da compra e se revelar suficiente quando as peças são distribuídas com critério. Antes de acrescentar acessórios, tente reservar dois pequenos grupos de panelas compatíveis e deixar a mais usada livre, se houver espaço. Observe se o movimento de tirar e devolver cada utensílio ficou mais fácil, inclusive para as outras pessoas que cozinham na casa.",
+        "Na próxima manhã, talvez o resultado seja percebido sem que ninguém olhe com atenção para dentro do armário. A frigideira sai com firmeza, o protetor fica à mão para receber de volta a peça quando estiver fria e seca, e as outras panelas continuam em seus lugares. Há um tipo de calma doméstica que vem justamente desses pequenos silêncios: o que antes batia, raspava e precisava ser rearrumado já não chama a atenção."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-28/o-protetor-que-separa-as-panelas-empilhadas-1.webp",
+          "alt": "Panelas empilhadas com separadores de feltro em gaveta de cozinha",
+          "caption": "Empilhar é útil quando as peças não se pressionam.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-28/o-protetor-que-separa-as-panelas-empilhadas-2.webp",
+          "alt": "Mão colocando separador de feltro em uma panela fria e vazia",
+          "caption": "O separador pertence ao armário, não ao fogão.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1228-casa2"
+      ],
+      "curatorialNote": "Confirme primeiro que as panelas se encaixam sem pressão e que a pilha é estável. Nunca use o feltro como descanso para panelas quentes.",
+      "wordCount": 1111
+    },
+    {
       "id": "a-1227-a-tabua-que-desaparece-depois-do-uso",
       "slug": "a-tabua-que-desaparece-depois-do-uso",
       "pillar": "Casa",
@@ -9520,6 +9801,76 @@ window.LAVI_EDICOES = {
       "spec": "Base firme, haste compatível com diâmetro interno e altura do rolo; procure superfícies fáceis de limpar.",
       "img": "/edicoes/2026-12-27/o-rolo-de-papel-que-nao-sai-do-lugar-2.webp",
       "alt": "Porta-rolo vertical de base firme com rolo branco",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1228-casa",
+      "slug": "p-1228-casa",
+      "name": "Escova de cabo longo para garrafas",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Limpeza e cuidado",
+      "why": "Alcança o fundo de recipientes estreitos sem depender de uma esponja dobrada.",
+      "spec": "Cabo comprido confortável, cabeça compatível com o gargalo e cerdas flexíveis, material adequado ao recipiente e fácil enxágue.",
+      "img": "/edicoes/2026-12-28/a-escova-que-alcanca-o-fundo-da-garrafa-2.webp",
+      "alt": "Escova de cabo longo próxima ao gargalo de uma garrafa transparente",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1228-corpo",
+      "slug": "p-1228-corpo",
+      "name": "Lixa de vidro compacta com estojo",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Cuidado pessoal",
+      "why": "O estojo protege a superfície da lixa no transporte e impede que ela fique solta entre os objetos.",
+      "spec": "Lixa de acabamento fino, bordas lisas, dimensões compatíveis com a nécessaire e estojo de proteção ajustado.",
+      "img": "/edicoes/2026-12-28/a-lixa-que-encontra-lugar-na-necessaire-2.webp",
+      "alt": "Mão segurando uma lixa de vidro junto ao estojo de proteção",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1228-estilo",
+      "slug": "p-1228-estilo",
+      "name": "Calça reta leve com forro parcial",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Construção da roupa",
+      "why": "Um forro pensado para a peça pode ajudar na queda sem acrescentar tecido onde não é necessário.",
+      "spec": "Tecido leve, costuras internas regulares, forro parcial de toque confortável, corte reto e etiqueta de conservação clara.",
+      "img": "/edicoes/2026-12-28/o-forro-que-muda-a-queda-da-calca-2.webp",
+      "alt": "Detalhe interno de forro claro e costuras da calça",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1228-ritual",
+      "slug": "p-1228-ritual",
+      "name": "Colher boleadora pequena de inox",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Mesa de verão",
+      "why": "Uma colher de tamanho moderado ajuda a dividir porções sem sobrecarregar a mesa.",
+      "spec": "Cabeça pequena, cabo firme confortável, superfície lisa e método de limpeza indicado pelo fabricante.",
+      "img": "/edicoes/2026-12-28/o-sorvete-que-chega-em-pequenas-porcoes-2.webp",
+      "alt": "Colher boleadora de aço inox junto a tigela de sorvete",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1228-casa2",
+      "slug": "p-1228-casa2",
+      "name": "Separadores macios de feltro para panelas",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Organização do armário",
+      "why": "Quando as panelas podem ser empilhadas com estabilidade, os separadores reduzem o contato direto entre superfícies.",
+      "spec": "Feltro macio lavável conforme fabricante, dimensões compatíveis com as panelas, sem peças rígidas; apenas armazenamento frio e seco.",
+      "img": "/edicoes/2026-12-28/o-protetor-que-separa-as-panelas-empilhadas-2.webp",
+      "alt": "Mão colocando separador de feltro em uma panela fria e vazia",
       "imageWidth": 506,
       "imageHeight": 610
     }
