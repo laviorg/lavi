@@ -1,6 +1,288 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1229-o-abridor-que-espera-na-gaveta",
+      "slug": "o-abridor-que-espera-na-gaveta",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 29 de dezembro",
+      "date": "29 de dezembro de 2026",
+      "publishedAt": "2026-12-29",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O abridor que espera na gaveta",
+      "subtitle": "Uma tampa difícil não precisa decidir o ritmo do almoço. Antes de escolher um abridor, vale conhecer os potes que voltam à sua mão.",
+      "body": [
+        "A mesa já está posta quando alguém vai buscar as azeitonas. O vidro sai do armário, chega à bancada e passa de uma mão para outra. Quem tenta abrir primeiro devolve o pote, ainda fechado, à pessoa que está de pé. Por alguns instantes o almoço deixa de ser sobre o que vai dentro do prato: todos discutem a tampa.",
+        "Nem todo pote se comporta assim. Há aquele que abre sem esforço, o de conserva que só oferece resistência na primeira vez e o de geleia que parece difícil mesmo depois de aberto. A diferença, contudo, tem menos importância quando estamos diante de uma comida que queremos servir. Nesse momento, contar com um utensílio simples e compatível com a embalagem pode ser mais conveniente do que acumular pequenas tentativas improvisadas na cozinha.",
+        "Um abridor manual de potes não precisa ocupar muito espaço nem resolver todos os formatos de tampa. Pode ser uma ferramenta para recipientes bem específicos, que a casa usa o suficiente para justificar sua presença. Para escolhê-lo, comece olhando justamente esses recipientes, não a coleção de modelos de abridores que aparece numa loja.",
+        "## Identifique as tampas da sua cozinha",
+        "Coloque lado a lado alguns dos potes que usa regularmente, fechados e em boas condições. Observe o diâmetro da tampa, a altura da parte que pode ser segurada e se ela tem uma borda lisa ou algum relevo. Dois frascos semelhantes podem ter tampas de medidas diferentes, apesar de ambos receberem a mesma quantidade de geleia. Uma tampa larga e baixa também pode oferecer menos superfície para encaixar um abridor do que uma menor, mas com uma lateral alta.",
+        "Confira o tipo de fechamento. Um abridor de tampas de rosca não substitui necessariamente o recurso de abertura previsto para uma embalagem com outro mecanismo. Se houver alguma indicação específica no rótulo, respeite-a. O formato do auxílio precisa ser compatível tanto com a tampa quanto com o uso que o fabricante da embalagem prevê. Por isso, não vale escolher um modelo apenas porque ele é descrito como versátil.",
+        "Uma tampa que fica difícil de abrir depois de várias utilizações pede outra observação. Repare na condição da borda e da rosca quando lavar o recipiente conforme sua orientação de cuidado. Resíduos ou deformações merecem atenção. Não force uma tampa danificada para recuperar um pote nem use o abridor para contornar um problema na embalagem de um alimento. Se a integridade estiver comprometida ou houver sinais de alteração que impeçam avaliar o conteúdo com segurança, siga a orientação do fabricante do produto.",
+        "## A faixa precisa caber",
+        "Entre os abridores manuais, há modelos que envolvem parte da tampa com uma faixa aderente. Outros oferecem aberturas de tamanhos diferentes. Em ambos os casos, uma superfície que parece generosa na fotografia não informa por si só a medida que funciona. Vale verificar a faixa de diâmetros admitida pelo modelo e comparar com as tampas que você tem, considerando também a altura e o formato exigidos para o encaixe.",
+        "Se a sua casa usa embalagens de muitos tamanhos, talvez seja tentador buscar uma ferramenta que prometa abrir tudo. Na prática, vale considerar primeiro os dois ou três recipientes mais frequentes. O abridor que acomoda bem um vidro de picles e outro de geleia já pode ser uma escolha adequada, mesmo que não sirva para a tampa muito maior que aparece uma vez por ano. Nenhum acessório precisa justificar a compra sendo universal.",
+        "Observe ainda o trecho que ficará na sua mão. Um cabo comprido pode pedir espaço para o movimento que você não tem junto da parede ou da torneira. Um muito curto pode não oferecer a área que você imaginava ocupar com a mão. Há abridores que se parecem com uma alça simples e outros que se assemelham a pequenas ferramentas. O tamanho ideal não é necessariamente o menor que entra na gaveta, e sim aquele que se pode manusear conforme as instruções.",
+        "Antes de usar, confira a posição de encaixe e como o recipiente deve ser apoiado. A superfície da bancada precisa estar livre, permitindo que se trabalhe sem puxar o pote por cima de pratos ou copos. Siga a orientação do abridor e mantenha a embalagem firme, longe da borda. Com a tampa e o utensílio nas condições indicadas para o uso, o movimento pode ser feito sem a pressa de quem está segurando várias coisas ao mesmo tempo. Se a peça deslizar, se soltar ou não se ajustar bem, pare e confira a compatibilidade antes de insistir.",
+        "## O utensílio depois da geleia",
+        "Uma consideração facilmente esquecida na hora da compra é o que acontece quando o abridor se suja. Nem sempre ele toca apenas a superfície limpa de uma tampa. Às vezes encontra a borda de um vidro onde ficou um pouco de geleia ou molho. É melhor que a parte aderente e seus encaixes sejam acessíveis à limpeza, conforme o material e o método indicados. Uma faixa com muitas divisões pode pedir outro cuidado que uma superfície contínua não exige.",
+        "Veja se o fabricante permite lavagem com água, indica outro modo de limpeza ou prevê a substituição de alguma parte. Evite mergulhar um modelo em água por conveniência quando não houver indicação desse procedimento. Também não conte com a aderência original de uma faixa que ficou deformada, danificada ou pegajosa. Observe sua condição e siga as recomendações de conservação e eventual substituição.",
+        "Escolha um lugar de guarda onde o abridor possa voltar depois de limpo e seco, sem precisar ser dobrado num formato que não foi feito para assumir. Uma gaveta próxima da área de preparo costuma fazer sentido, se houver espaço para o utensílio ficar na posição apropriada. Mas a ideia não é reorganizar todos os talheres ao redor dele. Basta que, quando alguém pega um vidro fechado, seja mais fácil encontrar o abridor do que recorrer a outro objeto de cozinha que não tem essa função.",
+        "## O que procurar na Curadoria",
+        "Eu procuraria um abridor manual compacto de potes com faixa aderente, medidas de compatibilidade bem definidas e instruções claras de uso e limpeza. Daria preferência a um formato que pudesse ser manuseado nas condições reais da bancada e guardado sem apertar ou deformar a faixa. Se a casa já tem uma ferramenta que atende às tampas mais usadas, não há motivo para substituir só porque apareceu um lançamento de desenho mais delicado.",
+        "Também não é preciso fazer do utensílio uma solução para toda dificuldade. Pedir ajuda para abrir uma embalagem continua sendo uma possibilidade, assim como escolher embalagens com fechamento adequado ao próprio modo de cozinhar. O abridor vale pelo que realiza no dia a dia, sem promessa de eliminar qualquer esforço.",
+        "No almoço seguinte, talvez ninguém fale sobre tampas. Alguém abre o pote de azeitonas com o recurso adequado, coloca algumas num prato e leva o abridor de volta à cozinha para limpar. A conversa continua a partir do assunto em que estava. Há objetos que ficam muito bem sobre a mesa. Este pode pertencer justamente aos que ninguém sente necessidade de lembrar quando a refeição já começou."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-29/o-abridor-que-espera-na-gaveta-1.webp",
+          "alt": "Abridor manual junto à tampa de um pote de vidro sobre bancada clara",
+          "caption": "Uma ferramenta pequena pode entrar no gesto sem ocupar a bancada.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-29/o-abridor-que-espera-na-gaveta-2.webp",
+          "alt": "Abridor compacto de tampas ao lado de um pote e tecido cru",
+          "caption": "O abridor pede um lugar acessível e seco.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1229-casa"
+      ],
+      "curatorialNote": "Meça as tampas que costuma abrir e confira a compatibilidade antes de escolher. Prefira um modelo que possa ser lavado e guardado seco.",
+      "wordCount": 1151
+    },
+    {
+      "id": "a-1229-a-tesoura-pequena-que-viaja-fechada",
+      "slug": "a-tesoura-pequena-que-viaja-fechada",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 29 de dezembro",
+      "date": "29 de dezembro de 2026",
+      "publishedAt": "2026-12-29",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A tesoura pequena que viaja fechada",
+      "subtitle": "Uma peça de acabamento merece um endereço na nécessaire, desde que tenha proteção para a ponta e possa voltar ao seu lugar sem pressa.",
+      "body": [
+        "Você está diante da mala aberta, prestes a sair, quando nota um fio comprido pendendo de uma tira de tecido. Há uma tesoura na gaveta da escrivaninha, outra na cozinha e talvez uma terceira na caixa de costura. Nenhuma costuma ficar perto da nécessaire. É então que aparece a vontade de levar uma das maiores, escondida no fundo da bolsa. Antes da viagem seguinte, talvez valha considerar uma versão menor, que cumpra aquela tarefa eventual e tenha um lugar reservado.",
+        "Nem todo mundo precisa levar uma tesoura na mala. Quem passa poucos dias fora, leva o mínimo de objetos e raramente se vê procurando onde cortar alguma coisa talvez tenha mais vantagem em deixar a sua em casa. Há, no entanto, viagens em que uma peça pequena ajuda. Pense naquela pontinha de linha que ficou solta na alça de um estojo, na fita que precisa ser ajustada ou no arremate de um tecido que não para de prender. São ocasiões em que não queremos fazer uma reforma, apenas resolver um detalhe com os materiais à mão.",
+        "## Uma tarefa pequena pede um momento inteiro",
+        "A tesourinha não substitui a caixa de costura. Uma peça de acabamento pode lidar com um fio que está sobrando, mas não necessariamente com uma tira espessa ou um tecido dobrado várias vezes. Para escolher o que de fato merece ser cortado, vale olhar primeiro. Há fios que são parte de uma costura e, nesse caso, não é prudente puxá-los ou cortá-los sem entender de onde saem. Outros estão visivelmente sobrando no acabamento de uma peça e podem ser tratados sem mexer no restante.",
+        "O lugar em que se faz isso importa. Se você tirou uma peça da bolsa, apoie-a numa mesa ou em outra superfície estável, longe de partes delicadas que não pretende atingir. É mais fácil perceber qual ponta está realmente solta quando ela não está esticada sobre uma perna ou balançando na mão. Às vezes, o fio que parecia enorme ao vestir a roupa revela que saiu de uma costura maior. Guarde a tesoura e deixe esse conserto para quando houver condições de examiná-lo melhor.",
+        "A própria dimensão do objeto convida a tentar resolver a tarefa em qualquer lugar. Mas uma mesa de café, com a bolsa aberta e a louça ainda chegando, provavelmente não é a melhor oportunidade. Em uma hospedagem, espere ter uma bancada livre e boa luz. Uma peça pequena é útil porque cabe na bolsa, não porque toda situação se torna apropriada para usá-la. Se o objeto puder esperar até a volta para casa, essa continua sendo uma alternativa válida.",
+        "## A mão gosta de encontrar o tamanho certo",
+        "Uma tesoura curta, com ponta arredondada, pode ocupar menos espaço ao lado do pente ou do estojo de acessórios. O comprimento, no entanto, é só parte da escolha. Veja se os anéis destinados aos dedos oferecem um espaço que você consegue usar sem apertar. A proporção também importa: uma peça tão pequena que só pode ser manuseada com a ponta dos dedos talvez seja menos confortável do que outra ligeiramente maior.",
+        "Observe a construção e a finalidade indicadas pelo fabricante. Nem toda tesoura pequena foi concebida para os mesmos materiais, e o formato externo não é suficiente para identificar o que ela corta adequadamente. Uma peça indicada para acabamentos leves não deve ser forçada contra algo mais espesso. Quando a resistência do material exige o uso das duas mãos ou resulta num movimento brusco, é melhor parar. Pode ser que a tarefa esteja pedindo outro instrumento, em vez de mais esforço.",
+        "Na nécessaire, uma pequena tesoura não precisa estar acompanhada de um conjunto completo de utensílios. Quem já possui uma peça apropriada pode começar por ela e prestar atenção ao espaço que ocupa quando está protegida. Um cabo em cor diferente da do forro da bolsa talvez ajude na hora de encontrá-la. Um acabamento discreto, por outro lado, pode combinar bem com o conjunto dos objetos pessoais. Nenhum dos dois aspectos resolve o que realmente importa se não for possível pegar e devolver o objeto com tranquilidade.",
+        "## Na curadoria, uma capa que acompanha a tesoura",
+        "Eu escolheria uma tesoura compacta de acabamento, com pontas arredondadas e uma capa ajustada às suas dimensões. A ponta arredondada não significa que a lâmina deixe de cortar. Ela não dispensa cautela no manuseio, na escolha do lugar onde o objeto será guardado, nem substitui uma proteção adequada. O conjunto precisa ficar fechado de modo a não oferecer uma ponta descoberta quando entra em contato com a nécessaire.",
+        "Confira se a capa permanece no lugar quando você movimenta a peça com suavidade. Uma capa que se desprende ao menor toque perde a utilidade dentro de uma bolsa cheia. É igualmente inconveniente uma proteção tão difícil de encaixar que obriga a empurrar a tesoura com força. O ideal é que a capa seja adequada ao formato do modelo, conforme as informações do fabricante. Se vier acompanhada do próprio objeto, observe se os dois entram juntos no bolso em que pretende guardá-los.",
+        "Esse bolso merece uma escolha específica. Dentro da nécessaire, os objetos compridos tendem a migrar para o fundo, em especial quando são guardados com frascos e potes de diversos tamanhos. Se houver uma divisória, reserve um lado para a tesoura protegida. Evite colocar a peça junto a recipientes que possam vazar. Em casas ou viagens com crianças, mantenha o objeto fora do alcance delas. Um lugar discreto para os adultos não precisa ser um lugar acessível a todos.",
+        "Ao viajar de avião ou por outro meio de transporte sujeito a restrições, não suponha que a ponta arredondada ou a presença da capa sejam suficientes para permitir que a peça siga na bagagem. As regras podem variar conforme o trajeto, a companhia, o tipo de bagagem e as orientações de segurança aplicáveis. Antes de sair, confira as instruções oficiais pertinentes à sua viagem. Se não houver uma maneira permitida e conveniente de levar a tesoura, deixe-a em casa.",
+        "## O que volta seco para a bolsa",
+        "Depois do uso, retire qualquer resíduo que tenha ficado na peça seguindo as orientações de cuidado do fabricante. Caso seja preciso limpá-la, faça isso da maneira indicada e confira se está seca antes de cobrir as pontas. A capa também precisa estar em condições de receber a tesoura. Se tiver molhado dentro de uma nécessaire, tire-a da bolsa e deixe que seque adequadamente. Não há vantagem em guardar depressa um objeto que terá de ser aberto de novo para terminar de cuidar dele.",
+        "Uma pequena área livre na bancada do quarto pode servir de apoio durante a arrumação final. Coloque ali a tesoura protegida enquanto confere a lista do que vai levar. Se não encontrou utilidade para ela nessa viagem, devolva-a ao endereço habitual antes de fechar a mala. Se precisa dela, coloque-a no bolso reservado, evitando que a capa se desprenda com a pressão de outros objetos. A nécessaire fica mais organizada quando os gestos de levar e de guardar são pensados juntos. E uma boa peça de acabamento se revela justamente por poder passar o resto do tempo fechada, sem interferir nas coisas que usamos todos os dias."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-29/a-tesoura-pequena-que-viaja-fechada-1.webp",
+          "alt": "Tesoura pequena de ponta arredondada e capa escura sobre bancada clara",
+          "caption": "A capa faz parte da escolha, tanto quanto o tamanho da tesoura.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-29/a-tesoura-pequena-que-viaja-fechada-2.webp",
+          "alt": "Tesoura protegida por capa guardada dentro de uma nécessaire de tecido",
+          "caption": "O objeto cabe na bolsa sem ficar solto entre os demais.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1229-corpo"
+      ],
+      "curatorialNote": "Prefira guardar a tesoura seca, fechada e protegida. Verifique as regras de transporte aplicáveis à sua viagem.",
+      "wordCount": 1157
+    },
+    {
+      "id": "a-1229-a-sandalia-que-encontra-o-asfalto",
+      "slug": "a-sandalia-que-encontra-o-asfalto",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 29 de dezembro",
+      "date": "29 de dezembro de 2026",
+      "publishedAt": "2026-12-29",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A sandália que encontra o asfalto",
+      "subtitle": "Uma rasteira para circular pela cidade precisa combinar com a roupa, mas também com os passos, as pausas e as superfícies de um dia comum.",
+      "body": [
+        "Uma sandália aberta parece uma escolha simples numa manhã quente. Você a tira do armário, coloca com uma calça leve e só volta a pensar nela quando sai da calçada regular da rua de casa. Lá adiante há uma esquina de pedras portuguesas, a entrada de uma loja com um pequeno desnível e o corredor comprido de uma estação. O piso muda muitas vezes ao longo do caminho. Uma sandália que parece bonita junto ao espelho precisa responder a pequenas situações que nem sempre aparecem no momento de escolher o calçado.",
+        "É uma das razões pelas quais gosto da ideia de uma sandália baixa com duas tiras ajustáveis para a cidade. A aparência pode ser bastante discreta, próxima daquela de um calçado que encontramos todos os anos no armário de alguém. São os detalhes que fazem diferença entre os modelos: a largura das tiras, a posição dos fechos, a maneira como a sola acompanha o contorno do pé. Não se trata de procurar uma sandália adequada para qualquer ocasião, mas de escolher uma que faça parte da rotina sem exigir que a gente reorganize a roupa e o caminho ao redor dela.",
+        "## O que a tira revela",
+        "Coloque a sandália no pé e observe onde repousa cada uma das tiras. Uma pode estar sobre a parte dianteira do pé, outra mais perto do peito. Veja se é possível ajustar as duas de forma independente. Nem sempre apertar uma delas resolve o que se sente na outra região. O ajuste deve deixar o calçado no lugar sem exigir uma pressão incômoda, e a posição que funciona em um pé pode não ser exatamente a mesma no outro. Vale conhecer até onde vai o mecanismo de regulagem antes de decidir.",
+        "Olhe também para a parte interna das tiras. O acabamento perto de uma fivela, a ponta de uma costura ou a junção de dois materiais podem parecer irrelevantes enquanto o pé está parado. Depois de alguns passos, um desses detalhes talvez passe a chamar atenção. Se a tira toca a pele diretamente, deslize os dedos por sua face inferior antes de calçar. Não é uma garantia de conforto, mas uma oportunidade de conhecer uma parte do objeto que raramente aparece nas fotografias. Um fecho bonito perde bastante do encanto se a mão precisa reposicioná-lo a todo instante.",
+        "Em sandálias feitas com tiras mais largas, a superfície do material também participa do desenho. Uma faixa fosca cria um contraste suave com a pele; uma faixa de acabamento brilhante pode acrescentar ao conjunto uma aparência mais arrumada. Antes de escolher, vista o modelo com uma roupa que você realmente usa. O mesmo tom de marrom que parecia distante da cor da sua faixa de cintura talvez fique bonito junto da barra de uma calça neutra. Não é necessário que todos os acessórios tenham exatamente a mesma textura ou tonalidade.",
+        "## Alguns passos valem mais que uma volta no espelho",
+        "Na hora de provar, experimente os dois pés. Veja se o calcanhar e os dedos ficam apoiados sobre a superfície da sandália, sem ultrapassar as bordas. Depois caminhe de maneira habitual, sem tentar dar passos menores ou fazer o calçado parecer confortável. Pare, mude de direção com calma e recomece. Repare se o pé escorrega sobre a palmilha ou se você sente necessidade de segurar a peça com os dedos a cada passada. A numeração impressa não substitui essas observações. A construção muda de um modelo para outro, mesmo quando a medida anunciada é semelhante.",
+        "Vire também o calçado e examine a sola. Uma superfície que parece lisa do lado de fora pode ter um desenho de ranhuras na parte inferior. Uma peça muito fina talvez deixe você perceber com nitidez pequenas irregularidades do piso. Outra, muito rígida, pode não acompanhar o tipo de movimento de que você gosta. Para o dia a dia, eu procuraria uma base firme que não pareça instável durante a prova e que tenha desenho de contato com o chão apropriado ao uso indicado. Isso não quer dizer que ela vai servir para todas as superfícies ou funcionar como equipamento de proteção.",
+        "Se há chuva prevista ou um trecho de pavimento irregular no seu trajeto, pense na possibilidade de usar outro calçado. A sandália urbana não precisa enfrentar tudo para valer espaço no armário. Em trajetos longos, lugares com exigências específicas de calçado ou situações em que as tiras abertas não façam sentido, a escolha pode ser diferente. Uma boa compra considera precisamente esses limites. E, se você já tem uma sandália antiga que conhece bem, compare a candidata nova com ela para descobrir se há uma vantagem de uso concreta, não apenas uma pequena vontade de mudar de cor.",
+        "## Com a calça, o vestido e o que já existe",
+        "Uma sandália de duas tiras pode aparecer melhor junto de roupas bastante habituais. Experimente, por exemplo, uma calça reta de algodão cuja barra fica perto do tornozelo. Fica visível um pouco do pé e também o desenho lateral da sola, sem que a calça precise ser dobrada ou encurtada para isso. Com uma saia de comprimento médio, as duas tiras podem dar um contorno mais definido à parte de baixo do conjunto. Em uma bermuda de sarja, talvez seja interessante que o calçado tenha um acabamento discreto para não repetir demais o volume dos bolsos e costuras da roupa.",
+        "Observe a barra com a peça vestida. Uma calça que você costuma usar com sapato de sola mais alta pode ficar comprida demais para uma rasteira. Se a barra arrastar no chão ou entrar entre a sola e o calcanhar ao caminhar, aquele conjunto não é o melhor ponto de partida. Não é preciso mandar alterar imediatamente a calça para acomodar um calçado que acabou de chegar. Procure primeiro outras peças do próprio armário e veja quantas combinações funcionam sem nenhum ajuste.",
+        "A cor também pode partir do que já existe. Uma sandália castanha aparece de um jeito interessante ao lado de uma camisa branca e uma calça marinho. A preta de acabamento fosco pode conversar com um vestido de cor intensa sem introduzir um segundo ponto de contraste. Para decidir entre duas, eu observaria os conjuntos que uso num dia de calor, não aqueles que imagino usar quando tiver comprado mais algumas roupas. O melhor calçado para esse armário talvez não seja o que inspira mais combinações novas, mas aquele que encontra mais facilmente seu lugar nas antigas.",
+        "## Curadoria: uma rasteira de duas tiras ajustáveis",
+        "Se houver necessidade de reposição, a seleção é uma sandália baixa com duas tiras de regulagem independente, sola firme e acabamento interno simples. Confira a largura da base e a posição dos fechos, experimente os dois pés e observe o comportamento da peça em movimento. Para conservar a sandália, siga as indicações do fabricante de acordo com o material das tiras, da palmilha e da sola. Nem sempre o produto adequado para limpar a parte de baixo serve para a superfície que aparece junto à roupa. Deixe a peça secar conforme as orientações antes de guardá-la, especialmente depois de um dia de calor ou de chuva.",
+        "Na volta para casa, a sandália fica perto da entrada. Talvez seja a mesma que você vai buscar amanhã para ir ao mercado ou almoçar com um amigo. Há certo prazer em encontrar um calçado que não exige uma ocasião nova para sair do lugar. Basta abrir a porta, olhar a rua e começar a andar."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-29/a-sandalia-que-encontra-o-asfalto-1.webp",
+          "alt": "Sandálias marrons de duas tiras usadas com calça clara em calçada de pedra",
+          "caption": "A sandália baixa pode fazer parte da roupa de cidade.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-29/a-sandalia-que-encontra-o-asfalto-2.webp",
+          "alt": "Par de sandálias marrons com tiras ajustáveis sobre pedra bege",
+          "caption": "As tiras e a sola merecem tanta atenção quanto a cor.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1229-estilo"
+      ],
+      "curatorialNote": "Experimente caminhando e observe o contato das tiras com o pé. A beleza não precisa competir com a liberdade de andar.",
+      "wordCount": 1205
+    },
+    {
+      "id": "a-1229-as-azeitonas-que-chegam-antes-do-jantar",
+      "slug": "as-azeitonas-que-chegam-antes-do-jantar",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 29 de dezembro",
+      "date": "29 de dezembro de 2026",
+      "publishedAt": "2026-12-29",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "As azeitonas que chegam antes do jantar",
+      "subtitle": "Uma pequena porção, duas cumbucas e espaço para conversar enquanto a comida ainda está sendo preparada.",
+      "body": [
+        "Ainda falta alguma coisa para o jantar ficar pronto. A água do macarrão não ferveu, uma pessoa chegou mais cedo e outra avisa que está a caminho. Na cozinha, alguém abre a geladeira e encontra um pote de azeitonas. Não há necessidade de preparar uma entrada, mas acomodar um pouco delas numa cumbuca muda o modo como se atravessam esses minutos. A conversa ganha um lugar perto da mesa, há alguma coisa para oferecer e quem está cozinhando pode seguir sem precisar inventar mais um prato.",
+        "Uma pequena porção de azeitonas é bastante diferente de uma seleção de aperitivos montada para uma ocasião especial. Ela não precisa de queijos, pães e outros ingredientes para parecer completa. Pode chegar sozinha, acompanhada de água, enquanto o jantar ainda está sendo preparado. Também pode ficar à disposição de quem não tem tanta fome e quer apenas provar alguma coisa. É um daqueles gestos de hospitalidade que funcionam melhor quando permanecem simples.",
+        "## Do pote para um pratinho",
+        "Comece olhando o que você já tem em casa. Azeitonas verdes ou pretas, inteiras ou sem caroço, cada uma convida a um modo um pouco diferente de servir. Uma azeitona grande pode ser apreciada sem nenhum acompanhamento. Uma menor, se já vier sem caroço, pode ser espetada com facilidade por quem preferir usar um pequeno garfo. Não é obrigatório reunir variedades. Um único tipo, escolhido porque agrada às pessoas que costumam frequentar a casa, já resolve boa parte da espera.",
+        "Em vez de levar o pote inteiro para a mesa, disponha uma pequena quantidade numa cumbuca de servir. Use um utensílio limpo para retirá-las da embalagem. Se o produto vier em salmoura, permita que o excesso de líquido escorra de acordo com as orientações de uso, sem modificar o líquido nem a forma de conservação do restante. Uma colher perfurada pode ser útil nessa transferência, desde que seu tamanho e o tamanho das aberturas sejam adequados às azeitonas escolhidas.",
+        "O tamanho da porção depende do que virá depois. Se o jantar está quase pronto, não é preciso encher a cumbuca. Se a previsão é de uma espera maior, ofereça a possibilidade de repor com uma porção nova, sem transformar as azeitonas num substituto improvisado da refeição. Uma peça pequena, com parte de seu interior à vista, não representa falta de generosidade. Dá às pessoas a liberdade de esperar com conforto e não exige que terminem o conteúdo para que a mesa seja recolhida.",
+        "## Duas cumbucas, dois destinos",
+        "Quando as azeitonas têm caroço, coloque uma segunda peça ao lado da que será usada para servir. Não é difícil encontrar um lugar para depositar um caroço numa mesa grande, mas quase sempre acaba sendo a borda de um prato que ainda será utilizado ou um guardanapo que ninguém sabe se pode recolher. Um recipiente separado resolve essa pequena dúvida antes que ela apareça.",
+        "Diga de maneira natural qual é o lugar dos caroços. Se preferir, combine duas cumbucas de tamanhos ou acabamentos diferentes para que cada uma seja facilmente reconhecida. Por exemplo, uma peça clara contém as azeitonas e outra, em tom mais escuro, fica reservada aos caroços. A segunda deve estar ao alcance sem atrapalhar o acesso ao alimento. Não é necessário fazer um arranjo elaboradamente simétrico: as duas peças só precisam estar presentes onde as pessoas se sentam ou ficam de pé para conversar.",
+        "Avise quando houver caroços, mesmo que pareça evidente pelo tipo de azeitona. Se há convidados com dificuldade para mastigar ou crianças na casa, combine previamente com quem cuida delas opções e formas apropriadas de oferecer o alimento. Não dependa apenas de um aviso colocado sobre a mesa. Quando o que está no pote não atende às necessidades de alguém, vale simplesmente oferecer outra coisa.",
+        "## O pequeno gesto de servir",
+        "Uma colher de serviço ou um garfinho próprio para as azeitonas ajuda a retirar uma porção sem que várias pessoas precisem alcançar diretamente o recipiente. Pode ser um utensílio que já existe no faqueiro, desde que apropriado ao serviço e limpo. Algumas cumbucas têm bordas baixas, nas quais é possível acomodar a peça junto ao alimento. Em outras, a colher precisa de um apoio separado. Um pires pode resolver quando o utensílio não repousa bem na borda.",
+        "Se o aperitivo for servido num sofá ou perto do balcão, pense também em onde as pessoas colocarão os próprios pratos e copos. Uma mesa lateral estreita pode ficar pequena com duas cumbucas, três copos e um pratinho de apoio. Talvez seja melhor montar o conjunto numa bandeja firme, com espaço suficiente para pousar cada peça, ou deixar as azeitonas no canto da mesa de jantar. Combinar os objetos ao local faz mais diferença do que escolher mais objetos para combinar entre si.",
+        "Nem todo mundo gosta de azeitonas. Uma pergunta breve antes de servir permite perceber se seria melhor trazer outra opção. Quando houver restrições alimentares ou alergias, consulte o rótulo e combine as escolhas e eventuais contatos entre alimentos com a pessoa, sem prometer que algo é adequado só por parecer simples. Oferecer a possibilidade de recusar sem explicações é também uma forma de receber.",
+        "## Depois de servir",
+        "O pote de origem não precisa acompanhar o aperitivo, nem ficar fora de seu lugar de conservação durante a espera pelo jantar. Assim que retirar a quantidade desejada, siga as instruções do rótulo para fechar e conservar o restante. Observe também as indicações relativas ao líquido de conservação, ao prazo após abertura e às demais condições de uso. Não tente criar uma nova salmoura ou usar a aparência das azeitonas como prova de que estão em boas condições.",
+        "Quando a conversa se muda para a mesa de jantar, recolha o que foi servido. Não devolva ao pote original as azeitonas que ficaram na cumbuca de serviço. Dê a elas o destino apropriado conforme o rótulo e as condições de conservação, sem improvisar. O recipiente de caroços deve seguir para limpeza depois que seu conteúdo for descartado. Se as peças forem usadas novamente, lave-as conforme as orientações dos materiais e do fabricante. A facilidade do aperitivo depende também de a cozinha não ganhar uma tarefa desmedida depois dele.",
+        "## Na Curadoria: duas pequenas cumbucas",
+        "Um conjunto de duas cumbucas de cerâmica lavável é uma escolha discreta para esse ritual. Procuraria duas peças destinadas ao contato com alimentos, com base estável, abertura suficiente para alcançar o conteúdo com o utensílio e interior de limpeza acessível, sem reentrâncias desnecessárias. Podem ser da mesma coleção ou não. Confira as dimensões e as instruções de lavagem antes de decidir; uma borda delicada ou um acabamento especial pode exigir cuidados que não combinam com a frequência de uso desejada.",
+        "Se houver duas pequenas peças apropriadas em casa, experimente-as antes de comprar outras. Uma pode servir para as azeitonas hoje e amanhã receber pedaços de goiabada. A outra pode ter alguma diferença de tamanho que facilite identificá-la como o lugar dos caroços. Não é preciso reservar uma coleção de louça inteira para esse intervalo entre a chegada e o jantar.",
+        "Quando alguém enfim avisa que o prato está pronto, as duas cumbucas podem sair sem interromper a conversa. A mesa esteve um pouco mais disponível durante a espera. Foi suficiente."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-29/as-azeitonas-que-chegam-antes-do-jantar-1.webp",
+          "alt": "Duas cumbucas de cerâmica clara com azeitonas e colher em mesa de linho",
+          "caption": "Um gesto de boas-vindas não precisa de uma travessa grande.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-29/as-azeitonas-que-chegam-antes-do-jantar-2.webp",
+          "alt": "Cumbuca de azeitonas e pequena cumbuca separada para caroços",
+          "caption": "Ter um lugar para os caroços deixa a mesa mais tranquila.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1229-ritual"
+      ],
+      "curatorialNote": "Monte a porção em recipiente limpo e reserve uma cumbuca à parte. Siga o rótulo do alimento para guardar o que não foi servido.",
+      "wordCount": 1173
+    },
+    {
+      "id": "a-1229-a-presilha-que-fecha-o-pacote-aberto",
+      "slug": "a-presilha-que-fecha-o-pacote-aberto",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 29 de dezembro",
+      "date": "29 de dezembro de 2026",
+      "publishedAt": "2026-12-29",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A presilha que fecha o pacote aberto",
+      "subtitle": "A organização da despensa começa quando abrimos uma embalagem pela primeira vez e decidimos como o restante voltará para o armário.",
+      "body": [
+        "Entre abrir a embalagem de farinha e devolver o que sobrou à prateleira, há uma tarefa que geralmente recebe pouca atenção. Aperta-se a boca do saco, dobra-se um canto e tenta-se segurar tudo com a primeira coisa que aparece na gaveta. Na pressa, o pacote fica apoiado de lado sobre os outros. Quando alguém o retira para alcançar o arroz, uma dobra se desfaz e um pouco de farinha termina no fundo do armário. Talvez o próprio pacote ficasse perfeitamente em pé se tivesse uma maneira simples de permanecer fechado.",
+        "A presilha culinária serve justamente a esse momento. É um pequeno objeto que permite reunir as bordas de certas embalagens já abertas para que seja mais fácil manuseá-las. Ela só faz sentido, porém, quando as características do pacote e as instruções de armazenamento permitem manter o alimento daquela maneira. Alguns rótulos pedem outro tipo de acondicionamento depois de aberto. O hábito de recorrer à presilha pode ser útil sem virar uma solução única para todos os alimentos da casa.",
+        "## Um tamanho para a boca do pacote",
+        "Comece pelos alimentos secos que você realmente costuma usar: o arroz de toda semana, um pacote de açúcar, a farinha que entra no bolo de domingo. Olhe para as embalagens em seu estado mais comum, depois de retirar algumas porções. Um saco que já está pela metade pode oferecer espaço suficiente para fazer uma dobra limpa, enquanto um pacote que acabou de ser aberto talvez não tenha sobra de material para dobrar sem pressionar o conteúdo. Não é necessário criar essa sobra à força. Pode ser mais adequado guardar o alimento em outro recipiente, conforme pede o rótulo.",
+        "Quando o fabricante da embalagem oferece uma maneira própria de fechar, vale usá-la de acordo com as instruções. Para um saco que pode ser dobrado, confira a largura do trecho que será preso. Uma presilha curta pode segurar o meio sem manter fechados os cantos. Uma maior talvez atravesse toda a dobra, mas se projete muito além da embalagem quando colocada na prateleira. Medir a boca do pacote antes da compra ajuda a perceber essas diferenças, que nem sempre ficam evidentes em uma fotografia do produto.",
+        "Importa também a espessura do material reunido na dobra. Certas embalagens são finas e maleáveis; outras têm camadas que ficam rígidas quando dobradas. A presilha precisa fechar conforme o movimento previsto pelo fabricante, sem exigir força excessiva. Quando tiver de apertar muito para encaixar o fecho, experimente desfazer a dobra e avaliar a embalagem novamente. Se não houver maneira adequada de prendê-la, use o acondicionamento indicado para aquele alimento. Improvisar uma dobra muito grossa porque há só um tamanho de presilha na cozinha não resolve a dificuldade.",
+        "## Depois de medir, encontre o lugar",
+        "A posição do pacote dentro do armário também faz parte dessa escolha. Quando a embalagem está em pé e apoiada sobre a própria base, é mais simples retirá-la com as mãos no corpo do saco. Evite usar a presilha como alça para levantar o alimento. O fecho pode se soltar e, dependendo da embalagem, o material pode ceder. Se o pacote tiver perdido a forma original depois de ser aberto, talvez faça mais sentido deixá-lo num recipiente de armazenamento compatível com o alimento e com as orientações de conservação.",
+        "Numa prateleira baixa, às vezes o fecho acrescenta só um pouco de altura, mas justamente a folga que faltava para abrir o armário ou puxar a embalagem sem esbarrar na parte de cima. Experimente colocar o saco na posição habitual, dobrado como ficará quando estiver em uso, e observe a altura e a largura reais. Se a presilha for muito comprida para caber ali sem cruzar o espaço dos outros pacotes, compare medidas antes de procurar outra forma de organizar tudo. A pequena peça precisa participar da rotina que a despensa já tem.",
+        "Um pacote fechado por uma dobra deve continuar fácil de identificar. Preserve as informações do rótulo, incluindo os prazos e as instruções depois da abertura. Se for útil anotar a data em que abriu a embalagem, faça isso num local que não esconda essas informações. Não conte a partir da anotação um prazo inventado de conservação. Nos casos em que é preciso transferir o alimento, mantenha acessíveis as indicações originais para saber o que está guardado e como deve ser utilizado.",
+        "A presilha, mesmo quando consegue reunir toda a largura do saco, não equivale necessariamente a uma vedação hermética. Ela não muda a necessidade de armazenar o alimento da maneira indicada pelo fabricante e não garante que seu conteúdo durará mais. Onde o rótulo exigir um recipiente hermético ou outro tratamento específico após a abertura, respeite essa orientação em vez de acrescentar camadas de dobra ao pacote. É também importante observar a integridade das embalagens e não tentar aproveitar uma que esteja danificada.",
+        "## Guardar a presilha antes de abrir outro pacote",
+        "A seleção de hoje é de um kit de presilhas largas e laváveis para sacos, com dimensões compatíveis com as embalagens que costumam ficar abertas na sua cozinha. Ao comparar modelos, confira não apenas o comprimento total da peça, mas a largura útil do trecho que fecha o pacote. Veja como o mecanismo abre e fecha e procure instruções de limpeza claras. Algumas peças possuem uma dobradiça; outras funcionam pelo encaixe de duas partes. A forma mais simples de limpar será aquela cujo material e mecanismo permitem os cuidados previstos nas orientações de uso.",
+        "Quando uma presilha fica com resíduo de farinha na parte interna, esse pó pode reaparecer na próxima embalagem. Por isso, mantenha as peças limpas, seguindo as instruções de lavagem e secagem, e deixe-as secar completamente antes de guardar. Se a presilha foi usada num pacote de alimento que exige cuidados específicos, por exemplo em uma cozinha onde existe alguém com alergia alimentar, respeite as orientações de prevenção de contato cruzado adotadas na casa. Uma peça lavável não dispensa esses cuidados.",
+        "Reserve uma pequena divisão da gaveta ou outro ponto seco para as presilhas que não estão em uso, em vez de misturá-las aos objetos que chegam sujos da bancada. Convém deixá-las onde as pessoas já procuram algo para fechar um pacote e longe do alcance de crianças que possam se machucar ou levar peças pequenas à boca. Veja também quantas embalagens ficam realmente abertas ao mesmo tempo. Um conjunto modesto pode atender à família sem acumular dez presilhas avulsas que depois ninguém consegue localizar.",
+        "Antes da próxima compra, experimente organizar primeiro os pacotes que já existem na despensa. A farinha pode ficar mais fácil de alcançar, o saco de arroz talvez encontre um lugar melhor, e aquela embalagem que pede outro recipiente pode receber o cuidado que já estava previsto em seu rótulo. Depois de usar o alimento, prepare o pacote para a próxima vez que ele for retirado. A ordem aparece nesse gesto discreto, que acontece enquanto a água ainda está esquentando e antes de fechar a porta do armário."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-29/a-presilha-que-fecha-o-pacote-aberto-1.webp",
+          "alt": "Presilha verde larga fechando a dobra de um pacote de papel",
+          "caption": "Dobrar e fechar pode ser suficiente para organizar o pacote.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-29/a-presilha-que-fecha-o-pacote-aberto-2.webp",
+          "alt": "Presilhas reutilizáveis ao lado de pacotes de alimentos secos dobrados",
+          "caption": "Ter tamanhos adequados evita que a presilha fique esquecida na gaveta.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1229-casa2"
+      ],
+      "curatorialNote": "A presilha não torna a embalagem hermética. Escolha pela largura da dobra, limpe e seque antes de reutilizar.",
+      "wordCount": 1130
+    },
+    {
       "id": "a-1228-a-escova-que-alcanca-o-fundo-da-garrafa",
       "slug": "a-escova-que-alcanca-o-fundo-da-garrafa",
       "pillar": "Casa",
@@ -9871,6 +10153,76 @@ window.LAVI_EDICOES = {
       "spec": "Feltro macio lavável conforme fabricante, dimensões compatíveis com as panelas, sem peças rígidas; apenas armazenamento frio e seco.",
       "img": "/edicoes/2026-12-28/o-protetor-que-separa-as-panelas-empilhadas-2.webp",
       "alt": "Mão colocando separador de feltro em uma panela fria e vazia",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1229-casa",
+      "slug": "p-1229-casa",
+      "name": "Abridor manual compacto de tampas com faixa aderente",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Cozinha · organização",
+      "why": "Uma ferramenta compacta que ajuda a segurar tampas de diferentes diâmetros sem exigir mais espaço na bancada.",
+      "spec": "Faixa aderente lavável, mecanismo manual, diâmetros informados pelo fabricante e encaixe confortável na mão.",
+      "img": "/edicoes/2026-12-29/o-abridor-que-espera-na-gaveta-2.webp",
+      "alt": "Abridor compacto de tampas ao lado de um pote e tecido cru",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1229-corpo",
+      "slug": "p-1229-corpo",
+      "name": "Tesoura compacta de ponta arredondada com capa",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Nécessaire · cuidado",
+      "why": "Uma tesoura pequena, guardada de maneira protegida e separada dos outros objetos, acompanha a rotina sem criar volume.",
+      "spec": "Lâminas curtas de aço inox, ponta arredondada, capa ajustada e fechamento firme; confira as instruções de cuidado.",
+      "img": "/edicoes/2026-12-29/a-tesoura-pequena-que-viaja-fechada-2.webp",
+      "alt": "Tesoura protegida por capa guardada dentro de uma nécessaire de tecido",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1229-estilo",
+      "slug": "p-1229-estilo",
+      "name": "Sandália rasteira de duas tiras ajustáveis e sola firme",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Calçados · verão",
+      "why": "Duas tiras ajustáveis permitem procurar um encaixe pessoal, enquanto o desenho discreto combina com peças que já estão no armário.",
+      "spec": "Tiras ajustáveis, acabamento interno liso, sola estável e flexibilidade compatível com o caminhar; confira a tabela de medidas.",
+      "img": "/edicoes/2026-12-29/a-sandalia-que-encontra-o-asfalto-2.webp",
+      "alt": "Par de sandálias marrons com tiras ajustáveis sobre pedra bege",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1229-ritual",
+      "slug": "p-1229-ritual",
+      "name": "Par de cumbucas pequenas de cerâmica lavável",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Mesa · receber",
+      "why": "Dois recipientes pequenos permitem servir uma porção e reservar um lugar separado para os caroços.",
+      "spec": "Cerâmica esmaltada, base firme, bordas lisas e tamanho adequado à porção; confirme a indicação de lavagem.",
+      "img": "/edicoes/2026-12-29/as-azeitonas-que-chegam-antes-do-jantar-2.webp",
+      "alt": "Cumbuca de azeitonas e pequena cumbuca separada para caroços",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1229-casa2",
+      "slug": "p-1229-casa2",
+      "name": "Conjunto de presilhas largas laváveis para embalagens",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Despensa · organização",
+      "why": "Presilhas de larguras variadas permitem manter embalagens de alimentos secos dobradas e organizadas, sem trocar tudo de recipiente.",
+      "spec": "Presilhas reutilizáveis laváveis, largura compatível com os pacotes e fechamento firme; siga orientações dos rótulos.",
+      "img": "/edicoes/2026-12-29/a-presilha-que-fecha-o-pacote-aberto-2.webp",
+      "alt": "Presilhas reutilizáveis ao lado de pacotes de alimentos secos dobrados",
       "imageWidth": 506,
       "imageHeight": 610
     }
