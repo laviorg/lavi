@@ -1,6 +1,286 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1230-a-esponja-que-encontra-um-lugar-para-secar",
+      "slug": "a-esponja-que-encontra-um-lugar-para-secar",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 30 de dezembro",
+      "date": "30 de dezembro de 2026",
+      "publishedAt": "2026-12-30",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A esponja que encontra um lugar para secar",
+      "subtitle": "Entre a última louça lavada e a próxima refeição, a esponja também precisa de um ponto de descanso. Ele pode ser pequeno, discreto e fácil de limpar.",
+      "body": [
+        "A pia está livre, mas na junção entre a bancada e a torneira ficou uma esponja. Quem vai encher um copo precisa deslocá-la por alguns centímetros. Quando alguém passa um pano, ela muda de lugar de novo. À noite, já não se sabe se foi deixada ali para secar ou apenas porque aquela era a primeira superfície disponível depois da louça.",
+        "É curioso que se pense tanto no material das cubas, no acabamento das torneiras e no desenho das bancadas, e tão pouco nesse pedaço de cozinha que ainda recebe as mãos molhadas todos os dias. A esponja não ocupa muito espaço. O problema aparece quando ela não tem uma posição que faça sentido no intervalo entre dois usos. Pode acabar junto da saboneteira, apoiada sobre a beirada estreita da cuba ou mesmo num recipiente que acumula a água que escorre dela.",
+        "Um suporte pequeno pode oferecer um lugar mais definido. Mas escolher esse objeto pela aparência ou pelo número de coisas que promete acomodar é começar pelo lado menos interessante da questão. Antes da compra, vale entender de onde vem a esponja, onde a mão a deixa e o que acontece quando termina de escorrer.",
+        "## A geografia de poucos centímetros",
+        "Observe a cozinha no fim de uma lavagem habitual. De qual lado da cuba você trabalha? Onde ficam os pratos antes de serem lavados? Quando o movimento termina, sua mão vai naturalmente em direção à bancada, à parede ou à própria cuba? O ponto de descanso da esponja não precisa ser o centro desse conjunto. Precisa fazer sentido para quem lava a louça, inclusive quando há mais de uma pessoa na casa e cada uma faz o mesmo gesto de um jeito.",
+        "Meça a área em que imagina apoiar um suporte sem acrescentar nada ao percurso das mãos. Uma pequena faixa atrás da torneira pode parecer ideal até que você tente alcançá-la com um copo alto. Um canto junto à frente da cuba pode estar sempre livre de objetos, mas fazer parte do trecho pelo qual passam as panelas. Vale simular o espaço ocupado com um objeto frio, seco e firme de dimensões parecidas, sem deixá-lo solto junto da borda enquanto usa a pia.",
+        "Depois considere o caminho da água. A esponja, mesmo depois de manuseada conforme suas instruções de cuidado, pode continuar liberando água por algum tempo. Pense para onde esse líquido vai, não apenas onde o suporte assenta. Uma solução que conduz o escoamento para a cuba pode ser conveniente quando a geometria permite. Um modelo que tem uma pequena bandeja pode funcionar em outro ponto, desde que ela seja acessível para esvaziar, enxaguar e secar.",
+        "Em algumas cozinhas, a melhor posição não estará em torno da torneira. A esponja pode ficar na lateral interna da cuba se houver um suporte próprio, instalado conforme seu modo de fixação e compatível com o material da superfície. Em outras, um apoio discreto sobre a bancada oferece mais espaço do que acrescentar algo dentro de uma cuba já pequena. Não há necessidade de impor a mesma disposição a cozinhas de formatos diferentes.",
+        "## Apoiar sem esconder",
+        "Veja a esponja que usa quando ela está fora da embalagem. A largura, a espessura e o formato reais importam. Uma esponja retangular pode assentar bem num apoio estreito, enquanto uma de contorno arredondado precisa de outra área de contato. Se o suporte exige que você dobre a peça, talvez não seja a combinação que procura. A ideia é que ela possa ficar no lugar de descanso do modo previsto para aquele material, sem ser espremida entre duas paredes.",
+        "Observe também o desenho do apoio. Uma base com passagens para escoamento e aberturas ao redor permite que a água encontre uma saída e facilita ver o estado da superfície. Isso não significa que todo suporte perfurado funcione bem em qualquer lugar. Se estiver tão perto da parede que fique difícil de limpar ou se uma abertura estiver bloqueada pela forma como foi instalado, parte da conveniência se perde.",
+        "É importante que a peça continue firme quando você tira ou devolve a esponja. Um suporte leve demais para o local, ou que se move com o gesto habitual, acrescenta uma pequena correção a cada lavagem. Confira o sistema de encaixe previsto pelo fabricante antes de decidir. Não presuma que uma fixação indicada para uma superfície lisa funcione do mesmo modo sobre revestimento texturizado. Num móvel antigo ou num acabamento delicado, confirme também como instalar e retirar o suporte sem recorrer a produtos ou procedimentos incompatíveis.",
+        "O que interessa não é deixar a esponja escondida a qualquer custo. Uma peça aberta, de aparência simples, pode conviver bem com a bancada. Às vezes o contraste entre a cor da esponja e a do suporte é menos importante que o modo como ambos se integram ao uso diário. O apoio não precisa combinar com todos os metais da cozinha para parecer que foi pensado para aquele canto.",
+        "## O descanso também pede cuidado",
+        "Uma vantagem de um suporte removível é que ele pode acompanhar a limpeza da região da pia sem exigir desmontar uma instalação permanente. Antes de escolher, confira como suas partes se separam e de que forma podem ser limpas. Um pequeno encaixe que só aparece depois de tirar a bandeja, por exemplo, deve continuar acessível. Se a peça tem um reservatório, é preciso poder alcançá-lo para esvaziar e lavar conforme as orientações.",
+        "Quando terminar de usar a esponja, siga os cuidados indicados para seu material, enxágue e deixe-a no apoio adequado à secagem. De tempos em tempos, observe o suporte sem nada por cima. Veja se há água acumulada, marcas que dificultam o assentamento ou resíduos nos cantos. Faça a limpeza conforme as orientações do fabricante, deixando cada parte secar antes de recolocá-la. Evite concluir que um suporte ventilado dispensa os cuidados de conservação ou substituição da própria esponja.",
+        "Se ninguém consegue lembrar onde colocar a peça depois de lavar o apoio, talvez o ponto escolhido seja menos conveniente do que parecia. A organização funciona melhor quando o gesto de arrumar se aproxima do gesto de usar. É possível mudar um pequeno suporte alguns centímetros, desde que o encaixe permita, ou optar por um modelo mais simples se o anterior pede cuidados que não cabem na sua rotina.",
+        "## O que procurar na Curadoria",
+        "Eu procuraria um suporte pequeno de pia, ventilado, removível e lavável conforme as indicações do fabricante, com encaixe estável e dimensões compatíveis com a esponja. Se houver bandeja, escolheria uma que possa ser retirada sem dificuldade. Se a água precisar seguir para a cuba, verificaria se a posição e a altura do modelo permitem esse trajeto na pia que já existe. A escolha deve considerar a superfície de instalação tanto quanto o desenho da peça.",
+        "Uma pia agradável não é necessariamente a que parece nunca ter sido usada. Pode ser aquela em que a pessoa termina a louça, enxágua o utensílio, deixa a esponja no lugar e segue para outra coisa, sem ter de improvisar um destino. Quando a água para de correr, há menos um objeto pedindo que alguém decida o que fazer com ele."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-30/a-esponja-que-encontra-um-lugar-para-secar-1.webp",
+          "alt": "Esponja bege em suporte ventilado de metal junto à pia",
+          "caption": "Um lugar definido depois da louça.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-30/a-esponja-que-encontra-um-lugar-para-secar-2.webp",
+          "alt": "Suporte discreto de esponja ao lado da torneira da cozinha",
+          "caption": "A bancada continua disponível para outros gestos.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1230-casa"
+      ],
+      "curatorialNote": "Antes de escolher, confira a distância entre torneira e borda da pia. Prefira uma peça que possa retirar e limpar; não substitui os cuidados indicados pelo fabricante da esponja.",
+      "wordCount": 1164
+    },
+    {
+      "id": "a-1230-o-creme-que-chega-ao-fim-do-tubo",
+      "slug": "o-creme-que-chega-ao-fim-do-tubo",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 30 de dezembro",
+      "date": "30 de dezembro de 2026",
+      "publishedAt": "2026-12-30",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O creme que chega ao fim do tubo",
+      "subtitle": "Quando a embalagem começa a ficar achatada, ainda há maneiras de aproveitar o produto sem abrir outra antes da hora.",
+      "body": [
+        "Na prateleira do banheiro, dois tubos de creme estão deitados um ao lado do outro. Um conserva o formato original; o outro já se dobra no meio e precisa ser apertado com as duas mãos. O novo foi comprado justamente porque o primeiro parecia perto de acabar. Há uma semana os dois estão ali, e ninguém sabe muito bem quando será o momento de passar de um para o outro. Uma embalagem quase vazia tem a curiosa capacidade de continuar fazendo parte da rotina muito depois que decidimos substituí-la.",
+        "Usar um produto até onde ele pode ser retirado normalmente não exige um ritual de economia. Exige, antes de tudo, que seja possível encontrá-lo e manuseá-lo sem complicação. Se apertar um tubo significa sempre procurar um ponto diferente e acabar com um volume de creme maior do que se pretendia usar, não espanta que o novo pareça mais convidativo. Algumas embalagens flexíveis permitem um ajuste simples: reunir o conteúdo mais perto da abertura, mantendo o tubo original fechado enquanto não está em uso.",
+        "## Um tubo quase vazio muda de forma",
+        "Quando uma embalagem cheia cede à pressão da mão, não pensamos muito no lugar que estamos apertando. O produto está distribuído pelo interior, e a quantidade desejada costuma sair sem exigir grande movimento. Com o passar do tempo, a parte de trás vai ficando achatada e as laterais apresentam vincos. É aí que vale prestar atenção ao caminho da pressão. Em vez de alternar continuamente entre o meio e a ponta do tubo, tente organizar a parte que já está vazia.",
+        "Com a tampa fechada, apoie a embalagem flexível sobre uma superfície limpa e seca. Você pode usar as mãos para deslocar com suavidade o conteúdo que ainda ficou para trás, desde que o material permita esse movimento e o rótulo não indique outro cuidado. Não é necessário produzir um tubo perfeitamente plano. Se a embalagem parece rígida, se oferece resistência ou se alguma junção começa a ceder, interrompa o gesto. A maneira de aproveitar um produto não deve comprometer o recipiente em que ele foi acondicionado.",
+        "É interessante observar também como se segura a embalagem na hora do uso. Uma pessoa pode preferir ter a tampa voltada para cima enquanto abre; outra consegue manuseá-la melhor apoiada na palma. No caso de um tubo quase vazio, apertar às pressas tende a deixar a quantidade mais difícil de controlar, sobretudo se o produto ainda estiver distribuído num lado que foi comprimido de repente. Use a quantidade recomendada no rótulo, quando houver indicação, e faça movimentos pequenos. A intenção não é extrair tudo a qualquer custo, e sim facilitar o uso comum.",
+        "## A diferença entre dois tubos parecidos",
+        "Nem todo produto que vem num tubo pode ser tratado da mesma forma. Um creme acondicionado numa embalagem flexível é um caso diferente de um produto com válvula, de uma bisnaga rígida ou de um recipiente cuja construção exige um manuseio específico. Mesmo dentro da mesma categoria, há tubos mais macios e outros que vão adquirindo vincos mais pronunciados. Observe o seu antes de acrescentar qualquer acessório. Uma embalagem simpática ao olhar não é necessariamente adequada a todas as formas de pressão.",
+        "Na prateleira, a fase final também oferece uma boa oportunidade de separar o produto em uso daqueles que ainda estão fechados. O substituto pode permanecer no lugar previsto para ele, sem ocupar a bancada. O primeiro continua junto aos objetos da rotina durante o período em que se encontra nas condições de uso indicadas pelo fabricante. Confira as instruções de armazenamento e de validade identificadas no rótulo. A pequena quantidade que ainda resta não justifica prolongar o uso além dessas orientações.",
+        "Uma maneira discreta de evitar a confusão é manter a embalagem em uso no ponto em que ela costuma ser alcançada. Num banheiro compartilhado, a disposição planejada para um tubo cheio talvez já não funcione tão bem quando ele perdeu parte da estrutura. Um canto estável e de fácil acesso pode ser melhor do que tentar mantê-lo em pé à força. A rotina de cada pessoa ajudará a decidir se vale deixá-lo ao lado da pia, em uma prateleira reservada ou no lugar de armazenamento recomendado para o produto.",
+        "## Na curadoria, um espremedor pequeno para tubo",
+        "Um espremedor manual compacto pode fazer sentido quando você usa com frequência cosméticos em tubos flexíveis. Eu escolheria um modelo simples, com uma abertura compatível com a largura e a espessura da embalagem na parte achatada, bordas lisas e um modo de manuseio que não demande força excessiva. A função do acessório é facilitar a concentração do conteúdo na direção da abertura à medida que se utiliza o produto, não funcionar como tampa nem substituir qualquer elemento da embalagem.",
+        "Antes de comprar, vale comparar o tamanho do espremedor com o tubo que você tem em casa. Alguns tubos são suficientemente estreitos numa parte e mais largos perto da extremidade selada. Observe qual porção do recipiente deve entrar no acessório conforme as instruções do fabricante. Não tente adaptar o tubo ao espremedor pressionando a junção ou forçando a entrada. Se o movimento não acontece com facilidade, talvez a abertura seja inadequada para aquele modelo de embalagem.",
+        "Ao manusear, mantenha a atenção voltada para a peça que está pressionando. Um acessório leve e pequeno, que possa repousar sem desequilibrar o tubo, costuma ser uma escolha interessante para banheiros reduzidos. Não o deixe em uma superfície molhada nem dispense os cuidados habituais com a tampa do produto. Caso os vincos comecem a dificultar o movimento ou o tubo apresente algum dano, não insista. Um espremedor não tem a função de manter o cosmético em boas condições, não altera seu prazo de uso e não oferece, por si só, qualquer vantagem de higiene.",
+        "O desenho da peça também precisa funcionar quando ela está fora do tubo. Algumas pessoas vão preferir deixá-la instalada apenas enquanto utilizam aquele produto; outras podem optar por retirá-la entre os usos, se o modelo permitir. Em ambos os casos, escolha um lugar para guardá-la sem que desapareça entre tampas, escovas e acessórios. Uma peça realmente útil não deveria exigir uma nova busca todas as vezes em que chega o momento de terminar um tubo.",
+        "## O momento de abrir o próximo",
+        "Chega uma hora em que a quantidade que sai do tubo já não atende ao uso indicado. Não há problema em reconhecer esse ponto. Não é necessário cortar a embalagem, transferir o que restou a outro recipiente ou tentar alcançar o interior por meios improvisados. Mantenha o produto no recipiente original e siga as orientações de descarte que estejam disponíveis. O fim de uma embalagem é também um bom momento para se perguntar se aquele cosmético merece ser comprado de novo ou se algum outro que você já tem atende ao que precisa.",
+        "Se houver um tubo novo esperando, ele pode finalmente ocupar o lugar do anterior. Retire o acessório, quando isso for possível de acordo com o modelo, e cuide dele segundo as instruções do fabricante antes de guardá-lo. A prateleira não precisa conservar todos os testemunhos de uma compra. Pode acolher um produto por vez, usado nas condições previstas, até a hora em que deixa de fazer sentido permanecer ali. E a rotina do banheiro, que raramente termina exatamente como foi planejada, ganha ao menos essa pequena clareza: o que está em uso fica ao alcance, o que ainda não foi aberto espera e o tubo que chegou ao fim pode sair de cena."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-30/o-creme-que-chega-ao-fim-do-tubo-1.webp",
+          "alt": "Tubo de creme com acessório de pressão na extremidade",
+          "caption": "O acessório acompanha o tubo quando ele começa a esvaziar.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-30/o-creme-que-chega-ao-fim-do-tubo-2.webp",
+          "alt": "Mãos manuseando um espremedor manual de tubo de creme",
+          "caption": "O gesto pode ser feito sem abrir outra embalagem.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1230-corpo"
+      ],
+      "curatorialNote": "Verifique o encaixe e as instruções da embalagem. Não force um tubo rígido, danificado ou produto fora das condições indicadas no rótulo.",
+      "wordCount": 1214
+    },
+    {
+      "id": "a-1230-o-que-vestir-por-baixo-da-roupa-clara",
+      "slug": "o-que-vestir-por-baixo-da-roupa-clara",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 30 de dezembro",
+      "date": "30 de dezembro de 2026",
+      "publishedAt": "2026-12-30",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O que vestir por baixo da roupa clara",
+      "subtitle": "A camada que vem primeiro pode mudar o que se percebe da roupa. Luz, contraste e conforto ajudam a escolher sem transformar o vestir numa regra.",
+      "body": [
+        "Uma camisa clara costuma passar por diferentes tipos de luz antes do almoço. Primeiro a claridade tranquila do quarto, depois a lâmpada do elevador e finalmente o sol que chega pela janela do café. O tecido muda um pouco a cada passagem. A linha da roupa que está por baixo, quase imperceptível em casa, pode se tornar nítida na frente de uma vitrine. Para algumas pessoas, esse efeito é interessante. Outras preferem que a atenção esteja na camisa, e não nas camadas que a acompanham. Vale entender como o contraste aparece, sem fazer da transparência um problema que toda roupa necessariamente apresenta.",
+        "Dezembro é um bom momento para olhar de novo para as peças que já existem no armário. É quando a gente talvez se permita usar aquela camisa de algodão mais fina ou o vestido que ganhou no ano anterior, justamente porque a textura parece apropriada aos dias quentes. Em vez de abandonar uma roupa porque não funcionou com a primeira combinação, experimente perceber o que se pode mudar abaixo dela. Às vezes a questão está na cor, noutras no acabamento de uma alça, e em alguns casos uma combinação que não estava prevista funciona melhor do que qualquer peça comprada especificamente para disfarçar a outra.",
+        "## A luz que muda de lugar",
+        "Faça um teste numa parte reservada da casa, em frente a um espelho próximo da janela. Observe a roupa com a luz incidindo sobre a sua frente e depois mude de posição, deixando a janela atrás de você. É possível que a trama pareça mais ou menos aberta conforme a direção da luz. Dobre o braço, sente ou incline levemente o corpo, respeitando o que faria em situação normal. Em regiões onde o tecido estica ou forma pequenas pregas, uma cor de fundo pode ficar mais evidente. Não há obrigação de procurar um lugar em que nada apareça. Basta perceber a diferença e decidir com qual resultado você se sente à vontade.",
+        "Ao comparar dois tecidos de mesma cor, repare na construção. Um algodão branco de trama compacta pode deixar transparecer menos do que outro aparentemente semelhante, enquanto um tecido fino de cor marfim pode revelar bastante o contraste que existe por trás dele. O tom da roupa externa não conta toda a história. A escolha da camada de baixo tampouco faz mudar a estrutura do tecido de cima. Se uma peça de trama muito aberta foi desenhada para ser usada sobre outra, talvez seja interessante aceitar esse aspecto em vez de tentar reproduzir a aparência de uma camisa opaca.",
+        "## Uma cor perto de quem usa",
+        "É comum escolher uma camada branca para acompanhar uma roupa branca. A relação parece evidente quando as duas peças estão sobre a cama. Ao vestir, contudo, uma superfície de branco intenso pode formar um limite visível onde acaba e onde começa a pele. Se a intenção é reduzir esse contraste, vale comparar uma peça em tom próximo ao da própria pele. Não existe um único tom que cumpra esse papel para todas as pessoas. Até cores relativamente próximas podem ter características distintas quando vistas sob uma lâmpada ou à luz da rua. A ideia é fazer uma aproximação, não encontrar um código de cor obrigatório.",
+        "Comece por colocar as opções lado a lado sobre o braço, em luz natural indireta. Depois experimente de fato com a roupa que pretende vestir. Uma regata um pouco mais clara ou mais escura do que o tom da pele pode ainda produzir um resultado que você ache agradável. Nem sempre a escolha está no tom exato. Uma superfície de acabamento fosco pode chamar menos a atenção que outra muito brilhante, dependendo do que está por cima. Uma camada de cor deliberadamente diferente também pode ser bonita. Sob uma camisa de trama aberta, por exemplo, o desenho nítido de uma regata grafite pode fazer parte do conjunto.",
+        "## Da cor ao contorno",
+        "A parte superior de um vestido ou de uma camisa determina também onde a camada interna ficará visível. Coloque a regata e observe a relação da gola com o decote da outra peça. Se quiser que as alças não apareçam, confira a distância entre elas quando o braço se move. O que parecia alinhado no espelho enquanto você estava parada pode mudar ao alcançar uma prateleira ou levar a bolsa ao ombro. Por outro lado, se uma alça estreita fica visível de maneira interessante perto do decote, não há motivo para escondê-la. O principal é que você goste do resultado durante a rotina, não apenas naquela posição inicial.",
+        "Passe a mão pela costura lateral e pela extremidade inferior da regata. Um acabamento muito saliente pode ficar marcado sob um tecido menos encorpado. Uma superfície lisa, com bordas pouco volumosas, pode facilitar a composição. Observe também onde termina a peça. Se ela fica por dentro da calça, deve haver espaço suficiente para as duas camadas repousarem juntas. Se fica solta, talvez sua linha inferior apareça através da camisa. Experimente sentar, levantar e observar o aspecto depois desses movimentos. Não tente prender a roupa de maneira que contrarie seu uso normal só para que uma combinação funcione.",
+        "Uma regata usada como segunda pele não precisa comprimir o corpo. O termo pode descrever simplesmente uma camada interna, próxima à pele, com pouca espessura. Uma peça que fica ligeiramente solta pode funcionar bem em determinada roupa externa. Outra que acompanha mais de perto o contorno pode ser a escolha de quem prefere menos dobras. Com o calor brasileiro, é importante observar ainda quanto tecido você está acrescentando e o que sente com ele. A composição informada na etiqueta ajuda a entender os cuidados necessários; não é, sozinha, uma resposta sobre o seu conforto ao sair de casa.",
+        "## Curadoria: a camada que entra se fizer falta",
+        "Se depois de comparar as peças do armário houver necessidade de uma camada nova, eu escolheria uma regata segunda pele leve, lisa, num tom próximo à pele de quem vai usá-la. A alça discreta e o acabamento sem volumes excessivos ajudam a experimentar a regata sob diferentes decotes e tecidos. Veja a medida da peça, sua composição e as instruções de lavagem, inclusive para conservar a forma das alças. Se estiver comprando pela internet, procure fotografias que mostrem o verso, as costuras e a borda inferior, e não só anúncios de que o produto desaparece sob qualquer roupa. Nenhuma camada pode prometer o mesmo resultado em todos os tecidos e tipos de iluminação.",
+        "Se já possui uma regata de que gosta, experimente começar com ela. Uma camisa e uma regata que funcionam juntas em luz natural podem se tornar uma combinação conhecida do armário, sem que você precise preparar todas as outras peças da mesma maneira. Algumas roupas talvez continuem mais agradáveis quando usadas sem uma camada extra. Outras ganham um desenho que você prefere com ela. No fim, o vestir continua sendo uma relação entre pessoas, materiais e dias diferentes. Quando a manhã deixa de começar com uma dúvida e a gente consegue dedicar atenção a outra coisa, aquele pequeno arranjo já encontrou o seu lugar."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-30/o-que-vestir-por-baixo-da-roupa-clara-1.webp",
+          "alt": "Camisa clara de linho ao lado de regata lisa bege",
+          "caption": "A proximidade entre as cores muda o encontro dos tecidos.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-30/o-que-vestir-por-baixo-da-roupa-clara-2.webp",
+          "alt": "Camisa clara aberta sobre regata lisa em tom neutro",
+          "caption": "O conjunto pode ser testado diante da janela.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 7,
+      "relatedProducts": [
+        "p-1230-estilo"
+      ],
+      "curatorialNote": "Compare a combinação em luz natural e em movimento. Não há um tom universal nem necessidade de uma segunda camada em toda roupa clara.",
+      "wordCount": 1149
+    },
+    {
+      "id": "a-1230-as-uvas-que-chegam-antes-da-virada",
+      "slug": "as-uvas-que-chegam-antes-da-virada",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 30 de dezembro",
+      "date": "30 de dezembro de 2026",
+      "publishedAt": "2026-12-30",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "As uvas que chegam antes da virada",
+      "subtitle": "Uma pequena porção de fruta fresca recebe as primeiras pessoas sem exigir uma mesa de festa inteira.",
+      "body": [
+        "Na véspera de um encontro de fim de ano, há um momento em que a mesa quase pronta ainda está vazia de gente. Os copos esperam, a comida que leva mais trabalho está sendo preparada e a porta pode tocar a qualquer hora. As uvas que vieram da feira ou do mercado não precisam esperar a sobremesa para aparecer. Algumas num prato pequeno dão às primeiras pessoas que chegam a possibilidade de provar alguma coisa enquanto escolhem onde sentar.",
+        "Há quem associe as uvas à passagem de ano. Em outras casas, elas entram na mesa apenas porque são uma fruta de que os presentes gostam. Nenhuma dessas possibilidades exige organizar a chegada das pessoas em função da meia-noite. Um pequeno prato de uvas pode acompanhar o começo da conversa, voltar à cozinha quando os outros pratos chegarem e reaparecer depois, se ainda houver vontade de comer fruta. O encontro define o papel da uva, não o contrário.",
+        "## O cacho diante de poucas pessoas",
+        "Se a previsão é receber três ou quatro pessoas, observe a quantidade de fruta que já existe em casa antes de escolher mais. Um cacho grande pode fazer sentido para uma reunião maior, mas não é necessário espalhá-lo inteiro sobre a mesa de um apartamento pequeno. A primeira escolha está em separar uma parte da fruta e conservar o restante conforme a orientação de armazenamento do produto. Nada impede que uma segunda porção seja preparada mais tarde.",
+        "Na hora da compra, vale prestar atenção ao tipo de uva que costuma agradar às pessoas. Há quem prefira uma variedade de bagos pequenos e quem goste das grandes. Uvas com e sem sementes convidam a gestos diferentes à mesa. Se a fruta for compartilhada por pessoas que ainda não a conhecem, avise quando houver sementes. Como em qualquer encontro, é mais gentil descobrir antes se existe alguma preferência ou restrição do que supor que todos vão comer o que foi escolhido.",
+        "Não é preciso montar um arranjo de uvas de três cores para dar a impressão de uma mesa farta. Uma pequena quantidade de um único tipo, apresentada num prato que combine com o uso das mãos, pode receber as pessoas tão bem quanto um centro de mesa abundante. O que interessa é que a fruta tenha um lugar que seja fácil de alcançar e que os convidados saibam que podem pegá-la sem esperar pelo anúncio de um momento formal.",
+        "## Da água ao prato",
+        "Reserve na bancada um espaço limpo para preparar as uvas. Cuide da higienização e da conservação segundo as orientações aplicáveis de segurança alimentar e as informações disponíveis na embalagem. Ao usar um escorredor, deixe que a água saia antes de transferir a fruta para a peça de serviço. Não interprete o simples ato de enxaguar como substituto de outros cuidados necessários à preparação para consumo. O escorredor tem uma função determinada: facilitar a passagem da água e permitir que se mova uma pequena porção de uma vez.",
+        "Um utensílio de tamanho modesto ajuda a evitar que toda a bancada seja tomada pelo preparo. Se a fruta for acomodada em quantidade maior do que a peça comporta, divida o trabalho. Isso deixa as mãos livres para alcançar os bagos e facilita identificar o que já foi preparado. O escorredor não precisa ir à mesa. Quando a fruta estiver pronta para consumo, escolha um prato ou uma cumbuca que se encaixe melhor entre os copos.",
+        "Observe se ainda há gotas perceptíveis no exterior da fruta antes de colocá-la num prato raso. Se precisar, dê mais tempo para escorrer nas condições apropriadas ao alimento. Não é necessário secar cada bago para que ele pareça polido. A preocupação é mais prática: evitar que a água escorra para a mesa quando o prato for passado de mão em mão.",
+        "## Uma porção que tem lugar na mesa",
+        "É possível dividir o cacho em pequenos ramos com um utensílio apropriado, quando essa apresentação fizer sentido, em vez de obrigar as pessoas a puxarem vários bagos de uma vez. Para outra ocasião, pode ser melhor servir uvas separadas numa pequena cumbuca, acompanhadas de um utensílio dedicado. A escolha depende da maneira como a fruta será consumida. Se houver crianças ou pessoas com dificuldade para mastigar ou engolir, combine previamente com os responsáveis ou com a própria pessoa uma forma de apresentação apropriada; não deixe uvas inteiras indiscriminadamente ao alcance de todos.",
+        "Quando parte da reunião acontece em pé, perto do balcão, pense em onde seria possível apoiar um pequeno prato pessoal. Um lugar sem espaço para os cotovelos talvez não receba bem um cacho de uvas. Nesse caso, o prato pode ficar na mesa principal, ao alcance de quem passa. Se os convidados estiverem no sofá, uma bandeja firme e pequena pode trazer a fruta até ali, desde que exista onde pousá-la sem atravancar a passagem.",
+        "Uvas com sementes pedem também a possibilidade de descartá-las sem que a pessoa tenha de procurar um lugar no próprio guardanapo. Um pequeno recipiente à parte atende a essa necessidade e pode sair de cena junto com o prato. Não o confunda com o recipiente que recebe a fruta ainda disponível. Antes de levar a porção seguinte para a mesa, cuide do que foi servido segundo as condições apropriadas de conservação. Não devolva automaticamente os restos ao estoque de fruta que não chegou à mesa.",
+        "## O que acontece quando a casa enche",
+        "Se outras pessoas chegarem, não é necessário repetir a disposição inteira para oferecer mais uvas. Prepare outra pequena porção, se for o que todos desejam, e escolha se ela ficará no mesmo lugar ou se haverá um segundo prato para outro grupo. Essa decisão depende muito mais da conversa do que da quantidade de louça disponível. Pode ser que, quando chegue a hora de repor, ninguém esteja particularmente interessado em comer.",
+        "O encontro de fim de ano permite muitas pequenas acomodações. Quem chega depois encontra o prato de que precisa e não necessariamente a mesma entrada oferecida aos primeiros convidados. Quem prefere deixar a fruta para a sobremesa também não precisa justificar a escolha. Houve uvas à disposição enquanto a noite ainda estava tomando forma. Isso já é um bom uso delas.",
+        "## Na Curadoria: um escorredor pequeno de inox",
+        "Para preparar essas porções ao longo da noite, vale considerar um escorredor pequeno de aço inoxidável, perfurado, com base firme e alças discretas. Antes de comprar, compare seu diâmetro com o espaço da pia. As alças precisam permitir que o utensílio seja levantado sem que os dedos se aproximem demasiado do conteúdo. Observe as aberturas: bagos muito pequenos não devem passar por elas, e as regiões perfuradas precisam ser acessíveis à limpeza.",
+        "Uma base estável facilita apoiar o utensílio durante o preparo nas condições adequadas de higiene, sem deixá-lo diretamente em contato com superfícies sujas. Confira os materiais, o modo de uso e os cuidados de limpeza e secagem indicados pelo fabricante. Se já existe um escorredor que recebe bem a fruta, não há motivo para trocar. O valor dessa pequena peça está em ocupar pouco espaço e poder voltar ao armário sem exigir uma reorganização.",
+        "As uvas acabam, os copos mudam de lugar e o prato talvez seja usado para outra coisa. Na lembrança do encontro, é possível que ninguém pense na fruta. Mais importante foi o fato de haver espaço para ficar um pouco à vontade antes de a noite seguir seu curso."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-30/as-uvas-que-chegam-antes-da-virada-1.webp",
+          "alt": "Uvas verdes e roxas em escorredor pequeno de inox junto à pia",
+          "caption": "Uma porção pequena antes de a conversa começar.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-30/as-uvas-que-chegam-antes-da-virada-2.webp",
+          "alt": "Pequena porção de uvas frescas em prato de cerâmica sobre mesa de fim de ano",
+          "caption": "As uvas chegam à mesa sem exigir uma ocasião solene.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1230-ritual"
+      ],
+      "curatorialNote": "Use conforme orientação do fabricante e observe a conservação indicada para a fruta. A porção de servir não precisa ser a quantidade inteira que foi comprada.",
+      "wordCount": 1198
+    },
+    {
+      "id": "a-1230-a-rede-que-acompanha-a-roupa-delicada",
+      "slug": "a-rede-que-acompanha-a-roupa-delicada",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 30 de dezembro",
+      "date": "30 de dezembro de 2026",
+      "publishedAt": "2026-12-30",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A rede que acompanha a roupa delicada",
+      "subtitle": "Um saco de malha pode facilitar a lavagem de algumas peças. A decisão começa pela etiqueta, passa pelo tamanho da rede e termina quando a roupa sai da máquina.",
+      "body": [
+        "Ao separar a roupa da semana, é comum aparecer uma peça que não sabemos bem onde colocar. Uma blusa de malha leve, uma faixa de tecido, um top com alças finas. Tudo parece pequeno diante das toalhas e das calças que já ocupam o cesto. A vontade de resolver a lavagem de uma vez pode nos fazer juntar peças que pedem cuidados muito diferentes. Ter uma rede por perto ajuda em algumas situações, desde que o primeiro gesto ainda seja olhar como cada tecido deve ser lavado.",
+        "O saco de lavagem de malha fina funciona como uma camada entre determinadas peças que vão à máquina e o restante da carga. Não transforma qualquer roupa delicada em roupa lavável na máquina, nem substitui o cuidado indicado na etiqueta. O interesse por esse objeto está em uma tarefa bastante cotidiana: reunir, com alguma folga, itens que podem ser lavados dessa forma, sem que fiquem dispersos entre roupas maiores. O trabalho começa antes de abrir o zíper.",
+        "## A etiqueta vem antes da rede",
+        "Pegue a peça e confira suas instruções de cuidado. Procure o método de lavagem indicado e eventuais restrições relativas ao ciclo, à temperatura, à centrifugação e à secagem. Algumas roupas de aparência simples podem exigir lavagem à mão ou cuidados profissionais. Se a etiqueta indicar que a peça não pode ir à máquina, colocá-la dentro de um saco não altera essa orientação. Ela merece o tratamento previsto, ainda que isso signifique lavar menos peças de uma vez.",
+        "Para as roupas cuja lavagem na máquina é permitida, considere também o que entrará naquele ciclo. Uma carga de roupas coloridas não se torna compatível com uma blusa branca só porque ela está separada dentro de uma rede; a água circula através da malha. O mesmo raciocínio vale para tecidos que pedem ciclos diferentes. Separe as cores e os tipos de material conforme as orientações de lavagem, respeitando também as instruções da máquina. Uma rede destinada a certos itens leves pode ajudar a manter o grupo organizado dentro de uma carga já adequada para eles.",
+        "Observe ainda o estado de cada peça. Uma costura que começa a abrir merece atenção antes da lavagem. Um botão solto pode precisar de reparo. Retire objetos que ficaram nos bolsos e siga as orientações aplicáveis aos fechos ou outros detalhes da roupa. Não conte com a rede para resolver uma situação que já precisava de cuidado. Isso evita descobrir, depois que a máquina parou, que o problema continuava exatamente onde estava.",
+        "## A folga que existe em volta da peça",
+        "Numa loja, os sacos de lavagem costumam aparecer em tamanhos bastante variados. Parece econômico escolher um muito grande e colocar nele tudo o que é delicado. Mas a quantidade de roupas dentro de cada saco merece atenção tanto quanto a dimensão externa. Imagine uma blusa leve dobrada apertada dentro de um quadrado pequeno. Embora caiba, ela pode ocupar quase todo o espaço interno, sem a liberdade de movimento que se espera da peça durante a lavagem. A rede deve acomodar a roupa sem comprimi-la, conforme as instruções de uso.",
+        "Para comparar dois tamanhos, disponha uma das roupas que pretende lavar sobre uma superfície limpa. Observe o espaço que ela ocupa quando colocada sem apertar, com as mangas ou alças reunidas de maneira natural. Considere as medidas internas do saco e a dimensão da abertura pela qual a peça entrará. Um modelo largo, mas com abertura estreita, pode exigir que a roupa seja torcida para entrar. O mesmo pode acontecer na retirada, quando o tecido está molhado. Vale procurar um formato que permita acomodá-lo e retirá-lo com facilidade.",
+        "A curadoria é um saco de lavagem de malha fina com zíper protegido, em tamanho que deixe a peça solta lá dentro. Procure modelos destinados à lavagem à máquina, com informações claras sobre os ciclos e cuidados permitidos. Confira se o fechamento tem algum detalhe previsto pelo fabricante para cobrir ou recolher o cursor do zíper quando fechado. A ideia é que uma parte dura fique menos exposta ao contato com as outras roupas. Examine também a parte de dentro, inclusive as costuras, para perceber se há elementos salientes ou pontos que possam prender o tecido. A proteção do fecho não garante que a rede seja apropriada para todos os materiais.",
+        "## Quando a máquina termina de trabalhar",
+        "Ao tirar uma carga da máquina, às vezes procuramos as peças menores no meio de outras maiores. Uma alça fina ou uma meia pode ficar dobrada dentro de uma manga. A rede ajuda a localizar o que foi colocado nela, mas convém abrir o saco quando terminar o ciclo e retirar o conteúdo, respeitando as orientações da etiqueta sobre secagem. Alguns tecidos precisam ser dispostos de determinada maneira ou não permitem o uso de secadora. A possibilidade de lavar à máquina não quer dizer, por si só, que todas as etapas seguintes possam ser feitas da mesma forma.",
+        "Deixe a rede vazia secar conforme as instruções do seu material antes de guardá-la. Se houver fios ou resíduos de tecido presos à malha, retire-os com cuidado e faça a limpeza indicada pelo fabricante. Observe de tempos em tempos se o zíper continua funcionando e se o corpo da rede está inteiro. Uma abertura na costura ou um ponto áspero no fecho merece ser examinado antes do próximo uso. É um acessório que se movimenta junto das roupas, por isso seu próprio estado também importa.",
+        "Na área de serviço pequena, pode fazer sentido guardar os sacos de lavagem perto do lugar onde a roupa é separada, e não numa gaveta que só se abre para guardar utensílios raros. Uma prateleira seca ou um recipiente já reservado para acessórios de lavanderia pode bastar. Evite deixar o saco úmido entre as roupas ainda por lavar. Também convém decidir onde ele descansará enquanto seca, para que esse lugar não interfira no uso do tanque nem na abertura da máquina.",
+        "Uma rede média talvez seja suficiente para a roupa leve que costuma sair duas vezes por semana. Se for necessário um segundo tamanho, escolha pensando na peça que não coube bem na primeira. Não é preciso reunir vários formatos antes de conhecer essa necessidade. A cada lavagem, observe com calma se as roupas entram sem esforço, se a carga continua adequada e se é fácil retirá-las no final. Se o saco mudou o jeito de separar as peças para pior, vale voltar alguns passos. A escolha do método de lavagem continua mais importante do que a vontade de usar determinado acessório.",
+        "A peça delicada que recebe atenção na hora de ir à máquina começa a sair do cesto com menos hesitação. A etiqueta é conhecida, o lugar da rede também, e a roupa encontra uma carga adequada sem precisar acompanhar todas as outras. São decisões pequenas, que não precisam ser refeitas do zero toda semana. A malha, depois de seca, volta para seu canto e espera a próxima vez em que fará sentido usá-la."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-30/a-rede-que-acompanha-a-roupa-delicada-1.webp",
+          "alt": "Saco de lavagem de malha branca ao lado de blusa clara",
+          "caption": "A rede recebe a peça sem exigir dobras apertadas.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-30/a-rede-que-acompanha-a-roupa-delicada-2.webp",
+          "alt": "Mão colocando peça delicada no saco de lavagem junto à máquina",
+          "caption": "O saco deve ter espaço e acompanhar o cuidado previsto na etiqueta.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1230-casa2"
+      ],
+      "curatorialNote": "Use apenas quando a etiqueta permitir lavagem à máquina. A rede não dispensa a escolha correta de ciclo, carga, tecido e cor.",
+      "wordCount": 1134
+    },
+    {
       "id": "a-1229-o-abridor-que-espera-na-gaveta",
       "slug": "o-abridor-que-espera-na-gaveta",
       "pillar": "Casa",
@@ -10223,6 +10503,76 @@ window.LAVI_EDICOES = {
       "spec": "Presilhas reutilizáveis laváveis, largura compatível com os pacotes e fechamento firme; siga orientações dos rótulos.",
       "img": "/edicoes/2026-12-29/a-presilha-que-fecha-o-pacote-aberto-2.webp",
       "alt": "Presilhas reutilizáveis ao lado de pacotes de alimentos secos dobrados",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1230-casa",
+      "slug": "p-1230-casa",
+      "name": "Suporte ventilado removível para esponja",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Pia",
+      "why": "Reserva um ponto de descanso para a esponja sem ocupar a área de preparo.",
+      "spec": "Suporte compacto de base firme, aberturas para escorrer água e superfície lavável.",
+      "img": "/edicoes/2026-12-30/a-esponja-que-encontra-um-lugar-para-secar-1.webp",
+      "alt": "Esponja bege em suporte ventilado de metal junto à pia",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1230-corpo",
+      "slug": "p-1230-corpo",
+      "name": "Espremedor manual compacto para tubos flexíveis",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Banheiro",
+      "why": "Ajuda a levar o conteúdo de uma embalagem flexível na direção da abertura.",
+      "spec": "Peça de bordas lisas, compatível com largura e material do tubo, que não exige perfurar a embalagem.",
+      "img": "/edicoes/2026-12-30/o-creme-que-chega-ao-fim-do-tubo-2.webp",
+      "alt": "Mãos manuseando um espremedor manual de tubo de creme",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1230-estilo",
+      "slug": "p-1230-estilo",
+      "name": "Regata segunda pele lisa de alças discretas",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Camadas",
+      "why": "Permite experimentar uma camada de base sob tecidos claros sem assumir que ela precisa desaparecer.",
+      "spec": "Tecido leve e liso, alças finas ou ajustáveis, acabamento pouco volumoso e cor escolhida em relação à própria pele.",
+      "img": "/edicoes/2026-12-30/o-que-vestir-por-baixo-da-roupa-clara-2.webp",
+      "alt": "Camisa clara aberta sobre regata lisa em tom neutro",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1230-ritual",
+      "slug": "p-1230-ritual",
+      "name": "Escorredor pequeno de inox perfurado",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Mesa",
+      "why": "Permite enxaguar e escorrer uma pequena porção de frutas sem recorrer à peça maior da cozinha.",
+      "spec": "Inox perfurado, base firme, alças de pega discreta e dimensão compatível com a pia.",
+      "img": "/edicoes/2026-12-30/as-uvas-que-chegam-antes-da-virada-1.webp",
+      "alt": "Uvas verdes e roxas em escorredor pequeno de inox junto à pia",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1230-casa2",
+      "slug": "p-1230-casa2",
+      "name": "Saco de lavagem de malha fina com zíper protegido",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Lavanderia",
+      "why": "Mantém algumas peças delicadas juntas durante a lavagem indicada na etiqueta.",
+      "spec": "Malha fina lavável, fecho com proteção, tamanho que permite acomodar as peças sem apertar.",
+      "img": "/edicoes/2026-12-30/a-rede-que-acompanha-a-roupa-delicada-2.webp",
+      "alt": "Mão colocando peça delicada no saco de lavagem junto à máquina",
       "imageWidth": 506,
       "imageHeight": 610
     }
