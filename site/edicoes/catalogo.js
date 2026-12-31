@@ -1,6 +1,289 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-1231-a-escova-que-chega-ao-canto-do-rejunte",
+      "slug": "a-escova-que-chega-ao-canto-do-rejunte",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 31 de dezembro",
+      "date": "31 de dezembro de 2026",
+      "publishedAt": "2026-12-31",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A escova que chega ao canto do rejunte",
+      "subtitle": "O piso e a parede podem receber o cuidado habitual sem que todas as juntas sejam alcançadas do mesmo modo. Uma escova pequena vale pelo contato preciso com a superfície.",
+      "body": [
+        "Você termina de limpar a parede junto à bancada. A cerâmica está bonita sob a luz da janela, mas a linha entre duas peças ainda guarda uma marca. O pano passa por cima dela e segue. Num outro canto da casa, onde duas paredes revestidas se encontram, acontece algo parecido. A superfície principal recebe o movimento inteiro da mão; a junta, estreita ou um pouco rebaixada, recebe apenas o que sobra dele.",
+        "Não é necessário olhar cada centímetro do revestimento à procura de uma diferença de cor. O rejunte faz parte do desenho da superfície, e seu aspecto nem sempre é uniforme. Uma casa em uso também não precisa responder à mesma exigência visual de um ambiente recém-entregue. Ainda assim, quando há sujeira em uma junta acessível que o pano não consegue alcançar, vale escolher um utensílio adequado àquele formato.",
+        "Uma escova manual estreita não serve para transformar todo rejunte numa linha clara. Pode, contudo, fazer parte de uma limpeza pontual em juntas compatíveis com o material e o movimento de suas cerdas. Sua vantagem, nesses casos, não está em permitir esfregar com mais força, mas em colocar uma superfície de contato menor onde a maior não chegava.",
+        "## Primeiro, observe a linha",
+        "Olhe a região sem aproximar de imediato a escova. Repare se a marca aparece ao longo de toda a junta ou apenas junto ao ponto em que duas superfícies se encontram. Uma diferença antiga de tonalidade pode pertencer ao próprio material. Uma marca recente perto da bancada talvez tenha relação com aquilo que caiu ali durante o preparo de uma refeição. Não é preciso dar o mesmo tratamento a toda uma parede porque um de seus cantos pede atenção.",
+        "Confira o estado da junta. Um rejunte firme e íntegro é uma situação diferente de uma região que apresenta fissuras, soltura ou perda de material. Se o que parece uma marca vem acompanhado de alteração na superfície, não tente recuperar o aspecto insistindo com as cerdas. Vale identificar o revestimento e procurar a orientação de quem o instalou ou do fabricante antes de decidir como cuidar daquele trecho.",
+        "É importante distinguir também os materiais dos encontros. A linha entre duas cerâmicas pode ser feita de um produto, enquanto o fechamento junto à bancada ou a uma esquadria pode ter outro acabamento. Algumas juntas flexíveis exigem cuidados próprios. A semelhança de largura ou cor não permite concluir que todos esses pontos aceitam a mesma escova ou a mesma solução de limpeza.",
+        "Se houver indicações de manutenção do revestimento e do rejunte, consulte ambas. Num conjunto de materiais, o produto adequado à junta precisa também ser compatível com aquilo que a cerca, pois as cerdas atravessam a borda de uma peça e chegam à outra. Superfícies delicadas, polidas, naturais ou com acabamentos específicos merecem atenção às suas orientações.",
+        "## O tamanho do movimento importa",
+        "Um utensílio de cabeça pequena permite trabalhar numa linha sem ocupar toda a cerâmica de uma vez. Para entender se esse é o caso da sua casa, observe a largura das juntas e quanto o revestimento avança em relação a elas. O que parece estreito numa foto de produto pode ainda ser largo para o ponto onde você pretende usar a escova. Em outros lugares, uma cabeça muito fina pede tantas passadas que se torna menos confortável de manusear.",
+        "Veja como as cerdas estão distribuídas. Se o trecho ativo termina antes da ponta rígida do utensílio, por exemplo, confira se ele consegue fazer o movimento necessário sem encostar essa parte dura no revestimento. Uma cabeça pequena com cerdas macias pode ser uma escolha mais apropriada que um instrumento rígido, desde que os fabricantes permitam seu uso nas superfícies envolvidas.",
+        "O cabo tem importância especial nos cantos. Não precisa ser comprido como o de uma escova de piso, mas convém deixar espaço entre os dedos e a parede. Imagine o movimento numa região junto ao espelho ou atrás da saboneteira. Se a mão não consegue se posicionar com naturalidade, talvez valha retirar os objetos móveis da área antes da limpeza. Tentar compensar a falta de espaço dobrando a escova ou fazendo pressão lateral pode acrescentar um contato que você não tinha previsto.",
+        "Numa junta horizontal acessível, o gesto é diferente do que acontece na linha vertical de uma parede. O produto utilizado pode seguir caminhos distintos, e a posição da mão muda. Prepare a área conforme a orientação do revestimento e do produto de limpeza, mantendo livre o espaço necessário. Em pontos altos ou de difícil acesso, não improvise um apoio nem tente trabalhar numa posição instável só porque a escova é pequena.",
+        "## Faça apenas o que a superfície permite",
+        "Escolha um produto de limpeza indicado para o conjunto de materiais e siga as instruções de aplicação, enxágue e demais cuidados do rótulo. Não acrescente outro produto por achar que um primeiro não produziu o resultado esperado. Não misture produtos de limpeza. A cor de uma junta não é uma medida que justifique aumentar a concentração, alterar o tempo de ação ou inventar uma combinação de ingredientes.",
+        "Se as orientações permitirem, comece por uma parte pouco visível e compatível com o uso da escova. Faça o movimento sem pressão adicional, observando como a superfície responde. Caso haja alteração indesejada de aspecto, desprendimento ou risco de desgaste, interrompa o uso e procure a orientação apropriada. Uma linha que continua escura depois da limpeza prevista não é necessariamente uma linha que pede mais força.",
+        "Ao terminar, siga o modo de retirar o produto e os resíduos indicado para a região. Não deixe de considerar o acabamento das peças ao redor da junta. Observe também as instruções sobre umidade e secagem antes de devolver objetos à bancada ou cobrir o trecho recém-limpo com alguma peça decorativa.",
+        "Como a escova trabalha em espaços pequenos, é fácil esquecer o que ficou entre suas cerdas. Enxágue e limpe o utensílio conforme as próprias orientações de cuidado. Deixe-o secar e guarde-o na posição adequada, num lugar separado dos utensílios destinados a outras finalidades. Reserve-o ao trabalho de limpeza para o qual ele foi escolhido. Se as cerdas perderem a forma ou se parte do cabo ficar exposta de modo inadequado, confira se chegou o momento de substituí-lo.",
+        "## Uma escolha pequena para a Curadoria",
+        "Eu procuraria uma escova manual estreita de cerdas macias, cabeça proporcional à largura das juntas e cabo firme, com indicação expressa de uso compatível e instruções de limpeza. Escolheria pela medida da parte ativa, não pelo número de pontas ou acessórios que acompanham o conjunto. Vale verificar se a escova já existente em casa atende a esses critérios antes de comprar outra.",
+        "Numa próxima limpeza, talvez o canto já não exija aquela dobra incômoda do pano ou várias tentativas de atingir a mesma linha. E talvez uma parte da tonalidade antiga permaneça. Não há problema nisso quando o material está sendo cuidado conforme suas características. O bonito, nesse caso, é poder chegar perto do detalhe sem exigir que ele se pareça com outra superfície."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-31/a-escova-que-chega-ao-canto-do-rejunte-1.webp",
+          "alt": "Escova manual estreita com cabo de madeira ao lado do revestimento",
+          "caption": "A largura da cabeça importa mais do que a força.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-31/a-escova-que-chega-ao-canto-do-rejunte-2.webp",
+          "alt": "Mão usando escova de cerdas macias junto a uma junta de piso",
+          "caption": "O movimento acompanha a linha da junta.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1231-casa"
+      ],
+      "curatorialNote": "Confirme se a superfície e as juntas aceitam a escovação e use apenas produtos adequados segundo o fabricante. Não misture produtos.",
+      "wordCount": 1139
+    },
+    {
+      "id": "a-1231-o-cuidado-que-cabe-num-disco-de-tecido",
+      "slug": "o-cuidado-que-cabe-num-disco-de-tecido",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 31 de dezembro",
+      "date": "31 de dezembro de 2026",
+      "publishedAt": "2026-12-31",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O cuidado que cabe num disco de tecido",
+      "subtitle": "Escolher o material pelo toque e planejar seu caminho até a lavagem torna mais claro o uso de pequenos acessórios de rosto.",
+      "body": [
+        "Na bancada do banheiro, há objetos que não chamam atenção até deixarem de estar no lugar. É o caso daquele pequeno disco usado para aplicar ou retirar um produto do rosto, quando o modo de uso do cosmético pede algo parecido. É fácil olhar para uma peça de tecido redonda e achar que ela dispensa qualquer critério. Afinal, cabe na mão, quase não ocupa espaço e pode ser lavada. Mas a experiência diária depende também do que acontece depois que ela sai da mão e precisa ir para algum lugar.",
+        "Um disco de tecido lavável interessa especialmente a quem já usa acessórios desse formato e procura uma maneira de organizá-los entre um uso e outro. Não há necessidade de acrescentá-lo a uma rotina que funciona bem sem ele. Tampouco faz sentido trocar tudo o que existe no armário de uma vez. Começar com algumas peças, observar quais produtos permitem seu uso e encontrar um endereço adequado para as que precisam de lavagem é mais útil do que formar uma coleção.",
+        "## O formato acompanha o gesto",
+        "Pense no disco como uma peça que ajuda a executar um movimento breve. Em alguns casos, o produto que você usa indica que deve ser aplicado diretamente com as mãos. Em outros, pede um acessório de aplicação ou remoção. O rótulo vem antes da escolha do tecido. Não é porque um formato parece familiar que ele pode substituir qualquer material previsto nas instruções de um cosmético. Se o produto que você já usa não é compatível com esse tipo de acessório, reserve o disco para outra finalidade adequada ou simplesmente não use.",
+        "Entre os acessórios compatíveis, a preferência pelo tamanho tem mais a ver com a mão do que com a área que se imagina precisar cobrir. Um disco muito pequeno pode escapar dos dedos quando se tenta segurá-lo por uma borda. Um maior talvez dobre sobre si mesmo quando recebe produto. Observe se consegue pegá-lo com facilidade e conduzir o tecido sem fazer pressão excessiva. A intenção é realizar o movimento já previsto no uso do cosmético, não aumentar o atrito nem repetir a aplicação com a ideia de que é preciso caprichar mais.",
+        "Há uma diferença também entre a face do disco e o seu contorno. Às vezes, a superfície parece bem macia, mas a costura da borda engrossa a peça justamente no ponto segurado pelos dedos. Outras vezes, o tecido é fino e agradável, porém fica difícil de pegar quando está úmido. Esses aspectos aparecem mais claramente quando se observa o gesto em vez de avaliar apenas a fotografia de um produto. Se a sua pele costuma ser sensível ao toque de certos tecidos, não trate a palavra macio como garantia de conforto para você.",
+        "## Na curadoria, peças simples e um saquinho",
+        "Eu escolheria discos laváveis de tecido macio, com acabamento uniforme e instruções claras de cuidado. Um pequeno saquinho compatível com o conjunto vem a calhar, sobretudo para quem costuma perder objetos menores no caminho entre o banheiro e a área de serviço. O material e o modo de lavagem precisam fazer sentido em relação aos tecidos que você de fato pode lavar em casa. Se as instruções de um acessório exigem cuidados que dificilmente caberão na sua semana, talvez não seja uma escolha prática.",
+        "Vale observar como o disco será retirado do lugar onde ficam os limpos. Uma pilha alta e muito justa dentro de um pote decorativo convida a tirar três peças quando se queria apenas uma. Um espaço em que os discos ficam apoiados sem muita compressão torna esse gesto mais direto. Quem tem pouco espaço pode reservar um compartimento estreito da gaveta ou uma caixa pequena, desde que sejam adequados para guardar as peças limpas e secas. Não é preciso que o arranjo seja aparente na bancada.",
+        "O saquinho pode ter uma função distinta da embalagem dos discos prontos para uso. Pode ajudar a reuni-los quando já precisam ser lavados, sem misturá-los aos que acabaram de sair da gaveta. Se o fabricante informar que o saquinho vai junto na lavagem, siga a indicação correspondente. Se ele servir apenas para transporte ou armazenamento, utilize-o como tal. É importante não deixar peças molhadas amontoadas por muito tempo: abra espaço para secarem quando não for possível lavá-las logo e não as feche úmidas num recipiente de armazenamento.",
+        "## Um caminho curto depois do uso",
+        "Uma das razões pelas quais acessórios pequenos acabam abandonados no banheiro é não terem um lugar intermediário. Você termina de fazer o que precisava diante do espelho, pousa a peça num canto e sai. Depois passa alguém pela pia, aproxima o sabonete, mexe na toalha. Aquele círculo de tecido fica misturado ao que ainda está em uso. Para evitar isso, há uma pergunta anterior à compra: onde o disco ficará depois de usado até que seja lavado?",
+        "Se houver uma área reservada para peças que precisam secar antes de serem reunidas para lavagem, o caminho pode ser bastante curto. Quem mora sozinho talvez possa fazer a lavagem seguindo a etiqueta logo depois do uso, quando isso é indicado e conveniente. Numa casa compartilhada, pode ser melhor retirar o disco de perto da torneira e acomodá-lo no ponto destinado a itens que ainda precisam passar pela lavagem. Não use a aparência da peça como critério para devolvê-la ao conjunto limpo.",
+        "O mesmo vale quando se está numa hospedagem. Não é obrigatório transportar os discos se não existe uma maneira adequada de lavá-los e secá-los durante a estadia. Quando você decidir levá-los, mantenha as peças limpas separadas das já usadas e pense na volta. Se um disco ainda estiver úmido, não o coloque diretamente junto a itens que precisam permanecer secos na nécessaire. Assim que possível, retire-o da bagagem e cuide dele conforme as instruções.",
+        "## Uma quantidade que combina com a semana",
+        "Antes de ampliar o conjunto, observe o intervalo habitual entre as lavagens. Talvez poucos discos sejam suficientes para a frequência com que você utiliza aquele cosmético. Talvez descubra que se trata de um cuidado ocasional e que muitas peças passariam a maior parte do tempo guardadas. A quantidade ideal não deve ser definida por uma foto de banheiro em que uma dúzia de discos ocupa um pote transparente. Ela precisa acompanhar um hábito real.",
+        "Ao lavar os discos e o saquinho, quando este for lavável, verifique as instruções de cada peça e deixe o tecido secar adequadamente antes de guardar. Observe também o estado do acabamento ao longo do uso. Uma borda que começa a se desfazer ou um material que perdeu a forma pode deixar de ser conveniente para o gesto que você tinha em mente. A possibilidade de lavar um acessório não significa que ele dure indefinidamente. E manter um conjunto maior do que realmente se usa não é uma solução para evitar esse momento.",
+        "O disco não precisa assumir o papel principal no cuidado com o rosto. Ali, à distância de um braço do espelho, pequenas escolhas podem deixar a rotina mais compreensível sem que ela se torne mais elaborada. Uma peça seca à mão, um produto usado conforme sua indicação e um lugar para deixar o que vai para a lavagem podem ser suficientes. Vale conservar apenas os gestos que facilitam o dia. O restante da bancada pode continuar livre."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-31/o-cuidado-que-cabe-num-disco-de-tecido-1.webp",
+          "alt": "Discos faciais brancos de tecido macio com saquinho de malha",
+          "caption": "Um pequeno conjunto basta para começar sem excesso.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-31/o-cuidado-que-cabe-num-disco-de-tecido-2.webp",
+          "alt": "Mão segurando um disco de tecido lavável ao lado de outros discos",
+          "caption": "A textura e as bordas podem ser observadas antes do uso.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-1231-corpo"
+      ],
+      "curatorialNote": "Siga as orientações do produto e do tecido. Separe as peças usadas das limpas e deixe secar como previsto na etiqueta.",
+      "wordCount": 1182
+    },
+    {
+      "id": "a-1231-o-anel-que-acompanha-os-gestos-do-dia",
+      "slug": "o-anel-que-acompanha-os-gestos-do-dia",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 31 de dezembro",
+      "date": "31 de dezembro de 2026",
+      "publishedAt": "2026-12-31",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O anel que acompanha os gestos do dia",
+      "subtitle": "O desenho de uma joia pequena aparece de maneiras diferentes quando as mãos escrevem, abrem uma porta ou repousam sobre a mesa.",
+      "body": [
+        "Quando se olha para um anel numa vitrine, é fácil esquecer que ele vai passar boa parte do dia em movimento. A mão que o veste segura uma xícara, abre uma gaveta, procura uma chave e descansa por alguns instantes sobre o teclado. A superfície do metal encontra diferentes luzes e, dependendo do desenho da peça, muda inteiramente de expressão ao longo dessas pequenas tarefas. O interesse de um anel de uso frequente está nessa possibilidade: ele não precisa esperar uma ocasião para aparecer. Basta que encontre espaço entre os gestos que já fazem parte de uma vida.",
+        "Um aro de acabamento fosco, sem elementos muito salientes, pode ser bonito justamente porque deixa a forma falar. A luz não precisa se concentrar num ponto de brilho para que a peça tenha presença. Vista de frente, a faixa de metal é quase uma linha sobre a mão. Quando a pessoa se move, aparecem os limites do aro e sua relação com a pele, as unhas e as roupas. Antes de pensar em combinar várias joias, eu observaria esse pequeno desenho com alguma atenção. Talvez uma única peça já acrescente o detalhe que faz falta, se é que alguma coisa está faltando.",
+        "## A largura vista de perto",
+        "Uma das diferenças mais importantes entre dois anéis lisos é a largura. Um aro estreito deixa mais pele aparecer entre as articulações e pode acompanhar a mão de uma forma bastante discreta. Um aro largo desenha uma faixa de metal que se torna parte mais evidente do conjunto. Não há necessidade de escolher uma largura de acordo com uma descrição genérica do tamanho das mãos. Compare os modelos como compararia duas linhas de um mesmo desenho. A diferença será percebida primeiro por você, cada vez que a mão estiver diante dos olhos.",
+        "À largura soma-se a espessura do metal. Olhe para o perfil da peça, não apenas para a superfície superior. A face externa que parece quase plana numa fotografia pode se projetar bastante quando observada de lado. Ao experimentar, deixe a mão relaxada e feche os dedos naturalmente, sem apertar. Confira se a borda encosta nas articulações de uma maneira incômoda ou se há desconforto quando uma mão repousa sobre a outra. Uma extremidade arredondada pode ter um contato diferente de uma aresta muito definida. Ainda assim, a descrição da borda não substitui a prova.",
+        "Também vale experimentar o anel no dedo em que pretende realmente usá-lo. No dedo indicador, por exemplo, você talvez perceba a peça com mais frequência ao pegar a carteira. Em outro dedo, pode chamá-la menos à atenção. Se usa outros anéis ao mesmo tempo, observe os pontos onde eles se tocam. Duas peças em dedos vizinhos talvez se encontrem ao fechar a mão, enquanto dois aros empilhados ocupam mais largura do que aparentavam separadamente. Não suponha que todos os arranjos precisam caber sempre num mesmo dia. Há liberdade em alternar.",
+        "## A medida em dias diferentes",
+        "Procure conferir a medida com calma, de preferência de acordo com a tabela do fabricante ou com ajuda de uma joalheria. Se estiver usando como referência um anel do próprio armário, meça o diâmetro interno e verifique se o método de numeração corresponde ao da peça que está olhando. Diferentes larguras e formatos internos podem influenciar a sensação de ajuste. Um número que funciona num aro estreito talvez não funcione exatamente da mesma forma num mais largo. Em dúvida, vale experimentar antes de concluir a compra, especialmente quando não há possibilidade de troca.",
+        "Os dedos também podem apresentar pequenas variações ao longo do dia, e isso torna menos útil uma prova feita às pressas. Observe se o anel passa pela articulação sem exigir força e se repousa adequadamente onde será usado. Ele não deve depender de um ajuste doloroso para ficar no lugar. Se uma peça está apertando ou se você passou a ter dificuldade para retirá-la, não insista em continuar usando. Um anel que precisa de alteração merece uma avaliação profissional; nem todos os materiais e construções permitem o mesmo tipo de ajuste. É melhor conhecer as possibilidades de uma peça antes de imaginar que o tamanho poderá ser corrigido depois.",
+        "## O metal junto às roupas de sempre",
+        "O fosco não é uma cor. É uma aparência da superfície, que pode surgir em metais de tonalidades claras ou mais quentes. Uma peça de tom dourado com pouco brilho talvez crie um contraste bonito com uma camisa azul muito lisa. Um aro de tom prateado pode gostar da companhia de um tecido cinza com pequenas irregularidades. Experimente as combinações com as roupas que já usa, e deixe que a iluminação mostre o resultado. Num ambiente iluminado pelo sol, a faixa metálica pode ficar mais evidente do que perto do abajur de casa.",
+        "Não é necessário que todos os acessórios tenham a mesma tonalidade. Na mão que leva uma bolsa com fecho dourado, um metal claro pode criar uma diferença interessante. O importante para quem gosta de um conjunto discreto talvez seja apenas observar quantas superfícies refletem luz ao mesmo tempo, mais do que tentar aproximar todos os tons. Se a roupa já tem muitos detalhes na frente, uma única linha de metal na mão pode completar o conjunto sem disputar atenção com eles. E, em dias nos quais a roupa pede pouco, também é perfeitamente possível sair com as mãos sem joias.",
+        "Ao escolher o material, procure uma descrição clara da composição e do acabamento. O aspecto de uma joia não revela por si só de qual metal é feita, nem se há um revestimento sobre a superfície. Se você já sabe que tem sensibilidade a determinado material, leve essa informação em conta e confirme a composição antes de decidir. Uma peça não se torna automaticamente adequada pelo fato de ser lisa ou fosca. Consulte ainda as recomendações de cuidado, pois um produto usado para limpar uma superfície pode não ser indicado para outra, especialmente se houver tratamento ou revestimento.",
+        "## Curadoria: um aro de superfície fosca",
+        "Se você quer acrescentar um anel ao cotidiano, a seleção que eu faria é um aro liso de metal, de acabamento fosco e bordas arredondadas, em medida compatível com o dedo de uso. Examine também a espessura e a superfície interna. Pense em quais atividades fará com ele e tenha um lugar definido para guardá-lo quando precisar retirar. Tarefas que envolvem máquinas, ferramentas ou outras condições nas quais uma joia possa ficar presa pedem a remoção da peça. Respeite as exigências de segurança do local de trabalho e, para limpeza ou atividade física, confira as orientações relativas ao material e à atividade. Um anel de uso frequente não precisa ficar nas mãos em todos os momentos.",
+        "Guarde a peça separada de objetos que possam riscar sua superfície, e evite recorrer a polimento improvisado para recuperar o fosco. O acabamento pode se modificar com o contato repetido e o passar do tempo. Se a aparência mudar e você quiser restaurá-la, procure saber de que material é a peça antes de decidir o que fazer. No último dia do ano, talvez ela apareça acompanhando o copo oferecido por alguém à mesa. No dia seguinte, estará ao lado das chaves ou na mão que escreve uma lista de compras. Essa passagem entre a celebração e o cotidiano é uma maneira bonita de entender por que escolhemos guardar certas coisas."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-31/o-anel-que-acompanha-os-gestos-do-dia-1.webp",
+          "alt": "Anel liso prateado fosco sobre tecido claro",
+          "caption": "O metal fosco muda de luz sem exigir outros detalhes.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-31/o-anel-que-acompanha-os-gestos-do-dia-2.webp",
+          "alt": "Anel de metal fosco na mão apoiada sobre uma mesa",
+          "caption": "O desenho certo não precisa disputar os gestos.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1231-estilo"
+      ],
+      "curatorialNote": "Experimente em movimento e considere atividades em que é melhor retirar o anel. Confira material e cuidados indicados, sem presumir compatibilidade com toda pele.",
+      "wordCount": 1195
+    },
+    {
+      "id": "a-1231-a-fotografia-que-fecha-o-ano",
+      "slug": "a-fotografia-que-fecha-o-ano",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 31 de dezembro",
+      "date": "31 de dezembro de 2026",
+      "publishedAt": "2026-12-31",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A fotografia que fecha o ano",
+      "subtitle": "Escolher uma imagem, imprimi-la e compartilhá-la com quem fez parte da lembrança, sem transformar o ano em retrospectiva pública.",
+      "body": [
+        "No último dia do ano, uma fotografia pode esperar entre os pratos que já foram recolhidos e os copos que ficaram sobre a mesa. É a imagem de um dia qualquer, não necessariamente de uma viagem ou de uma grande comemoração. Pode mostrar duas pessoas na varanda, o almoço depois de uma mudança ou uma criança de costas olhando a chuva. Não precisa haver uma história extraordinária por trás dela. Às vezes basta lembrar que naquele momento estavam ali pessoas que gostaram de passar algumas horas juntas.",
+        "É possível escolher uma única fotografia para fechar o ano. Imprimi-la e mostrá-la a alguém que participou daquele intervalo cria uma ocasião diferente de montar uma retrospectiva de janeiro a dezembro. Não há lista dos melhores momentos, nem necessidade de distribuir imagens da vida de todos. Há uma lembrança que se deseja dividir, o espaço de uma pequena folha e alguns minutos em que ninguém precisa percorrer a tela do telefone à procura da próxima fotografia.",
+        "## O que faz uma imagem merecer esse lugar",
+        "Ao percorrer as fotos do ano, procure primeiro lembrar de que dias você gostaria de conversar. A imagem escolhida talvez não seja a que tem melhor luz ou apresenta todos na posição mais favorável. Pode ser a de uma mão segurando uma sacola na saída da feira, um objeto que alguém trouxe para casa ou uma mesa vista depois de um jantar. Quando a fotografia não depende da expressão perfeita de cada pessoa, há mais liberdade para perceber outros aspectos da lembrança.",
+        "Não é preciso avançar por todos os meses para ter certeza de que nenhuma imagem ficou de fora. Se encontramos uma cena que nos faz pensar em alguém, já existe uma razão suficiente para interromper a procura. Ao imprimir uma única fotografia, deixamos que a escolha tenha o tamanho de um gesto, não de um balanço anual. Outra imagem poderá ter seu lugar em outra ocasião.",
+        "Há anos em que a vontade de rever as coisas é menor. Talvez um momento difícil tenha ocupado parte dos meses ou as pessoas que antes se reuniam estejam vivendo longe. A fotografia não precisa dar a impressão de que tudo correu bem. Pode registrar apenas um café tranquilo em meio a um período complicado. E, se não houver uma imagem que se queira rever, não é preciso escolher nenhuma. O ritual perde sentido quando exige que as pessoas encontrem uma maneira de celebrar o que não desejam celebrar.",
+        "## Do telefone para o papel",
+        "Antes de encomendar a impressão, observe o formato da imagem. Uma fotografia vertical pode perder parte da cena se for ajustada a um papel horizontal sem que se examine o corte. Confira a prévia e procure perceber quais detalhes devem permanecer. Talvez o braço de uma pessoa, o canto da mesa ou a janela que dá contexto ao momento seja justamente o que se quer preservar. Se a impressão mostrar apenas o centro da imagem, parte dessa história poderá ficar fora do papel.",
+        "Uma fotografia pequena basta para esse gesto. Em vez de escolher o maior formato disponível, pense no lugar onde ela ficará depois. É importante que as pessoas consigam segurá-la confortavelmente e olhar o conteúdo sem depender de um espaço grande sobre a mesa. Na hora de decidir entre os acabamentos oferecidos, considere a luz do ambiente em que se costuma conversar. A impressão que funciona bem numa parede nem sempre é a mais agradável de observar sob uma luminária de mesa.",
+        "Se houver pessoas identificáveis na foto, converse sobre a possibilidade de imprimi-la e mostrá-la a outras pessoas. É particularmente importante quando a imagem registra um momento íntimo, quando envolve crianças, ou quando alguém não gosta de ver suas fotografias circulando. Guarde a distinção entre compartilhar a foto com quem estava presente e publicá-la numa rede social. O fato de ter recebido ou guardado uma imagem não significa que você ganhou permissão para tornar aquele momento público.",
+        "## Uma lembrança que acompanha a conversa",
+        "Na noite de 31 de dezembro, a fotografia pode ficar junto de um pequeno álbum ou no lugar onde algumas pessoas se sentam depois da refeição. Não precisa ser apresentada a todos ao mesmo tempo. Alguém talvez a reconheça antes de perguntar de quando é, outra pessoa poderá acrescentar um detalhe que não aparece no enquadramento. A conversa não precisa chegar a um entendimento único do que ocorreu naquele dia para que a imagem cumpra seu papel.",
+        "Se quiser propor algo além de olhar a fotografia, faça uma pergunta pequena. Quem escolheu aquele lugar? O que aconteceu depois? O que havia dentro da sacola que aparece no canto? A ideia não é entrevistar as pessoas sobre o ano inteiro. É oferecer a possibilidade de uma história vir à tona sem exigir que alguém declare o que sentiu na ocasião, ou por que aquele momento foi importante. Se a conversa tomar outro rumo, deixe que siga.",
+        "Também pode haver duas pessoas na casa e uma terceira que não conseguiu visitar. Nesse caso, guarde uma impressão para quando se encontrarem ou pergunte se essa pessoa gostaria de receber uma cópia. Não há necessidade de enviar o mesmo arquivo para todos os contatos. Uma imagem impressa nos lembra que compartilhar pode ser um gesto destinado a alguém em particular.",
+        "## Na Curadoria: um álbum pequeno de papel",
+        "Um álbum pequeno, com capa simples, páginas de papel e cantoneiras removíveis, é uma escolha discreta para quem gostaria de dar lugar a algumas fotografias sem montar uma coleção extensa. Antes de comprar, confira o tamanho das páginas e como as cantoneiras se fixam nelas. A fotografia precisa caber por inteiro, inclusive nos pontos em que será presa. Veja se é possível colocá-la e retirá-la sem forçar os cantos. O mecanismo faz sentido quando oferece alguma flexibilidade para mudar a ordem das imagens.",
+        "Uma capa que abre facilmente sobre a mesa interessa mais do que detalhes decorativos. Observe as características informadas pelo fabricante e siga as orientações adequadas de uso e conservação. A presença de papel e cantoneiras não permite afirmar, por si só, que todos os materiais oferecem qualidade arquivística ou que a fotografia durará determinado número de anos. Quem precisa conservar imagens de maior valor deve considerar esse objetivo separadamente, em vez de confiar apenas na aparência do álbum.",
+        "Se já houver um álbum próprio para fotografias em casa, com alguma página disponível, talvez seja melhor continuar nele. Também não é preciso que todas as páginas fiquem preenchidas. Reserve um espaço para escrever, ao lado da fotografia ou em um pequeno cartão separado, o lugar e a data, caso sejam conhecidos. Se a data exata não vier à memória, a indicação aproximada do mês ou da ocasião pode bastar. Evite acrescentar informações pessoais de outras pessoas que não desejam vê-las registradas.",
+        "## Uma página para quando o ano já tiver passado",
+        "Em janeiro, aquela imagem talvez seja vista de novo por alguém que chega para almoçar. A página não precisa inaugurar a obrigação de guardar uma fotografia por mês. Ela pode continuar sendo a única que foi escolhida durante um longo período. O álbum tem espaço para receber outra imagem quando aparecer uma razão para fazê-lo.",
+        "Encerrar o ano com uma fotografia é menos a tentativa de definir tudo o que se viveu do que uma maneira de prestar atenção ao que não precisa passar depressa. Uma cena pequena, algumas pessoas de quem gostamos e o tempo de conversar sobre ela. O gesto cabe na mesa que já existe."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-31/a-fotografia-que-fecha-o-ano-1.webp",
+          "alt": "Álbum pequeno de capa de tecido aberto com fotografia impressa",
+          "caption": "Uma foto pode encontrar lugar sem preencher o álbum inteiro.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-31/a-fotografia-que-fecha-o-ano-2.webp",
+          "alt": "Mãos acomodando fotografia na página de um álbum",
+          "caption": "A escolha acontece no ritmo de quem está reunido.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-1231-ritual"
+      ],
+      "curatorialNote": "Escolha fotos que possam ser compartilhadas com respeito às pessoas retratadas. Confira as instruções dos materiais; o álbum não implica garantia de conservação.",
+      "wordCount": 1207
+    },
+    {
+      "id": "a-1231-o-papel-que-espera-o-dia-da-coleta",
+      "slug": "o-papel-que-espera-o-dia-da-coleta",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 31 de dezembro",
+      "date": "31 de dezembro de 2026",
+      "publishedAt": "2026-12-31",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O papel que espera o dia da coleta",
+      "subtitle": "Entre a embalagem que se abre e o momento de entregar os materiais separados, a casa pode reservar um lugar discreto para o papel limpo e seco.",
+      "body": [
+        "Depois de abrir uma encomenda, há um instante em que a caixa vazia deixa de fazer parte daquilo que chegou. Um pedaço de papelão que protegia um livro vai para a bancada, a embalagem de um produto ocupa o canto de uma cadeira e o papel que estava dobrado dentro dela fica junto aos dois. Até o dia da coleta, esses materiais precisam de um lugar. Na casa pequena, não é raro que a separação do papel comece muito bem e termine numa pilha atrás da porta, justamente onde alguém precisa passar com as mãos ocupadas.",
+        "Vale pensar nesse intervalo como parte da rotina doméstica. A caixa que chegou na segunda-feira talvez encontre a coleta apenas alguns dias depois, ou vá junto de alguém até o local de entrega utilizado pelo bairro. Há casas em que o próprio condomínio orienta a separação. Conhecer o caminho que o material fará permite escolher onde ele aguardará, em que quantidade e de que maneira será levado. Soluções bonitas fotografadas em áreas de serviço amplas podem ter pouca utilidade se exigirem uma superfície que a casa usa para outras tarefas.",
+        "## O papel que pode ocupar a sacola",
+        "O primeiro passo é descobrir quais papéis são aceitos no serviço de coleta seletiva da sua região. As orientações variam conforme o município, o condomínio ou o ponto de entrega. Isso importa tanto para decidir o que separar quanto para saber de que maneira apresentar os materiais. Não se deve presumir que tudo o que parece papel poderá ser entregue junto. Uma embalagem pode ter revestimentos, adesivos ou partes feitas de materiais diferentes, e o serviço pode orientar cuidados específicos para cada situação.",
+        "Reserve a sacola para papéis limpos e secos destinados à coleta, dentro daquilo que é aceito localmente. A ideia é ter um ponto claro para colocar a caixa ou a folha depois de decidir que não serão mais usadas. Papel úmido, com gordura ou outros resíduos não deve entrar nessa sacola como se estivesse nas mesmas condições de um papel limpo. Quando houver dúvida sobre o descarte de uma embalagem, confira as recomendações aplicáveis antes de juntá-la ao restante.",
+        "Isso ajuda inclusive quem divide a cozinha ou a área de serviço com outras pessoas. Um pacote de papel vazio pode chegar às mãos de alguém que não sabe o que entrou na sacola na semana anterior. Em vez de criar uma longa lista de exceções afixada na parede, combine a função daquele recipiente: ele recebe somente o papel limpo e seco que a coleta local aceita. Se algum material ainda precisar ser identificado, não o misture ao grupo sem verificar antes.",
+        "Há também papéis que deixam de ser úteis em casa, mas contêm informações pessoais. Antes de decidir pelo descarte de uma embalagem com endereço ou de outro papel que identifique alguém, pense na privacidade dessas informações e nas orientações para seu destino. Um lugar de aguardar a coleta não deve acabar recebendo documentos que ainda são necessários, nem deve servir de arquivo. O importante é que cada papel tenha passado por essa pequena decisão antes de chegar à sacola.",
+        "## Uma vaga que continua livre",
+        "Para localizar o recipiente, observe onde normalmente abre as embalagens. Talvez isso aconteça na mesa, perto da entrada ou até na bancada da cozinha. Não é necessário que a sacola permaneça exatamente ali; basta escolher uma vaga que possa ser alcançada sem atravessar a casa com uma caixa aberta. Procure um canto seco e firme que não interfira na abertura de uma porta ou de uma gaveta. Evite deixá-la junto de equipamentos quentes ou em lugares onde o chão recebe água com frequência.",
+        "Se a vaga é atrás de uma porta de armário, meça o espaço com a porta aberta e fechada. Considere também a altura que a sacola alcança quando recebe um pedaço maior de papelão. Uma sacola vazia pode se acomodar com facilidade e ainda assim avançar sobre a passagem quando cheia. Faça a experiência com uma embalagem limpa, sem pressionar o conjunto contra os outros objetos. Se sobra pouca folga, tente outro canto antes de comprar um recipiente maior.",
+        "O tamanho das caixas varia muito de acordo com a semana. Se a peça permite ser dobrada sem esforço e conforme as orientações da coleta, é possível reduzir seu volume. Mas não tente enfiar uma caixa grande numa sacola pequena se ela estiver deformando a base ou forçando as alças. Às vezes, faz sentido reservar aquela caixa para outro momento de entrega ou seguir uma instrução diferente do serviço local. Uma sacola cheia não precisa receber tudo o que aparece até o próximo dia de coleta.",
+        "Quando a casa funciona com um horário definido para a entrega, vale saber se há diferença durante feriados ou períodos de mudança de rotina. Confira o comunicado do serviço ou do condomínio antes de levar o material até o local comum. Um recipiente escolhido para apenas alguns dias de uso talvez não comporte um intervalo muito maior. É possível ajustar a quantidade de papel acumulado conforme a capacidade disponível e o funcionamento da coleta, sem bloquear uma passagem ou ocupar uma peça da mobília que faz falta.",
+        "## As alças que importam no caminho de saída",
+        "A curadoria de hoje é uma sacola reutilizável resistente, de base firme e alças que permitam pegá-la com conforto. Pense nas medidas do objeto quando está aberto, incluindo a base, a altura e o espaço necessário para segurar as alças. Uma base que permanece apoiada sobre uma superfície plana ajuda na hora de recolher os papéis. Alças que podem ser apanhadas sem afundar as mãos entre as embalagens facilitam a passagem do recipiente da vaga onde espera até o lugar onde o material será entregue.",
+        "Antes de escolher, confira as recomendações do fabricante sobre carga, limpeza e secagem da sacola. Não é preciso enchê-la até o limite, principalmente quando o caminho até a coleta inclui escadas, um elevador pequeno ou uma caminhada. Observe se o conteúdo permite pegar as alças com firmeza e ver por onde se anda. Se ficar difícil transportar o conjunto, reduza a carga ou distribua-a em etapas, respeitando as orientações locais de apresentação dos materiais. E, se a sacola serve apenas para transportá-los, leve-a de volta depois de esvaziá-la.",
+        "De tempos em tempos, veja se a parte interna continua limpa e seca. Retire os fragmentos acumulados nos cantos e faça a limpeza indicada para o material. A sacola deve secar antes de voltar ao uso. Se já houver em casa uma bolsa resistente que atenda a esse propósito, talvez valha começar por ela, reservando-a para essa função. Não é necessário adquirir outra para tornar mais clara uma rotina que já funciona.",
+        "Quando chega a hora de entregar os papéis, é bom que a saída deles não seja ocasião para reorganizar a casa inteira. A sacola pode ser retirada, o conteúdo destinado ao lugar correto, e a vaga liberada para o dia seguinte. No intervalo entre uma coleta e outra, o papel deixa de ocupar a mesa ou de esperar junto à porta. Já tem um lugar de passagem, na medida daquilo que de fato precisa permanecer ali."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2026-12-31/o-papel-que-espera-o-dia-da-coleta-1.webp",
+          "alt": "Sacola de lona neutra com papel seco dobrado em área de serviço",
+          "caption": "As folhas ganham um lugar provisório, não uma pilha permanente.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2026-12-31/o-papel-que-espera-o-dia-da-coleta-2.webp",
+          "alt": "Mão colocando papel dobrado dentro de sacola reutilizável",
+          "caption": "O tamanho precisa conversar com a rotina de retirada.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-1231-casa2"
+      ],
+      "curatorialNote": "Consulte as orientações de coleta da sua região ou condomínio e mantenha apenas materiais aceitos, secos e separados.",
+      "wordCount": 1165
+    },
+    {
       "id": "a-1230-a-esponja-que-encontra-um-lugar-para-secar",
       "slug": "a-esponja-que-encontra-um-lugar-para-secar",
       "pillar": "Casa",
@@ -10573,6 +10856,76 @@ window.LAVI_EDICOES = {
       "spec": "Malha fina lavável, fecho com proteção, tamanho que permite acomodar as peças sem apertar.",
       "img": "/edicoes/2026-12-30/a-rede-que-acompanha-a-roupa-delicada-2.webp",
       "alt": "Mão colocando peça delicada no saco de lavagem junto à máquina",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1231-casa",
+      "slug": "p-1231-casa",
+      "name": "Escova manual estreita de cerdas macias",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Limpeza",
+      "why": "Ajuda a alcançar juntas estreitas de superfícies compatíveis sem recorrer a uma ferramenta grande.",
+      "spec": "Cabeça estreita, cerdas macias e cabo firme com pega confortável.",
+      "img": "/edicoes/2026-12-31/a-escova-que-chega-ao-canto-do-rejunte-2.webp",
+      "alt": "Mão usando escova de cerdas macias junto a uma junta de piso",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-1231-corpo",
+      "slug": "p-1231-corpo",
+      "name": "Discos faciais de tecido lavável com saquinho",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Banheiro",
+      "why": "Oferecem uma opção de tecido para determinados gestos com cosméticos compatíveis, sem transformar a rotina.",
+      "spec": "Discos macios, bordas bem acabadas e saquinho lavável compatível com as instruções de cuidado.",
+      "img": "/edicoes/2026-12-31/o-cuidado-que-cabe-num-disco-de-tecido-1.webp",
+      "alt": "Discos faciais brancos de tecido macio com saquinho de malha",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1231-estilo",
+      "slug": "p-1231-estilo",
+      "name": "Anel liso de metal com acabamento fosco",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Acessórios",
+      "why": "Uma peça de desenho simples pode acompanhar muitas roupas sem disputar sua atenção.",
+      "spec": "Aro liso, bordas arredondadas e largura e medida compatíveis com quem usa.",
+      "img": "/edicoes/2026-12-31/o-anel-que-acompanha-os-gestos-do-dia-1.webp",
+      "alt": "Anel liso prateado fosco sobre tecido claro",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1231-ritual",
+      "slug": "p-1231-ritual",
+      "name": "Álbum pequeno de papel com cantoneiras",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Memórias",
+      "why": "Cria um lugar para poucas fotografias escolhidas, sem exigir que todas sejam organizadas.",
+      "spec": "Capa simples, páginas de papel e cantoneiras removíveis adequadas ao tamanho da foto.",
+      "img": "/edicoes/2026-12-31/a-fotografia-que-fecha-o-ano-1.webp",
+      "alt": "Álbum pequeno de capa de tecido aberto com fotografia impressa",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-1231-casa2",
+      "slug": "p-1231-casa2",
+      "name": "Sacola reutilizável de base firme e alças largas",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Organização",
+      "why": "Reúne papéis secos e limpos onde possam esperar a coleta adequada, sem se espalhar pela casa.",
+      "spec": "Tecido resistente lavável, base firme, alças largas e tamanho compatível com o espaço disponível.",
+      "img": "/edicoes/2026-12-31/o-papel-que-espera-o-dia-da-coleta-2.webp",
+      "alt": "Mão colocando papel dobrado dentro de sacola reutilizável",
       "imageWidth": 506,
       "imageHeight": 610
     }
