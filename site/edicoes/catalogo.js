@@ -1,6 +1,298 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-0101-o-rodo-pequeno-que-espera-o-fim-do-banho",
+      "slug": "o-rodo-pequeno-que-espera-o-fim-do-banho",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 1 de janeiro",
+      "date": "1 de janeiro de 2027",
+      "publishedAt": "2027-01-01",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O rodo pequeno que espera o fim do banho",
+      "subtitle": "No vidro do box, a água desenha o último gesto do banho. Um rodo discreto pode ajudar a retirar o excesso sem transformar esse momento em outra tarefa longa.",
+      "body": [
+        "O chuveiro foi fechado, mas ainda há pequenas gotas descendo pelo vidro do box. Algumas chegam à base; outras ficam no meio do caminho. Quando se abre a porta, o banheiro volta a aparecer inteiro. É um daqueles momentos em que a casa está se preparando para receber a próxima pessoa, embora ninguém tenha anunciado que começou a arrumação.",
+        "Não é necessário terminar cada banho com uma limpeza completa do banheiro. Há dias em que a pessoa precisa sair logo, outros em que nem sequer quer pensar nos objetos ao redor. Mas, se retirar o excesso de água do vidro já faz parte de um cuidado que cabe na rotina da casa, vale deixar o utensílio à mão. Um pequeno rodo manual, escolhido para aquele box, pode tornar esse gesto mais simples.",
+        "## O vidro que você tem em casa",
+        "Antes de escolher um rodo, repare no desenho do box. Há vidros inteiros e fáceis de alcançar, há portas divididas por perfis e há superfícies curvas. Uma largura de rodo que parece adequada à primeira vista pode se revelar desconfortável no último pedaço do vidro, junto à maçaneta, por exemplo. A medida útil é a largura da área acessível, não apenas a medida total de uma porta.",
+        "Olhe também para a orientação de manutenção do fabricante do box. Certos vidros recebem tratamentos de superfície ou películas com cuidados específicos. O rodo precisa ter material e modo de uso compatíveis. Não presuma que uma lâmina descrita como macia possa ser aplicada sobre qualquer acabamento. Se houver restrições, respeite-as mesmo que o utensílio seja muito parecido com aquele que você conheceu em outro banheiro.",
+        "Observe as partes do box que não são vidro. Perfis, juntas e trilhos pedem atenção própria. Não é preciso fazer a mesma passagem sobre todos esses elementos para alcançar o objetivo de retirar o excesso de água de uma superfície lisa. O utensílio pode encontrar sua melhor função num trecho bem delimitado do vidro, sem tentar abarcar toda a manutenção do conjunto.",
+        "## O tamanho do gesto",
+        "Segure o rodo que usa ou imagine um modelo com a largura indicada na descrição. Veja quanto espaço existe para passar a lâmina pelo vidro enquanto tanto o cabo quanto a mão permanecem livres dos demais elementos. Uma peça larga percorre uma faixa maior, mas pode exigir um movimento pouco conveniente num box pequeno. Outra, mais estreita, talvez alcance com facilidade justamente o trecho que costuma ficar com gotas na altura do puxador.",
+        "Observe o comprimento e a forma do cabo. Há modelos com a mão muito próxima da lâmina e outros que deixam um pouco mais de distância. A posição precisa ser confortável para quem vai usar, sem exigir esticar o braço acima de um alcance seguro ou fazer força para manter o contato. Não tente alcançar a parte mais alta do vidro usando um apoio improvisado para os pés. O cuidado que vale incorporar é aquele que se consegue fazer de modo estável.",
+        "Se já existe um rodo em casa que tem dimensões e material adequados, o primeiro ajuste talvez não seja a troca do utensílio. Pode ser a escolha de outro ponto para guardá-lo. Um modelo que mora num armário distante nunca estará tão disponível quanto um que encontra lugar apropriado no próprio banheiro, mesmo que a diferença de tempo pareça pequena.",
+        "## O movimento depois do banho",
+        "Com o banho terminado e quando for possível permanecer numa posição firme e confortável, siga a orientação de uso do rodo e do vidro. A intenção é retirar o excesso de água da área acessível, deixando que ela encontre o caminho de escoamento previsto no box. Não se trata de esfregar a superfície seca nem de tentar apagar marcas que já estavam ali antes de abrir o chuveiro.",
+        "A borracha precisa estar em condições apropriadas e livre de resíduos que possam entrar em contato indesejado com o vidro. Antes do uso, observe sua borda. Se houver deformação, dano ou resíduos que não saiam pelo método de limpeza recomendado, interrompa o uso e confira as orientações de cuidado ou substituição. Uma lâmina pequena pode parecer simples demais para merecer atenção, mas é justamente a parte que toca a superfície.",
+        "Não é necessário prometer que, depois desse gesto, as marcas vão deixar de aparecer. O resultado depende da superfície, da água, do estado do utensílio e das condições de uso. Continue seguindo os cuidados de limpeza previstos para seu box. Quando uma marca persistente exigir outro procedimento, não tente compensar com pressão adicional sobre a lâmina. Consulte a orientação indicada para aquela superfície.",
+        "## Onde ele espera",
+        "O melhor lugar para guardar o rodo não é necessariamente o ponto mais visível do banheiro, nem aquele mais distante do olhar. É o lugar em que ele permanece firme e acessível, pode secar conforme as orientações e não atrapalha o uso do box. Veja o alcance da mão de quem termina o banho e a abertura completa da porta antes de escolher onde colocá-lo.",
+        "Um gancho removível próprio para o utensílio pode oferecer uma solução discreta. Antes de instalar, confira as orientações de fixação, o tipo de superfície compatível e o peso que o fabricante permite apoiar. Se houver contato frequente com água no ponto escolhido, verifique se o sistema foi previsto para essas condições. Uma fixação descrita como removível não é, automaticamente, apropriada para todo revestimento, película ou acabamento.",
+        "Evite guardar a peça onde a lâmina fique pressionada contra outro objeto ou onde seja necessário passar a mão por trás da porta para recuperá-la. A organização do banheiro não melhora se a pessoa precisa deslocar mais coisas molhadas para devolver o rodo. Caso não encontre uma posição apropriada dentro do box, procure outro local próximo que permita conservar o utensílio sem interferir na circulação.",
+        "## A pequena escolha da Curadoria",
+        "Eu procuraria um rodo manual compacto para vidro, com borracha macia, dimensões claras e cabo que permita o movimento sem esforço adicional. Um gancho removível, quando compatível com o utensílio e a superfície de instalação, complementa a escolha. Daria preferência a uma descrição que informe as condições de uso, limpeza, secagem e conservação de ambos os componentes. A aparência pode ser simples: duas superfícies bem escolhidas e poucos elementos.",
+        "Ao cuidar do banheiro, observe o suporte e o rodo juntos. Limpe as partes conforme suas orientações e deixe que sequem do modo indicado antes de devolvê-las ao lugar. Se o gancho perder firmeza, retire o utensílio dali e avalie a fixação, em vez de voltar a pendurá-lo por hábito. O ponto de guarda faz parte da escolha tanto quanto a largura da lâmina.",
+        "Talvez no próximo banho o rodo seja usado, talvez permaneça pendurado até outra ocasião. A proposta é que esteja disponível, não que se converta em regra. Quando acaba a água do chuveiro, a casa oferece a possibilidade de um último gesto, breve e concreto, sem que seja preciso buscar alguma coisa noutro cômodo para realizá-lo."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2027-01-01/o-rodo-pequeno-que-espera-o-fim-do-banho-1.webp",
+          "alt": "Rodo claro pendurado ao lado do vidro do box em banheiro de acabamento neutro",
+          "caption": "O rodo encontra um lugar ao alcance da mão.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2027-01-01/o-rodo-pequeno-que-espera-o-fim-do-banho-2.webp",
+          "alt": "Mão passando um rodo compacto de borracha macia sobre o vidro com gotas",
+          "caption": "Um gesto curto retira o excesso de água do vidro.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 11,
+      "relatedProducts": [
+        "p-0101-casa"
+      ],
+      "curatorialNote": "Escolha um modelo que encontre lugar ventilado no box e confira a compatibilidade da lâmina com o vidro.",
+      "wordCount": 1126
+    },
+    {
+      "id": "a-0101-o-frasco-que-nao-precisa-viajar-cheio",
+      "slug": "o-frasco-que-nao-precisa-viajar-cheio",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 1 de janeiro",
+      "date": "1 de janeiro de 2027",
+      "publishedAt": "2027-01-01",
+      "readTime": "7 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O frasco que não precisa viajar cheio",
+      "subtitle": "Numa viagem curta, reduzir o volume dos produtos começa pela escolha do que pode sair da embalagem original e pelo cálculo de quanto se usa de verdade.",
+      "body": [
+        "A nécessaire já está quase fechada quando você se lembra do xampu. O frasco que acompanha o banho todos os dias não cabe de pé na bolsa, e deitado ocupa o espaço de outras duas coisas. A solução de última hora costuma ser deslocar tudo alguns centímetros e esperar que a tampa permaneça fechada. Mas, para sair de casa por dois ou três dias, talvez seja melhor reconsiderar o volume que cada produto precisa ter no caminho. Nem todo frasco exige que o banheiro inteiro viaje com você.",
+        "A palavra reduzir vem antes da palavra substituir. Há objetos que podem simplesmente ficar em casa, outros que devem seguir na embalagem em que foram comprados e alguns que, quando o fabricante permite, podem ocupar recipientes menores. Um frasco reutilizável de viagem faz sentido neste último grupo. Ele não transforma qualquer produto em algo conveniente de transportar. Seu mérito está em ajustar a quantidade de um cosmético compatível à duração de uma estadia, sem que seja necessário levar uma embalagem cheia de volta para o mesmo lugar de onde saiu.",
+        "## Comece pelo tempo fora de casa",
+        "Numa viagem curta, pense quantas vezes de fato vai usar aquele produto. Quem costuma lavar o cabelo em dias alternados pode organizar a bagagem de maneira diferente de quem segue outra rotina. E o que parece uma apresentação pequena numa prateleira de loja talvez ainda represente muito mais do que será necessário naquele fim de semana. Não existe uma medida que funcione para todos os produtos, muito menos para todas as pessoas. O melhor ponto de partida é o que já se conhece da própria rotina.",
+        "Se você usa um produto cuja embalagem e instruções permitem transferi-lo para um recipiente compatível, observe a quantidade indicada e aquela que normalmente precisa para cada ocasião de uso. Isso ajuda a estimar um volume razoável para levar. Deixe uma margem que faça sentido para a viagem, mas não tome a capacidade do frasco como uma meta de preenchimento. Um recipiente de trinta mililitros não precisa necessariamente conter trinta mililitros apenas porque foi escolhido nessa medida.",
+        "É interessante fazer essa escolha antes de começar a arrumar as roupas. Um banho a mais pode ser previsto se os planos incluem um passeio que costuma terminar em outra troca de roupa; um dia inteiro fora talvez não exija nenhum dos produtos que você levaria para usar no quarto. Quanto mais claros forem os momentos em que cada objeto será necessário, menos a nécessaire precisa funcionar como um depósito de possibilidades indefinidas.",
+        "## Há produtos que devem permanecer onde estão",
+        "Reduzir o volume não significa retirar um cosmético da embalagem original quando ela tem uma função importante. Há recipientes que protegem o conteúdo da luz, limitam o contato com o ar ou dosam o produto por um sistema particular. Se o rótulo determina como ele deve permanecer acondicionado, siga essa indicação. Da mesma forma, se não houver orientação clara que permita a transferência, mantenha-o na embalagem de origem. A praticidade de um frasco pequeno não é razão para desconsiderar as condições indicadas pelo fabricante.",
+        "Medicamentos, produtos sensíveis e aqueles que exigem recipientes específicos não fazem parte desse arranjo. Leve-os conforme suas próprias instruções de armazenamento e transporte. O que interessa aqui é apenas um grupo limitado de cosméticos comuns, como aqueles expressamente compatíveis com a transferência para recipientes reutilizáveis de viagem. Mesmo nesse caso, confirme se o material do frasco é adequado à formulação do produto. Não se pode deduzir essa compatibilidade pela aparência ou pelo aroma do conteúdo.",
+        "Quando não for possível transferir, talvez seja conveniente levar uma apresentação original menor, caso exista e faça sentido para a sua rotina. Mas não é necessário comprar uma versão de viagem de tudo o que já possui. A lista pode diminuir pela escolha de levar apenas os produtos que pretende utilizar, conservando o restante em casa.",
+        "## Na curadoria, um frasco que se abre com facilidade",
+        "Eu escolheria um frasco pequeno de silicone próprio para cosméticos compatíveis, com uma tampa projetada para vedar e uma abertura ampla o suficiente para facilitar o enchimento e a limpeza conforme as instruções do fabricante. A flexibilidade pode ajudar na hora de dispensar o conteúdo, quando é permitida para aquele produto. O objeto também precisa ter uma base ou um formato que permita acomodá-lo de maneira estável na bancada, sem exigir que a mão fique o tempo todo segurando o frasco aberto.",
+        "Antes de comprar, observe como a tampa se prende ao corpo, quais partes podem ser desmontadas segundo as instruções e de que maneira o recipiente pode ser limpo por dentro. Uma abertura estreita é menos conveniente se você não consegue enxergar o interior ou alcançar os pontos previstos na limpeza. Na descrição do frasco, procure a indicação dos usos compatíveis e das limitações do material. Escolher um produto destinado ao transporte de cosméticos não dispensa a verificação das orientações do item que pretende colocar nele.",
+        "A forma também merece atenção porque algumas nécessaires são mais largas do que altas. Um frasco compacto e achatado talvez se acomode melhor junto a um pote baixo. Outro, mais estreito, pode encaixar com mais facilidade num compartimento próprio. Compare as dimensões incluindo a tampa, pois é com todas as peças montadas que o frasco deve caber.",
+        "## O nome do que está dentro precisa viajar junto",
+        "Quando dois frascos são parecidos, distinguir um produto pelo cheiro ou pela cor é um expediente desnecessariamente incerto. Identifique cada recipiente antes de enchê-lo, com o nome legível do conteúdo. Convém também preservar as informações originais de uso, prazo e cuidados com o cosmético, por exemplo, por meio de uma fotografia nítida do rótulo que possa ser consultada durante a viagem. Um recipiente novo não estende a validade nem modifica as orientações do fabricante do produto.",
+        "Siga as instruções do frasco para preparar, encher e fechar o recipiente. Não ultrapasse a capacidade indicada e confira se as partes da tampa estão corretamente encaixadas. Uma tampa vedável não é uma garantia contra vazamento em toda condição de transporte. Mantenha o conjunto separado da roupa que precisa permanecer limpa e seca. Se a viagem estiver sujeita a normas de bagagem, consulte as orientações oficiais aplicáveis antes de sair. O tamanho reduzido da embalagem, por si só, não determina se ela poderá acompanhar você.",
+        "## A viagem acaba, o frasco volta",
+        "Na chegada, retire da mala os recipientes que usou antes de guardar a nécessaire. Se houver conteúdo restante, siga as instruções de uso, armazenamento ou descarte do produto conforme o fabricante. Não devolva sobras ao frasco de origem. Se houver resíduos a retirar, cuide do recipiente reutilizável de acordo com suas próprias instruções de limpeza, deixando-o secar adequadamente antes de guardá-lo. Assim, ele não se torna uma embalagem esquecida atrás de outros objetos que você terá de examinar na próxima viagem.",
+        "O melhor momento para avaliar se aquele tamanho valeu a pena é justamente quando se desfaz a mala. Você consegue perceber se precisaria de um recipiente maior, se levou cosméticos que nem chegaram a ser usados ou se uma apresentação original já teria resolvido a questão com menos gestos. Não é necessário acertar tudo de primeira. O que torna uma peça de viagem interessante é a possibilidade de ajustar sua utilização ao modo como você realmente sai de casa. Um recipiente que ocupa menos espaço pode ser uma boa companhia, contanto que leve consigo apenas a responsabilidade que lhe cabe: transportar uma quantidade adequada de um produto compatível."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2027-01-01/o-frasco-que-nao-precisa-viajar-cheio-1.webp",
+          "alt": "Frasco pequeno de silicone verde discreto sobre tecido claro junto à nécessaire",
+          "caption": "O necessário para poucos dias ocupa pouco espaço.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2027-01-01/o-frasco-que-nao-precisa-viajar-cheio-2.webp",
+          "alt": "Frasco de silicone com tampa aberta sobre bancada clara",
+          "caption": "Uma abertura acessível facilita a limpeza conforme as instruções.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-0101-corpo"
+      ],
+      "curatorialNote": "Não transfira medicamentos ou fórmulas sensíveis; preserve a embalagem original quando exigido.",
+      "wordCount": 1202
+    },
+    {
+      "id": "a-0101-o-macacao-que-faz-um-conjunto-sozinho",
+      "slug": "o-macacao-que-faz-um-conjunto-sozinho",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 1 de janeiro",
+      "date": "1 de janeiro de 2027",
+      "publishedAt": "2027-01-01",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O macacão que faz um conjunto sozinho",
+      "subtitle": "Uma peça única pode resolver a roupa da manhã. A construção, os bolsos e a abertura é que determinam como ela participa do restante do dia.",
+      "body": [
+        "Na primeira manhã de janeiro, há certo encanto em encontrar uma roupa que não pede muitos ajustes. Pode ser um macacão guardado ao lado das camisas, de tecido leve, com perna reta e um desenho de cintura pouco marcado. Você o veste, coloca um sapato conhecido e já tem um conjunto. O que parece tão simples nesse instante, no entanto, depende de detalhes que aparecem depois. Ao sentar para tomar café ou procurar o celular no bolso, talvez seja necessário ajeitar uma parte do tecido. E, ao chegar ao banheiro de um restaurante, a forma de abrir a peça se torna mais importante que sua aparência no espelho.",
+        "Uma boa escolha começa por reconhecer essa particularidade do macacão: a parte de cima e a de baixo precisam conviver. Não é possível trocar uma camisa comprida por outra mais curta para liberar a cintura, ou usar uma calça diferente porque o dia pede uma passada mais ampla. A construção da roupa e as proporções de quem a veste devem funcionar juntas. Isso não significa procurar um modelo perfeito para todos os corpos. Significa testar o que acontece numa peça específica antes de incorporar o conjunto inteiro à rotina.",
+        "## A distância entre o ombro e a cintura",
+        "Ao provar, considere tanto a posição dos ombros como o trecho que vai até o entrepernas. Uma peça pode servir bem na altura do quadril e ainda parecer curta nessa parte. Observe o que acontece quando leva os braços à frente, ergue um deles ou se inclina um pouco para pegar a bolsa. Se a costura da parte de baixo sobe a ponto de incomodar ou o tecido puxa no ombro, não adianta avaliar cada região separadamente. É a distância entre elas que pode não estar funcionando para você.",
+        "Alguns modelos têm uma faixa ou cordão na cintura. Veja o que acontece com e sem esse ajuste, se a construção permitir. Uma faixa que parece bonita quando o macacão está colocado de determinada maneira pode puxar o tecido da parte de cima ao sentar. Em outros casos, basta deixar um pouco mais de folga. Não é preciso apertá-la para reproduzir o desenho encontrado na fotografia de um anúncio. Procure uma maneira de vestir a peça que você consiga repetir sem muita atenção numa manhã comum.",
+        "## O tecido quando o corpo muda de posição",
+        "Num clima quente, o tecido mais agradável no cabide não necessariamente vai ser a melhor escolha quando a peça inteira estiver em contato com você. Toque o material, observe a estrutura da trama e procure entender se há forro ou partes com mais de uma camada. Uma construção leve pode favorecer o tipo de movimento que você prefere, mas a sensação varia com o tecido, a folga e o contexto de uso. Vale comparar os modelos sentando por alguns instantes. Confira se a parte de cima continua assentada naturalmente e se a cintura não sobe além do ponto que você considera confortável.",
+        "Escolher uma perna reta permite observar com facilidade a relação entre a roupa e a passada. Caminhe como costuma caminhar pela rua. Não encurte os passos para preservar o caimento que viu no espelho. Veja se há espaço para dobrar os joelhos e subir um degrau, quando for possível fazê-lo com segurança. Uma costura discreta pode parecer bonita enquanto o tecido não se move, mas ficar evidente durante esses gestos. O interesse de uma prova está em perceber o que não estava visível quando você se vestiu.",
+        "## O bolso que participa do conjunto",
+        "Coloque a mão num dos bolsos antes de decidir se ele é profundo o suficiente. Alguns ficam quase escondidos na costura lateral, enquanto outros têm uma abertura visível na frente da perna. Num macacão que você quer usar para sair sem bolsa por um período curto, talvez interesse que caibam as chaves e um cartão. Para quem leva um celular grande, vale conferir a profundidade e o modo como o peso altera o desenho da roupa. A largura anunciada do bolso pouco diz se a sua abertura é estreita demais para alcançar o objeto.",
+        "Um bolso discreto não precisa desaparecer em todos os movimentos. A presença de um pequeno volume faz parte de carregar alguma coisa. Mas observe se um objeto leve já puxa muito tecido para um lado, deixando o restante do macacão assimétrico de uma forma que você não gosta. Como a perna está ligada à parte de cima, esse movimento pode aparecer em regiões que não ficariam afetadas numa calça independente. A solução talvez seja reservar o bolso para objetos menores, e não escolher uma peça mais pesada só porque precisa carregar tudo junto.",
+        "## A abertura que faz diferença fora de casa",
+        "Imagine que vai usar o macacão num almoço, numa viagem curta ou durante algumas horas de trabalho. Em determinado momento será necessário abrir a roupa para ir ao banheiro. A questão é como fazer isso num espaço que talvez não tenha cabide, bancada seca ou muito lugar para apoiar os braços. Uma abertura frontal, desde que fácil de alcançar e manusear, pode tornar esse gesto menos complicado. Experimente abrir e fechar a peça sem ajuda, prestando atenção também na forma de segurá-la para que o tecido não toque o chão.",
+        "Botões, zíperes e outros tipos de fecho pedem cuidados diferentes. Repare na dimensão do puxador ou dos botões e em como o tecido se acomoda perto deles. Um zíper que se esconde completamente sob uma faixa pode ser bonito, mas veja se é possível encontrá-lo e acioná-lo sem ficar procurando. Em casa, também é interessante perceber como você guardaria a roupa depois de usá-la. Se uma abertura exige que todos os fechos estejam de certa maneira antes de pendurar a peça, convém conhecer esse detalhe e seguir a etiqueta de conservação.",
+        "## O sapato que já está no armário",
+        "Leve para a prova a altura de sapato mais próxima daquela que costuma usar. Uma perna reta que termina bem sobre uma sandália pode ficar curta de uma maneira que você não aprecia com outro modelo. Ou a barra, que parecia perfeita com uma sola mais alta, passa a encostar no chão quando você veste um calçado baixo. Se houver necessidade de encurtar a peça, considere como vai usá-la na maior parte do tempo antes de definir a nova medida. Não é preciso que o comprimento combine com todos os sapatos para que o macacão valha a pena.",
+        "## Curadoria: uma peça única, de abertura frontal",
+        "Se houver necessidade de acrescentar um macacão ao armário, eu procuraria um modelo leve de perna reta, bolso lateral discreto e abertura frontal acessível. Confira as medidas da peça, a extensão da abertura, a profundidade do bolso e as orientações de lavagem. Se comprar pela internet, procure também a medida vertical do tronco, quando estiver disponível, em vez de decidir apenas pela largura da cintura e do quadril. Antes de buscar outra peça, experimente aquela que talvez já tenha guardada. Combine-a com um sapato familiar, sente, caminhe e observe os momentos em que a roupa exige ajustes.",
+        "Quando esses detalhes encontram um equilíbrio, o macacão se torna uma escolha bastante tranquila. Pode aparecer numa reunião informal, num café demorado ou numa tarde em que a gente simplesmente quer sair de casa. Na volta, basta pendurá-lo como a peça pede e guardar o resto do conjunto. Talvez a roupa de amanhã já esteja ali."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2027-01-01/o-macacao-que-faz-um-conjunto-sozinho-1.webp",
+          "alt": "Mulher com macacão verde-oliva de perna reta em pátio claro",
+          "caption": "Uma peça só pode compor o conjunto.",
+          "width": 506,
+          "height": 650
+        },
+        {
+          "src": "/edicoes/2027-01-01/o-macacao-que-faz-um-conjunto-sozinho-2.webp",
+          "alt": "Detalhe do caimento do macacão verde-oliva enquanto a mulher está sentada",
+          "caption": "O caimento sentado importa tanto quanto em pé.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 9,
+      "relatedProducts": [
+        "p-0101-estilo"
+      ],
+      "curatorialNote": "Observe a altura do tronco e a facilidade de usar o fecho antes de decidir.",
+      "wordCount": 1180
+    },
+    {
+      "id": "a-0101-a-pagina-que-marca-o-primeiro-livro-do-ano",
+      "slug": "a-pagina-que-marca-o-primeiro-livro-do-ano",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 1 de janeiro",
+      "date": "1 de janeiro de 2027",
+      "publishedAt": "2027-01-01",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A página que marca o primeiro livro do ano",
+      "subtitle": "Escolher um livro por curiosidade, encontrar uma pausa possível e deixar um pequeno sinal para a próxima leitura.",
+      "body": [
+        "Na primeira manhã do ano, depois de uma noite que terminou mais tarde do que de costume, pode haver um livro na mesa da sala. Talvez seja o mesmo que já estava ali em outubro, com uma folha dobrada no capítulo três. Talvez tenha chegado há alguns dias e ainda esteja à espera de um momento em que não haja outra coisa mais imediata para fazer. Não importa quantas pessoas tenham começado janeiro com uma lista de livros a terminar. Esse volume pode entrar no ano novo sem uma promessa de que chegará à última página.",
+        "A leitura por prazer tem uma relação muito particular com o tempo livre. Às vezes há tempo e não há vontade; às vezes a vontade aparece justamente quando precisamos sair. O começo do ano permite observar essas duas coisas sem transformar o desencontro num problema. Escolher um livro e um marcador para deixá-lo à mão é uma maneira de abrir espaço para um gesto possível, sem decretar quantas páginas precisam ser lidas por dia.",
+        "## Um livro para a pessoa que você é agora",
+        "Em vez de escolher um volume porque parece importante para o ano que começa, olhe para o que desperta curiosidade hoje. Pode ser um romance que alguém mencionou durante o almoço, um livro de contos que você ganhou há alguns meses ou uma coletânea que permite entrar e sair do texto sem precisar lembrar cada detalhe. Não há inferioridade em começar por uma história breve, nem superioridade em escolher o volume mais grosso da prateleira.",
+        "Se já existem livros à espera em casa, vale abrir dois ou três e ler um pequeno trecho de cada. Não é necessário decidir pelo título, pela capa ou pela descrição que fez da obra um assunto de conversa. Uma página oferece outro tipo de informação: como o texto soa, se exige atenção contínua e se dá vontade de saber o que vem a seguir. Se a vontade aparece num livro diferente daquele que você imaginava começar, o calendário não precisa impor a primeira escolha.",
+        "Também pode haver um volume interrompido no meio. Antes de reiniciá-lo, retome duas ou três páginas anteriores ao ponto marcado para perceber se ainda reconhece as pessoas, o assunto ou o ritmo. Se isso for suficiente, continue. Caso contrário, comece por um trecho que pareça familiar ou deixe o livro para outra ocasião. Reabrir o que estava de lado não exige compensar o tempo em que ficou fechado.",
+        "## A ocasião que já existe",
+        "Em vez de procurar uma hora inteira no calendário, observe em que momentos a leitura caberia sem disputar espaço com outras necessidades. O intervalo que funciona para quem mora sozinho pode não funcionar numa casa onde várias pessoas dividem a cozinha, o sofá e o trabalho doméstico. Talvez o momento seja depois de um café, no banco de uma praça onde você costuma esperar alguém ou alguns minutos antes de dormir, se houver vontade.",
+        "Escolha um lugar onde o livro possa ser aberto sem reorganizar tudo. Uma mesa pequena já ocupada pelo almoço não precisa ganhar uma luminária exclusiva. Às vezes basta deslocar o copo para um ponto seguro e aproveitar a luz que já existe ali. Se a posição causa desconforto, mude de lugar ou feche o volume. A leitura não precisa competir com o descanso e nem toda pausa demanda uma atividade.",
+        "Deixar o livro próximo é diferente de colocá-lo num lugar que cobre atenção toda vez que se passa. Uma pequena superfície ao lado do sofá permite encontrá-lo quando for conveniente. Se outra pessoa usa esse espaço, combine onde o volume pode ficar sem atrapalhar. Também não há problema em guardá-lo e trazê-lo novamente quando surgir vontade de ler. A organização deve facilitar a escolha, não exibir uma atividade que ainda não aconteceu.",
+        "## Onde a leitura parou",
+        "Conservar o ponto em que se fechou um livro ajuda especialmente quando a próxima ocasião não tem hora definida. Dobrar a ponta da página é um recurso rápido, mas não precisa ser a primeira escolha. Um marcador simples pode indicar o lugar sem alterar a folha. Coloque-o entre as páginas, sem pressionar muito contra a encadernação, e deixe uma ponta visível o suficiente para reencontrá-lo.",
+        "Se o trecho termina no meio de uma página, pode bastar voltar a lê-la quando o livro for aberto. Para textos divididos em capítulos curtos, outra possibilidade é marcar o começo da próxima unidade. Não é preciso anotar o número de páginas lidas nem interromper a leitura procurando uma forma mais precisa de registrar o progresso. O marcador tem a função de facilitar a retomada, não avaliar a tarde que passou.",
+        "Quem costuma ler dois livros ao mesmo tempo pode manter um marcador em cada um. Não precisa alterná-lo entre volumes e correr o risco de perder as referências. Num livro emprestado, tenha ainda mais cuidado ao escolher o que ficará entre as folhas. Não faça marcas permanentes nas páginas sem saber se a outra pessoa deseja recebê-las de volta assim.",
+        "## Conversar sobre livros, quando houver vontade",
+        "Se duas pessoas da casa estão lendo livros diferentes, uma conversa pode nascer do comentário sobre um personagem, uma descrição ou uma palavra que chamou atenção. Não há necessidade de combinar que terminarão os volumes antes de se encontrarem. Às vezes é justamente a diferença entre as leituras que traz curiosidade à mesa.",
+        "Quando alguém pede uma indicação, conte que aspecto fez você gostar do livro, em vez de pressupor que a outra pessoa terá a mesma experiência. Talvez ela prefira histórias curtas ou tenha pouca disponibilidade para acompanhar muitos personagens. Emprestar um volume pode ser um gesto de amizade, desde que ambos estejam de acordo com o empréstimo. E não é necessário perguntar a cada encontro se ele já foi lido. A curiosidade não cresce com cobrança.",
+        "## Na Curadoria: um marcador de papelão rígido",
+        "Para acompanhar um livro, faz sentido um marcador de página simples, de papelão rígido fino, com cantos arredondados, sem metal ou ímã. Antes de comprar, compare a altura e a largura da peça com as dimensões dos livros que costuma ler. Uma tira estreita, um pouco menor que a página e fácil de localizar, pode ser mais confortável de acomodar. Confira se a espessura permite fechar o livro sem criar um volume perceptivelmente incômodo e se as bordas estão bem acabadas, sem partes que se desprendam com facilidade.",
+        "O marcador não precisa combinar com a capa. Uma cor discreta que se encontre facilmente entre as folhas já tem uma função prática. Vale verificar as orientações de cuidado dos materiais e manter a peça limpa e seca. Se houver um cartão de papel adequado em casa, sem dobras, grampos ou acabamento que possa transferir resíduos, talvez ele cumpra o mesmo papel. Não há motivo para adquirir uma coleção inteira quando se procura apenas o lugar de uma leitura.",
+        "A primeira página do ano pode ser lida no dia primeiro ou depois que janeiro estiver quase terminando. O livro não distingue essas ocasiões. Se você termina uma frase, fecha o volume e deixa um marcador onde deseja voltar, já criou a possibilidade de outro momento de leitura. Isso é suficiente."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2027-01-01/a-pagina-que-marca-o-primeiro-livro-do-ano-1.webp",
+          "alt": "Livro aberto com marcador fino de papel pardo em uma mesa de madeira",
+          "caption": "Um livro ao alcance, sem metas rígidas.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2027-01-01/a-pagina-que-marca-o-primeiro-livro-do-ano-2.webp",
+          "alt": "Mão colocando marcador de papel entre páginas do livro",
+          "caption": "O marcador guarda o lugar da próxima página.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-0101-ritual"
+      ],
+      "curatorialNote": "Um marcador simples e fino basta para deixar o livro pronto para a próxima leitura.",
+      "wordCount": 1156
+    },
+    {
+      "id": "a-0101-a-tela-que-deixa-a-janela-continuar-aberta",
+      "slug": "a-tela-que-deixa-a-janela-continuar-aberta",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 1 de janeiro",
+      "date": "1 de janeiro de 2027",
+      "publishedAt": "2027-01-01",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A tela que deixa a janela continuar aberta",
+      "subtitle": "Escolher uma tela removível começa por entender como a esquadria funciona, quanto espaço existe para fixá-la e como será feita sua manutenção.",
+      "body": [
+        "Há uma hora do verão em que a janela aberta faz uma diferença que se percebe sem precisar olhar para ela. O tecido da cortina se move, o quarto deixa entrar um som distante da rua e o ar circula entre dois cômodos. Quando é preciso levantar a cada pouco para fechar a janela por causa dos insetos, a ideia de colocar uma tela parece bastante simples. Mas uma janela de correr tem um movimento, uma de abrir tem outro, e ambas precisam continuar fazendo o que faziam antes. É esse movimento que interessa conhecer antes de acrescentar qualquer coisa à esquadria.",
+        "Uma tela removível de malha fina pode ajudar a limitar a entrada de insetos por determinado vão. Sua instalação não garante que nenhum deles entrará na casa, nem assegura prevenção de doenças. Também não é um dispositivo de segurança contra quedas. Para funcionar como parte da rotina, ela precisa permitir o uso da janela, respeitar os sistemas de proteção já existentes e permanecer íntegra enquanto estiver instalada.",
+        "## O vão que a janela realmente deixa",
+        "Abra a janela do modo como costuma fazer num dia quente e observe o espaço que fica descoberto. Uma folha de correr pode revelar apenas uma parte do vão; uma janela que gira para dentro ou para fora exige uma área diferente para se movimentar. Há ainda esquadrias com grades, persianas e outros elementos que mudam o lugar disponível para uma tela. O primeiro contorno a considerar é o do espaço que precisa ser coberto, e o segundo é aquele em que a fixação poderá de fato acontecer.",
+        "Meça a largura e a altura em mais de um ponto, incluindo eventuais diferenças entre os lados. Observe a superfície disponível ao redor do vão e confira as instruções do modelo pretendido sobre a área de fixação necessária. Não conte automaticamente com a medida nominal da janela. Dois modelos anunciados com as mesmas dimensões podem ter esquadrias e bordas de formatos distintos. Se houver uma dobradiça, um puxador ou um ressalto no caminho, leve isso em conta.",
+        "## A fixação que conversa com a esquadria",
+        "A curadoria é de uma tela mosquiteira removível de malha fina, com sistema magnético ou adesivo adequado à superfície da esquadria. O tipo de fixação depende do material, da condição da superfície e das instruções do fabricante. Um perfil de alumínio, por exemplo, não precisa oferecer atração magnética por si só; alguns sistemas utilizam fitas ou elementos próprios para que o fechamento aconteça. Não compre uma tela magnética supondo que ela vá se prender a qualquer metal que encontrar.",
+        "Nos modelos que utilizam adesivo, procure informações sobre as superfícies compatíveis, as condições de instalação e a maneira de remover as peças depois. Uma fita que promete sair facilmente não é necessariamente apropriada para uma pintura antiga ou para um acabamento específico. Em imóvel alugado, confira se a instalação é permitida pelo proprietário e pelas regras aplicáveis ao imóvel. Mesmo uma peça removível pode deixar marcas. Se a intervenção necessária estiver fora do que foi autorizado, procure outro sistema de instalação.",
+        "## A janela precisa continuar funcionando",
+        "A folga para as mãos é tão importante quanto a medida da tela. Quem tem uma janela de correr talvez precise acessar uma trava no meio das folhas; quem usa um basculante precisa alcançar o mecanismo que define sua abertura. Confira se será possível fazer isso com a tela instalada. Quando a posição do pano de malha interfere no fechamento ou exige soltar toda a peça para alcançar o puxador, talvez o modelo não combine com aquele vão.",
+        "Não instale um sistema que impeça ou dificulte uma rota de saída necessária, nem modifique grades ou outros dispositivos de segurança para abrir espaço para a tela. Se houver dúvida sobre uma abertura utilizada para saída de emergência, procure orientação profissional antes de intervir nela. Uma tela mosquiteira, mesmo esticada e parecendo firme, não suporta a função de proteção de crianças, animais ou pessoas contra quedas. Mantenha as medidas adequadas de segurança da casa, sem contar com a malha como substituição.",
+        "## O ar que passa pela malha",
+        "A escolha da trama tem relação com a sensação de estar diante de uma janela aberta. Diferentes malhas podem oferecer diferentes níveis de passagem de ar e luminosidade. Se encontrar essas informações na descrição do produto, use-as junto às dimensões e à finalidade indicada pelo fabricante. Não vale escolher apenas pela cor que parece desaparecer contra a paisagem. A tela deve fechar o vão conforme o sistema foi projetado, sem grandes espaços soltos nas bordas.",
+        "Observe também como o cômodo costuma ventilar. Talvez haja uma cortina que já encosta na esquadria ou um móvel próximo, e qualquer peça acrescentada ali precise conviver com eles. Quando a cortina for movimentada, é bom que não arraste a tela consigo. Se a instalação tiver deixado difícil usar uma abertura de ventilação necessária, vale rever a escolha em vez de simplesmente se acostumar a deixar a janela fechada. A mudança pretendida era facilitar seu uso.",
+        "## Uma tarde para cuidar das bordas",
+        "Com o tempo, a malha passa a mostrar sinais de sua convivência com o exterior. Pode haver pó perto de um canto, uma parte da borda que deixou de aderir bem ou um ponto onde a tela começou a se deformar. Examine esses detalhes de tempos em tempos, especialmente quando a janela passa por períodos de uso mais intenso. A vantagem de um sistema removível está também na possibilidade de inspecionar a peça e realizar os cuidados previstos para o seu material.",
+        "Siga as instruções sobre limpeza, secagem e remoção. Não puxe uma tela presa pela extremidade da malha quando o fabricante previr outro modo de retirar a fixação. Uma vez desmontada, cuide para que a peça não fique apoiada sobre uma superfície áspera ou próxima de objetos que possam danificá-la. Se for permitido lavá-la, respeite o método indicado e deixe secar conforme as orientações antes de voltar a instalá-la. Não se incline para fora da janela para limpar, instalar ou alcançar uma parte distante da tela. Se o acesso não for seguro pelo interior, recorra a alguém habilitado.",
+        "## Uma escolha para o cômodo mais usado",
+        "Antes de pensar em instalar telas em todas as janelas da casa, identifique a abertura que você usa com mais frequência. Essa primeira escolha já permite compreender o tipo de encaixe, a manutenção e a relação da malha com a luz daquele cômodo. Em outra janela, o mesmo produto pode não ser adequado. Repita as medidas e a observação da esquadria onde houver interesse em instalar uma segunda peça, em vez de tratar o conjunto inteiro como se fosse igual.",
+        "Depois da instalação, observe se a janela mantém sua abertura e fechamento normais e se o acesso às travas continua fácil. Se a tela não se ajusta direito, examine as alternativas previstas pelo fabricante em vez de acrescentar improvisos à esquadria. Uma solução pequena pode exigir algum tempo para encontrar seu lugar. O resultado que interessa no cotidiano é uma janela que continua disponível para entrar luz e ar, com uma tela que cumpre sua função sem pedir atenção a cada vez que alguém se aproxima."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2027-01-01/a-tela-que-deixa-a-janela-continuar-aberta-1.webp",
+          "alt": "Janela branca aberta com tela fina removível e vegetação ao fundo",
+          "caption": "A tela se integra à janela sem tomar a vista.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2027-01-01/a-tela-que-deixa-a-janela-continuar-aberta-2.webp",
+          "alt": "Mão levantando uma borda da tela fina junto à moldura branca",
+          "caption": "A borda removível facilita o acesso à esquadria.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-0101-casa2"
+      ],
+      "curatorialNote": "A tela não é rede de proteção contra quedas, nem substitui medidas de segurança; nunca obstrua uma saída.",
+      "wordCount": 1149
+    },
+    {
       "id": "a-1231-a-escova-que-chega-ao-canto-do-rejunte",
       "slug": "a-escova-que-chega-ao-canto-do-rejunte",
       "pillar": "Casa",
@@ -10926,6 +11218,76 @@ window.LAVI_EDICOES = {
       "spec": "Tecido resistente lavável, base firme, alças largas e tamanho compatível com o espaço disponível.",
       "img": "/edicoes/2026-12-31/o-papel-que-espera-o-dia-da-coleta-2.webp",
       "alt": "Mão colocando papel dobrado dentro de sacola reutilizável",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-0101-casa",
+      "slug": "p-0101-casa",
+      "name": "Rodo compacto de borracha macia para box",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Banho",
+      "why": "Ajuda a retirar o excesso de água do vidro com poucos gestos e ocupa pouco espaço entre banhos.",
+      "spec": "Lâmina de borracha macia, cabo firme e gancho removível compatível com a superfície; confirme medidas e instruções de uso.",
+      "img": "/edicoes/2027-01-01/o-rodo-pequeno-que-espera-o-fim-do-banho-2.webp",
+      "alt": "Mão passando um rodo compacto de borracha macia sobre o vidro com gotas",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-0101-corpo",
+      "slug": "p-0101-corpo",
+      "name": "Frasco reutilizável pequeno de silicone para cosméticos",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Viagem",
+      "why": "Ajuda a levar apenas uma porção de um cosmético compatível com o recipiente, quando a embalagem original permite.",
+      "spec": "Silicone adequado à fórmula, tampa de fechamento firme, abertura fácil de limpar e identificação legível; confirme instruções do fabricante e regras da viagem.",
+      "img": "/edicoes/2027-01-01/o-frasco-que-nao-precisa-viajar-cheio-1.webp",
+      "alt": "Frasco pequeno de silicone verde discreto sobre tecido claro junto à nécessaire",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-0101-estilo",
+      "slug": "p-0101-estilo",
+      "name": "Macacão leve de perna reta e abertura frontal",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Roupa",
+      "why": "Uma única peça cria o conjunto inteiro, com liberdade para escolher calçado e acessórios conforme o dia.",
+      "spec": "Tecido leve, perna reta, bolsos discretos e abertura frontal simples; experimente sentar, caminhar e abrir o fecho.",
+      "img": "/edicoes/2027-01-01/o-macacao-que-faz-um-conjunto-sozinho-1.webp",
+      "alt": "Mulher com macacão verde-oliva de perna reta em pátio claro",
+      "imageWidth": 506,
+      "imageHeight": 650
+    },
+    {
+      "id": "p-0101-ritual",
+      "slug": "p-0101-ritual",
+      "name": "Marcador de página fino de papel rígido",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Leitura",
+      "why": "Marca o trecho em que a leitura parou sem precisar dobrar a folha.",
+      "spec": "Papel rígido fino, superfície lisa, cantos arredondados e dimensão menor que a página; sem metal ou ímã.",
+      "img": "/edicoes/2027-01-01/a-pagina-que-marca-o-primeiro-livro-do-ano-1.webp",
+      "alt": "Livro aberto com marcador fino de papel pardo em uma mesa de madeira",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-0101-casa2",
+      "slug": "p-0101-casa2",
+      "name": "Tela mosquiteira removível de malha fina",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Janela",
+      "why": "Pode ajudar a limitar a entrada de insetos enquanto uma janela compatível permanece aberta.",
+      "spec": "Malha fina, fita ou moldura removível compatível com a esquadria; meça o vão e confira montagem, limpeza e acesso às saídas.",
+      "img": "/edicoes/2027-01-01/a-tela-que-deixa-a-janela-continuar-aberta-2.webp",
+      "alt": "Mão levantando uma borda da tela fina junto à moldura branca",
       "imageWidth": 506,
       "imageHeight": 610
     }
