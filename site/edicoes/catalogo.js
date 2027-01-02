@@ -1,6 +1,297 @@
 window.LAVI_EDICOES = {
   "articles": [
     {
+      "id": "a-0102-o-funil-que-encontra-o-gargalo-do-pote",
+      "slug": "o-funil-que-encontra-o-gargalo-do-pote",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 2 de janeiro",
+      "date": "2 de janeiro de 2027",
+      "publishedAt": "2027-01-02",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O funil que encontra o gargalo do pote",
+      "subtitle": "O caminho entre a embalagem e o pote de uso diário merece ser tão bem pensado quanto o lugar onde ele fica guardado.",
+      "body": [
+        "O pacote de arroz se abre sobre a bancada. O pote está vazio, pronto para recebê-lo, e a primeira parte dos grãos encontra a boca de vidro sem dificuldade. Depois o peso do pacote muda, o papel se dobra de maneira diferente e alguns grãos caem junto à base do pote. Você termina de transferir o conteúdo e ainda precisa recolher o que ficou espalhado.",
+        "É uma tarefa pequena, particularmente nas casas que usam recipientes próprios para guardar alguns alimentos secos. Tomada isoladamente, não parece justificar outro utensílio. Mas, para quem repete a passagem da embalagem para o pote, um funil de proporções adequadas pode fazer sentido. Nem sempre o funil que serve para transferir um líquido serve também para os grãos. O formato da saída e a abertura do recipiente precisam combinar com aquilo que vai passar.",
+        "## Antes de esvaziar a embalagem",
+        "Observe primeiro se vale mesmo transferir o alimento. Há produtos cujas embalagens originais foram pensadas para guardá-los e trazem informações necessárias durante o uso. Mudar para um recipiente diferente não garante melhor conservação. Siga as instruções de armazenamento do fabricante. Se a embalagem permite guardar o produto e funciona bem no cotidiano da casa, não há necessidade de criar uma etapa a mais.",
+        "Quando a transferência é adequada, escolha um recipiente próprio para contato com alimentos e compatível com o produto e suas condições de armazenamento. Confira se o pote está íntegro, limpo e seco antes de começar, observando suas orientações de cuidado. Um pote que parece da medida exata pode não comportar todo o conteúdo da embalagem, principalmente se você pretende fechá-lo sem ocupar o espaço necessário para a tampa.",
+        "Antes de abrir o pacote, prepare também um modo de manter a informação original. Nome, lote, validade e orientações pertinentes devem continuar acessíveis. Você pode conservar a parte correspondente da embalagem original separadamente, junto do recipiente, sem contato indevido com os alimentos. Se há mais de um pacote da mesma coisa em casa, deixe claro qual está sendo transferido. Evite completar o pote com um lote novo por cima do anterior. Mantenha os lotes separados e identificados.",
+        "## O encontro entre duas bocas",
+        "Comece pela abertura do pote. Meça a parte interna por onde o funil deve entrar, considerando a rosca, a borda e qualquer estreitamento que exista logo abaixo. A medida exterior de um recipiente não informa diretamente o espaço disponível no gargalo. Um vidro largo pode ter uma abertura estreita; outro, mais baixo e aparentemente pequeno, oferece toda a sua largura para a transferência.",
+        "Depois procure as medidas do bico do funil. É preciso que a parte externa se acomode na abertura conforme o tipo de uso previsto pelo fabricante, sem que seja necessário forçá-la. Observe o comprimento dessa peça. Um bico muito comprido pode acabar próximo demais da base de um pote baixo, enquanto um modelo de bico curto e boca larga talvez seja mais conveniente para aquele formato.",
+        "A abertura interna da saída é outra medida que merece atenção. Veja o tipo de alimento que pretende transferir. Um grão pequeno e regular pode percorrer um caminho que não funciona para um cereal de formato maior ou irregular. Mesmo dois produtos que parecem semelhantes podem ter tamanhos bastante distintos. Para saber se o utensílio foi pensado para o uso pretendido, consulte as dimensões e indicações do fabricante, em vez de contar apenas com a largura superior do funil.",
+        "Se o alimento tende a ficar retido no bico, não escolha uma saída justa só porque ela cabe com folga no recipiente. Outra combinação, com um pote de boca mais ampla ou uma transferência direta feita de modo apropriado, pode ser mais conveniente. O funil deve facilitar o caminho, não acrescentar um lugar em que o conteúdo se acumula.",
+        "## Uma bancada que deixa as mãos livres",
+        "Organize a área antes de abrir o pacote. O pote precisa estar apoiado numa superfície firme e plana, e o funil, posicionado conforme as instruções. Convém ter espaço para segurar as peças da maneira prevista, sem que seja preciso passar por cima de outros recipientes. Observe também se a alça do funil permanece acessível quando ele está no lugar. Uma boa abertura não compensa uma posição em que a mão fica espremida entre o utensílio e a parede.",
+        "Ao transferir, respeite a capacidade dos objetos e faça o movimento sem pressa, em quantidades compatíveis com a passagem. A superfície larga do funil não precisa ser preenchida até a borda. Se o alimento não passa normalmente, interrompa a transferência e confira a adequação do conjunto. Não use instrumentos pontiagudos ou tente empurrar o conteúdo com força para fazê-lo atravessar o bico.",
+        "Quando o pacote é pesado ou tem um formato difícil de segurar, pode ser mais conveniente usar um recipiente intermediário apropriado para contato alimentar, limpo e seco, se isso estiver de acordo com as orientações do produto. O objetivo é realizar uma transferência que se consiga conduzir bem com os utensílios disponíveis. Não há prêmio por conseguir despejar tudo de uma única vez.",
+        "## Limpar a parte que fica por dentro",
+        "A forma do funil tem importância também depois do uso. Algumas peças trazem a transição do corpo para o bico numa única superfície; outras apresentam juntas ou pequenos encaixes. Repare em como o trecho de saída pode ser alcançado durante a limpeza. Uma peça que recebe com facilidade os grãos deve permitir também o cuidado previsto pelo fabricante para as superfícies que estiveram em contato com eles.",
+        "Confira se o utensílio é indicado para contato com alimentos e siga suas orientações de lavagem, enxágue e secagem. Observe a saída do bico antes de guardar. Não presuma que a superfície externa seca signifique que o interior também esteja pronto para ser usado novamente. Deixe o utensílio secar conforme as instruções e guarde-o de modo que continue apropriado para o próximo contato com alimentos.",
+        "Se a casa utiliza ingredientes que exigem cuidados específicos quanto ao contato com outros alimentos, respeite as orientações correspondentes na escolha e na separação dos utensílios. Um único funil não precisa participar de todas as transferências. A possibilidade de usar uma peça para mais de um propósito depende tanto do material quanto das necessidades da casa.",
+        "## A escolha da Curadoria",
+        "Eu procuraria um funil de inox de boca larga, com bico curto e alça, expressamente indicado para contato alimentar e compatível com os ingredientes e recipientes que a casa costuma usar. Daria preferência a uma descrição com as medidas externas e internas da saída, além das orientações para limpeza e conservação. A boca larga precisa fazer sentido para o tamanho do pacote; o bico, para o pote. Se as duas medidas não conversam, o desenho mais bonito não resolve a tarefa.",
+        "Na próxima transferência, depois de fechar o recipiente conforme sua indicação e devolver as informações da embalagem ao lugar escolhido, talvez reste apenas limpar o próprio funil. Ele pode voltar ao armário depois de seco, sem disputar espaço com as peças que permanecem o dia inteiro sobre a bancada. É um objeto de passagem. Sua função termina exatamente no momento em que aquilo que veio de outro lugar encontra um ponto apropriado para ficar."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2027-01-02/o-funil-que-encontra-o-gargalo-do-pote-1.webp",
+          "alt": "Funil de inox de boca larga em pote de vidro junto a uma tigela de arroz",
+          "caption": "O tamanho do gargalo orienta a escolha do funil.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2027-01-02/o-funil-que-encontra-o-gargalo-do-pote-2.webp",
+          "alt": "Mão despejando arroz seco em funil de inox sobre pote de vidro",
+          "caption": "A boca larga acomoda o ingrediente seco.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 11,
+      "relatedProducts": [
+        "p-0102-casa"
+      ],
+      "curatorialNote": "Meça a abertura do pote e mantenha a identificação do alimento, lote e validade.",
+      "wordCount": 1159
+    },
+    {
+      "id": "a-0102-a-almofada-que-acompanha-a-espera",
+      "slug": "a-almofada-que-acompanha-a-espera",
+      "pillar": "Corpo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 2 de janeiro",
+      "date": "2 de janeiro de 2027",
+      "publishedAt": "2027-01-02",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A almofada que acompanha a espera",
+      "subtitle": "Escolher um apoio macio para os intervalos de uma viagem não precisa acrescentar mais um volume difícil de carregar.",
+      "body": [
+        "Você encontra um lugar para sentar na estação. A mala fica junto aos pés, o bilhete está à mão e ainda faltam quarenta minutos para o embarque. O assento não é particularmente desagradável, mas tampouco convida a permanecer ali. A bolsa, por sua vez, já está bastante cheia. É nesse intervalo que um objeto pequeno e macio pode fazer diferença: uma almofada simples, que encontra seu lugar entre a bagagem e o momento de descansar.",
+        "Nem toda espera precisa de um acessório. Às vezes, o mais conveniente é procurar outro assento, apoiar o livro no colo ou aproveitar a oportunidade de fazer uma breve caminhada pelo local, quando isso é permitido e você pode permanecer atento ao embarque. A almofada faz sentido justamente para quem percebe que gostaria de ter um apoio macio à mão durante certos intervalos. É uma decisão de conforto pessoal. Não precisa vir acompanhada de ideias sobre corrigir a postura ou transformar um banco comum em um assento especial.",
+        "## Antes de pensar no formato, pense no tempo",
+        "Quem vai passar alguns minutos sentado enquanto espera o próximo transporte talvez prefira levar menos coisas. Quem sabe que terá uma conexão longa, especialmente em uma sala onde não conhece os assentos, pode valorizar um apoio macio durante parte desse tempo. Não se trata de preparar uma bagagem para toda situação imaginável, e sim de observar quais detalhes fazem falta no tipo de viagem que você costuma realizar.",
+        "Há uma diferença entre reservar espaço para uma almofada e decidir carregá-la solta nas mãos. No primeiro caso, ela pode acompanhar todos os outros objetos dentro de uma bolsa de uso corrente. No segundo, torna-se mais uma coisa a lembrar ao levantar. Se depois da espera haverá um percurso com muitas trocas de transporte ou necessidade de ter as mãos livres, vale pensar primeiro no modo de guardar o acessório. É possível que o volume não compense nesse trajeto.",
+        "A bagagem também muda de forma ao longo do dia. Um espaço que parecia folgado pela manhã poderá receber um livro, uma garrafa ou um casaco retirado antes de entrar na estação. Ao escolher o tamanho da almofada, compare suas dimensões com a área que realmente resta em sua bolsa depois dos itens indispensáveis. De preferência, o objeto deve poder sair sem que você tenha de colocar os demais no chão do terminal.",
+        "## Um apoio que não exige posição específica",
+        "Uma almofada pequena pode servir de apoio para os braços quando se está sentado com um livro. Dependendo do banco e da preferência de quem o utiliza, também pode acomodar-se atrás das costas ou sob os antebraços. Não há uma maneira de usá-la que sirva para todas as pessoas. O próprio desenho do assento muda o que se considera confortável. Num lugar mais estreito, talvez você simplesmente prefira guardar o acessório e manter o espaço livre.",
+        "Observe se a almofada permite mudar de posição sem precisar reorganizar toda a bagagem. Apoie-a de forma estável, sem deixar que escorregue pelo banco ou invada o assento de outra pessoa. Uma almofada que fica sempre caindo pode ser mais inconveniente do que o banco sem apoio. Em espaços compartilhados, lembre-se de que o objeto deve ocupar o seu lugar, sem interferir na circulação ou nos equipamentos presentes ao redor.",
+        "Quando for necessário usar um cinto de segurança ou qualquer dispositivo de proteção, deixe de lado a almofada se houver possibilidade de interferência. As instruções do transporte e de seus equipamentos têm prioridade. O acessório que ajudava durante a espera não precisa acompanhar você durante o deslocamento. A ideia aqui é ter à disposição uma peça para os intervalos em que exista uma oportunidade apropriada de sentar, e não tentar adaptá-la a todos os assentos que aparecem pelo caminho.",
+        "## Na curadoria, uma peça leve e uma capa que sai",
+        "Eu escolheria uma almofada compacta de viagem, macia, com capa removível e lavável. Uma peça de contorno simples, que não exija encontrar um lado especial durante o uso, pode ser interessante para apoiar os braços ou acomodar-se junto ao corpo em uma pausa. Procure as dimensões do conjunto, incluindo a capa, e verifique o peso informado pelo fabricante. Um tamanho pequeno, sem essa segunda informação, nem sempre indica um objeto leve para transportar.",
+        "A escolha da textura merece atenção. Lembre-se de que talvez você passe algum tempo usando a almofada com uma camiseta de manga curta. Um material agradável quando observado na prateleira pode ter costuras grossas justamente na área em que os braços repousam. Quando houver um zíper na capa, veja onde ele se situa e se a peça mantém uma superfície agradável ao toque na posição que imagina utilizar. Quem prefere tecidos lisos não precisa optar por uma textura volumosa só porque ela parece mais macia numa imagem.",
+        "Também vale observar a maneira de retirar e recolocar a capa. Se a abertura é muito estreita em relação ao recheio, talvez seja difícil realizar essa tarefa com frequência. Uma capa que se retira sem esforço excessivo favorece o cuidado cotidiano, desde que as suas instruções permitam uma forma de lavagem que faça sentido com a rotina da casa. Não há necessidade de procurar alegações ortopédicas ou propriedades clínicas. O mérito de uma almofada desse tipo está em oferecer um ponto macio que você possa levar, usar e guardar com facilidade.",
+        "## Quando a bolsa já tem o necessário",
+        "Para verificar se uma almofada compacta faz sentido, vale olhar para outras peças que você já leva. Uma blusa de frio dobrada pode ser suficiente para certo momento de espera, desde que não precise dela para vestir naquele instante. Se você viaja com um casaco, talvez não haja vantagem em acrescentar um volume separado a uma bolsa que já deve permanecer leve. A almofada ganha interesse para quem quer oferecer um endereço próprio a esse uso, sem depender de uma peça de roupa que terá outra função pouco depois.",
+        "Quando decidir levá-la, reserve um compartimento acessível da bolsa, próximo ao livro ou a outros itens que costuma retirar durante a espera. Assim, depois de usá-la, não será necessário abrir a bagagem principal no meio de uma área de passagem. Basta retornar o objeto ao lugar escolhido antes de tirar o bilhete e levantar. Uma almofada de viagem não deveria tornar mais complicada a sequência de gestos que antecede o embarque.",
+        "## A volta da almofada para casa",
+        "Ao retornar, retire a almofada de dentro da bolsa. Se a capa precisar de lavagem, siga as suas próprias instruções e confira os cuidados previstos para o enchimento separadamente. Não reúna as peças enquanto ainda estiverem úmidas e deixe o conjunto guardado num lugar seco, conforme as orientações do fabricante. Assim, não é preciso procurar um objeto que ficou esquecido dentro de uma mala até a próxima saída.",
+        "Talvez, depois de algumas viagens, você perceba que prefere guardar a almofada junto aos itens que leva apenas para trajetos longos. Isso não significa que o acessório tenha perdido valor. Significa que encontrou uma frequência real de uso. O melhor objeto nessas horas não é necessariamente o que acompanha todas as viagens. É aquele que, entre um anúncio de embarque e outro, oferece o pequeno conforto que se desejava e volta para a bolsa assim que chega a hora de partir."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2027-01-02/a-almofada-que-acompanha-a-espera-1.webp",
+          "alt": "Almofada pequena de viagem de tecido claro sobre cadeira junto a bolsa",
+          "caption": "O objeto cabe na pausa, sem acrescentar excesso à bolsa.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2027-01-02/a-almofada-que-acompanha-a-espera-2.webp",
+          "alt": "Pessoa sentada em banco com almofada discreta apoiada no encosto",
+          "caption": "A posição confortável depende de cada pessoa e assento.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-0102-corpo"
+      ],
+      "curatorialNote": "Escolha pelo conforto pessoal, sem alegação terapêutica ou ortopédica.",
+      "wordCount": 1168
+    },
+    {
+      "id": "a-0102-a-tunica-que-encontra-a-calca",
+      "slug": "a-tunica-que-encontra-a-calca",
+      "pillar": "Estilo",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 2 de janeiro",
+      "date": "2 de janeiro de 2027",
+      "publishedAt": "2027-01-02",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A túnica que encontra a calça",
+      "subtitle": "O comprimento da blusa não termina numa medida. Ele encontra a linha da calça, muda com o movimento e pode criar uma combinação inteiramente nova com o que já temos.",
+      "body": [
+        "Na frente do espelho, uma túnica clara repousa sobre uma calça que você já usou muitas vezes. Parte do tecido da blusa passa da altura da cintura e chega perto do quadril; outra desenha uma pequena abertura na lateral, onde a superfície da calça fica visível. Não há necessidade de prender a frente da túnica no cós para organizar o conjunto. O encontro dos dois comprimentos já dá uma forma à roupa. Depois de alguns passos, a lateral se abre mais um pouco, permitindo ver como os dois tecidos se relacionam. É nessa mudança de desenho que está parte da graça da combinação.",
+        "Uma túnica de tecido leve pode oferecer uma maneira diferente de compor peças comuns sem exigir acessórios específicos. O interesse não está em esconder uma região do corpo nem em obedecer à ideia de que uma blusa comprida pede obrigatoriamente certa largura de calça. Está em observar como as duas peças se encontram numa pessoa real, em pé ou sentada, entre a saída de casa e uma mesa de almoço. Conforme o corpo e o corte das peças, o mesmo comprimento pode criar resultados muito distintos. Vale usar essas diferenças como ponto de partida.",
+        "## A linha em que a blusa termina",
+        "Comece olhando de lado. Veja onde termina a parte da frente da túnica e se a barra de trás chega ao mesmo ponto. Uma peça que acaba na altura do quadril pode deixar boa parte da perna da calça visível; outra que vai até o alto da coxa distribui a atenção de outro modo. Não é necessário determinar uma altura ideal antes de provar. Pense nas calças que você já tem e na região onde gostaria de perceber a mudança de um tecido para o outro. Essa passagem pode ser mais marcada ou quase desaparecer, dependendo da cor e da textura das peças.",
+        "Repare também se a linha da barra permanece horizontal quando a roupa é vestida. O comprimento anunciado de uma blusa, medido sobre uma superfície plana, não diz necessariamente onde termina a peça em movimento. A maneira como o tecido passa pelos ombros, os braços e o tronco altera a posição da barra. Se você tem uma túnica de que gosta, compare suas medidas com as de outra que considera comprar. Além do comprimento total, observe a largura e a distância entre o ombro e o início das fendas. Talvez a diferença relevante esteja num ponto que a primeira fotografia não mostrou.",
+        "## A pequena abertura na lateral",
+        "As fendas laterais interrompem a linha da barra e podem permitir que as duas partes da túnica se acomodem de um jeito diferente quando o corpo muda de posição. Observe onde começam e como terminam as costuras nessa região. Uma abertura curta pode bastar num modelo de corte amplo; uma mais extensa produz um desenho diferente e talvez permita que uma área maior da calça apareça. Nenhuma dessas escolhas é automaticamente melhor. Vale conferir se a abertura fica onde você gostaria, tanto ao caminhar como ao sentar numa cadeira.",
+        "Coloque as mãos sobre os quadris e depois deixe os braços repousarem naturalmente. Dê alguns passos. Se costuma usar o bolso da calça para pegar o cartão de transporte ou guardar a chave, tente alcançar esse bolso com a túnica vestida. Uma fenda posicionada perto dele pode facilitar o movimento, mas a abertura nem sempre coincide com o lugar onde a mão procura. Também não precisa fazer isso para justificar sua existência. Sua função pode ser principalmente visual, desde que o conjunto continue agradável no uso.",
+        "## A calça que participa da proporção",
+        "Uma calça reta é um bom ponto de partida porque permite observar a relação das linhas sem muitas interrupções. Escolha uma que já usa, de comprimento familiar e com uma largura de perna de que gosta. Coloque a túnica por cima e olhe para o conjunto inteiro. Se você percebe primeiro a túnica, talvez queira experimentar uma calça de cor diferente para tornar o encontro dos tecidos mais evidente. Se cada parte parece disputar atenção, tente uma combinação de tons próximos ou superfícies de textura semelhante. São formas de testar uma composição, não maneiras de corrigir o corpo.",
+        "Uma túnica de cor marfim pode acompanhar a calça escura que costuma sair do armário nos dias de trabalho. Nesse caso, a barra clara forma uma passagem nítida entre as peças. Já com uma calça de algodão bege, a diferença pode aparecer principalmente na textura: uma peça tem uma trama mais compacta, a outra deixa ver pequenas irregularidades dos fios. Experimente essas aproximações sem acrescentar imediatamente um cinto, um colar ou uma terceira camada de roupa. Talvez as duas superfícies já tenham bastante interesse.",
+        "## Sentar sem precisar arrumar tudo",
+        "Uma prova importante é aquela que a gente quase nunca faz diante do espelho. Sente numa cadeira, de preferência com uma calça que usaria de fato sob a túnica. Deixe a barra repousar onde ela cai naturalmente. Veja se fica presa contra o assento ou se a fenda permite que cada lado encontre seu lugar. Observe ainda se o tecido puxa na altura dos ombros quando você estende os braços sobre a mesa. Um modelo que parece oferecer muita folga na parte de baixo pode ter outra construção na região superior, e o movimento torna essa diferença mais clara.",
+        "Quando se trata de tecido plano, isto é, aquele formado pelo entrelaçamento de fios e que não necessariamente se estende como uma malha, vale observar especialmente a folga oferecida pelo corte. Não suponha que toda peça de tecido plano será rígida ou que todas as tramas leves serão maleáveis. Algumas têm fibras ou construções que permitem determinada elasticidade. Outras dependem mais do espaço entre o tecido e o corpo. A composição e as medidas ajudam, mas, para decidir se a roupa acompanha seus movimentos, veja como ela funciona vestida.",
+        "## Curadoria: a túnica leve de acabamento limpo",
+        "Se depois de experimentar as combinações do próprio armário houver espaço para uma peça nova, eu escolheria uma túnica leve de tecido plano, com fendas laterais, comprimento entre a altura do quadril e o alto da coxa conforme a pessoa que a veste, e acabamento discreto. Confira as dimensões do corpo da peça, sobretudo a largura, o comprimento e a altura de início das aberturas. Observe a qualidade aparente das junções e as recomendações de lavagem. Se for comprar pela internet, compare as medidas com uma blusa que já funciona para você. Uma única foto não permite prever onde a barra terminará no seu corpo.",
+        "Antes de levar uma peça para ajuste, experimente as calças com que pretende usá-la. Em alguns modelos, mudar o comprimento interfere na altura ou no acabamento das fendas, e vale perguntar a uma costureira quais alterações são possíveis. Mas talvez não seja necessário alterar nada. A túnica que você encontra no armário numa manhã de janeiro pode funcionar justamente com aquela calça que estava à espera de uma composição diferente. Na próxima esquina, quando o tecido da blusa se mover de leve e deixar aparecer um pouco mais da calça, as duas peças vão continuar sendo aquelas que você conhece. É o encontro entre elas que terá mudado."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2027-01-02/a-tunica-que-encontra-a-calca-1.webp",
+          "alt": "Mulher em pátio claro usando túnica bege e calça verde-oliva reta",
+          "caption": "As duas peças deixam visível a relação entre comprimentos.",
+          "width": 506,
+          "height": 650
+        },
+        {
+          "src": "/edicoes/2027-01-02/a-tunica-que-encontra-a-calca-2.webp",
+          "alt": "Detalhe da túnica clara e da calça reta enquanto a mulher está sentada",
+          "caption": "As fendas acompanham o gesto de sentar.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 8,
+      "relatedProducts": [
+        "p-0102-estilo"
+      ],
+      "curatorialNote": "Observe onde terminam as fendas e como o tecido se acomoda em movimento.",
+      "wordCount": 1159
+    },
+    {
+      "id": "a-0102-o-domino-que-cabe-numa-tarde",
+      "slug": "o-domino-que-cabe-numa-tarde",
+      "pillar": "Ritual",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 2 de janeiro",
+      "date": "2 de janeiro de 2027",
+      "publishedAt": "2027-01-02",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "O dominó que cabe numa tarde",
+      "subtitle": "Peças sobre a mesa, tempo para aprender e uma partida combinada entre quem deseja jogar, sem transformar o encontro em competição.",
+      "body": [
+        "Uma tarde em que não há muito marcado no calendário pode começar com alguém abrindo uma gaveta e encontrando uma caixa de dominó. As peças talvez tenham sido guardadas há anos, misturadas a outros objetos que ninguém sabe ao certo por que ficaram ali. Quando são colocadas sobre a mesa, o interesse não vem apenas da possibilidade de jogar. Vem também da vontade de descobrir quem se lembra de como brincava, quem nunca teve ocasião de aprender e quem gostaria de passar alguns minutos fazendo outra coisa além de olhar o telefone.",
+        "O dominó tem presença física. As peças passam pelas mãos, mudam de posição e produzem pequenos sons quando são mexidas sobre a mesa. Isso torna parte da conversa visível: há um lugar comum para onde todos podem olhar, sem que seja necessário encontrar continuamente um assunto novo. Uma pausa entre duas jogadas pode ser preenchida por um comentário sobre a comida do almoço ou por um silêncio perfeitamente agradável.",
+        "## Antes de escolher a primeira peça",
+        "Quando as pessoas chegam para uma tarde em casa, não é preciso propor uma partida logo na entrada. Deixe a caixa de dominó disponível e pergunte se alguém tem vontade de jogar. Talvez duas pessoas se interessem enquanto as demais continuam conversando. Para um encontro de poucas pessoas, essa liberdade vale mais do que a tentativa de envolver todos numa única atividade.",
+        "É possível que o jogo seja conhecido de maneiras diferentes entre as pessoas presentes. Algumas terão aprendido com alguém da família, outras lembrarão apenas como aproximar duas peças, e outras conhecerão variantes que não faziam parte da rotina daquela casa. O dominó duplo-seis permite diversos modos de jogar. Em vez de discutir qual é o único modo certo, escolham uma versão que todos consigam acompanhar e decidam juntos como começá-la, o que acontece quando alguém não tem uma peça compatível e quando a rodada termina.",
+        "Se alguém nunca jogou, deixe algumas peças viradas para cima e mostre como funciona a aproximação de lados com a mesma quantidade de pontos. A partir daí, expliquem a variante escolhida, uma etapa de cada vez. Não é necessário que a pessoa memorize todas as combinações antes de tocar nas peças. Ela pode acompanhar uma rodada curta, participar com ajuda combinada ou apenas olhar, sem a obrigação de experimentar naquele dia.",
+        "## A mesa que deixa o jogo acontecer",
+        "O dominó precisa de uma superfície em que as peças se encontrem. A mesa de jantar talvez ofereça esse espaço, mas não é necessário retirar tudo o que restou do almoço se houver uma área livre e suficiente. Separe o que será usado em seguida, como os copos de água, e abra um lugar onde todas as pessoas consigam alcançar as peças sem apoiar o braço sobre a sequência que está sendo construída.",
+        "Uma toalha lisa pode funcionar como apoio, desde que esteja firme e não se dobre toda vez que uma peça é movida. Em outra mesa, talvez a superfície descoberta seja mais conveniente. O importante é que as peças assentem de maneira estável e que os jogadores possam ver os pontos. Não há motivo para comprar um tecido especial para essa ocasião. Experimente primeiro o que a casa já oferece.",
+        "Observe também a iluminação e a posição das cadeiras. Quem se senta numa ponta pode enxergar bem os próprios pontos e não distinguir os que estão do outro lado. Antes de começar, aproximem as cadeiras ou definam um espaço menor para desenvolver o jogo. Se for necessário, girem as peças de forma que os pontos possam ser consultados. A regra combinada deve servir às pessoas presentes, não impedir que participem porque a mesa lhes oferece menos visibilidade.",
+        "## Um ritmo que não precisa ser acelerado",
+        "Quando uma pessoa pensa sobre o que vai jogar, o restante do grupo não precisa preencher o silêncio. Assim como em outras atividades feitas em conjunto, há diferença entre esperar e sentir que se está perdendo tempo. Se o encontro é uma tarde sem grandes compromissos, vale combinar um ritmo confortável e deixar que alguém pergunte, quando tiver dúvida, quais possibilidades existem.",
+        "É comum que quem joga com frequência reconheça situações mais depressa do que uma pessoa que está retomando o jogo. Pode ser interessante mostrar uma possibilidade na primeira rodada, se houver abertura para isso. Depois, permita que os outros descubram as próprias escolhas. Quem aprende não precisa ouvir uma explicação longa a cada vez que pega a peça. Apoio funciona melhor quando a pessoa consegue decidir em que momento gostaria de recebê-lo.",
+        "Se vocês quiserem anotar o resultado das rodadas, um pequeno papel basta. Também é válido jogar sem transformar o resultado num acontecimento importante. Decidam de antemão se pretendem fazer várias rodadas ou apenas uma, deixando a possibilidade de mudar de ideia depois. Uma partida que acaba porque chegou a hora do café não precisa ser considerada incompleta em relação àquilo que a reuniu. O propósito do encontro era passar algum tempo junto.",
+        "## O momento de guardar também faz parte",
+        "Quando a mesa volta a receber pratos, as peças precisam encontrar outro lugar. Uma caixa firme facilita a tarefa quando todas as peças cabem nela sem que seja preciso encaixá-las com força. Antes de recolherem, vale observar se alguma caiu perto da cadeira ou ficou distante do restante. Num conjunto duplo-seis completo, são vinte e oito peças. A contagem pode ser útil se o dominó estiver sendo guardado depois de uma tarde em que várias pessoas mexeram nele.",
+        "Se as peças estiverem sujas, siga as orientações de limpeza adequadas ao material. Não as guarde ainda úmidas. Algumas caixas têm um espaço definido para as peças; outras permitem acomodá-las lado a lado sem uma ordem particular. Veja como o seu conjunto foi concebido, sem exigir que a arrumação leve mais tempo do que o necessário.",
+        "Se houver crianças pequenas na casa, escolha cuidadosamente o local de guardar as peças, fora de seu alcance quando houver risco decorrente do tamanho. O dominó pode voltar a aparecer numa ocasião em que a participação delas seja apropriada, com a supervisão e os cuidados necessários. Por enquanto, a caixa pode descansar num lugar conhecido, onde será fácil encontrá-la de novo.",
+        "## Na Curadoria: um conjunto duplo-seis",
+        "Para uma casa em que o dominó costuma aparecer em encontros, vale considerar um conjunto clássico duplo-seis com peças de cantos arredondados, pontos legíveis e uma caixa firme. Antes de escolher, confira as dimensões da peça e a altura dos relevos, quando houver. O tamanho precisa permitir que as pessoas consigam pegá-las e consultá-las com conforto. Um contraste claro entre os pontos e a superfície é útil para quem se senta um pouco mais longe.",
+        "A caixa também merece atenção. Observe como abre, se o conjunto completo cabe em seu interior e se o fechamento é conveniente para transportar as peças de um cômodo a outro. Confira os materiais e as orientações de cuidado do fabricante. Se já houver um dominó completo, com peças reconhecíveis e em boas condições de uso, não é preciso trocá-lo porque o acabamento perdeu um pouco do brilho.",
+        "Talvez a caixa seja encontrada de novo no mês seguinte, talvez demore. O bom de um jogo que cabe numa tarde está justamente em não pedir que se reserve um dia fixo para ele. Há um conjunto de peças, uma superfície disponível e a possibilidade de fazer alguma coisa juntos quando a vontade aparece."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2027-01-02/o-domino-que-cabe-numa-tarde-1.webp",
+          "alt": "Peças claras de dominó e caixa sobre mesa de madeira",
+          "caption": "Uma partida pode acontecer entre os gestos de uma tarde.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2027-01-02/o-domino-que-cabe-numa-tarde-2.webp",
+          "alt": "Mão posicionando peça de dominó ao lado de outras na mesa",
+          "caption": "As peças se acomodam na mesa de quem chega.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 11,
+      "relatedProducts": [
+        "p-0102-ritual"
+      ],
+      "curatorialNote": "Combine as regras antes de começar por prazer, e mantenha peças pequenas fora do alcance de crianças quando necessário.",
+      "wordCount": 1196
+    },
+    {
+      "id": "a-0102-a-caixa-que-reune-as-ferramentas-pequenas",
+      "slug": "a-caixa-que-reune-as-ferramentas-pequenas",
+      "pillar": "Casa",
+      "isCover": false,
+      "format": "Ensaio",
+      "issue": "Edição diária · 2 de janeiro",
+      "date": "2 de janeiro de 2027",
+      "publishedAt": "2027-01-02",
+      "readTime": "6 min de leitura",
+      "author": "SHIMENAWA",
+      "title": "A caixa que reúne as ferramentas pequenas",
+      "subtitle": "Uma caixa compacta pode reunir as poucas ferramentas que a casa realmente usa, desde que permita encontrá-las, guardá-las com segurança e perceber quando alguma falta.",
+      "body": [
+        "Na hora de medir se uma mesa caberia junto à parede, alguém procura a trena. A lembrança é vaga: estava numa gaveta perto da cozinha, ou talvez tenha ficado no armário da área de serviço. Num desses lugares aparece uma chave de fenda. No outro, um conjunto de chaves Allen que acompanhava um móvel montado há bastante tempo. Cada objeto tem sua história e quase sempre chegou à casa por um motivo diferente. O que falta, às vezes, é um lugar comum, pensado para o momento em que alguém precisa encontrá-lo de novo.",
+        "Uma caixa pequena de ferramentas pode tornar esse percurso mais claro. Seu tamanho depende do que a casa conserva e usa, e não da quantidade de ferramentas que seria possível comprar. Há quem tenha um conjunto completo para atividades que conhece bem e quem precise apenas da trena, de algumas chaves e de objetos de uso simples. Reunir os itens que já existem é um bom começo para entender quanto lugar eles merecem.",
+        "## Primeiro, reconhecer o que está guardado",
+        "Separe os objetos que já tem e sabe identificar, num momento em que possa examiná-los com calma, sem deixar pontas acessíveis a crianças ou animais. Veja o comprimento das chaves, o volume da trena e o formato dos pequenos conjuntos. Uma chave Allen que permaneceu junto de outras do mesmo tipo talvez ainda tenha seu lugar próprio, na embalagem ou no suporte que veio com ela. A caixa maior pode acolher esse conjunto inteiro, em vez de espalhar tudo em compartimentos.",
+        "Nem sempre faz sentido incorporar um objeto só porque ele parece uma ferramenta. Se um acessório acompanha determinado equipamento e é necessário para ele, pode ser mais prático guardá-lo conforme a orientação do fabricante, junto do que deverá utilizá-lo. Em caso de dúvida sobre sua função, mantenha a identificação que tiver e procure saber a que pertence. Há pequenas peças que parecem iguais até a hora em que são necessárias.",
+        "## Medir a ferramenta mais comprida",
+        "Muitas caixas parecem oferecer espaço suficiente até receberem a primeira chave de fenda. As medidas externas dão uma ideia de onde caberá o recipiente, mas é a área interna que determina como os objetos ficarão distribuídos. Meça a ferramenta mais comprida do grupo, incluindo o cabo e sua eventual proteção de ponta. Compare esse comprimento com o compartimento previsto para ela, e não apenas com a diagonal total da caixa.",
+        "Uma peça comprida que só entra atravessada pode interferir no fechamento ou ocupar o espaço que parecia disponível para outros objetos. Se os separadores internos forem removíveis, é possível estudar uma disposição que aproveite melhor a dimensão do recipiente. Veja também a profundidade necessária para a trena, por exemplo, de modo que a tampa possa fechar completamente sem pressioná-la. Se determinado objeto pede muito mais espaço, talvez valha guardá-lo em outro estojo apropriado, sem aumentar a caixa de todos os outros por causa dele.",
+        "## Um lugar para a ponta, outro para a mão",
+        "A organização interna deve facilitar a retirada de cada item sem contato desnecessário com pontas, arestas ou objetos soltos. Mantenha as proteções de ponta originais quando existirem e utilize os meios apropriados para proteger as demais ferramentas conforme seu formato e suas instruções. Não coloque uma chave pontiaguda misturada a várias peças pequenas que precisem ser procuradas com a mão. Identifique um compartimento para ela, de preferência em que fique contida e possa ser apanhada pelo cabo.",
+        "As chaves Allen podem permanecer no suporte próprio, se houver, ou ficar agrupadas de modo que sua identificação continue visível. Uma trena cabe melhor num ponto onde seja possível retirá-la sem deslocar outras peças. Recolha a fita e guarde-a conforme as instruções do produto. Antes de fechar a caixa, verifique se as ferramentas estão nas posições previstas e se nenhuma interfere no encaixe da tampa. A ideia é que o conteúdo continue organizado mesmo quando o estojo precisar ser levado de um cômodo a outro.",
+        "## O fecho e o lugar onde a caixa espera",
+        "A seleção de hoje é uma caixa rígida pequena para ferramentas, com divisórias removíveis e fecho firme. Observe as medidas internas e externas, a relação das divisórias com o conteúdo e o modo como a tampa se fecha. Se o modelo tiver uma alça, confira as indicações do fabricante sobre o transporte e o limite de carga. Um recipiente que fecha somente quando vazio não resolve o problema do conjunto que foi escolhido para ele.",
+        "A caixa deve permanecer em lugar seguro, seco, firme e inacessível às crianças, inclusive às que sabem abrir gavetas ou puxar objetos de uma estante. Um fecho firme ajuda a manter a tampa na posição prevista; isso não significa que o recipiente seja à prova de crianças. Não conte apenas com o fecho para limitar o acesso. Escolha uma área de armazenamento que permita guardar o conjunto sem alcançar uma prateleira de maneira precária, e cujo acesso possa ser controlado quando necessário.",
+        "## Depois do uso, voltar à posição certa",
+        "A maneira de guardar faz diferença quando alguém termina de usar uma ferramenta e está prestes a voltar para outra atividade. Deixe de antemão um ponto fácil de reconhecer para cada item. Se o conteúdo for pequeno, talvez a própria disposição faça com que a ausência de uma chave se perceba imediatamente. Em casas compartilhadas, uma anotação simples com o conteúdo pode ajudar a saber o que volta para a caixa, sem precisar transformar cada retirada numa tarefa burocrática.",
+        "Siga as orientações de manutenção dos objetos e guarde-os limpos e secos, nas condições indicadas pelos respectivos fabricantes. Periodicamente, vale examinar a caixa e os encaixes internos, especialmente se houve mudança na disposição dos compartimentos. Se um protetor se soltou ou uma ferramenta se danificou, examine o que precisa ser substituído ou tratado de maneira adequada. Não procure improvisar reparos para continuar usando objetos de condição duvidosa. Nem a disponibilidade de uma ferramenta nem o fato de ela caber na mão garantem que uma intervenção doméstica seja segura. Para tarefas que exigem conhecimentos específicos, assistência profissional continua sendo a escolha apropriada.",
+        "## Uma caixa que não precisa crescer com a casa",
+        "É comum que as ferramentas se acumulem aos poucos, muitas vezes como consequência de compras de móveis ou outros itens que trazem seus próprios acessórios. De vez em quando, olhe para os objetos que já tem antes de comprar outros. Se dois conjuntos parecem semelhantes, confirme primeiro para que servem. A decisão sobre manter ou dar destino a um deles deve respeitar essa diferença, mesmo quando as peças ocupam pouco espaço.",
+        "O arranjo pode mudar se novos hábitos exigirem ferramentas distintas. Por enquanto, talvez seja suficiente separar a trena das pontas metálicas, acomodar as chaves em seus suportes e conferir se a tampa fecha sem esforço. A caixa então volta para seu lugar com tudo que realmente pertence a ela. Na próxima vez em que alguém quiser medir uma mesa, a mão já sabe onde encontrar a trena e pode devolvê-la ao mesmo espaço depois. A clareza está justamente em não precisar abrir outras três gavetas para cumprir um gesto de poucos minutos."
+      ],
+      "photos": [
+        {
+          "src": "/edicoes/2027-01-02/a-caixa-que-reune-as-ferramentas-pequenas-1.webp",
+          "alt": "Caixa rígida de ferramentas cinza com fecho sobre prateleira",
+          "caption": "O estojo fechado encontra lugar numa prateleira.",
+          "width": 506,
+          "height": 330
+        },
+        {
+          "src": "/edicoes/2027-01-02/a-caixa-que-reune-as-ferramentas-pequenas-2.webp",
+          "alt": "Caixa aberta com divisórias para chave de fenda, fita métrica e chaves Allen",
+          "caption": "Divisórias tornam visível a posição de cada ferramenta.",
+          "width": 506,
+          "height": 610
+        }
+      ],
+      "figureAfter": 10,
+      "relatedProducts": [
+        "p-0102-casa2"
+      ],
+      "curatorialNote": "Guarde as pontas com proteção adequada e o estojo fora do alcance de crianças.",
+      "wordCount": 1133
+    },
+    {
       "id": "a-0101-o-rodo-pequeno-que-espera-o-fim-do-banho",
       "slug": "o-rodo-pequeno-que-espera-o-fim-do-banho",
       "pillar": "Casa",
@@ -11288,6 +11579,76 @@ window.LAVI_EDICOES = {
       "spec": "Malha fina, fita ou moldura removível compatível com a esquadria; meça o vão e confira montagem, limpeza e acesso às saídas.",
       "img": "/edicoes/2027-01-01/a-tela-que-deixa-a-janela-continuar-aberta-2.webp",
       "alt": "Mão levantando uma borda da tela fina junto à moldura branca",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-0102-casa",
+      "slug": "p-0102-casa",
+      "name": "Funil de inox de boca larga e bico curto",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Cozinha",
+      "why": "Ajuda a transferir alimentos secos para recipientes compatíveis, mantendo os grãos no caminho do gargalo.",
+      "spec": "Inox próprio para contato alimentar, boca larga, bico curto e alça; confira diâmetros e instruções de cuidado.",
+      "img": "/edicoes/2027-01-02/o-funil-que-encontra-o-gargalo-do-pote-2.webp",
+      "alt": "Mão despejando arroz seco em funil de inox sobre pote de vidro",
+      "imageWidth": 506,
+      "imageHeight": 610
+    },
+    {
+      "id": "p-0102-corpo",
+      "slug": "p-0102-corpo",
+      "name": "Almofada compacta de viagem com capa removível",
+      "pillar": "Corpo",
+      "brand": "Seleção editorial",
+      "tag": "Viagem",
+      "why": "Pode tornar alguns períodos de espera sentada mais agradáveis, conforme a preferência de quem a usa.",
+      "spec": "Formato compacto, material macio, capa removível lavável e dimensões que caibam na bagagem; não use se interferir com equipamentos de segurança.",
+      "img": "/edicoes/2027-01-02/a-almofada-que-acompanha-a-espera-1.webp",
+      "alt": "Almofada pequena de viagem de tecido claro sobre cadeira junto a bolsa",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-0102-estilo",
+      "slug": "p-0102-estilo",
+      "name": "Túnica leve de tecido plano com fendas laterais",
+      "pillar": "Estilo",
+      "brand": "Seleção editorial",
+      "tag": "Roupa",
+      "why": "Uma proporção alongada pode acompanhar calças retas e deixar espaço para o movimento.",
+      "spec": "Tecido plano leve, aberturas laterais, acabamento limpo e comprimento adequado ao uso; experimente sentar e caminhar.",
+      "img": "/edicoes/2027-01-02/a-tunica-que-encontra-a-calca-1.webp",
+      "alt": "Mulher em pátio claro usando túnica bege e calça verde-oliva reta",
+      "imageWidth": 506,
+      "imageHeight": 650
+    },
+    {
+      "id": "p-0102-ritual",
+      "slug": "p-0102-ritual",
+      "name": "Conjunto de dominó duplo-seis com caixa firme",
+      "pillar": "Ritual",
+      "brand": "Seleção editorial",
+      "tag": "Encontro",
+      "why": "Um jogo de mesa simples oferece uma ocasião de convivência, sem metas de competição.",
+      "spec": "28 peças com pontos legíveis e cantos bem acabados, caixa que fecha com firmeza; confira dimensões e faixa etária.",
+      "img": "/edicoes/2027-01-02/o-domino-que-cabe-numa-tarde-1.webp",
+      "alt": "Peças claras de dominó e caixa sobre mesa de madeira",
+      "imageWidth": 506,
+      "imageHeight": 330
+    },
+    {
+      "id": "p-0102-casa2",
+      "slug": "p-0102-casa2",
+      "name": "Caixa compacta para ferramentas com divisórias removíveis",
+      "pillar": "Casa",
+      "brand": "Seleção editorial",
+      "tag": "Organização",
+      "why": "Reúne ferramentas manuais pequenas e ajuda a identificar o que precisa voltar ao lugar.",
+      "spec": "Estojo rígido, divisórias ajustáveis, fecho firme e espaço compatível com ferramentas protegidas.",
+      "img": "/edicoes/2027-01-02/a-caixa-que-reune-as-ferramentas-pequenas-2.webp",
+      "alt": "Caixa aberta com divisórias para chave de fenda, fita métrica e chaves Allen",
       "imageWidth": 506,
       "imageHeight": 610
     }
